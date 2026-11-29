@@ -1,0 +1,16 @@
+{
+ "start_utc": "2026-11-29T03:51:19Z",
+ "start_bankroll": 50.0,
+ "cash": 50.0,
+ "positions": {
+  "BTC-USD": 0.0,
+  "ETH-USD": 0.0,
+  "SOL-USD": 0.0
+ },
+ "last_signal_day": "2026-11-29",
+ "benchmark": {
+  "BTC-USD": 0.00027854866845549657,
+  "ETH-USD": 0.01004772517372882,
+  "SOL-USD": 0.23446119103020102
+ }
+}
