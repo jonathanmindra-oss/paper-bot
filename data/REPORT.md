@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-29 19:05 UTC. Fake money only.
+Updated 2026-11-29 19:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $43.26 (-13.5%) = cash $34.62 + open coins $8.64 (started $50.00)
+- Account value: $43.25 (-13.5%) = cash $34.62 + open coins $8.63 (started $50.00)
 - Closed trades: 3 | wins 1 | open 2
 - Profit: -$5.38 | average win +$5.09 | average loss -$5.23
 - Profit without the single best trade: -$10.47
@@ -12,8 +12,8 @@ Updated 2026-11-29 19:05 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| mihao | 11-29 03:51 | $5.00 | -8% |
-| MoonBoy | 11-29 04:32 | $5.00 | -18% |
+| mihao | 11-29 03:51 | $5.00 | -6% |
+| MoonBoy | 11-29 04:32 | $5.00 | -21% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -21,11 +21,11 @@ Updated 2026-11-29 19:05 UTC. Fake money only.
 | 11-29 07:41 | CEO | -$5.51 | stop loss (-100%) |
 | 11-29 16:48 | MLGKxR8m | -$4.96 | stop loss (-100%) |
 
-**Alert scorecard** (132 FOMO alerts logged, 5 bought; 20 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (133 FOMO alerts logged, 5 bought; 22 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 82 | -15% | -22% | 28% | -16% | -15% |
+| 1 hour | 85 | -6% | -19% | 28% | -16% | -6% |
 | 6 hours | 19 | -61% | -80% | 11% | -100% | -59% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -34,10 +34,10 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 21 | +26% | -7% | 38% |
-| 1 hour | Not trending | 43 | -34% | -60% | 21% |
-| 1 hour | Graduated | 51 | -30% | -19% | 25% |
-| 1 hour | Still bonding | 15 | +42% | -100% | 27% |
+| 1 hour | Trending | 23 | +56% | -5% | 39% |
+| 1 hour | Not trending | 44 | -34% | -60% | 20% |
+| 1 hour | Graduated | 53 | -15% | -16% | 26% |
+| 1 hour | Still bonding | 16 | +37% | -100% | 25% |
 | 6 hours | Trending | 2 | -57% | -57% | 0% |
 | 6 hours | Not trending | 17 | -62% | -80% | 12% |
 | 6 hours | Graduated | 15 | -51% | -73% | 13% |
@@ -51,8 +51,8 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 21 | -42% | -26% | 19% |
-| 1 hour | Not copycat | 61 | -6% | -19% | 31% |
+| 1 hour | Copycat | 22 | -6% | -20% | 23% |
+| 1 hour | Not copycat | 63 | -6% | -19% | 30% |
 | 6 hours | Copycat | 10 | -67% | -76% | 0% |
 | 6 hours | Not copycat | 9 | -54% | -100% | 22% |
 | 24 hours | Copycat | 0 | - | - | - |
@@ -63,10 +63,10 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: top traders already selling | 42 | -42% | -51% | -69% | -76% | - | - |
-| skip: only … top traders still holding | 29 | +48% | -53% | -45% | -45% | - | - |
-| skip: liquidity only $… | 26 | -54% | -72% | -95% | -100% | - | - |
-| skip: coin is … min old | 22 | -2% | +2% | +112% | +112% | - | - |
-| skip: under … FOMO traders | 20 | +4% | +1% | -2% | -4% | - | - |
+| skip: only … top traders still holding | 29 | +92% | -52% | -45% | -45% | - | - |
+| skip: liquidity only $… | 26 | -53% | -50% | -95% | -100% | - | - |
+| skip: coin is … min old | 23 | -2% | +1% | +112% | +112% | - | - |
+| skip: under … FOMO traders | 22 | +4% | +1% | -2% | -4% | - | - |
 | skip: top traders only bought $… | 4 | +25% | -1% | -13% | -13% | - | - |
 | skip: already holding it | 2 | +0% | +0% | - | - | - | - |
 | skip: already up …% since the alert | 1 | - | - | -100% | -100% | - | - |
