@@ -4,12 +4,12 @@ Updated 2026-11-29 08:29 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $50.25 (+0.5%) = cash $45.00 + open coins $5.25 (started $50.00)
+- Account value: $50.27 (+0.5%) = cash $45.00 + open coins $5.27 (started $50.00)
 - Closed trades: 0 | wins 0 | open 1
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| MLGKxR8m | 11-29 08:15 | $5.00 | +5% |
+| MLGKxR8m | 11-29 08:15 | $5.00 | +6% |
 
 **Alert scorecard** (20 FOMO alerts logged, 1 bought; 8 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
@@ -34,6 +34,17 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | 24 hours | Not trending | 0 | - | - | - |
 | 24 hours | Graduated | 0 | - | - | - |
 | 24 hours | Still bonding | 0 | - | - | - |
+
+**Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
+
+| After | Group | Alerts | Average | Median | Went up |
+|---|---|---|---|---|---|
+| 1 hour | Copycat | 0 | - | - | - |
+| 1 hour | Not copycat | 0 | - | - | - |
+| 6 hours | Copycat | 0 | - | - | - |
+| 6 hours | Not copycat | 0 | - | - | - |
+| 24 hours | Copycat | 0 | - | - | - |
+| 24 hours | Not copycat | 0 | - | - | - |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
