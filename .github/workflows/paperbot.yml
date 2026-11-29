@@ -35,6 +35,7 @@ jobs:
           PAPERBOT_DATA: data_early
           MEME_MIN_MCAP: "20000"
           MEME_MIN_LIQUIDITY: "5000"
+          MEME_BLOCK_NAMES: ${{ vars.MEME_BLOCK_NAMES }}   # repo Variable if set; blank = default list
         run: python3 paperbot.py memes
 
       - name: Save the logs back to the repo

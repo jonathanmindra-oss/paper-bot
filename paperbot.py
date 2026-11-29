@@ -104,6 +104,22 @@ MEME_MIN_FEE = _env("MEME_MIN_FEE", 0.0)                # flat minimum fee per t
 MEME_MIN_BUY = _env("MEME_MIN_BUY", 2.0)                # FOMO's minimum purchase
 MEME_SLIPPAGE = _env("MEME_SLIPPAGE", 0.01)             # 1% worse price each way
 MEME_RUG_LIQUIDITY = _env("MEME_RUG_LIQUIDITY", 1_000.0)  # below this the coin counts as rugged ($0)
+MEME_BLOCK_NAMES_DEFAULT = ("elon, musk, trump, nvidia, nvda, tesla, apple, google, amazon, meta, coca, "
+                            "cola, coke, openai, chatgpt, grok, spacex, doge, shib, pepe, bonk, wif, gta")
+
+
+def _block_names(value):
+    """Comma-separated words, trimmed and lowercased. Unset or blank = the default list; "off" = none."""
+    words = [w.strip().lower() for w in str(value or "").split(",") if w.strip()]
+    if not words:
+        words = [w.strip().lower() for w in MEME_BLOCK_NAMES_DEFAULT.split(",") if w.strip()]
+    return [] if words in (["off"], ["none"]) else words
+
+
+# skip coins whose DEX Screener symbol or name has one of these as a whole word
+MEME_BLOCK_NAMES = _block_names(os.environ.get("MEME_BLOCK_NAMES"))
+MEME_YOUNG_MINUTES = _env("MEME_YOUNG_MINUTES", 60.0)          # a coin younger than this (since graduation)...
+MEME_YOUNG_MAX_MCAP = _env("MEME_YOUNG_MAX_MCAP", 1_000_000.0)  # ...is skipped above this market cap
 
 # --- Coinbase trend bot ---
 COINBASE_API = os.environ.get("COINBASE_API", "https://api.exchange.coinbase.com")
@@ -279,8 +295,8 @@ def copytop_alerts(since):
 def dex_prices(mints):
     """Best-liquidity DEX Screener quote per Solana mint.
 
-    Returns (quotes, checked): quotes maps mint -> dict(price, liq, mcap); checked
-    is every mint DEX Screener answered for (a checked mint with no quote has no pool).
+    Returns (quotes, checked): quotes maps mint -> dict(price, liq, mcap, created, name, symbol);
+    checked is every mint DEX Screener answered for (a checked mint with no quote has no pool).
     """
     quotes, checked = {}, set()
     mints = sorted({m for m in mints if m})
@@ -306,10 +322,57 @@ def dex_prices(mints):
                 old = (quotes.get(mint) or {}).get("created") or created
                 created = min(created, old)
             if mint not in quotes or liq > quotes[mint]["liq"]:
-                quotes[mint] = dict(price=price, liq=liq, mcap=mcap, created=created)
+                base = p.get("baseToken") or {}
+                quotes[mint] = dict(price=price, liq=liq, mcap=mcap, created=created,
+                                    name=str(base.get("name") or ""), symbol=str(base.get("symbol") or ""))
             elif created:
                 quotes[mint]["created"] = min(created, quotes[mint].get("created") or created)
     return quotes, checked
+
+
+def blocked_name_word(symbol, name, blocked=None):
+    """The block-list name that starts a word of the symbol or name (case-insensitive), else None.
+
+    Words are split on anything that isn't a letter or digit, and a word is blocked if it
+    starts with a blocked name: "Elon Cat", "$WIF", "ELONMUSK" and "GTA6" match, but
+    "dogwifhat" doesn't (wif is in the middle).
+    """
+    blocked = MEME_BLOCK_NAMES if blocked is None else blocked
+    for text in (symbol, name):
+        for word in re.split(r"[^a-z0-9]+", str(text or "").lower()):
+            for b in blocked:
+                if word and b and word.startswith(b):
+                    return b
+    return None
+
+
+def young_since_ms(tok, created_ms):
+    """Start time (ms epoch) for the 'too big too young' age, and where it came from.
+
+    Jupiter graduatedAt when it has one; otherwise (still bonding, no launchpad, or no
+    Jupiter answer) DEX Screener pairCreatedAt. (None, None) if neither is known.
+    """
+    graduated_at = (tok or {}).get("graduatedAt")
+    if graduated_at:
+        try:
+            if isinstance(graduated_at, (int, float)):
+                return float(graduated_at) * (1000 if graduated_at < 1e11 else 1), "jupiter graduatedAt"
+            return parse_time(graduated_at).timestamp() * 1000, "jupiter graduatedAt"
+        except (ValueError, TypeError):
+            pass
+    if created_ms:
+        return created_ms, "dexscreener pairCreatedAt"
+    return None, None
+
+
+def too_big_too_young(since_ms, mcap, now_ts):
+    """True if since_ms is under MEME_YOUNG_MINUTES ago and mcap is over MEME_YOUNG_MAX_MCAP.
+
+    since_ms comes from young_since_ms(); missing means don't skip.
+    """
+    if not since_ms:
+        return False
+    return (now_ts * 1000 - since_ms) / 60000 < MEME_YOUNG_MINUTES and mcap > MEME_YOUNG_MAX_MCAP
 
 
 def meme_fee(usd):
@@ -333,7 +396,27 @@ def jup_json(path, params=None):
         return None
 
 
-def tag_new_signals(rows):
+def jup_tokens(mints):
+    """Jupiter /tokens/v2/search results by mint. None if any lookup failed; never raises."""
+    mints = list(dict.fromkeys(m for m in mints if m))
+    found = {}
+    try:
+        for i in range(0, len(mints), 100):
+            if i:
+                time.sleep(2)   # keyless cap is about 0.5 requests a second
+            chunk = mints[i:i + 100]
+            data = jup_json("/tokens/v2/search", {"query": ",".join(chunk)})
+            if not isinstance(data, list):
+                return None
+            for tok in data:
+                if isinstance(tok, dict) and tok.get("id") in chunk:
+                    found[tok["id"]] = tok
+    except Exception:
+        return None
+    return found
+
+
+def tag_new_signals(rows, prefetched=None):
     """Fill Jupiter tags on newly logged alerts. Failures leave the tags blank.
 
     jup_trending: mint is on /tokens/v2/toptrending/1h (one fetch per call).
@@ -341,6 +424,7 @@ def tag_new_signals(rows):
     never had a bonding curve, so it is not 'still bonding'). no if a launchpad
     is set and graduatedAt is missing. minutes_since_graduation is from the
     alert time; blank when not graduated or when graduatedAt is unknown.
+    prefetched: Jupiter search results by mint from earlier in the run (skips the search).
     """
     for s in rows:
         s.setdefault("jup_trending", "")
@@ -353,6 +437,8 @@ def tag_new_signals(rows):
         trending = jup_json("/tokens/v2/toptrending/1h", {"limit": 100})
         time.sleep(2)   # keyless cap is about 0.5 requests a second
         found = {}
+        if prefetched is not None:   # already looked up before the buy decisions
+            found, mints = dict(prefetched), []
         for i in range(0, len(mints), 100):
             if i:
                 time.sleep(2)
@@ -531,6 +617,8 @@ def run_memes():
     for t in trades:
         last_buy[t["mint"]] = max(last_buy.get(t["mint"], datetime.min.replace(tzinfo=timezone.utc)),
                                   parse_time(t["opened_utc"]))
+    # Jupiter graduation times for the 'too big too young' rule (reused for the tags below).
+    jup_found = jup_tokens([e["token"] for _, e, _ in fresh + weak]) if fresh else None
     for eid, e, fomo in sorted(fresh, key=lambda x: x[1].get("at") or ""):
         mint, sym = e["token"], (e.get("symbol") or e["token"][:6])
         at = parse_time(e["at"]) if e.get("at") else now
@@ -558,6 +646,11 @@ def run_memes():
             reason = "coin launch time unknown"
         elif MEME_MAX_COIN_AGE_MIN > 0 and (now.timestamp() * 1000 - q["created"]) / 60000 > MEME_MAX_COIN_AGE_MIN:
             reason = f"coin is {(now.timestamp() * 1000 - q['created']) / 60000:.0f} min old"
+        elif blocked_name_word(q.get("symbol"), q.get("name")):
+            reason = f"big-name copycat ({blocked_name_word(q.get('symbol'), q.get('name'))})"
+        elif too_big_too_young(young_since_ms((jup_found or {}).get(mint), q.get("created"))[0],
+                               mcap_now, now.timestamp()):
+            reason = "too big too young"
         elif mcap and q["mcap"] and q["mcap"] > mcap * (1 + MEME_MAX_CHASE):
             reason = f"already up {q['mcap'] / mcap - 1:.0%} since the alert"
         elif mint in holding:
@@ -622,7 +715,7 @@ def run_memes():
         new_signals.append(signals[-1])
 
     try:
-        tag_new_signals(new_signals)
+        tag_new_signals(new_signals, jup_found)
     except Exception as e:   # tagging must never stop the bot
         log(f"  Jupiter tags skipped ({e})")
     try:
@@ -894,6 +987,7 @@ def skip_reason_key(decision):
     body = re.sub(r"\$[\d,]+(?:\.\d+)?", "$…", body)
     body = re.sub(r"\d+(?:\.\d+)?%", "…%", body)
     body = re.sub(r"\d+(?:\.\d+)?", "…", body)
+    body = re.sub(r"^big-name copycat \(.*\)$", "big-name copycat (…)", body)
     return "skip: " + body
 
 
