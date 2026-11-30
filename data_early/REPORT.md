@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 06:10 UTC. Fake money only.
+Updated 2026-11-30 06:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -19,7 +19,7 @@ Updated 2026-11-30 06:10 UTC. Fake money only.
 | 11-30 04:20 | Calloor | -$3.80 | stop loss (-82%) |
 | 11-30 05:55 | NPC | +$3.88 | take profit (+102%) |
 
-**Alert scorecard** (260 FOMO alerts logged, 6 bought; 256 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (262 FOMO alerts logged, 6 bought; 257 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -60,9 +60,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 256 | -30% | -38% | -51% | -69% | - | - |
-| skip: only … top traders still holding | 78 | +60% | -61% | +102% | -79% | - | - |
-| skip: top traders already selling | 78 | -45% | -43% | -62% | -78% | - | - |
+| skip: under … FOMO traders | 257 | -30% | -38% | -51% | -70% | - | - |
+| skip: only … top traders still holding | 79 | +60% | -61% | +102% | -79% | - | - |
+| skip: top traders already selling | 79 | -45% | -43% | -62% | -78% | - | - |
 | skip: coin is … min old | 51 | -9% | -6% | -23% | -26% | - | - |
 | skip: liquidity only $… | 26 | -79% | -100% | -84% | -100% | - | - |
 | skip: top traders only bought $… | 9 | +5% | +1% | -5% | -12% | - | - |
