@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 00:35 UTC. Fake money only.
+Updated 2026-11-30 00:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $41.59 (-16.8%) = cash $37.54 + open coins $4.05 (started $50.00)
+- Account value: $41.57 (-16.9%) = cash $37.54 + open coins $4.03 (started $50.00)
 - Closed trades: 4 | wins 1 | open 1
 - Profit: -$7.46 | average win +$5.09 | average loss -$4.18
 - Profit without the single best trade: -$12.55
@@ -21,7 +21,7 @@ Updated 2026-11-30 00:35 UTC. Fake money only.
 | 11-29 07:41 | CEO | -$5.51 | stop loss (-100%) |
 | 11-29 16:48 | MLGKxR8m | -$4.96 | stop loss (-100%) |
 
-**Alert scorecard** (214 FOMO alerts logged, 5 bought; 75 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (214 FOMO alerts logged, 5 bought; 77 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 75 | -25% | -16% | -13% | -2% | - | - |
+| skip: under … FOMO traders | 77 | -24% | -16% | -13% | -2% | - | - |
 | skip: top traders already selling | 68 | -37% | -35% | -73% | -80% | - | - |
 | skip: only … top traders still holding | 46 | +160% | -38% | +288% | -63% | - | - |
 | skip: coin is … min old | 42 | -7% | -4% | -24% | -35% | - | - |
@@ -77,7 +77,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.02 (+0.0%)
+- Buy and hold: $50.03 (+0.1%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
