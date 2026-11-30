@@ -38,12 +38,22 @@ jobs:
           MEME_BLOCK_NAMES: ${{ vars.MEME_BLOCK_NAMES }}   # repo Variable if set; blank = default list
         run: python3 paperbot.py memes
 
+      - name: Coin tracker (tracking only, never trades; own data folder)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          COPYTOP_KEY: ${{ secrets.COPYTOP_KEY }}
+          SOLANATRACKER_KEY: ${{ secrets.SOLANATRACKER_KEY }}
+          FOMO_SESSION: ${{ secrets.FOMO_SESSION }}
+        run: python3 tracker.py
+
       - name: Save the logs back to the repo
         if: always()
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          for d in data data_early; do
+          for d in data data_early data_tracker; do
             if [ -d "$d" ]; then git add "$d"; fi
           done
           if git diff --cached --quiet; then

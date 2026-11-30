@@ -1,0 +1,10 @@
+{
+  "_readme": "FOMO filterTokens lists for tracker.py. Read-only: the tracker only ever POSTs to https://prod-api.fomo.family/proxy/filterTokens. The session itself is NEVER put here; it comes from the GitHub Secret FOMO_SESSION. Set enabled to true, pick auth.mode (cookie = FOMO_SESSION is the whole Cookie header value; bearer = sent as 'Authorization: Bearer <FOMO_SESSION>'; header = sent as '<header_name>: <FOMO_SESSION>'), and paste each list's exact request body (the Payload tab in DevTools) as a JSON object. A list with body null is skipped.",
+  "enabled": false,
+  "auth": {"mode": "", "header_name": ""},
+  "lists": {
+    "bonding":   {"body": null},
+    "graduated": {"body": null},
+    "trending":  {"body": null}
+  }
+}
