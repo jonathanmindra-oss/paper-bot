@@ -475,7 +475,14 @@ def jup_lookup(mints):
         time.sleep(2)   # keyless cap is ~0.5 req/s; also spaces it from the trending call
         chunk = mints[i:i + 100]
         try:
-            data = http_json(f"{JUP_API}/tokens/v2/search", {"query": ",".join(chunk)})
+            try:
+                data = http_json(f"{JUP_API}/tokens/v2/search", {"query": ",".join(chunk)})
+            except HTTPError as e:
+                if e.code != 429:
+                    raise
+                log("Jupiter search got HTTP 429; retrying once in 5s")
+                time.sleep(5)
+                data = http_json(f"{JUP_API}/tokens/v2/search", {"query": ",".join(chunk)})
         except Exception as e:
             log(f"Jupiter search failed ({why(e)})")
             continue
