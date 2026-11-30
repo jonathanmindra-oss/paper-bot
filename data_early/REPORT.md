@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 02:45 UTC. Fake money only.
+Updated 2026-11-30 02:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -16,7 +16,7 @@ Updated 2026-11-30 02:45 UTC. Fake money only.
 | 11-29 17:35 | capy | -$4.01 | stop loss (-89%) |
 | 11-30 01:30 | Paladin | +$4.99 | take profit (+126%) |
 
-**Alert scorecard** (198 FOMO alerts logged, 3 bought; 201 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (201 FOMO alerts logged, 3 bought; 204 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -57,13 +57,13 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 201 | -29% | -29% | -50% | -68% | - | - |
-| skip: top traders already selling | 64 | -39% | -34% | -56% | -78% | - | - |
+| skip: under … FOMO traders | 204 | -29% | -29% | -50% | -68% | - | - |
+| skip: top traders already selling | 65 | -39% | -34% | -56% | -78% | - | - |
 | skip: coin is … min old | 48 | -9% | -5% | -33% | -37% | - | - |
-| skip: only … top traders still holding | 47 | +161% | -20% | +190% | -77% | - | - |
+| skip: only … top traders still holding | 48 | +161% | -20% | +190% | -77% | - | - |
 | skip: liquidity only $… | 20 | -72% | -100% | -83% | -100% | - | - |
+| skip: market cap $… outside range | 7 | +31% | +25% | +36% | +8% | - | - |
 | skip: top traders only bought $… | 7 | +6% | +3% | -18% | -13% | - | - |
-| skip: market cap $… outside range | 6 | +31% | +25% | +36% | +8% | - | - |
 | skip: no DEX Screener price yet | 3 | - | - | - | - | - | - |
 
 ## Coinbase trend rules
