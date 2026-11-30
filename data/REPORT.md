@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 14:00 UTC. Fake money only.
+Updated 2026-11-30 14:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $39.41 (-21.2%) = cash $35.33 + open coins $4.08 (started $50.00)
+- Account value: $39.44 (-21.1%) = cash $35.33 + open coins $4.11 (started $50.00)
 - Closed trades: 5 | wins 1 | open 1
 - Profit: -$9.67 | average win +$5.09 | average loss -$3.69
 - Profit without the single best trade: -$14.76
@@ -12,7 +12,7 @@ Updated 2026-11-30 14:00 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| mihao | 11-29 03:51 | $5.00 | -18% |
+| mihao | 11-29 03:51 | $5.00 | -17% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -22,11 +22,11 @@ Updated 2026-11-30 14:00 UTC. Fake money only.
 | 11-29 16:48 | MLGKxR8m | -$4.96 | stop loss (-100%) |
 | 11-30 04:55 | Peepleware | -$2.21 | stop loss (-51%) |
 
-**Alert scorecard** (324 FOMO alerts logged, 6 bought; 160 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (326 FOMO alerts logged, 6 bought; 160 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 295 | -8% | -36% | 23% | -1% | -8% |
+| 1 hour | 296 | -8% | -36% | 23% | -1% | -8% |
 | 6 hours | 262 | -29% | -76% | 19% | -94% | -28% |
 | 24 hours | 60 | -56% | -68% | 5% | -48% | -57% |
 
@@ -37,8 +37,8 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 92 | -1% | -25% | 25% |
-| 1 hour | Not trending | 184 | -10% | -60% | 21% |
-| 1 hour | Graduated | 212 | +8% | -24% | 27% |
+| 1 hour | Not trending | 185 | -11% | -60% | 21% |
+| 1 hour | Graduated | 213 | +7% | -24% | 27% |
 | 1 hour | Still bonding | 67 | -54% | -100% | 9% |
 | 6 hours | Trending | 85 | -28% | -69% | 15% |
 | 6 hours | Not trending | 176 | -29% | -79% | 20% |
@@ -54,7 +54,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 80 | +61% | -21% | 24% |
-| 1 hour | Not copycat | 215 | -34% | -51% | 23% |
+| 1 hour | Not copycat | 216 | -34% | -51% | 23% |
 | 6 hours | Copycat | 79 | +17% | -69% | 23% |
 | 6 hours | Not copycat | 183 | -49% | -83% | 17% |
 | 24 hours | Copycat | 17 | -68% | -79% | 0% |
@@ -64,17 +64,17 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 160 | -19% | -14% | -39% | -40% | -13% | -15% |
-| skip: only … top traders still holding | 93 | +46% | -61% | +9% | -84% | -71% | -73% |
+| skip: under … FOMO traders | 160 | -19% | -14% | -39% | -39% | -13% | -15% |
+| skip: only … top traders still holding | 94 | +46% | -61% | +9% | -84% | -71% | -73% |
 | skip: top traders already selling | 91 | -45% | -50% | -64% | -80% | -74% | -79% |
-| skip: coin is … min old | 57 | -11% | -4% | -23% | -24% | -2% | -11% |
+| skip: coin is … min old | 57 | -12% | -5% | -23% | -24% | -2% | -11% |
 | skip: liquidity only $… | 54 | -57% | -92% | -56% | -92% | -72% | -93% |
 | skip: top traders only bought $… | 13 | +31% | -0% | +39% | -10% | -25% | -17% |
 | skip: already holding it | 3 | +16% | +1% | -89% | -89% | -13% | -13% |
 | skip: no DEX Screener price yet | 3 | - | - | - | - | - | - |
 | skip: market cap $… outside range | 2 | +1% | +1% | -1% | -1% | - | - |
+| skip: too big too young | 2 | - | - | - | - | - | - |
 | skip: already up …% since the alert | 1 | - | - | -100% | -100% | -100% | -100% |
-| skip: too big too young | 1 | - | - | - | - | - | - |
 
 ## Coinbase trend rules
 
