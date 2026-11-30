@@ -1,6 +1,6 @@
 # Coin tracker
 
-Updated 2026-11-30 23:40 UTC. Tracking only: no trades, real or paper.
+Updated 2026-11-30 23:45 UTC. Tracking only: no trades, real or paper.
 
 - Coins logged: 1491 (each once, at first sight)
 - Scam filter: 990 pass, 501 fail
@@ -35,7 +35,7 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | no | 557 | 529 | -23% | -45% | 401 | -36% | -60% | 0 | - | - | 12% of 530 | +71% |
-| yes | 934 | 920 | -2% | -0% | 805 | -5% | -1% | 0 | - | - | 4% of 921 | +113214% |
+| yes | 934 | 920 | -2% | -0% | 805 | -5% | -1% | 0 | - | - | 5% of 921 | +113214% |
 
 ### By Jupiter trending at first sight
 
