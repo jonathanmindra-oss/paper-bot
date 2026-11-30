@@ -1,9 +1,8 @@
 name: paper-bot
 
 on:
-  schedule:
-    # every 5 minutes (free in a public repo). GitHub can run these late at busy times.
-    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
+  # Runs every 5 minutes via cron-job.org (workflow_dispatch). GitHub's own schedule was removed
+  # because it ran on a stale checkout and collided with the dispatch runs.
   workflow_dispatch:          # lets you tap "Run workflow" by hand
 
 permissions:
@@ -19,6 +18,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Main bot (memes + Coinbase)
         env:
