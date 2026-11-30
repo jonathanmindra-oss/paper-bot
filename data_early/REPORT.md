@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 07:00 UTC. Fake money only.
+Updated 2026-11-30 07:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-11-30 07:00 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 240 | -2% | -32% | 25% | -8% | -2% |
+| 1 hour | 241 | -2% | -32% | 24% | -8% | -2% |
 | 6 hours | 174 | -14% | -63% | 20% | -93% | -12% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -32,9 +32,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 82 | -0% | -19% | 27% |
+| 1 hour | Trending | 83 | -1% | -20% | 27% |
 | 1 hour | Not trending | 155 | -3% | -48% | 23% |
-| 1 hour | Graduated | 189 | +12% | -19% | 29% |
+| 1 hour | Graduated | 190 | +12% | -19% | 28% |
 | 1 hour | Still bonding | 50 | -55% | -100% | 8% |
 | 6 hours | Trending | 60 | -14% | -51% | 15% |
 | 6 hours | Not trending | 110 | -13% | -71% | 24% |
@@ -50,7 +50,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 79 | +57% | -20% | 23% |
-| 1 hour | Not copycat | 161 | -31% | -44% | 25% |
+| 1 hour | Not copycat | 162 | -31% | -45% | 25% |
 | 6 hours | Copycat | 73 | +24% | -64% | 22% |
 | 6 hours | Not copycat | 101 | -41% | -59% | 19% |
 | 24 hours | Copycat | 0 | - | - | - |
@@ -62,7 +62,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 271 | -27% | -36% | -49% | -64% | - | - |
 | skip: only … top traders still holding | 81 | +58% | -58% | +93% | -77% | - | - |
-| skip: top traders already selling | 81 | -44% | -44% | -62% | -78% | - | - |
+| skip: top traders already selling | 81 | -45% | -45% | -62% | -78% | - | - |
 | skip: coin is … min old | 51 | -9% | -6% | -22% | -24% | - | - |
 | skip: liquidity only $… | 27 | -79% | -100% | -84% | -100% | - | - |
 | skip: top traders only bought $… | 9 | +48% | +3% | -5% | -12% | - | - |
