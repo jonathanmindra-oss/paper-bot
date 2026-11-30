@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 15:30 UTC. Fake money only.
+Updated 2026-11-30 15:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -20,7 +20,7 @@ Updated 2026-11-30 15:30 UTC. Fake money only.
 | 11-30 05:55 | NPC | +$3.88 | take profit (+102%) |
 | 11-30 14:45 | fuck | -$4.35 | stop loss (-100%) |
 
-**Alert scorecard** (683 FOMO alerts logged, 7 bought; 3 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (687 FOMO alerts logged, 7 bought; 4 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,13 +62,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 372 | -25% | -30% | -49% | -64% | -55% | -80% |
-| skip: only … top traders still holding | 92 | +44% | -69% | +10% | -83% | -56% | -64% |
-| skip: top traders already selling | 86 | -48% | -53% | -64% | -81% | -73% | -79% |
-| skip: coin is … min old | 64 | -20% | -9% | -23% | -24% | +20% | +20% |
+| skip: under … FOMO traders | 373 | -25% | -30% | -49% | -64% | -55% | -80% |
+| skip: only … top traders still holding | 93 | +44% | -69% | +10% | -83% | -56% | -64% |
+| skip: top traders already selling | 87 | -48% | -53% | -64% | -81% | -73% | -79% |
+| skip: coin is … min old | 65 | -20% | -9% | -23% | -24% | +20% | +20% |
 | skip: liquidity only $… | 32 | -75% | -100% | -90% | -100% | -73% | -95% |
 | skip: top traders only bought $… | 10 | +32% | +1% | +40% | -10% | -59% | -59% |
-| skip: market cap $… outside range | 8 | +19% | +2% | +20% | +8% | - | - |
+| skip: market cap $… outside range | 9 | +19% | +2% | +20% | +8% | - | - |
 | skip: too big too young | 8 | -100% | -100% | - | - | - | - |
 | skip: no DEX Screener price yet | 5 | - | - | - | - | - | - |
 | skip: already holding it | 2 | +3% | +3% | -18% | -18% | - | - |
