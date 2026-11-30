@@ -1,12 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 11:10 UTC. Fake money only.
-
-**Problem: the memes bot failed on its last run (2026-11-30 11:10 UTC): HTTPError: HTTP Error 429: Too Many Requests. Last good run: 2026-11-30 11:05.**
+Updated 2026-11-30 11:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $39.43 (-21.1%) = cash $35.33 + open coins $4.10 (started $50.00)
+- Account value: $39.45 (-21.1%) = cash $35.33 + open coins $4.12 (started $50.00)
 - Closed trades: 5 | wins 1 | open 1
 - Profit: -$9.67 | average win +$5.09 | average loss -$3.69
 - Profit without the single best trade: -$14.76
@@ -66,7 +64,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 158 | -20% | -14% | -43% | -45% | -13% | -15% |
+| skip: under … FOMO traders | 158 | -19% | -14% | -43% | -45% | -13% | -15% |
 | skip: only … top traders still holding | 92 | +50% | -60% | +14% | -83% | -71% | -73% |
 | skip: top traders already selling | 90 | -45% | -50% | -66% | -80% | -74% | -79% |
 | skip: liquidity only $… | 52 | -57% | -92% | -60% | -93% | -72% | -93% |
@@ -81,7 +79,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.15 (+0.3%)
+- Buy and hold: $50.08 (+0.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
