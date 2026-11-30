@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 01:50 UTC. Fake money only.
+Updated 2026-11-30 01:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $41.58 (-16.8%) = cash $37.54 + open coins $4.04 (started $50.00)
+- Account value: $41.54 (-16.9%) = cash $37.54 + open coins $4.00 (started $50.00)
 - Closed trades: 4 | wins 1 | open 1
 - Profit: -$7.46 | average win +$5.09 | average loss -$4.18
 - Profit without the single best trade: -$12.55
@@ -12,7 +12,7 @@ Updated 2026-11-30 01:50 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| mihao | 11-29 03:51 | $5.00 | -19% |
+| mihao | 11-29 03:51 | $5.00 | -20% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -21,11 +21,11 @@ Updated 2026-11-30 01:50 UTC. Fake money only.
 | 11-29 07:41 | CEO | -$5.51 | stop loss (-100%) |
 | 11-29 16:48 | MLGKxR8m | -$4.96 | stop loss (-100%) |
 
-**Alert scorecard** (228 FOMO alerts logged, 5 bought; 92 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (228 FOMO alerts logged, 5 bought; 94 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 195 | +12% | -21% | 28% | -16% | +13% |
+| 1 hour | 197 | +13% | -21% | 28% | -16% | +14% |
 | 6 hours | 106 | +8% | -63% | 19% | -100% | +9% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -34,9 +34,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 66 | +13% | -19% | 26% |
-| 1 hour | Not trending | 110 | +16% | -34% | 27% |
-| 1 hour | Graduated | 143 | +27% | -14% | 30% |
+| 1 hour | Trending | 67 | +13% | -19% | 25% |
+| 1 hour | Not trending | 111 | +18% | -34% | 28% |
+| 1 hour | Graduated | 145 | +28% | -13% | 30% |
 | 1 hour | Still bonding | 36 | -31% | -100% | 14% |
 | 6 hours | Trending | 32 | +18% | -45% | 16% |
 | 6 hours | Not trending | 74 | +3% | -78% | 20% |
@@ -52,7 +52,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 78 | +63% | -21% | 23% |
-| 1 hour | Not copycat | 117 | -22% | -27% | 31% |
+| 1 hour | Not copycat | 119 | -19% | -19% | 31% |
 | 6 hours | Copycat | 53 | +49% | -62% | 25% |
 | 6 hours | Not copycat | 53 | -34% | -63% | 13% |
 | 24 hours | Copycat | 0 | - | - | - |
@@ -62,9 +62,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 92 | -18% | -10% | -20% | -8% | - | - |
+| skip: under … FOMO traders | 94 | -18% | -10% | -20% | -8% | - | - |
 | skip: top traders already selling | 68 | -37% | -35% | -62% | -80% | - | - |
-| skip: only … top traders still holding | 52 | +143% | -42% | +220% | -77% | - | - |
+| skip: only … top traders still holding | 52 | +145% | -40% | +220% | -77% | - | - |
 | skip: coin is … min old | 46 | -6% | -2% | -29% | -30% | - | - |
 | skip: liquidity only $… | 39 | -49% | -50% | -59% | -95% | - | - |
 | skip: top traders only bought $… | 10 | +10% | -1% | -15% | -13% | - | - |
@@ -77,7 +77,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.13 (+0.3%)
+- Buy and hold: $50.05 (+0.1%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
