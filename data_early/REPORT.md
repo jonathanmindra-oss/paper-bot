@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 15:00 UTC. Fake money only.
+Updated 2026-11-30 15:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -20,7 +20,7 @@ Updated 2026-11-30 15:00 UTC. Fake money only.
 | 11-30 05:55 | NPC | +$3.88 | take profit (+102%) |
 | 11-30 14:45 | fuck | -$4.35 | stop loss (-100%) |
 
-**Alert scorecard** (300 FOMO alerts logged, 7 bought; 364 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (302 FOMO alerts logged, 7 bought; 366 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,15 +62,15 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 364 | -27% | -30% | -49% | -64% | -55% | -80% |
+| skip: under … FOMO traders | 366 | -27% | -30% | -49% | -64% | -55% | -80% |
 | skip: only … top traders still holding | 88 | +47% | -66% | +10% | -83% | -56% | -64% |
 | skip: top traders already selling | 84 | -48% | -53% | -64% | -81% | -73% | -79% |
-| skip: coin is … min old | 61 | -20% | -9% | -23% | -24% | +20% | +20% |
+| skip: coin is … min old | 62 | -20% | -9% | -23% | -24% | +20% | +20% |
 | skip: liquidity only $… | 31 | -75% | -100% | -90% | -100% | -73% | -95% |
 | skip: top traders only bought $… | 10 | +32% | +1% | +40% | -10% | -59% | -59% |
 | skip: market cap $… outside range | 7 | +19% | +2% | +20% | +8% | - | - |
+| skip: too big too young | 6 | -100% | -100% | - | - | - | - |
 | skip: no DEX Screener price yet | 5 | - | - | - | - | - | - |
-| skip: too big too young | 5 | -100% | -100% | - | - | - | - |
 | skip: already holding it | 2 | +3% | +3% | -18% | -18% | - | - |
 
 ## Coinbase trend rules
