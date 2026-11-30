@@ -67,7 +67,7 @@ MAX_TOP10_PCT = 30.0
 MAX_DEV_PCT = 10.0
 MAX_SNIPER_PCT = 20.0
 MAX_BUNDLER_PCT = 20.0
-MAX_RISK_SCORE = 7.0               # Solana Tracker 0-10; fail at >= 7
+MAX_RISK_SCORE = 10.0              # Solana Tracker 0-10; fail only at 10/10 (score still logged)
 
 # Outcome windows: (name, hours, give-up hours)
 WINDOWS = (("1h", 1, 3), ("6h", 6, 9), ("24h", 24, 30))
@@ -472,8 +472,7 @@ def jup_lookup(mints):
     for i in range(0, len(mints), 100):
         if over_budget():
             break
-        if i:
-            time.sleep(2)
+        time.sleep(2)   # keyless cap is ~0.5 req/s; also spaces it from the trending call
         chunk = mints[i:i + 100]
         try:
             data = http_json(f"{JUP_API}/tokens/v2/search", {"query": ",".join(chunk)})
