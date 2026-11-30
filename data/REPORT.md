@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 14:45 UTC. Fake money only.
+Updated 2026-11-30 14:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-11-30 14:45 UTC. Fake money only.
 | 11-30 04:55 | Peepleware | -$2.21 | stop loss (-51%) |
 | 11-30 14:45 | fuck | -$4.02 | stop loss (-100%) |
 
-**Alert scorecard** (334 FOMO alerts logged, 7 bought; 174 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (336 FOMO alerts logged, 7 bought; 176 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 301 | -9% | -36% | 23% | -1% | -9% |
-| 6 hours | 263 | -29% | -76% | 19% | -94% | -28% |
+| 6 hours | 264 | -29% | -76% | 19% | -94% | -29% |
 | 24 hours | 60 | -56% | -68% | 5% | -48% | -57% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -42,9 +42,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Graduated | 218 | +6% | -25% | 26% |
 | 1 hour | Still bonding | 67 | -54% | -100% | 9% |
 | 6 hours | Trending | 85 | -28% | -69% | 15% |
-| 6 hours | Not trending | 177 | -29% | -79% | 21% |
+| 6 hours | Not trending | 178 | -30% | -79% | 21% |
 | 6 hours | Graduated | 204 | -19% | -55% | 23% |
-| 6 hours | Still bonding | 59 | -62% | -100% | 5% |
+| 6 hours | Still bonding | 60 | -62% | -100% | 5% |
 | 24 hours | Trending | 10 | -55% | -46% | 10% |
 | 24 hours | Not trending | 32 | -70% | -90% | 3% |
 | 24 hours | Graduated | 32 | -54% | -65% | 6% |
@@ -57,7 +57,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Copycat | 80 | +61% | -21% | 24% |
 | 1 hour | Not copycat | 221 | -35% | -52% | 23% |
 | 6 hours | Copycat | 80 | +17% | -66% | 24% |
-| 6 hours | Not copycat | 183 | -49% | -83% | 17% |
+| 6 hours | Not copycat | 184 | -49% | -83% | 17% |
 | 24 hours | Copycat | 17 | -68% | -79% | 0% |
 | 24 hours | Not copycat | 43 | -52% | -65% | 7% |
 
@@ -65,15 +65,15 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 174 | -19% | -14% | -37% | -36% | -13% | -15% |
-| skip: only … top traders still holding | 96 | +46% | -61% | +9% | -84% | -71% | -73% |
+| skip: under … FOMO traders | 176 | -19% | -14% | -37% | -36% | -13% | -15% |
+| skip: only … top traders still holding | 97 | +46% | -61% | +9% | -84% | -71% | -73% |
 | skip: top traders already selling | 91 | -45% | -50% | -64% | -80% | -74% | -79% |
 | skip: coin is … min old | 58 | -17% | -7% | -22% | -23% | -2% | -11% |
-| skip: liquidity only $… | 55 | -55% | -78% | -56% | -92% | -72% | -93% |
+| skip: liquidity only $… | 55 | -55% | -78% | -57% | -93% | -72% | -93% |
 | skip: top traders only bought $… | 13 | +31% | -0% | +39% | -10% | -25% | -17% |
 | skip: too big too young | 5 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 4 | - | - | - | - | - | - |
 | skip: already holding it | 3 | +16% | +1% | -89% | -89% | -13% | -13% |
-| skip: no DEX Screener price yet | 3 | - | - | - | - | - | - |
 | skip: market cap $… outside range | 2 | +1% | +1% | -1% | -1% | - | - |
 | skip: already up …% since the alert | 1 | - | - | -100% | -100% | -100% | -100% |
 
@@ -81,7 +81,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $49.68 (-0.6%)
+- Buy and hold: $49.54 (-0.9%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
