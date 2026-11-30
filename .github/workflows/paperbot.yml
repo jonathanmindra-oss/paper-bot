@@ -27,6 +27,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           COPYTOP_KEY: ${{ secrets.COPYTOP_KEY }}
           PAPERBOT_VARS: ${{ toJSON(vars) }}   # repo Variables override the settings in paperbot.py
+          MEME_MAX_MCAP: "1000000"
         run: python3 paperbot.py all
 
       - name: Early-coins bot (memes only, lower limits, own data folder)
@@ -36,6 +37,11 @@ jobs:
           PAPERBOT_DATA: data_early
           MEME_MIN_MCAP: "20000"
           MEME_MIN_LIQUIDITY: "5000"
+          MEME_MAX_COIN_AGE_MIN: "120"
+          MEME_MIN_FOMO_BUYERS: "1"
+          MEME_MAX_OPEN: "15"
+          MEME_BET: "0.06"
+          MEME_MAX_MCAP: "1000000"
           MEME_BLOCK_NAMES: ${{ vars.MEME_BLOCK_NAMES }}   # repo Variable if set; blank = default list
         run: python3 paperbot.py memes
 
