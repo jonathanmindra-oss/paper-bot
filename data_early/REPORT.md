@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-11-30 16:25 UTC. Fake money only.
+Updated 2026-11-30 16:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -20,7 +20,7 @@ Updated 2026-11-30 16:25 UTC. Fake money only.
 | 11-30 05:55 | NPC | +$3.88 | take profit (+102%) |
 | 11-30 14:45 | fuck | -$4.35 | stop loss (-100%) |
 
-**Alert scorecard** (737 FOMO alerts logged, 7 bought; 12 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (742 FOMO alerts logged, 7 bought; 12 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -63,13 +63,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 381 | -24% | -28% | -48% | -63% | -55% | -80% |
-| skip: only … top traders still holding | 106 | +37% | -67% | +9% | -83% | -56% | -64% |
-| skip: top traders already selling | 105 | -48% | -54% | -65% | -81% | -73% | -79% |
+| skip: only … top traders still holding | 108 | +37% | -67% | +9% | -83% | -56% | -64% |
+| skip: top traders already selling | 106 | -48% | -54% | -65% | -81% | -73% | -79% |
 | skip: coin is … min old | 67 | -18% | -7% | -23% | -24% | +20% | +20% |
 | skip: liquidity only $… | 35 | -75% | -100% | -90% | -100% | -73% | -95% |
 | skip: market cap $… outside range | 17 | +19% | +10% | +20% | +8% | - | - |
-| skip: top traders only bought $… | 12 | +32% | +1% | +40% | -10% | -59% | -59% |
-| skip: no DEX Screener price yet | 9 | - | - | - | - | - | - |
+| skip: top traders only bought $… | 13 | +32% | +1% | +40% | -10% | -59% | -59% |
+| skip: no DEX Screener price yet | 10 | - | - | - | - | - | - |
 | skip: too big too young | 8 | -51% | -100% | - | - | - | - |
 | skip: already holding it | 2 | +3% | +3% | -18% | -18% | - | - |
 
