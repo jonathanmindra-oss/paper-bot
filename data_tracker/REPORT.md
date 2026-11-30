@@ -1,9 +1,9 @@
 # Coin tracker
 
-Updated 2026-11-30 08:25 UTC. Tracking only: no trades, real or paper.
+Updated 2026-11-30 08:30 UTC. Tracking only: no trades, real or paper.
 
-- Coins logged: 643 (each once, at first sight)
-- Scam filter: 413 pass, 230 fail
+- Coins logged: 655 (each once, at first sight)
+- Scam filter: 423 pass, 232 fail
 
 Change = price at 1h / 6h / 24h after first sight vs the price at first sight. Rugged = liquidity under $1,000 at any sample (share of coins at least 1h old). 6h max gain = highest sampled price in the first 6h vs first sight (coins at least 6h old). A coin seen by several sources counts in each.
 
@@ -13,33 +13,33 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| copytop | 44 | 37 | -11% | -11% | 0 | - | - | 0 | - | - | 18% of 39 | - |
-| jup_trend | 466 | 405 | -1% | -0% | 0 | - | - | 0 | - | - | 0% of 405 | - |
+| copytop | 44 | 38 | -11% | -9% | 0 | - | - | 0 | - | - | 18% of 40 | - |
+| jup_trend | 478 | 407 | -1% | -0% | 0 | - | - | 0 | - | - | 0% of 407 | - |
 | soltracker | 141 | 124 | +5% | -18% | 0 | - | - | 0 | - | - | 12% of 124 | - |
 
 ### By on_fomo
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| (unknown) | 643 | 559 | -0% | -0% | 0 | - | - | 0 | - | - | 4% of 561 | - |
+| (unknown) | 655 | 562 | -0% | -0% | 0 | - | - | 0 | - | - | 4% of 564 | - |
 
 ### By filter
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fail | 230 | 206 | +8% | -0% | 0 | - | - | 0 | - | - | 6% of 206 | - |
-| pass | 413 | 353 | -5% | -1% | 0 | - | - | 0 | - | - | 3% of 355 | - |
+| fail | 232 | 208 | +8% | -0% | 0 | - | - | 0 | - | - | 6% of 208 | - |
+| pass | 423 | 354 | -5% | -1% | 0 | - | - | 0 | - | - | 3% of 356 | - |
 
 ### By graduated (yes) vs bonding (no)
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | no | 166 | 146 | -3% | -23% | 0 | - | - | 0 | - | - | 14% of 147 | - |
-| yes | 477 | 413 | +1% | -0% | 0 | - | - | 0 | - | - | 0% of 414 | - |
+| yes | 489 | 416 | +1% | -0% | 0 | - | - | 0 | - | - | 0% of 417 | - |
 
 ### By Jupiter trending at first sight
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| no | 177 | 154 | +1% | -17% | 0 | - | - | 0 | - | - | 13% of 156 | - |
-| yes | 466 | 405 | -1% | -0% | 0 | - | - | 0 | - | - | 0% of 405 | - |
+| no | 177 | 155 | +1% | -16% | 0 | - | - | 0 | - | - | 13% of 157 | - |
+| yes | 478 | 407 | -1% | -0% | 0 | - | - | 0 | - | - | 0% of 407 | - |
