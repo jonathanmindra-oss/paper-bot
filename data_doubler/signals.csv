@@ -141,3 +141,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T10:00:38Z,2026-12-01T10:00:29Z,9qri,9qriMjPPAJTMCtfQnz7Mo9BsV2jAWTr2ff7yc3JWpump,jup_trend,1.114e+06,,686672,yes,,,skip,already graduated
 2026-12-01T10:05:27Z,2026-12-01T10:05:22Z,GATEBREAKE,CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump,jup_trend,96.58,,116831,yes,,,skip,already graduated
 2026-12-01T10:05:27Z,2026-12-01T10:05:22Z,Complain,GochX7d6AqNz7kSejtEYEcrSpCjM9kck9wYWFoFFoKSr,jup_trend,11.71,,13635,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Phoenix,JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg,copytop,15.75,,19459,yes,,,skip,already graduated
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Mochi,8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump,jup_trend+soltracker,28.61,79.06,11823,no,,,skip,coin is 29 min old
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,PHOENIX,AyWi87otRN6cYmRup3MFPWDGbnmzGD9htXuXKxdNpump,soltracker,9.712,65.77,8311,no,,,skip,bonding curve only 65.77%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Gloob,4mNmtmY6pDPzb5mTQUiFaE8APvXEDrpL7GQBQjRrpump,soltracker,17.85,60.22,11313,no,,,skip,bonding curve only 60.22%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Seriouscat,CjUGqvjv6fzrSg1kGPXJR7iCAYWn5gyeoBdK5LGobnGg,soltracker,2.912,57.4,7549,no,,,skip,bonding curve only 57.4%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Milo,4QUVeHrXRLVvdSbbZPsgw5wu3Hpdesn7V5NqGiG4pump,soltracker,59.36,54.37,5798,no,,,skip,bonding curve only 54.37%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,ミロ,28MfdgnecVfRpVQTBihwffqpo8Y16yPdAyKsUjYYpump,soltracker,50.1,45.23,4193,no,,,skip,bonding curve only 45.23%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Everhalls,BfHoNATMrbcaUD36ThhR5bm8RYxh8UuJevtET47xpump,soltracker,267.1,41.37,4277,no,,,skip,bonding curve only 41.37%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,ミロ,Bx68VvgbfJ5XXFhQwXJ7sYMX8zjUG8Ph314VXzs3F6A8,soltracker,5.662,40.5,5177,no,,,skip,bonding curve only 40.5%
+2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,MOGYEAR,2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump,soltracker,16.94,76.08,10569,no,1.056e-05,0,skip,"market cap $10,569 outside range"
