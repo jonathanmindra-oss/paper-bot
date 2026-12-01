@@ -616,3 +616,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,NAIWA,547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump,jup_trend,14.87,,18432,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,JUGS,APxxh2tWCh95tbHitFJchcdbMsctSBgRS2Zzju9Bpump,jup_trend,8.762e+04,,118700,yes,,,skip,already graduated
 2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,Oil,5LS3ips7jWxfuVHzoMzKzp3cCwjH9zmrtYXmYBVGpump,jup_trend,9.753e+05,,68926,yes,,,skip,already graduated
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,FOMOGUY,8SfPMjJUqkF7BtboRdGbbY5w55mqDtagdxh2mppMXryn,copytop,36.42,,9254,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,FM,8nN9WvWMFpNAFGvo8vPc1cPiHZb8hcVioM6JNYVApump,soltracker,37.17,73.43,9647,no,,,skip,coin is 37 min old
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,2027,4qXotoBr2QZHW1x7ENZr8WNo9RGbfBw5GpiSZ9Dvpump,soltracker,19.89,64.96,7658,no,,,skip,bonding curve only 64.96%
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,higher,Cy7U9AABFYYoAMCMC4Rr5QdmFFp5x81exjPpQmTcpump,soltracker,0.7036,62.49,9331,no,,,skip,bonding curve only 62.49%
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,Nils,3cFf6Hr8DsM5eECqiCXFHPfjQjPUEGzG8KQvcxvrTxX8,soltracker,0.6869,58.6,4286,no,,,skip,bonding curve only 58.6%
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,NISA,9YgPxzvTrThSFJetEZKcWWmfxjQGHUgxf3LYvba6pump,soltracker,2.154,57,13010,no,,,skip,bonding curve only 57%
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,DOGSHIT2,BXebtR4k2WiaZ1HJmxcZkoCdxSBx1g1xnEpVra9Ppump,jup_trend,9.847e+05,,43718,yes,,,skip,already graduated
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,Upcember,Ltjgip3ermw8eiEwBjRdqQBHyoTvQ6r8D7JHRxHpump,soltracker,4.879,83.01,14759,no,1.475e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,NISA,CwKTdocTA1ccFgY9q8pqWng4UV3Q5F3wZ835vNJKMigo,soltracker,3.746,79.82,12098,no,1.209e-05,0,skip,"market cap $12,098 outside range"
+2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,NISA,D4vBnzSsEeow82WgTq1LQMTbJYLQ8JndM41uyW5apump,soltracker,0.9291,78.5,12650,no,1.264e-05,0,skip,bet $1.99 is under the $2 minimum buy
