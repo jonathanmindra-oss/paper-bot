@@ -1,15 +1,11 @@
 # Doubler paper bot
 
-Updated 2026-12-01 12:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 12:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $94.47 (-5.5%) = cash $89.81 + open coins $4.66 (started $100.00)
-- Closed trades: 8 | wins 3 | win rate 38% | open 1
-- Profit: -$5.46 | average win +$6.09 | average loss -$4.74
-- How trades ended: rugged 4, stop loss 1, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| JIMBO | 12-01 12:00 | $4.73 | -1% | [DEX](https://dexscreener.com/solana/Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump) |
+- Account value: $89.81 (-10.2%) = cash $89.81 + open coins $0.00 (started $100.00)
+- Closed trades: 9 | wins 3 | win rate 33% | open 0
+- Profit: -$10.19 | average win +$6.09 | average loss -$4.74
+- How trades ended: rugged 5, stop loss 1, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
@@ -21,5 +17,6 @@ Updated 2026-12-01 12:10 UTC. Fake money only. Buys coins the tracker just logge
 | 12-01 10:05 | Toast | -$5.15 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/CEhsYreXTCMrUYW2foX4khxheDoqJW4TrE3CQrepump) |
 | 12-01 11:10 | Diego | -$5.24 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) |
 | 12-01 11:40 | AQUA | -$4.98 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/Jw4kb5a4FwtstKqCcfsiiyw9iaoH8H7RPXP445mpump) |
+| 12-01 12:15 | JIMBO | -$4.73 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
