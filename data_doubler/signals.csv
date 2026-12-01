@@ -1,1 +1,10 @@
 time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated,price,liquidity,decision,reason
+2026-12-01T05:55:33Z,2026-12-01T05:30:31Z,SI,9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj,jup_trend,8.971e+04,,156159,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:30:31Z,Normie,DzMwArmdzPqcqgvyqAmTxy79XdA9NwK9mMteqWLJpump,jup_trend,7.322e+04,,45121,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:35:20Z,MOLT,HyLXondhNhGkvWPXr8z4EPSgZNRRs4j8BHdyqMdVpump,jup_trend,4.094e+05,,56926,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:40:21Z,URANUS,2o7GSmHtgYt7Tbub6ceyDp5FbrbaT32ED5VyaYkTD5qb,copytop,1.052e+05,,14028,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:40:21Z,MD,C4j7kPx9PqDnfvxe2uycJQRTAeyGwmU4DyGf21Xgpump,jup_trend,1.115e+06,,500997,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:40:21Z,SOON,4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe,jup_trend,8.394e+05,,85743405,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:50:18Z,wobbles,9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump,jup_trend,5.705e+05,,851498,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:55:18Z,小白,6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump,copytop,1.065e+05,,8873,yes,,,skip,already graduated
+2026-12-01T05:55:33Z,2026-12-01T05:55:18Z,frinkcoin,8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump,jup_trend,23.33,,16033,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)

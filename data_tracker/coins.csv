@@ -1702,3 +1702,7 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-01T05:40:21Z,jup_trend,MD,Market Dominance,C4j7kPx9PqDnfvxe2uycJQRTAeyGwmU4DyGf21Xgpump,1115001,500997,49101,1610,20.68,0.00882,,,,off,off,0,15,13,672.077,15,13,672.077,yes,yes,yes,yes,yes,,0,0,,0.00093339791,pass,"ok (unknown: snipers, bundlers, risk)"
 2026-12-01T05:40:21Z,jup_trend,SOON,SOON Token,4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe,839420,85743405,17864,18149,88.96,3.782e-07,,,,,off,0,8,0,218.786,14,1,367.263,no,no,no,yes,yes,,0,0,,0.27023185,fail,"top10 89% (unknown: mint authority, snipers, bundlers, risk)"
 2026-12-01T05:50:18Z,jup_trend,wobbles,Wobbles,9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump,570533,851498,51512,2567,43.95,,,,,off,off,0,2,0,852.861,2,0,852.861,yes,yes,yes,yes,yes,,0,0,,0.0008538116,fail,"top10 44% (unknown: dev, snipers, bundlers, risk)"
+2026-12-01T05:55:18Z,copytop,小白,"Xiao Bai
+
+",6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump,106520,8873,2289,89,28.89,,,,,off,off,0,44,28,3057,63,37,3746,yes,no,yes,yes,no,,1,300,,9.3250087e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
+2026-12-01T05:55:18Z,jup_trend,frinkcoin,frinkcoin,8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump,23.08,16033,6156,339,19.24,0.01107,,,,off,off,0,518,354,21068,1843,1136,87460,yes,no,no,no,yes,,0,0,,1.6035407e-05,pass,"ok (unknown: snipers, bundlers, risk)"
