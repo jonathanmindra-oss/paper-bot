@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-01 21:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 21:05 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $44.09 (-55.9%) = cash $41.92 + open coins $2.17 (started $100.00)
-- Closed trades: 24 | wins 3 | win rate 12% | open 1
-- Profit: -$55.87 | average win +$6.09 | average loss -$3.53
-- How trades ended: rugged 16, stop loss 5, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| ROSCOE | 12-01 20:50 | $2.21 | -1% | [DEX](https://dexscreener.com/solana/8XcfR8vQGeeJGJKwAY78KdyP6DmzoB9rk45gX6fxcv6W) |
+- Account value: $41.92 (-58.1%) = cash $41.92 + open coins $0.00 (started $100.00)
+- Closed trades: 25 | wins 3 | win rate 12% | open 0
+- Profit: -$58.08 | average win +$6.09 | average loss -$3.47
+- How trades ended: rugged 17, stop loss 5, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-01 13:15 | Grok AI | -$4.49 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/BVqqk6RN6DvKTGEBVgjnah9ZmnvvW7H6e1RckRDDpump) |
 | 12-01 13:15 | capytrade | -$4.49 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump) |
 | 12-01 14:30 | CATMAN | -$2.33 | stop loss (-57%) | [DEX](https://dexscreener.com/solana/BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump) |
 | 12-01 14:25 | boomer | -$4.04 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/ux6Z5BRLP7A4cuTgw4qS3LBFs2vsPUdZ4VmeXtnENc5) |
@@ -28,5 +23,6 @@ Updated 2026-12-01 21:00 UTC. Fake money only. Buys coins the tracker just logge
 | 12-01 19:25 | BLU | -$2.51 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump) |
 | 12-01 19:25 | GIVE | -$2.51 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/EW5RygFAQH78pxKjxcxNe17dVvoThxcDfc6bFLQHpump) |
 | 12-01 19:50 | Kota | -$1.11 | stop loss (-48%) | [DEX](https://dexscreener.com/solana/5eLRxKKf6hC2udXW7xoKrxtNfEQqxy2Ho9tgDYePrfRX) |
+| 12-01 21:05 | ROSCOE | -$2.21 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/8XcfR8vQGeeJGJKwAY78KdyP6DmzoB9rk45gX6fxcv6W) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
