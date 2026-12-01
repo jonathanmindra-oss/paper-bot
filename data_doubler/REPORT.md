@@ -1,11 +1,17 @@
 # Doubler paper bot
 
-Updated 2026-12-01 14:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 14:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $74.46 (-25.5%) = cash $74.46 + open coins $0.00 (started $100.00)
-- Closed trades: 13 | wins 3 | win rate 23% | open 0
+- Account value: $74.30 (-25.7%) = cash $63.30 + open coins $11.00 (started $100.00)
+- Closed trades: 13 | wins 3 | win rate 23% | open 3
 - Profit: -$25.54 | average win +$6.09 | average loss -$4.38
 - How trades ended: rugged 8, stop loss 2, take profit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| MrBeast | 12-01 14:45 | $3.72 | -1% | [DEX](https://dexscreener.com/solana/Eu5EvUzGHQ4mJjaztEZUJTkBh1EB64cfH9wMKEqXpump) |
+| p(doomer) | 12-01 14:45 | $3.72 | -1% | [DEX](https://dexscreener.com/solana/3EJvcAUaGmU6qwETtcxXnr2LPcjk8twEPGVkxZwui35Z) |
+| P/DOGE | 12-01 14:45 | $3.72 | -1% | [DEX](https://dexscreener.com/solana/6JWK4vAo5pUnfzbTX9xzuHGN1noQfeM142wHXH9ppump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
