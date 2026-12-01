@@ -100,3 +100,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T08:20:23Z,2026-12-01T08:20:18Z,Haruka,DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump,jup_trend,6.939,,34852,yes,,,skip,already graduated
 2026-12-01T08:30:25Z,2026-12-01T08:30:21Z,GODL,GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF,jup_trend,5.441e+05,,687230,yes,,,skip,already graduated
 2026-12-01T08:35:34Z,2026-12-01T08:35:19Z,FIGHT,7Z9S51Exixufq6B83pDUwicfz4DgkRf6J3iqZ85Zpump,copytop,1.683,,19402,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,ebti,D9vgT3GsTTt8LekCzbid9SrPjbYXonysCnYgpbq4pump,soltracker,22.31,63.48,7688,no,,,skip,bonding curve only 63.48%
+2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,COIN,6PPTjyfQZ5zWX9Ud9MP8hvSKCY2UxSb95Zc5vjzED3be,soltracker,13.55,62.16,6960,no,,,skip,bonding curve only 62.16%
+2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,FLYWHEEL,2a4Y28Jf7ZRKJLSwQneiKiFJbZJpPZfgaMqN7VQW1jCV,soltracker,13.21,95.17,11722,no,,,skip,no DEX Screener price yet
+2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,Coin,DYA6YyiT9SYAGDfwZkDYxkudANADgMwDK716gfLJpump,soltracker,13.92,90.17,18235,no,1.823e-05,0,BOUGHT,
+2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,Yuki,FnuK3vBYupiK7nEL4Hix7TCrtDDyUrzciPQdsYnNpump,soltracker,7.967,73.53,10357,no,1.035e-05,0,skip,"market cap $10,357 outside range"
