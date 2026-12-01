@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 18:50 UTC. Fake money only.
+Updated 2026-12-01 18:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -21,13 +21,13 @@ Updated 2026-12-01 18:50 UTC. Fake money only.
 | 11-30 14:45 | fuck | -$4.02 | stop loss (-100%) |
 | 12-01 00:20 | 🟢 | -$2.14 | stop loss (-58%) |
 
-**Alert scorecard** (757 FOMO alerts logged, 8 bought; 337 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (757 FOMO alerts logged, 8 bought; 339 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 651 | -20% | -31% | 26% | -15% | -20% |
+| 1 hour | 652 | -20% | -31% | 26% | -15% | -20% |
 | 6 hours | 526 | -43% | -75% | 17% | -87% | -42% |
-| 24 hours | 405 | -55% | -85% | 11% | -62% | -55% |
+| 24 hours | 406 | -55% | -85% | 11% | -62% | -55% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -35,35 +35,35 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 245 | -13% | -20% | 28% |
+| 1 hour | Trending | 246 | -13% | -21% | 28% |
 | 1 hour | Not trending | 387 | -24% | -44% | 24% |
-| 1 hour | Graduated | 516 | -10% | -20% | 29% |
+| 1 hour | Graduated | 517 | -11% | -20% | 29% |
 | 1 hour | Still bonding | 119 | -61% | -100% | 11% |
 | 6 hours | Trending | 181 | -38% | -65% | 16% |
 | 6 hours | Not trending | 344 | -45% | -82% | 17% |
 | 6 hours | Graduated | 414 | -36% | -64% | 20% |
 | 6 hours | Still bonding | 112 | -69% | -100% | 5% |
 | 24 hours | Trending | 113 | -41% | -71% | 15% |
-| 24 hours | Not trending | 273 | -62% | -93% | 10% |
-| 24 hours | Graduated | 297 | -49% | -80% | 12% |
+| 24 hours | Not trending | 274 | -62% | -93% | 9% |
+| 24 hours | Graduated | 298 | -49% | -80% | 12% |
 | 24 hours | Still bonding | 92 | -78% | -100% | 8% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 165 | +19% | -20% | 32% |
+| 1 hour | Copycat | 166 | +18% | -20% | 31% |
 | 1 hour | Not copycat | 486 | -33% | -36% | 24% |
 | 6 hours | Copycat | 142 | -22% | -76% | 19% |
 | 6 hours | Not copycat | 384 | -50% | -74% | 16% |
 | 24 hours | Copycat | 120 | -55% | -86% | 11% |
-| 24 hours | Not copycat | 285 | -55% | -83% | 11% |
+| 24 hours | Not copycat | 286 | -55% | -83% | 11% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 337 | -16% | -15% | -33% | -38% | -34% | -54% |
+| skip: under … FOMO traders | 339 | -16% | -15% | -33% | -38% | -34% | -54% |
 | skip: top traders already selling | 218 | -39% | -50% | -63% | -77% | -81% | -87% |
 | skip: only … top traders still holding | 174 | +4% | -56% | -9% | -82% | -31% | -87% |
 | skip: coin is … min old | 119 | -9% | -8% | -37% | -36% | -39% | -45% |
@@ -79,7 +79,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $51.28 (+2.6%)
+- Buy and hold: $51.25 (+2.5%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
