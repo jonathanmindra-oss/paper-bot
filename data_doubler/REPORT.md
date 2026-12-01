@@ -1,21 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-01 19:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 19:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $50.19 (-49.8%) = cash $45.24 + open coins $4.95 (started $100.00)
-- Closed trades: 21 | wins 3 | win rate 14% | open 2
-- Profit: -$49.74 | average win +$6.09 | average loss -$3.78
-- How trades ended: rugged 14, stop loss 4, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| BLU | 12-01 19:10 | $2.51 | -1% | [DEX](https://dexscreener.com/solana/bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump) |
-| GIVE | 12-01 19:10 | $2.51 | -1% | [DEX](https://dexscreener.com/solana/EW5RygFAQH78pxKjxcxNe17dVvoThxcDfc6bFLQHpump) |
+- Account value: $45.24 (-54.8%) = cash $45.24 + open coins $0.00 (started $100.00)
+- Closed trades: 23 | wins 3 | win rate 13% | open 0
+- Profit: -$54.76 | average win +$6.09 | average loss -$3.65
+- How trades ended: rugged 16, stop loss 4, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-01 11:10 | Diego | -$5.24 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) |
-| 12-01 11:40 | AQUA | -$4.98 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/Jw4kb5a4FwtstKqCcfsiiyw9iaoH8H7RPXP445mpump) |
 | 12-01 12:15 | JIMBO | -$4.73 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump) |
 | 12-01 13:15 | Grok AI | -$4.49 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/BVqqk6RN6DvKTGEBVgjnah9ZmnvvW7H6e1RckRDDpump) |
 | 12-01 13:15 | capytrade | -$4.49 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump) |
@@ -29,5 +22,7 @@ Updated 2026-12-01 19:20 UTC. Fake money only. Buys coins the tracker just logge
 | 12-01 17:15 | Preguntale | -$3.10 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump) |
 | 12-01 17:45 | RoundHead | -$2.79 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/pumpGkZZH1GzwysMsHLBXhXKF6H9rrjWV7sT5qfrrt7) |
 | 12-01 18:15 | WALL | -$2.65 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/9V5sHnbbLuTTNNMRUkvEtKDehQZWMWXQ31nHVBpypump) |
+| 12-01 19:25 | BLU | -$2.51 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump) |
+| 12-01 19:25 | GIVE | -$2.51 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/EW5RygFAQH78pxKjxcxNe17dVvoThxcDfc6bFLQHpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
