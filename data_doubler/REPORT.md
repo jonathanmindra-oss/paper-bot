@@ -1,11 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-01 11:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 12:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $94.54 (-5.5%) = cash $94.54 + open coins $0.00 (started $100.00)
-- Closed trades: 8 | wins 3 | win rate 38% | open 0
+- Account value: $94.47 (-5.5%) = cash $89.81 + open coins $4.66 (started $100.00)
+- Closed trades: 8 | wins 3 | win rate 38% | open 1
 - Profit: -$5.46 | average win +$6.09 | average loss -$4.74
 - How trades ended: rugged 4, stop loss 1, take profit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| JIMBO | 12-01 12:00 | $4.73 | -1% | [DEX](https://dexscreener.com/solana/Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|

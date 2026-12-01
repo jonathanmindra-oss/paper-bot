@@ -181,3 +181,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T11:50:31Z,2026-12-01T11:50:19Z,Bibi,8JYYdD8XCsAg3BRP12VFAc8uyCRxSGeJvZ98mxJtpump,jup_trend,11.09,,19265,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T11:50:31Z,2026-12-01T11:50:19Z,CHUDDY,6sSUwszKeT4WJJwEFCFMsuvwo1oGKkJHXioj56aZ4iJC,jup_trend,9.773e+04,,180918,yes,,,skip,already graduated
 2026-12-01T11:55:22Z,2026-12-01T11:55:17Z,SPCat,43G9chsoZ9CbFNYt4tW8cLUjGUkGhNnFDkgVtL7ipump,jup_trend,1.894e+04,,10703,yes,,,skip,already graduated
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,POOR,7qs9K5cMAfD6wLRgjirCEnkK8iGDw9V6mVdMmpLDpump,soltracker,966.6,88.43,16497,no,,,skip,coin is 967 min old
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,Boruto,8SLjt9FK9zprgv3fy6gY6uhd2dRKskKxXD1TegAjpump,soltracker,810.4,64.18,7630,no,,,skip,bonding curve only 64.18%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,FIGHT,GT6qek65tyK5joHTKYsjNcnV1ZJRVQnn2V897vpApump,soltracker,7.81,58.1,6325,no,,,skip,bonding curve only 58.1%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,FIGHT,4tTmZ27vrVXfW8S48hSzVqh2aossVmtKwDhfMwwypump,soltracker,7.477,56.28,6044,no,,,skip,bonding curve only 56.28%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,TWEET,28Mp7viiS9LRYytnJFf68mSdUj1PLBymU2DUqSsYpump,soltracker,35.03,50.02,5154,no,,,skip,bonding curve only 50.02%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,Buylar,EdvWk8p5v61C91tsWco3E9yZKnSPY6AkkazBeE3ipump,soltracker,933.6,49.61,5119,no,,,skip,bonding curve only 49.61%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,FAPE,HQnJfFSVJuREy7yaMTEM5tj7k3dvaCoSsCFGGrGYpump,soltracker,817.9,43.95,4508,no,,,skip,bonding curve only 43.95%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,ぷりん,96tddvcrXGyspy4GnvnKZVoFn5qDyFp6HUy4Y6mLpump,soltracker,1361,42.62,4066,no,,,skip,bonding curve only 42.62%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,Dante,2bHEUmpFoL3zXGbhULfkgzZT9PLyBjJ2puPPFvTnpump,soltracker,18.29,40.06,4176,no,,,skip,bonding curve only 40.06%
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,JIMBO,Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump,soltracker,7.469,85.26,14969,no,1.496e-05,0,BOUGHT,
+2026-12-01T12:00:42Z,2026-12-01T12:00:29Z,BMONTRA,64NiU9FkJtxC1MPcTMYLEy27VdWZ7vNX9xH9taCTpump,soltracker,9.803,74.2,10096,no,1.009e-05,0,skip,"market cap $10,096 outside range"
