@@ -326,3 +326,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T15:30:44Z,2026-12-01T15:30:29Z,LinkedInu,FvhorDts9M8uJekzs3pBcYUPUjWtCTrGLhdv3ADHyeRY,copytop,1.09e+05,,27675,yes,,,skip,already graduated
 2026-12-01T15:30:44Z,2026-12-01T15:30:29Z,PRIMECAT,6fbgUAM323YmfyA9cE3wozr7UKHhgquW4qBCgGhxHLDt,copytop,1.233e+05,,13550,yes,,,skip,already graduated
 2026-12-01T15:30:44Z,2026-12-01T15:30:29Z,Kota,9LV6WdxWmXMeisCVqQJTvjVabpW4gEohsvmGVw4sf6ze,jup_trend,1.732,,14885,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,CARTRIDGE,89rMewGqoFhV52QEvm3k5FXSeV4qDMCLSPmF2dscpump,copytop+soltracker,5.099,67.04,8250,no,,,skip,bonding curve only 67.04%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,BRAINROT,8jStfZWbJCzohAW8bGuwMsJbCMFpgPCFM9s1cTnbpump,soltracker,5.799,70.84,460.053,no,,,skip,bonding curve only 70.84%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,MihaoWorld,B1KZnMN4RMKCqPpy6yYJv3T6p4wHJ6GWxGQM7k4upump,soltracker,1.915,60.36,5976,no,,,skip,bonding curve only 60.36%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Cadogt,7PR9JRvRBN9g56H4V5nZUaFguoWzFtyhYREGtFFVpump,soltracker,8.582,46.01,4369,no,,,skip,bonding curve only 46.01%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Wokhardt,Fz4xytgeEfLXPTVWmQghsFdG5iEHg9fAp7CAGBaapump,soltracker,23.63,44.04,4548,no,,,skip,bonding curve only 44.04%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,WOGE,EqMGN8exwmGMGhkyfj4P2KL7SxyNFPR1LJccpZwJpump,soltracker,43.66,43.95,4491,no,,,skip,bonding curve only 43.95%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,LAKSHMI,4i4STurBd3mFzFERsm91j7JRrj3my4JAna2Cbh7Wpump,soltracker,1.665,41.75,3280,no,,,skip,bonding curve only 41.75%
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,STONKMAS,8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My,jup_trend,1.124e+04,,31014,yes,,,skip,already graduated
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Mirumi,Ddao1fcUNMUynLoefoRtDURjeZJnoGB8Wmb8YALLU1DB,copytop+jup_trend+soltracker,5.008,79.7,12390,no,1.238e-05,0,skip,"market cap $12,390 outside range"
+2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Lakshmi,EtNXN8Z8ybcCRBLncowi6TNTPVgcvJTDtfcTJxVTpump,soltracker,1.992,75.49,9951,no,9.951e-06,0,skip,"market cap $9,951 outside range"
