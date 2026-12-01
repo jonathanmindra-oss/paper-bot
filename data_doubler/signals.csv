@@ -127,3 +127,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T09:35:34Z,2026-12-01T09:35:22Z,BOUNCER,AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H,copytop,3.653,,6577,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T09:40:30Z,2026-12-01T09:40:20Z,ZERA,8avjtjHAHFqp4g2RR9ALAGBpSTqKPZR8nRbzSTwZERA,jup_trend,6.26e+05,,89184,yes,,,skip,already graduated
 2026-12-01T09:45:32Z,2026-12-01T09:45:20Z,FOMO,8V2jTnUbfTDkzznAD2BwhCRR1jJrin3Exj5zPoU2AmJA,copytop,8.745e+04,,30237,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,LAMB,2sg73F4KvaWXLmznnRHDQKVJNwP72xUT5FmFSsANvNXq,soltracker,8.462,70.14,9004,no,,,skip,bonding curve only 70.14%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,Miro,GJ9h9YrdrS4FZ6Fe7sB3JhVw2SCkUFRYiyg2WXc4pump,soltracker,27.61,63.36,6480,no,,,skip,bonding curve only 63.36%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,Asuka,61hqPPubgQC1K11LStekuSrNw6ayRKo8QwQbmVbJpump,soltracker,11.96,57.74,5787,no,,,skip,bonding curve only 57.74%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,MOON,6D9C1FCSC9U74cacN8Uw2c2zh1aWQbLjY5infxC9pump,soltracker,210.5,52.83,5529,no,,,skip,bonding curve only 52.83%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,SEJAK,Hw3UMZ9PGUEBARhpCMBjgXyb6h4J7UwAEZ7mDJDFpump,soltracker,845.6,48.21,4929,no,,,skip,bonding curve only 48.21%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,GNPC,CtWt3CmKG6P9NHP4hd8GNVcikccxZYGUrtBg5Jq3pump,soltracker,842.2,47.75,4877,no,,,skip,bonding curve only 47.75%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,LUCY,EAmrfEQJAmrRHWsBAHeC3ZpwGfVfCwgtV8wdmqyTpump,soltracker,433.1,41.6,4255,no,,,skip,bonding curve only 41.6%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,Schropepe,CEX2w4kmg6Fij87WUe3ybdNpvi9gMF7mxYXWhBDzpump,soltracker,1.912,40.85,5580,no,,,skip,bonding curve only 40.85%
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,LB01,Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj,copytop+soltracker,6.995,95.85,24255,no,2.425e-05,0,BOUGHT,
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,Toast,CEhsYreXTCMrUYW2foX4khxheDoqJW4TrE3CQrepump,copytop+soltracker,16.29,81.97,13103,no,1.31e-05,0,BOUGHT,
+2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,PUMPDOG,GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump,soltracker,15.11,72.68,9607,no,9.606e-06,0,skip,"market cap $9,607 outside range"
