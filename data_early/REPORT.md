@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 22:00 UTC. Fake money only.
+Updated 2026-12-01 22:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-01 22:00 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1752 FOMO alerts logged, 22 bought; 255 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1758 FOMO alerts logged, 22 bought; 255 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 1540 | -30% | -37% | 22% | -24% | -30% |
-| 6 hours | 1346 | -49% | -75% | 16% | -70% | -48% |
+| 6 hours | 1350 | -49% | -75% | 16% | -70% | -48% |
 | 24 hours | 931 | -54% | -85% | 11% | -67% | -54% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,10 +41,10 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 838 | -36% | -50% | 19% |
 | 1 hour | Graduated | 1235 | -18% | -23% | 25% |
 | 1 hour | Still bonding | 304 | -77% | -100% | 7% |
-| 6 hours | Trending | 598 | -43% | -69% | 19% |
-| 6 hours | Not trending | 744 | -53% | -79% | 15% |
-| 6 hours | Graduated | 1077 | -41% | -63% | 19% |
-| 6 hours | Still bonding | 268 | -79% | -100% | 4% |
+| 6 hours | Trending | 600 | -44% | -69% | 19% |
+| 6 hours | Not trending | 746 | -53% | -79% | 14% |
+| 6 hours | Graduated | 1080 | -41% | -63% | 19% |
+| 6 hours | Still bonding | 269 | -79% | -100% | 4% |
 | 24 hours | Trending | 420 | -47% | -85% | 13% |
 | 24 hours | Not trending | 507 | -60% | -86% | 10% |
 | 24 hours | Graduated | 774 | -50% | -81% | 13% |
@@ -56,8 +56,8 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 412 | -16% | -30% | 22% |
 | 1 hour | Not copycat | 1128 | -35% | -41% | 22% |
-| 6 hours | Copycat | 349 | -39% | -75% | 18% |
-| 6 hours | Not copycat | 997 | -52% | -75% | 16% |
+| 6 hours | Copycat | 351 | -39% | -75% | 18% |
+| 6 hours | Not copycat | 999 | -52% | -75% | 16% |
 | 24 hours | Copycat | 267 | -56% | -86% | 12% |
 | 24 hours | Not copycat | 664 | -54% | -85% | 11% |
 
@@ -66,14 +66,14 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 624 | -30% | -36% | -51% | -76% | -53% | -83% |
-| skip: top traders already selling | 415 | -41% | -53% | -64% | -76% | -65% | -88% |
+| skip: top traders already selling | 417 | -41% | -53% | -64% | -76% | -65% | -88% |
 | skip: only … top traders still holding | 360 | -31% | -71% | -38% | -86% | -40% | -89% |
-| skip: coin is … min old | 172 | -9% | -8% | -29% | -25% | -42% | -58% |
-| skip: market cap $… outside range | 128 | -1% | -0% | -21% | +1% | -28% | -53% |
+| skip: coin is … min old | 173 | -9% | -8% | -29% | -25% | -42% | -58% |
+| skip: market cap $… outside range | 131 | -1% | -0% | -21% | +1% | -28% | -53% |
 | skip: liquidity only $… | 115 | -70% | -100% | -87% | -100% | -84% | -100% |
 | skip: no DEX Screener price yet | 66 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 51 | -28% | -6% | -37% | -94% | -59% | -97% |
-| skip: bet $… is under the $… minimum buy | 21 | -46% | -61% | -44% | -72% | - | - |
+| skip: bet $… is under the $… minimum buy | 21 | -46% | -61% | -47% | -72% | - | - |
 | skip: already holding it | 15 | -16% | -38% | -59% | -73% | -48% | -88% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
 | skip: bought it recently | 5 | -43% | -43% | -55% | -43% | -82% | -82% |
