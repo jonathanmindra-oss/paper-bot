@@ -626,3 +626,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,Upcember,Ltjgip3ermw8eiEwBjRdqQBHyoTvQ6r8D7JHRxHpump,soltracker,4.879,83.01,14759,no,1.475e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,NISA,CwKTdocTA1ccFgY9q8pqWng4UV3Q5F3wZ835vNJKMigo,soltracker,3.746,79.82,12098,no,1.209e-05,0,skip,"market cap $12,098 outside range"
 2026-12-01T23:00:44Z,2026-12-01T23:00:33Z,NISA,D4vBnzSsEeow82WgTq1LQMTbJYLQ8JndM41uyW5apump,soltracker,0.9291,78.5,12650,no,1.264e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,BUFFETT,7vV3jMmrcELn9xdGps4oUTwPp4nxib6s1rMiaQneQnmp,copytop,2.813,,45036,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,BUFFETTCOIN,4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump,jup_trend,3.313,,191075,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,BUFFETT,9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P,jup_trend,3.846,,246130,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,BUFFETT,9XbasU5Apx3JC4LnPfaoRMtS1u5JPS5Wj8NgY9exuZkX,jup_trend,3.129,,42016,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,BUFFETT,Fb8iF1se85hQ7S8cJkuTi8hQRxStMLq6hubh7d4Qpump,jup_trend,1.227e+05,,65362,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,RIPBUFFETT,9kovkhbRcXrFNu7cM7gUMat4LKhEPFMat7TgDyZjpump,jup_trend,4.92e+04,,24345,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,UNBROKEN,6WUbAGBQd51XFQ3gagp3vJRsaz2Euo4PsE7uYvTLpump,jup_trend,5.961e+05,,27146,yes,,,skip,already graduated
+2026-12-01T23:05:40Z,2026-12-01T23:05:26Z,VNXAU,9TPL8droGJ7jThsq4momaoz6uhTcvX2SeMqipoPmNa8R,jup_trend,1.307e+06,,1057538,yes,,,skip,already graduated
