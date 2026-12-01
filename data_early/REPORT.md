@@ -1,6 +1,8 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 11:35 UTC. Fake money only.
+Updated 2026-12-01 11:40 UTC. Fake money only.
+
+**Problem: the memes bot failed on its last run (2026-12-01 11:40 UTC): HTTPError: HTTP Error 429: Too Many Requests. Last good run: 2026-12-01 11:35.**
 
 ## Meme coins (copying FOMO top traders)
 

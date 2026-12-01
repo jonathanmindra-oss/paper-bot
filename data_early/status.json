@@ -1,8 +1,8 @@
 {
  "memes": {
-  "ok": true,
+  "ok": false,
   "last_ok_utc": "2026-12-01T11:35:21Z",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_error_utc": "2026-12-01T03:20:35Z"
+  "last_error_utc": "2026-12-01T11:40:35Z"
  }
 }
