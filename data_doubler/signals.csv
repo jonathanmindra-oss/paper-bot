@@ -505,3 +505,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T20:00:48Z,2026-12-01T20:00:34Z,BULLCEMBER,BsKJL2Zgfi9Vd2xtncbNwVg8SF8gRrb71RgRwZiApump,copytop,3.817,,14929,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T20:00:48Z,2026-12-01T20:00:34Z,AI,ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ,copytop,26.54,,12902,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T20:10:35Z,2026-12-01T20:10:23Z,MARS,83Z8evhLjgx4vkQGR6YkuKkSVauUDt6LvT5PEWYFpump,jup_trend,3.341e+05,,20143,yes,,,skip,already graduated
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,SANTA,6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump,soltracker,3.269,66.95,7083,no,,,skip,bonding curve only 66.95%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,SCOOBY,4X7E4Z4sFojWp96gjQj85ry4gCGRdeuEvH6QaWBhpump,soltracker,4.069,66.87,7986,no,,,skip,bonding curve only 66.87%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,COOM,BRWPJjf8V3MJatDAwCwp9hSM8YuXCQe93ViHzLEYpump,soltracker,28.21,50.89,4822,no,,,skip,bonding curve only 50.89%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,Prezzies,k3WHat2VwZ25hJS5oBHTZwsUnGXqPVNSh9yRVVwpump,soltracker,27.62,49.07,7503,no,,,skip,bonding curve only 49.07%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,Bungus,6KMtCKT5dVxLXQzz4qfUW5iXm5yPgURZsuR3uHJipump,soltracker,13.16,43.26,4314,no,,,skip,bonding curve only 43.26%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,Everhalls,CLR7boTTiRwf2ydWTwtN2ng6aPFbRkyamMV9MELspump,soltracker,1039,43.14,4323,no,,,skip,bonding curve only 43.14%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,joint,HRqWHp7GG13Vt4A9muXidUc5z6bTkngcQwSKCCycpump,soltracker,1100,40.86,4238,no,,,skip,bonding curve only 40.86%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,DREW,9F4h6qR64BTFggKPF9y75488MrNjnjBiG6ApE4WMXJPX,soltracker,2.119,40.42,3982,no,,,skip,bonding curve only 40.42%
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,BUTT,2pouN3by7twkiZGy5aEKYUpf78ALDpKRTNu2WsQkpkqt,jup_trend,1.247e+05,,116917,yes,,,skip,already graduated
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,MARS,DbMPw1vSRtE93EK5Sqw23xHuDtkD569RpqANLvdqpump,jup_trend,1.538e+04,,6909,yes,,,skip,already graduated
+2026-12-01T20:15:40Z,2026-12-01T20:15:25Z,STONKCATS,9h5AzEQzYu9CV5K6uLtFRMD1KcbxZSFNxZEgBTNfw5Na,jup_trend,1.12e+05,,51123,yes,,,skip,already graduated
