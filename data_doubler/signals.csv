@@ -361,3 +361,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T16:20:43Z,2026-12-01T16:20:28Z,MOGMAS,9Cvi9d79jZP9XvQbGdUooCUkLWQLmsmhWBWirfvCpump,soltracker,3.819,42.22,3784,no,,,skip,bonding curve only 42.22%
 2026-12-01T16:20:43Z,2026-12-01T16:20:28Z,SPARKY,EPT9xuYpvzAx8RhGjjdkRQe2JEX5beTvgXcRJw1Fpump,soltracker,27.58,40.74,3360,no,,,skip,bonding curve only 40.74%
 2026-12-01T16:30:40Z,2026-12-01T16:30:28Z,woofmas,AdTtT5CtHMr9P2nA7qSPQFrejLke1zy9KHY7XW1spump,jup_trend,8.78,,16422,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T16:40:46Z,2026-12-01T16:40:37Z,FORTFINITE,2soXUftZYneFbf8XH9RSnaKcHDRkuEtGQmEEjHy6pump,jup_trend,1.254,,18649,yes,,,skip,already graduated
+2026-12-01T16:40:46Z,2026-12-01T16:40:37Z,POKEMON,B5ANwoWkptDv1QszdPHXjCF2gTWdo27FGLffdfXzzoe6,jup_trend,1.246e+05,,40366,yes,,,skip,already graduated
