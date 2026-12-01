@@ -545,3 +545,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T20:50:37Z,2026-12-01T20:50:22Z,DRUSKI,DiFVEjiDqUboBFr7yRmX7WU5uE83tv5nLHSwkcdqpump,soltracker,17.4,72.69,4613,no,4.612e-06,0,skip,"market cap $4,613 outside range"
 2026-12-01T20:55:33Z,2026-12-01T20:55:19Z,SHEEP,GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump,copytop,4.731,,38055,yes,,,skip,already graduated
 2026-12-01T20:55:33Z,2026-12-01T20:55:19Z,Inu,9Kh9RYDTKky562DJA8R4ibFH6Vd5JNzn43UhE1hpaURt,jup_trend,25.63,,36796,yes,,,skip,already graduated
+2026-12-01T21:00:43Z,2026-12-01T21:00:29Z,URMOM,6zj2Wx84hNrY35S5ndCr7LCkrCEQaku5bLw9CTk7Hr3A,copytop,1.683e+05,,9966,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T21:00:43Z,2026-12-01T21:00:29Z,stORE,storenSbvkfzircixnaosc5CbzNZVrHJ6S3EKrS1yqR,jup_trend,2.417e+05,,4423925,yes,,,skip,already graduated
+2026-12-01T21:00:43Z,2026-12-01T21:00:29Z,LUV,LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX,jup_trend,1.425e+05,,25118,yes,,,skip,already graduated
