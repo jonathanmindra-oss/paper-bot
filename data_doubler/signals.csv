@@ -448,3 +448,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,CLAUDIA,G2x8ZNu9LLFC5ZZFfMG1d9u4TNawX6psHRhA4JoGpump,copytop,6.974e+04,,5108,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,SFT,EA6zCDTYR8GYJh2bNFeiczxoyyqz4xS4RmANe15zpump,jup_trend,13.81,,60278,yes,,,skip,already graduated
 2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,MOLT,EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6,jup_trend,171.1,,153408,yes,,,skip,already graduated
+2026-12-01T18:36:31Z,2026-12-01T18:36:21Z,LEAP,8nFVVCHSvp6K3s5Wke9oi86eSv8sXTLZpHUMBcp2LEAP,soltracker,11.99,60.46,10171,no,,,skip,bonding curve only 60.46%
+2026-12-01T18:36:31Z,2026-12-01T18:36:21Z,highcat,EbmgsTeVBQKJE3Sh7iYRAWRWTcSmmYvSwzf1SHJVvnsn,soltracker,96.91,49.12,5031,no,,,skip,bonding curve only 49.12%
+2026-12-01T18:36:31Z,2026-12-01T18:36:21Z,BTCE,2SiBzEATv9dLi1uCiQxYAfo2yH1iJM4AtCm7dcrTjr3Q,soltracker,1021,43.49,5238,no,,,skip,bonding curve only 43.49%
+2026-12-01T18:36:31Z,2026-12-01T18:36:21Z,SUPREME,CFtc1jgpv4825XX1tMZ8G6iTMeMq42QA3gRZHWtypump,soltracker,15.42,88.51,18819,no,,,skip,no DEX Screener price yet
