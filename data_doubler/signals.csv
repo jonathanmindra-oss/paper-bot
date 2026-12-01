@@ -336,3 +336,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,STONKMAS,8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My,jup_trend,1.124e+04,,31014,yes,,,skip,already graduated
 2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Mirumi,Ddao1fcUNMUynLoefoRtDURjeZJnoGB8Wmb8YALLU1DB,copytop+jup_trend+soltracker,5.008,79.7,12390,no,1.238e-05,0,skip,"market cap $12,390 outside range"
 2026-12-01T15:45:47Z,2026-12-01T15:45:33Z,Lakshmi,EtNXN8Z8ybcCRBLncowi6TNTPVgcvJTDtfcTJxVTpump,soltracker,1.992,75.49,9951,no,9.951e-06,0,skip,"market cap $9,951 outside range"
+2026-12-01T15:50:53Z,2026-12-01T15:50:41Z,PFC,8dqDUyLorLowmvoZkTaqH4GZGy7kjgJC2sAizLhCDfHU,jup_trend,12.15,,22856,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T15:50:53Z,2026-12-01T15:50:41Z,miu,Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6,jup_trend,1.821,,29272,yes,,,skip,already graduated
+2026-12-01T15:50:53Z,2026-12-01T15:50:41Z,BUSINESS,FMpbX9EBjGUgjeUZMmvzTMuu8ZViZJMNsAwQBKGXpump,jup_trend,5.338e+05,,91670,yes,,,skip,already graduated
