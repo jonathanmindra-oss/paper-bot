@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 05:05 UTC. Fake money only.
+Updated 2026-12-01 05:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-01 05:05 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 1107 | -30% | -40% | 21% | -24% | -30% |
 | 6 hours | 971 | -48% | -78% | 16% | -71% | -48% |
-| 24 hours | 486 | -61% | -84% | 9% | -95% | -61% |
+| 24 hours | 488 | -61% | -84% | 9% | -95% | -61% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,9 +45,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 527 | -52% | -82% | 15% |
 | 6 hours | Graduated | 792 | -40% | -67% | 19% |
 | 6 hours | Still bonding | 178 | -84% | -100% | 3% |
-| 24 hours | Trending | 213 | -63% | -87% | 8% |
+| 24 hours | Trending | 215 | -62% | -87% | 8% |
 | 24 hours | Not trending | 269 | -60% | -81% | 10% |
-| 24 hours | Graduated | 434 | -59% | -82% | 9% |
+| 24 hours | Graduated | 436 | -59% | -82% | 9% |
 | 24 hours | Still bonding | 51 | -76% | -100% | 10% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,7 +59,7 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 269 | -41% | -80% | 16% |
 | 6 hours | Not copycat | 702 | -51% | -77% | 17% |
 | 24 hours | Copycat | 130 | -56% | -81% | 8% |
-| 24 hours | Not copycat | 356 | -63% | -85% | 9% |
+| 24 hours | Not copycat | 358 | -63% | -85% | 9% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
