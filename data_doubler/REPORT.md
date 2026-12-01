@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-01 17:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 17:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $55.65 (-44.3%) = cash $52.91 + open coins $2.74 (started $100.00)
-- Closed trades: 19 | wins 3 | win rate 16% | open 1
-- Profit: -$44.30 | average win +$6.09 | average loss -$3.91
-- How trades ended: rugged 12, stop loss 4, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| RoundHead | 12-01 17:30 | $2.79 | -1% | [DEX](https://dexscreener.com/solana/pumpGkZZH1GzwysMsHLBXhXKF6H9rrjWV7sT5qfrrt7) |
+- Account value: $52.91 (-47.1%) = cash $52.91 + open coins $0.00 (started $100.00)
+- Closed trades: 20 | wins 3 | win rate 15% | open 0
+- Profit: -$47.09 | average win +$6.09 | average loss -$3.84
+- How trades ended: rugged 13, stop loss 4, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-01 10:10 | LB01 | +$6.93 | take profit (+139%) | [DEX](https://dexscreener.com/solana/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj) |
 | 12-01 10:05 | Toast | -$5.15 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/CEhsYreXTCMrUYW2foX4khxheDoqJW4TrE3CQrepump) |
 | 12-01 11:10 | Diego | -$5.24 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) |
 | 12-01 11:40 | AQUA | -$4.98 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/Jw4kb5a4FwtstKqCcfsiiyw9iaoH8H7RPXP445mpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-01 17:40 UTC. Fake money only. Buys coins the tracker just logge
 | 12-01 15:30 | JACKET | -$3.26 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/CmhFz1bnQjWbobWirts26vkARApByZn3EU7sMDx2dUUP) |
 | 12-01 17:15 | Anthropic | -$3.10 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5XikpU5hUtCsahJio9oVAJTR1vamEDKQ5ukMcS6Upump) |
 | 12-01 17:15 | Preguntale | -$3.10 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump) |
+| 12-01 17:45 | RoundHead | -$2.79 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/pumpGkZZH1GzwysMsHLBXhXKF6H9rrjWV7sT5qfrrt7) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
