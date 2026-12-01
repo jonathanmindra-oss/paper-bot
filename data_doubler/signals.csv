@@ -70,3 +70,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T07:15:36Z,2026-12-01T07:15:22Z,FIGHT,6PKHg4L9KvPn31ZGGowEVCZHfNLfokZzgFr5kknXpump,copytop,2.398,,15214,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T07:15:36Z,2026-12-01T07:15:22Z,Rajabik,Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk,copytop,8.581,,15851,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T07:15:36Z,2026-12-01T07:15:22Z,ConConAI,9w2dXDKxQbHcAG8XdHaNKgLaBof4hhaiiUG7v2QBpump,jup_trend,2.097e+05,,100835,yes,,,skip,already graduated
+2026-12-01T07:25:31Z,2026-12-01T07:25:17Z,FIGHT,3uuJQTHnsrrZw7UV9fsD5WfwAaaSgkgebcZ3JgGYpump,copytop,4.23,,2055,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T07:25:31Z,2026-12-01T07:25:17Z,BLACKCOIN,Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump,jup_trend,1.007e+06,,5532713,yes,,,skip,already graduated
+2026-12-01T07:25:31Z,2026-12-01T07:25:17Z,QUACKD,GMogeMjrWFaEceasCPathoibjAh8qwhTC3Chw4Bfpump,jup_trend,1.348e+05,,37128,yes,,,skip,already graduated
+2026-12-01T07:25:31Z,2026-12-01T07:25:17Z,KOG,76fFhcA142kf9gdg11ahYTmEiZnPXokxJkcF1axupump,jup_trend,9.209e+04,,68355,yes,,,skip,already graduated
