@@ -1,24 +1,22 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 02:20 UTC. Fake money only.
+Updated 2026-12-01 02:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $35.24 (-29.5%) = cash $29.27 + open coins $5.97 (started $50.00)
-- Closed trades: 19 | wins 4 | open 3
-- Profit: -$14.31 | average win +$4.58 | average loss -$2.17
-- Profit without the single best trade: -$20.05
-- How trades ended: stop loss 15, take profit 4
+- Account value: $33.77 (-32.5%) = cash $30.15 + open coins $3.62 (started $50.00)
+- Closed trades: 20 | wins 4 | open 2
+- Profit: -$15.57 | average win +$4.58 | average loss -$2.12
+- Profit without the single best trade: -$21.31
+- How trades ended: stop loss 16, take profit 4
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| pork | 12-01 01:45 | $2.14 | -12% |
-| LMSM | 12-01 01:55 | $2.14 | -6% |
-| Hanami | 12-01 02:20 | $2.14 | -1% |
+| pork | 12-01 01:45 | $2.14 | -34% |
+| LMSM | 12-01 01:55 | $2.14 | +4% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 11-30 19:55 | Arrow | -$1.87 | stop loss (-84%) |
 | 11-30 20:35 | Winston | +$3.70 | take profit (+182%) |
 | 11-30 21:05 | DOG | -$0.96 | stop loss (-40%) |
 | 11-30 21:25 | Winston | -$1.06 | stop loss (-45%) |
@@ -28,8 +26,9 @@ Updated 2026-12-01 02:20 UTC. Fake money only.
 | 11-30 23:25 | XORA | -$2.00 | stop loss (-81%) |
 | 11-30 23:05 | MOG | -$1.17 | stop loss (-46%) |
 | 11-30 23:35 | Uribo | -$1.15 | stop loss (-49%) |
+| 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1194 FOMO alerts logged, 22 bought; 125 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1197 FOMO alerts logged, 22 bought; 125 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -72,13 +71,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 494 | -28% | -34% | -48% | -75% | -62% | -83% |
-| skip: top traders already selling | 284 | -45% | -53% | -65% | -81% | -78% | -85% |
-| skip: only … top traders still holding | 205 | -13% | -74% | -13% | -84% | -21% | -83% |
+| skip: top traders already selling | 285 | -45% | -53% | -65% | -81% | -78% | -85% |
+| skip: only … top traders still holding | 206 | -13% | -74% | -13% | -84% | -21% | -83% |
 | skip: coin is … min old | 101 | -15% | -8% | -30% | -24% | -37% | -45% |
 | skip: liquidity only $… | 71 | -76% | -100% | -87% | -100% | -82% | -100% |
 | skip: no DEX Screener price yet | 46 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 39 | -32% | -17% | -40% | -100% | -6% | -5% |
-| skip: market cap $… outside range | 31 | +6% | +1% | -35% | -16% | +49% | +11% |
+| skip: market cap $… outside range | 32 | +6% | +1% | -35% | -16% | +49% | +11% |
 | skip: already holding it | 11 | -11% | -48% | -18% | -18% | - | - |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | - | - |
 | skip: bought it recently | 5 | -43% | -43% | - | - | - | - |

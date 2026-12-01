@@ -1318,3 +1318,6 @@ ev_2abc9822ddef4c5d,2026-12-01T02:17:08Z,2026-12-01T02:20:23Z,HANAMI,ET4jzMezbf6
 ev_5fd6d76877a0a4a3,2026-12-01T02:17:39Z,2026-12-01T02:20:23Z,pork,5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump,abbcdefg,5,3,4079,5277,71385,8.589e-05,22539,85796,skip: top traders already selling,,,,no,yes,133,yes
 ev_c5651e45a4ff5521,2026-12-01T02:17:54Z,2026-12-01T02:20:23Z,Hanami,BuyzeeMitc2fk2EtckYgHdNjMRQ4qnYNjMwt7H8kF9sd,DNS_ERR,2,2,1501,492,21787,2.163e-05,9710,21598,BOUGHT,,,,no,yes,4,yes
 ev_f2c19f1712f640a4,2026-12-01T02:18:00Z,2026-12-01T02:20:23Z,Pepe,HcmKjHJPBkiv7wsUh7UGXUMHduVsmz5SaGuoWTPhpump,dr_crypto_calls,5,2,3684,1270,15718,1.748e-05,0,17484,skip: liquidity only $0,,,,no,no,,yes
+ev_dc3bc050afdd167b,2026-12-01T02:21:15Z,2026-12-01T02:25:13Z,2011,FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D,bystevenr,2,2,4091,2374,51877,,,,skip: top traders already selling,,,,yes,no,,no
+ev_be52c5dd4076784b,2026-12-01T02:22:01Z,2026-12-01T02:25:13Z,Hanami,BuyzeeMitc2fk2EtckYgHdNjMRQ4qnYNjMwt7H8kF9sd,vascodicaprio,4,3,3554,1316,9097,9.113e-06,5615,9097,"skip: market cap $9,097 outside range",,,,no,yes,9,yes
+ev_ab3f133d525c41ea,2026-12-01T02:22:19Z,2026-12-01T02:25:13Z,Pepe,HcmKjHJPBkiv7wsUh7UGXUMHduVsmz5SaGuoWTPhpump,dr_crypto_calls,6,1,4813,2772,10982,5.753e-06,0,5754,skip: only 1 top traders still holding,,,,no,no,,yes
