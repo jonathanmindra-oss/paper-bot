@@ -151,3 +151,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,Everhalls,BfHoNATMrbcaUD36ThhR5bm8RYxh8UuJevtET47xpump,soltracker,267.1,41.37,4277,no,,,skip,bonding curve only 41.37%
 2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,ミロ,Bx68VvgbfJ5XXFhQwXJ7sYMX8zjUG8Ph314VXzs3F6A8,soltracker,5.662,40.5,5177,no,,,skip,bonding curve only 40.5%
 2026-12-01T10:20:35Z,2026-12-01T10:20:22Z,MOGYEAR,2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump,soltracker,16.94,76.08,10569,no,1.056e-05,0,skip,"market cap $10,569 outside range"
+2026-12-01T10:35:31Z,2026-12-01T10:35:19Z,KYBER,Ha1TCu8HN7zq9MqqVUhAdUGxpr9pgkni4NZjxSYAVNLy,copytop,11.52,,6561,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T10:35:31Z,2026-12-01T10:35:19Z,fxn,92cRC6kV5D7TiHX1j56AbkPbffo9jwcXxSDQZ8Mopump,jup_trend,1.064e+06,,153409,yes,,,skip,already graduated
