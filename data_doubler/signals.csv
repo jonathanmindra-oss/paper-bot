@@ -363,3 +363,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T16:30:40Z,2026-12-01T16:30:28Z,woofmas,AdTtT5CtHMr9P2nA7qSPQFrejLke1zy9KHY7XW1spump,jup_trend,8.78,,16422,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T16:40:46Z,2026-12-01T16:40:37Z,FORTFINITE,2soXUftZYneFbf8XH9RSnaKcHDRkuEtGQmEEjHy6pump,jup_trend,1.254,,18649,yes,,,skip,already graduated
 2026-12-01T16:40:46Z,2026-12-01T16:40:37Z,POKEMON,B5ANwoWkptDv1QszdPHXjCF2gTWdo27FGLffdfXzzoe6,jup_trend,1.246e+05,,40366,yes,,,skip,already graduated
+2026-12-01T16:50:34Z,2026-12-01T16:50:22Z,TOR,HHmxFqSHkWnSi19j6VenQq8UDFY9ncTfoPzZ6tTND1RF,jup_trend,8.061,,31065,yes,,,skip,already graduated
+2026-12-01T16:50:34Z,2026-12-01T16:50:22Z,ANT,BTZK1B3pCoBDD1vy5e4bDBM4bwvvhkKUMTuKABkGWwGp,jup_trend,1.231e+05,,15494,yes,,,skip,already graduated
+2026-12-01T16:50:34Z,2026-12-01T16:50:22Z,ABNB,ABNB56TteaTZG1S3DY2W8VMncQmHMvNCGaZgAba49CLP,jup_trend,1.423e+05,,47209,yes,,,skip,already graduated
+2026-12-01T16:50:34Z,2026-12-01T16:50:22Z,ETF500,CWX6t6pGJ1zsnuywnyd2ZMZJ7inB2sWuPdsteoT6pump,jup_trend,1.001e+06,,64727,yes,,,skip,already graduated
