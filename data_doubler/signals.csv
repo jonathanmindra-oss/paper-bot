@@ -21,3 +21,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T06:05:32Z,2026-12-01T06:05:20Z,Qenis,EkcTa8n14fXcHdfvZqCg72cTCutJnnKb19vcHwKTpump,jup_trend,1.586e+05,,202855,yes,,,skip,already graduated
 2026-12-01T06:05:32Z,2026-12-01T06:05:20Z,Rocco,HZbiEpF2oM658EpjNRRqxharz5L9Ddm8akpSH2R5pump,jup_trend,3.69e+04,,42987,yes,,,skip,already graduated
 2026-12-01T06:10:33Z,2026-12-01T06:10:21Z,KarenBench,9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump,jup_trend,6.594,,21741,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,STONKMAN,3UuoSHkQXZHqjCjRiCjH2azAjQHzYUF61CZpVgvy6vsS,copytop,2967,,2293,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,FIGHT,AykftU2TeRTaLQTGyBNcV4MgYu9KrxTC6EeWJUfdpump,copytop,3.162,,13434,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,Apocrycoin,79rE2ac8JhN3U12QLhymgDmCTiwBN1d4maTcK1fhpump,jup_trend,1.817e+04,,17445,yes,,,skip,already graduated
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,Singularity,HuN5y4fJU7LNkaPjV9LhxkY7LUwpynW7yhL4qoVhpump,jup_trend,1.494e+04,,37553,yes,,,skip,already graduated
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,ANIME,82MmG1uH2BWLyoU7VCFYMohP9CT63q5paiKHAAAn3zWx,jup_trend,8.76e+05,,30555,yes,,,skip,already graduated
+2026-12-01T06:15:36Z,2026-12-01T06:15:22Z,LEVERCAT,AGi2s9zPRPHs3zEDPhPTroumTEXK5ufymYSfEFndCSSW,jup_trend,1.221e+05,,58827,yes,,,skip,already graduated
