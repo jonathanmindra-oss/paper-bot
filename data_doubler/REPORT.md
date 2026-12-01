@@ -1,11 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-01 16:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 16:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $61.90 (-38.1%) = cash $61.90 + open coins $0.00 (started $100.00)
-- Closed trades: 17 | wins 3 | win rate 18% | open 0
+- Account value: $61.80 (-38.2%) = cash $55.70 + open coins $6.10 (started $100.00)
+- Closed trades: 17 | wins 3 | win rate 18% | open 2
 - Profit: -$38.10 | average win +$6.09 | average loss -$4.03
 - How trades ended: rugged 10, stop loss 4, take profit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| Anthropic | 12-01 16:55 | $3.10 | -1% | [DEX](https://dexscreener.com/solana/5XikpU5hUtCsahJio9oVAJTR1vamEDKQ5ukMcS6Upump) |
+| Preguntale | 12-01 16:55 | $3.10 | -1% | [DEX](https://dexscreener.com/solana/8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
