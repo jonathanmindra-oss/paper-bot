@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 23:45 UTC. Fake money only.
+Updated 2026-12-01 23:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-01 23:45 UTC. Fake money only.
 | 12-01 23:05 | DELULU | -$1.36 | stop loss (-45%) |
 | 12-01 23:35 | Warren | -$1.27 | stop loss (-44%) |
 
-**Alert scorecard** (873 FOMO alerts logged, 12 bought; 385 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (876 FOMO alerts logged, 12 bought; 385 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,9 +65,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 385 | -18% | -17% | -33% | -38% | -38% | -58% |
-| skip: top traders already selling | 250 | -34% | -46% | -63% | -78% | -76% | -87% |
-| skip: only … top traders still holding | 190 | +1% | -54% | -15% | -78% | -33% | -84% |
+| skip: under … FOMO traders | 385 | -19% | -17% | -33% | -38% | -38% | -58% |
+| skip: top traders already selling | 252 | -34% | -46% | -63% | -78% | -76% | -87% |
+| skip: only … top traders still holding | 191 | +1% | -54% | -15% | -78% | -33% | -84% |
 | skip: coin is … min old | 125 | -10% | -8% | -33% | -31% | -42% | -53% |
 | skip: liquidity only $… | 114 | -50% | -50% | -52% | -79% | -63% | -88% |
 | skip: market cap $… outside range | 96 | -1% | -0% | -25% | -1% | -50% | -100% |
@@ -81,7 +81,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.23 (+0.5%)
+- Buy and hold: $50.25 (+0.5%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
