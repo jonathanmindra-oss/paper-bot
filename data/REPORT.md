@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 13:05 UTC. Fake money only.
+Updated 2026-12-01 13:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -21,13 +21,13 @@ Updated 2026-12-01 13:05 UTC. Fake money only.
 | 11-30 14:45 | fuck | -$4.02 | stop loss (-100%) |
 | 12-01 00:20 | 🟢 | -$2.14 | stop loss (-58%) |
 
-**Alert scorecard** (622 FOMO alerts logged, 8 bought; 312 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (622 FOMO alerts logged, 8 bought; 313 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 550 | -21% | -35% | 23% | -15% | -21% |
-| 6 hours | 504 | -42% | -76% | 17% | -87% | -42% |
-| 24 hours | 313 | -58% | -82% | 10% | -56% | -58% |
+| 6 hours | 506 | -42% | -76% | 17% | -87% | -42% |
+| 24 hours | 314 | -58% | -82% | 10% | -56% | -58% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -39,13 +39,13 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 343 | -24% | -49% | 23% |
 | 1 hour | Graduated | 419 | -10% | -24% | 26% |
 | 1 hour | Still bonding | 115 | -61% | -100% | 10% |
-| 6 hours | Trending | 172 | -37% | -65% | 16% |
-| 6 hours | Not trending | 331 | -45% | -82% | 17% |
-| 6 hours | Graduated | 398 | -35% | -65% | 20% |
+| 6 hours | Trending | 173 | -37% | -65% | 16% |
+| 6 hours | Not trending | 332 | -45% | -82% | 17% |
+| 6 hours | Graduated | 400 | -36% | -65% | 20% |
 | 6 hours | Still bonding | 106 | -67% | -100% | 6% |
 | 24 hours | Trending | 93 | -54% | -78% | 11% |
-| 24 hours | Not trending | 201 | -62% | -87% | 10% |
-| 24 hours | Graduated | 225 | -53% | -77% | 11% |
+| 24 hours | Not trending | 202 | -62% | -87% | 10% |
+| 24 hours | Graduated | 226 | -53% | -78% | 11% |
 | 24 hours | Still bonding | 72 | -79% | -100% | 8% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -55,18 +55,18 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Copycat | 142 | +21% | -21% | 29% |
 | 1 hour | Not copycat | 408 | -36% | -45% | 21% |
 | 6 hours | Copycat | 139 | -22% | -76% | 19% |
-| 6 hours | Not copycat | 365 | -50% | -75% | 16% |
+| 6 hours | Not copycat | 367 | -50% | -75% | 16% |
 | 24 hours | Copycat | 87 | -39% | -79% | 14% |
-| 24 hours | Not copycat | 226 | -65% | -86% | 8% |
+| 24 hours | Not copycat | 227 | -65% | -86% | 8% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 312 | -16% | -15% | -33% | -38% | -51% | -65% |
+| skip: under … FOMO traders | 313 | -16% | -15% | -33% | -38% | -51% | -65% |
 | skip: top traders already selling | 186 | -39% | -50% | -63% | -76% | -81% | -88% |
 | skip: only … top traders still holding | 150 | +11% | -60% | -7% | -82% | -49% | -87% |
-| skip: coin is … min old | 96 | -14% | -9% | -37% | -33% | -42% | -49% |
+| skip: coin is … min old | 96 | -14% | -9% | -37% | -34% | -43% | -52% |
 | skip: liquidity only $… | 88 | -53% | -59% | -57% | -84% | -63% | -93% |
 | skip: top traders only bought $… | 34 | -26% | -17% | -41% | -100% | -14% | -9% |
 | skip: no DEX Screener price yet | 26 | - | - | - | - | - | - |
