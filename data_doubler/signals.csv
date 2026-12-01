@@ -264,3 +264,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T14:05:31Z,2026-12-01T14:05:20Z,Путин,6iLpuVFDwm2tqDy5UiiGbAuDW4MDCLfKuMK6rsESpump,copytop+jup_trend,8.075,,36544,yes,,,skip,already graduated
 2026-12-01T14:05:31Z,2026-12-01T14:05:20Z,GADI,8EFHM7U4yFAoVy3fE96qDikANCqbDY7agvByCb2Apump,jup_trend,5.433e+04,,26551,yes,,,skip,already graduated
 2026-12-01T14:05:31Z,2026-12-01T14:05:20Z,Alice,BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump,jup_trend,3.522e+04,,10752,yes,,,skip,already graduated
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,Catman,HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump,copytop,1118,,2718,yes,,,skip,already graduated
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,SNIBBU,snibyApSQpLKGjroU5yge9D9AMmPXVkSgLnABiRZidW,soltracker,547.9,76.58,10225,no,,,skip,coin is 548 min old
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,YUME,GUXPGnHkaFnu3rL1LpDrxFqtdViTRtso2qVmLvKJeG7Q,soltracker,11.01,68.07,9325,no,,,skip,bonding curve only 68.07%
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,UP,7xy6UvUhnrLPf3ZtDAUEjDot9pFpEX6WBvivFxurpump,soltracker,9.926,54.35,5384,no,,,skip,bonding curve only 54.35%
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,FREDDY,3B9c3uRqz3AXy6Gyz5pwHMH3emZuLTsPRRTVzz3ofWwg,soltracker,664.3,52.56,5521,no,,,skip,bonding curve only 52.56%
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,TUESDAY,AuWNaDn1LrPrERJvGpXKtxs9d92Q3DyBdBFpUXdgpump,soltracker,23.11,49.93,4992,no,,,skip,bonding curve only 49.93%
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,BAGWORKER,DpVphKpPY8kASUWr7RPverMgmzeU5Np1SeAq11Vzpump,soltracker,1.36,40.71,4053,no,,,skip,bonding curve only 40.71%
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,PURR,5DAqRe7Fa7SzVN3urM8hqKfmCUwZvowZTvp5WMgupump,jup_trend,4.748e+04,,3609,yes,,,skip,already graduated
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,CATMAN,BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump,jup_trend+soltracker,1.775,91.98,20030,no,2.003e-05,0,BOUGHT,
+2026-12-01T14:10:40Z,2026-12-01T14:10:27Z,boomer,ux6Z5BRLP7A4cuTgw4qS3LBFs2vsPUdZ4VmeXtnENc5,soltracker,13.31,88.86,14231,no,1.423e-05,0,BOUGHT,
