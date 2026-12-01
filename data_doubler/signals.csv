@@ -216,3 +216,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T12:50:39Z,2026-12-01T12:50:30Z,JHH,C2nneybCJP2i6mk6Nu6SfTcxoNXNLjngnzwDgje2eNrr,jup_trend,1.239e+06,,45226,yes,,,skip,already graduated
 2026-12-01T12:55:22Z,2026-12-01T12:55:15Z,SORRY,GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP,copytop,849.2,,73184,yes,,,skip,already graduated
 2026-12-01T12:55:22Z,2026-12-01T12:55:15Z,apxUSD,HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe,jup_trend,1.868e+05,,6165166,yes,,,skip,already graduated
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,SI,DaZJJtUNRTcbsp1zFT6JisdXf6uiyHxRdmKv8V7xpump,copytop+jup_trend+soltracker,24.29,68.15,12428,no,,,skip,bonding curve only 68.15%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,AIWRLD,EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP,copytop+soltracker,30.29,87.6,15239,no,,,skip,coin is 30 min old
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,PCAT,5udo6511NhASFCy739tLG4ASFe9L2Cg439MjvY1kC7r7,soltracker,25.25,68.58,6382,no,,,skip,bonding curve only 68.58%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,bmw,H5PXpMPtY4T3wdk4ztyec8rdv5cRSgegUbRwP3tMpump,soltracker,5.721,54.44,6234,no,,,skip,bonding curve only 54.44%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,Boof,25pMnqcR9bSviv8mwUWGNrV2t8GGtSgxS9STZVdepump,soltracker,3.271,49.62,5363,no,,,skip,bonding curve only 49.62%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,BaldWiper,4yhuSxLhLM2VZxtSLdxjCWFPXcJyFkw14Hsktwjnpump,soltracker,15.35,44.59,5582,no,,,skip,bonding curve only 44.59%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,LONGCAT,6zFRAdZzFaNoc8MZM8KS8bHb9cNy5JU6E4YvbRmW8cRj,soltracker,4.104,42.23,4327,no,,,skip,bonding curve only 42.23%
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,phubber,CBcjQNdtgb4SHwKDqKFxD3yPSk7pEMpKHQiMmZrgpump,jup_trend,8.141e+04,,17407,yes,,,skip,already graduated
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,texcat,BdXfLfcbDE8YvpbvvmmGTduqcDesaQVUm5xLxgUc2S5t,jup_trend,7.764e+04,,39145,yes,,,skip,already graduated
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,Grok AI,BVqqk6RN6DvKTGEBVgjnah9ZmnvvW7H6e1RckRDDpump,copytop+soltracker,3.675,89.81,18417,no,1.841e-05,0,BOUGHT,
+2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,capytrade,FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump,copytop+soltracker,8.408,83.99,21091,no,2.109e-05,0,BOUGHT,
