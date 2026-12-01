@@ -1420,3 +1420,5 @@ ev_71adb3ea23e55e65,2026-12-01T06:11:08Z,2026-12-01T06:15:19Z,KarenBench,9o1UbHo
 ev_9e0aefc8135d782c,2026-12-01T06:13:18Z,2026-12-01T06:15:19Z,KRUSTY,6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump,,10,2,84671,58643,109001,0.0001125,25836,112350,skip: under 1 FOMO traders,,,,no,yes,60,no
 ev_ec4d57ab50d467e5,2026-12-01T06:16:46Z,2026-12-01T06:20:21Z,WEIRDCORE,5GX6kT2p1f4fvfpxcExENU3UPqZDio1soxYLUtwCpump,masttrades,2,1,4800,4203,18235,1.736e-05,8226,17366,skip: only 1 top traders still holding,,,,no,yes,34,no
 ev_05d51358551d6442,2026-12-01T06:19:13Z,2026-12-01T06:20:21Z,KRUSTY,6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump,GrandSafeAnt,7,3,62002,36380,108955,0.0001329,28483,132654,skip: top traders already selling,,,,no,yes,66,no
+ev_2cb83010e0b0a3d0,2026-12-01T06:19:37Z,2026-12-01T06:25:14Z,KRUSTY,6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump,heat,8,4,60372,32458,146173,0.0001483,29604,148058,skip: top traders already selling,,,,no,yes,67,no
+ev_101ce7f4d843f9a5,2026-12-01T06:22:09Z,2026-12-01T06:25:14Z,GROK,EYKAx92KMGTA9YiijkSNDPcpXYpQqjH8ZuBEZAfgpump,Keraunos,3,1,2306,1719,3478,3.119e-06,0,3119,skip: only 1 top traders still holding,,,,no,no,,no
