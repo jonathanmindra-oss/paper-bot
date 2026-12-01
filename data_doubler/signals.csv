@@ -521,3 +521,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T20:20:38Z,2026-12-01T20:20:23Z,PIZZA,G9ivB7K41a4G8m1k4QdxxN4L5eGKL7Mr12S26B85pump,jup_trend,3.94e+05,,24833,yes,,,skip,already graduated
 2026-12-01T20:25:34Z,2026-12-01T20:25:19Z,PJAM,HdU2t48zj5ddwDocGwK4SAvbRRSmoAq6ZrG68ZMjGPp3,copytop,20.29,,19846,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T20:25:34Z,2026-12-01T20:25:19Z,Uni,31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y,copytop+jup_trend,11.46,,30449,yes,,,skip,already graduated
+2026-12-01T20:30:43Z,2026-12-01T20:30:28Z,MINT,1PPQkxYy2wUvKkUXMnDkiDrqx5Hfp2nbDju11cvHeFW,copytop,1.065e+04,,12087848,yes,,,skip,already graduated
+2026-12-01T20:30:43Z,2026-12-01T20:30:28Z,SI,Dw8hbh7FB7PCoV8rLomUPThyErvHYUXgb4S9hEyumza9,copytop,2.312,,10328,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T20:30:43Z,2026-12-01T20:30:28Z,Inu,6UQZZK5rADUWCeQ4fSHHXCzdhneUm9YicHnKwKSoMhhY,copytop,4.862,,16944,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
