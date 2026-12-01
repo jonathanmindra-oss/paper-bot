@@ -613,3 +613,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T22:50:32Z,2026-12-01T22:50:20Z,Erosion,5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ,jup_trend,8.139,,16269,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T22:50:32Z,2026-12-01T22:50:20Z,DEGEN,A7n89LqW67HJKzJkdWZa2xojuK4N5GBKHz3dfjATCZPz,jup_trend,9.898e+05,,216749,yes,,,skip,already graduated
 2026-12-01T22:50:32Z,2026-12-01T22:50:20Z,TOESCOIN,6ehEcTMCc85aNF4x9CWx8HuvWGhxQtvKdhKVf2HDpump,jup_trend,2.831e+05,,60448,yes,,,skip,already graduated
+2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,NAIWA,547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump,jup_trend,14.87,,18432,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,JUGS,APxxh2tWCh95tbHitFJchcdbMsctSBgRS2Zzju9Bpump,jup_trend,8.762e+04,,118700,yes,,,skip,already graduated
+2026-12-01T22:55:34Z,2026-12-01T22:55:22Z,Oil,5LS3ips7jWxfuVHzoMzKzp3cCwjH9zmrtYXmYBVGpump,jup_trend,9.753e+05,,68926,yes,,,skip,already graduated
