@@ -138,3 +138,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,LB01,Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj,copytop+soltracker,6.995,95.85,24255,no,2.425e-05,0,BOUGHT,
 2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,Toast,CEhsYreXTCMrUYW2foX4khxheDoqJW4TrE3CQrepump,copytop+soltracker,16.29,81.97,13103,no,1.31e-05,0,BOUGHT,
 2026-12-01T09:50:28Z,2026-12-01T09:50:21Z,PUMPDOG,GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump,soltracker,15.11,72.68,9607,no,9.606e-06,0,skip,"market cap $9,607 outside range"
+2026-12-01T10:00:38Z,2026-12-01T10:00:29Z,9qri,9qriMjPPAJTMCtfQnz7Mo9BsV2jAWTr2ff7yc3JWpump,jup_trend,1.114e+06,,686672,yes,,,skip,already graduated
