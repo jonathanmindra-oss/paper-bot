@@ -1487,7 +1487,7 @@ ev_a32ba9500c19013c,2026-12-01T10:02:17Z,2026-12-01T10:05:17Z,Milo,4QUVeHrXRLVvd
 ev_ce21c475d5b788e0,2026-12-01T10:02:59Z,2026-12-01T10:05:17Z,LB01,Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj,,6,1,7449,3916,46625,4.533e-05,14451,45247,skip: under 1 FOMO traders,5.237e-05,,,yes,yes,6,no
 ev_694c51ae6512bebc,2026-12-01T10:06:27Z,2026-12-01T10:10:18Z,Phoenix,JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg,,7,1,2108,1484,16210,2.45e-05,9988,24473,skip: under 1 FOMO traders,7.226e-06,,,no,yes,-3,no
 ev_b426bef409142171,2026-12-01T10:12:11Z,2026-12-01T10:15:17Z,Gloob,4mNmtmY6pDPzb5mTQUiFaE8APvXEDrpL7GQBQjRrpump,ragemode,2,2,942,115,11655,1.067e-05,0,10674,skip: liquidity only $0,,,,no,no,,no
-ev_11e870dba9589fff,2026-12-01T10:14:15Z,2026-12-01T10:20:19Z,FOLD,E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump,its_phobia nodrogelo,2,2,897,0,140140,0.0001396,26869,139477,skip: coin is 319 min old,,,,no,yes,313,no
+ev_11e870dba9589fff,2026-12-01T10:14:15Z,2026-12-01T10:20:19Z,FOLD,E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump,its_phobia nodrogelo,2,2,897,0,140140,0.0001396,26869,139477,skip: coin is 319 min old,0.0001427,,,no,yes,313,no
 ev_af750a4d792e8062,2026-12-01T10:20:19Z,2026-12-01T10:25:16Z,Gloob,4mNmtmY6pDPzb5mTQUiFaE8APvXEDrpL7GQBQjRrpump,ragemode,2,1,1018,427,8234,8.365e-06,0,8365,skip: only 1 top traders still holding,,,,no,no,,no
 ev_0de5bbef90e89700,2026-12-01T10:20:34Z,2026-12-01T10:25:16Z,Phoenix,JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg,0dds,10,2,6535,4402,6787,1.158e-05,6494,11574,skip: top traders already selling,,,,no,yes,11,no
 ev_16bf877cf1bcb9e5,2026-12-01T10:26:20Z,2026-12-01T10:30:20Z,Gloob,4mNmtmY6pDPzb5mTQUiFaE8APvXEDrpL7GQBQjRrpump,ragemode,2,1,1238,938,6132,6.804e-06,0,6805,skip: only 1 top traders still holding,,,,no,no,,no
@@ -1507,3 +1507,5 @@ ev_0a117a9c19aa7585,2026-12-01T11:13:27Z,2026-12-01T11:15:21Z,Diego,5yyUY1rnhkp7
 ev_fb41d59d2031bd30,2026-12-01T11:14:39Z,2026-12-01T11:20:17Z,MEOWL,3XiwhhcYJfyZPBT4tbDZ9hom8wwMTEM3d2YJwxLwAwYC,babycakez,2,2,381,0,21377,2.137e-05,11494,21377,skip: top traders only bought $381,,,,no,yes,21117,no
 ev_90ad4b33a5ca266e,2026-12-01T11:17:47Z,2026-12-01T11:20:17Z,KYBER,Ha1TCu8HN7zq9MqqVUhAdUGxpr9pgkni4NZjxSYAVNLy,ragemode,3,0,3517,3547,5818,5.643e-06,0,5644,skip: only 0 top traders still holding,,,,no,no,,no
 ev_998c3dc715560d90,2026-12-01T11:17:48Z,2026-12-01T11:20:17Z,Diego,5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump,gmghcap,4,0,3743,2738,35487,2.943e-05,11450,29431,skip: only 0 top traders still holding,,,,yes,yes,5,no
+ev_7916c6d1ad6a67f2,2026-12-01T11:22:29Z,2026-12-01T11:25:14Z,Diego,5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump,gmghcap,4,0,3918,2923,41120,3.835e-05,12929,38357,skip: only 0 top traders still holding,,,,yes,yes,9,no
+ev_ae898ab3d34d2ab3,2026-12-01T11:23:55Z,2026-12-01T11:25:14Z,RaRa,BLrKuqTC9YhPvLpUsZCRipXw3v3igFWeuYTJ6e5Tpump,,6,0,5009,1757,81653,8.688e-05,13222,84171,skip: under 1 FOMO traders,,,,no,yes,29467,no
