@@ -50,3 +50,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T06:35:23Z,2026-12-01T06:35:13Z,SAINDRA,A2yA6AFtfKkfVkfsnGpvsKoUV5kQPpMYboZsBPvmkA9T,jup_trend,6.915e+04,,20359,yes,,,skip,already graduated
 2026-12-01T06:35:23Z,2026-12-01T06:35:13Z,SpaceX,6JDih4Vc1VvLhdyZZFdUt3Br8AWiArodEsKxLKE2pump,soltracker,5.608,96.01,24804,no,2.48e-05,0,BOUGHT,
 2026-12-01T06:35:23Z,2026-12-01T06:35:13Z,PIGOGO,H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump,soltracker,6.825,75.23,10071,no,1.007e-05,0,skip,"market cap $10,071 outside range"
+2026-12-01T06:40:34Z,2026-12-01T06:40:19Z,Maxxmas,8KqE8wsLcbBNrgQqa2BpTGhG9DSEkYLxZZLHHFVHpump,copytop,5.048,,5779,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
