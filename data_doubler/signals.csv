@@ -311,3 +311,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T15:05:41Z,2026-12-01T15:05:29Z,SI,4d3hHcbE3r5tcddJPYKjZEK6vjLdhuF1vB59NmQbRBKm,jup_trend,1.788,,39329,yes,,,skip,already graduated
 2026-12-01T15:10:37Z,2026-12-01T15:10:23Z,Blackout,HMTwjQPHbf82woGKMwDyPHAxgpwVj4boFQPMwk5Bpump,copytop,5.225e+04,,16717,yes,,,skip,already graduated
 2026-12-01T15:10:37Z,2026-12-01T15:10:23Z,100Xmas,9BADLCimdmPqKPHbTrpsrkJsvNTSpppNbTSB2smgpump,copytop,6811,,11620,yes,,,skip,already graduated
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,Forge,YFXLrJLPonPmQkWzoTZozdE9i2kvNsUfeop5ttHTntX,soltracker,8.4,67.88,6374,no,,,skip,bonding curve only 67.88%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,SpaceXSI,7j1cwBLUbjpANxfXyjfLEnXHSMCqyxm5mLtZSWwCnFkr,soltracker,8.5,64.57,7585,no,,,skip,bonding curve only 64.57%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,Forge,FF2VDBkM61ahMspg7CCMsq5f3ZC4PCqpHvLakixQpump,soltracker,9.117,63.33,4147,no,,,skip,bonding curve only 63.33%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,abcdefg,28NPnhzZ1tnp4XA8hQF6RMx2xSzyFct8DoVinAcLpump,soltracker,5.383,60.99,10957,no,,,skip,bonding curve only 60.99%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,JACKET,6kGnFQdebTYYELNN8mr4AHYvQ5y5rgFNFdJ7GFdxpump,soltracker,0.8995,56.7,6067,no,,,skip,bonding curve only 56.7%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,CONFETTI,27rmEasLCM91tPLw4VW8N461uX5759PmVzR4P4NPpump,soltracker,11.32,55.77,4976,no,,,skip,bonding curve only 55.77%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,JACKET,5mTMZ2WTcR5PMLxKvztPdRW8y8eS9uP5tAHyhfAgRwX7,soltracker,1.867,50.09,9920,no,,,skip,bonding curve only 50.09%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,tumbleweed,2nYeSsiXZahmTyT4sdc6bKwMRmv1uxU5KGSN2Virpump,soltracker,32.25,50.05,5131,no,,,skip,bonding curve only 50.05%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,PEARL,HwiJea9pXt9YZAPE1UzBQUULgmKnGkNiXBdYRXkpump,soltracker,23.62,46.87,5053,no,,,skip,bonding curve only 46.87%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,SPCX74E,DFJyvBLqaJhYx7sJRLEhmAh2ar21WLzm5ivC6guLpump,soltracker,1167,40.63,4157,no,,,skip,bonding curve only 40.63%
+2026-12-01T15:15:37Z,2026-12-01T15:15:23Z,JACKET,CmhFz1bnQjWbobWirts26vkARApByZn3EU7sMDx2dUUP,jup_trend+soltracker,4.913,93.6,27481,no,2.748e-05,0,BOUGHT,
