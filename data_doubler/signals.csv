@@ -543,3 +543,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T20:50:37Z,2026-12-01T20:50:22Z,POLIS,poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk,jup_trend,2.109e+06,,2850473,yes,,,skip,already graduated
 2026-12-01T20:50:37Z,2026-12-01T20:50:22Z,ROSCOE,8XcfR8vQGeeJGJKwAY78KdyP6DmzoB9rk45gX6fxcv6W,jup_trend+soltracker,4.551,81.39,20157,no,2.015e-05,0,BOUGHT,
 2026-12-01T20:50:37Z,2026-12-01T20:50:22Z,DRUSKI,DiFVEjiDqUboBFr7yRmX7WU5uE83tv5nLHSwkcdqpump,soltracker,17.4,72.69,4613,no,4.612e-06,0,skip,"market cap $4,613 outside range"
+2026-12-01T20:55:33Z,2026-12-01T20:55:19Z,SHEEP,GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump,copytop,4.731,,38055,yes,,,skip,already graduated
+2026-12-01T20:55:33Z,2026-12-01T20:55:19Z,Inu,9Kh9RYDTKky562DJA8R4ibFH6Vd5JNzn43UhE1hpaURt,jup_trend,25.63,,36796,yes,,,skip,already graduated
