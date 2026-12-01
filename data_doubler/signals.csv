@@ -52,3 +52,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T06:35:23Z,2026-12-01T06:35:13Z,PIGOGO,H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump,soltracker,6.825,75.23,10071,no,1.007e-05,0,skip,"market cap $10,071 outside range"
 2026-12-01T06:40:34Z,2026-12-01T06:40:19Z,Maxxmas,8KqE8wsLcbBNrgQqa2BpTGhG9DSEkYLxZZLHHFVHpump,copytop,5.048,,5779,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T06:45:31Z,2026-12-01T06:45:19Z,LAYOFF,9voQQTTdfbqfXwc9rZAdJEeXXjUWjHnB4wkShMT8pump,jup_trend,3.982e+05,,48511,yes,,,skip,already graduated
+2026-12-01T06:50:27Z,2026-12-01T06:50:18Z,MONKE,5jE2B8wVZ1yb3ZCtmKJ5eZTZ8idmgFXaRoHkFLGgpump,copytop,16.55,,9972,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:50:27Z,2026-12-01T06:50:18Z,PAWS,H8mKaw8oQqX39P7oMDrgPrErq4kaL1HxmhkeLGxpump,copytop,6.562,,4804,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:50:27Z,2026-12-01T06:50:18Z,DFX,dfxQsZjikuu5DGXPgX7yEpRog74HT5cJgytT3i5iLtw,jup_trend,1.712e+05,,7029324,yes,,,skip,already graduated
+2026-12-01T06:50:27Z,2026-12-01T06:50:18Z,BRAINLET,4XKGjKaKowFvL5sYwh2AKx72vj9iwC8MNvpL44E9pump,jup_trend,3.377e+05,,92364,yes,,,skip,already graduated

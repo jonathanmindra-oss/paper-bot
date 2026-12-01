@@ -1,12 +1,12 @@
 # Doubler paper bot
 
-Updated 2026-12-01 06:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 06:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $102.04 (+2.0%) = cash $95.00 + open coins $7.04 (started $100.00)
+- Account value: $102.81 (+2.8%) = cash $95.00 + open coins $7.81 (started $100.00)
 - Closed trades: 0 | wins 0 | win rate n/a | open 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| SpaceX | 12-01 06:35 | $5.00 | +42% | [DEX](https://dexscreener.com/solana/6JDih4Vc1VvLhdyZZFdUt3Br8AWiArodEsKxLKE2pump) |
+| SpaceX | 12-01 06:35 | $5.00 | +57% | [DEX](https://dexscreener.com/solana/6JDih4Vc1VvLhdyZZFdUt3Br8AWiArodEsKxLKE2pump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
