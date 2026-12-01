@@ -1,21 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-01 17:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 17:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $61.80 (-38.2%) = cash $55.70 + open coins $6.10 (started $100.00)
-- Closed trades: 17 | wins 3 | win rate 18% | open 2
-- Profit: -$38.10 | average win +$6.09 | average loss -$4.03
-- How trades ended: rugged 10, stop loss 4, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Anthropic | 12-01 16:55 | $3.10 | -1% | [DEX](https://dexscreener.com/solana/5XikpU5hUtCsahJio9oVAJTR1vamEDKQ5ukMcS6Upump) |
-| Preguntale | 12-01 16:55 | $3.10 | -1% | [DEX](https://dexscreener.com/solana/8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump) |
+- Account value: $55.70 (-44.3%) = cash $55.70 + open coins $0.00 (started $100.00)
+- Closed trades: 19 | wins 3 | win rate 16% | open 0
+- Profit: -$44.30 | average win +$6.09 | average loss -$3.91
+- How trades ended: rugged 12, stop loss 4, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-01 07:45 | FIGHT | +$5.85 | take profit (+121%) | [DEX](https://dexscreener.com/solana/7Xpyf9qqamZq488U5DY5vYeTHH18vH52SU8UHDLFpump) |
-| 12-01 09:05 | Coin | -$3.08 | stop loss (-57%) | [DEX](https://dexscreener.com/solana/DYA6YyiT9SYAGDfwZkDYxkudANADgMwDK716gfLJpump) |
 | 12-01 10:10 | LB01 | +$6.93 | take profit (+139%) | [DEX](https://dexscreener.com/solana/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj) |
 | 12-01 10:05 | Toast | -$5.15 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/CEhsYreXTCMrUYW2foX4khxheDoqJW4TrE3CQrepump) |
 | 12-01 11:10 | Diego | -$5.24 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5yyUY1rnhkp78Yefu26z7FDrmHXY6D9NKcn494vEpump) |
@@ -29,5 +22,7 @@ Updated 2026-12-01 17:10 UTC. Fake money only. Buys coins the tracker just logge
 | 12-01 14:55 | p(doomer) | -$2.07 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/3EJvcAUaGmU6qwETtcxXnr2LPcjk8twEPGVkxZwui35Z) |
 | 12-01 15:00 | P/DOGE | -$3.72 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/6JWK4vAo5pUnfzbTX9xzuHGN1noQfeM142wHXH9ppump) |
 | 12-01 15:30 | JACKET | -$3.26 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/CmhFz1bnQjWbobWirts26vkARApByZn3EU7sMDx2dUUP) |
+| 12-01 17:15 | Anthropic | -$3.10 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/5XikpU5hUtCsahJio9oVAJTR1vamEDKQ5ukMcS6Upump) |
+| 12-01 17:15 | Preguntale | -$3.10 | rugged (liquidity gone) | [DEX](https://dexscreener.com/solana/8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
