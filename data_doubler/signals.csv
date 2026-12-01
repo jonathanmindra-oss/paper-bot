@@ -105,3 +105,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,FLYWHEEL,2a4Y28Jf7ZRKJLSwQneiKiFJbZJpPZfgaMqN7VQW1jCV,soltracker,13.21,95.17,11722,no,,,skip,no DEX Screener price yet
 2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,Coin,DYA6YyiT9SYAGDfwZkDYxkudANADgMwDK716gfLJpump,soltracker,13.92,90.17,18235,no,1.823e-05,0,BOUGHT,
 2026-12-01T08:45:33Z,2026-12-01T08:45:20Z,Yuki,FnuK3vBYupiK7nEL4Hix7TCrtDDyUrzciPQdsYnNpump,soltracker,7.967,73.53,10357,no,1.035e-05,0,skip,"market cap $10,357 outside range"
+2026-12-01T08:50:24Z,2026-12-01T08:50:17Z,CHOC,EdBBRNqhTHJT3gGQU2BG1mVPfvpPhk8Ugs3PYiUWpump,copytop,22.68,,15178,yes,,,skip,already graduated
+2026-12-01T08:50:24Z,2026-12-01T08:50:17Z,∅,J2bUGZDxRDpsVfjZqKwn6yYCUKFmqzHgt8UajhGtpump,jup_trend,9.666e+05,,90136,yes,,,skip,already graduated
+2026-12-01T08:50:24Z,2026-12-01T08:50:17Z,moonkey,BRZ5aeJCDuruA42V1CntqKvofa2G7DS3yyxx1pZEpump,jup_trend,1.981e+05,,135834,yes,,,skip,already graduated
+2026-12-01T08:50:24Z,2026-12-01T08:50:17Z,LOCKIN,8Ki8DpuWNxu9VsS3kQbarsCWMcFGWkzzA8pUPto9zBd5,jup_trend,1.426e+06,,626403,yes,,,skip,already graduated
+2026-12-01T08:50:24Z,2026-12-01T08:50:17Z,WAR,C9dJfTGUzhuqPWxh9mcDr66JZN4uzXh2gh9EWnEdpump,jup_trend,3.823e+05,,365593,yes,,,skip,already graduated
