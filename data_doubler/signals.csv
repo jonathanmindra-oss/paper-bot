@@ -118,3 +118,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T09:15:34Z,2026-12-01T09:15:21Z,Hanami,BuyzeeMitc2fk2EtckYgHdNjMRQ4qnYNjMwt7H8kF9sd,copytop,1.031e+04,,7681,yes,,,skip,already graduated
 2026-12-01T09:15:34Z,2026-12-01T09:15:21Z,INFDEFAULT,gLosabt9ZRpNTLaRPvNJPqg686WA7b5YbzLAKxhpump,soltracker,26.11,51.09,5296,no,,,skip,bonding curve only 51.09%
 2026-12-01T09:15:34Z,2026-12-01T09:15:21Z,Old Slerf,7BgBvyjrZX1YKz4oh9mjb8ZScatkkwb8DzFx7LoiVkM3,jup_trend,1.423e+06,,7203441,yes,,,skip,already graduated
+2026-12-01T09:20:23Z,2026-12-01T09:20:16Z,FIGHT,6L1M2sMGu9DRQyAa21B9MmU8nGo48bSgABhBzVNCpump,copytop,4.788,,33771,yes,,,skip,already graduated
+2026-12-01T09:20:23Z,2026-12-01T09:20:16Z,ATLAS,ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx,jup_trend,2.109e+06,,3267574,yes,,,skip,already graduated
