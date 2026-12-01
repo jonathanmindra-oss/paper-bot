@@ -1,6 +1,6 @@
 # Doubler paper bot
 
-Updated 2026-12-01 13:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-01 13:05 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
 - Account value: $89.68 (-10.3%) = cash $80.83 + open coins $8.85 (started $100.00)
 - Closed trades: 9 | wins 3 | win rate 33% | open 2

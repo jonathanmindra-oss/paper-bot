@@ -227,3 +227,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,texcat,BdXfLfcbDE8YvpbvvmmGTduqcDesaQVUm5xLxgUc2S5t,jup_trend,7.764e+04,,39145,yes,,,skip,already graduated
 2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,Grok AI,BVqqk6RN6DvKTGEBVgjnah9ZmnvvW7H6e1RckRDDpump,copytop+soltracker,3.675,89.81,18417,no,1.841e-05,0,BOUGHT,
 2026-12-01T13:00:46Z,2026-12-01T13:00:32Z,capytrade,FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump,copytop+soltracker,8.408,83.99,21091,no,2.109e-05,0,BOUGHT,
+2026-12-01T13:05:32Z,2026-12-01T13:05:22Z,BAG,4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4,copytop+jup_trend,3.804,,47717,yes,,,skip,already graduated
+2026-12-01T13:05:32Z,2026-12-01T13:05:22Z,BAG,7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump,jup_trend,3.537,,41433,yes,,,skip,already graduated
+2026-12-01T13:05:32Z,2026-12-01T13:05:22Z,Amiko,AY1Ww6MxwC3cCiyrandHqLrp4FXvzgcwQTZpJ2FEpump,jup_trend,8.072e+05,,1306838,yes,,,skip,already graduated
