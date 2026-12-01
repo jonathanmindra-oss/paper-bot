@@ -474,3 +474,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T19:10:45Z,2026-12-01T19:10:28Z,BLU,bQejNGWj3wZpAd6FWnYv9g17Do87AkzUqKaEwXRpump,soltracker,11.63,90.09,17856,no,1.785e-05,0,BOUGHT,
 2026-12-01T19:10:45Z,2026-12-01T19:10:28Z,GIVE,EW5RygFAQH78pxKjxcxNe17dVvoThxcDfc6bFLQHpump,soltracker,0.7937,82.05,15667,no,1.566e-05,0,BOUGHT,
 2026-12-01T19:15:35Z,2026-12-01T19:15:23Z,SAROS,SarosY6Vscao718M4A778z4CGtvcwcGef5M9MEH1LGL,jup_trend,1.307e+06,,922971,yes,,,skip,already graduated
+2026-12-01T19:20:35Z,2026-12-01T19:20:20Z,ARIES,GhFiFrExPY3proVF96oth1gESWA5QPQzdtb8cy8b1YZv,copytop,1.266e+06,,34038,yes,,,skip,already graduated
+2026-12-01T19:20:35Z,2026-12-01T19:20:20Z,LIBRA,7Zt2KUh5mkpEpPGcNcFy51aGkh9Ycb5ELcqRH1n2GmAe,copytop,1.266e+06,,47896,yes,,,skip,already graduated
+2026-12-01T19:20:35Z,2026-12-01T19:20:20Z,AQUARIUS,C49Ut3om3QFTDrMZ5Cr8VcTKPpHDcQ2Fv8mmuJHHigDt,copytop,1.266e+06,,53628,yes,,,skip,already graduated
+2026-12-01T19:20:35Z,2026-12-01T19:20:20Z,GEMINI,ARiZfq6dK19uNqxWyRudhbM2MswLyYhVUHdndGkffdGc,copytop,1.266e+06,,67371,yes,,,skip,already graduated
+2026-12-01T19:20:35Z,2026-12-01T19:20:20Z,Potatos,G2Sv5G1sF9BfRkqehTf3VCJMhoWe8PE19SXxQJvDpump,jup_trend,8.566,,10322,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
