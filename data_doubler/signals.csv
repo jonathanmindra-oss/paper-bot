@@ -279,3 +279,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T14:20:29Z,2026-12-01T14:20:24Z,WHITE,RCAEvp1mnWJgLb4pyhXr4D5PqekNvcBEqVNReQFpump,jup_trend,3.571e+04,,10890,yes,,,skip,already graduated
 2026-12-01T14:20:29Z,2026-12-01T14:20:24Z,GTAVI,ERiM8NiCanarGEnWMnURAoxTuTvUXZbtJsPTirnHpump,jup_trend,1.987e+04,,10703,yes,,,skip,already graduated
 2026-12-01T14:20:29Z,2026-12-01T14:20:24Z,TYGR,AD7cjPhebfrtXSNmBRs6rxnawF87zCeUE2Mxc4ZmWmrH,jup_trend,1.029e+05,,14502,yes,,,skip,already graduated
+2026-12-01T14:25:37Z,2026-12-01T14:25:27Z,pDOGE,HbSWbdWjb3Q51cNMTR4s6zqzTM32sxYvNc9m2B3K9DB4,copytop+jup_trend,5.248,,63294,yes,,,skip,already graduated
+2026-12-01T14:25:37Z,2026-12-01T14:25:27Z,FUSE3,FUSE3in85PPWaA7BdRucpRyemH69nLQHdCU6NfwfWXqL,jup_trend,8.492e+04,,253609,yes,,,skip,already graduated
