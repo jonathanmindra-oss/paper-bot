@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 08:15 UTC. Fake money only.
+Updated 2026-12-01 08:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-01 08:15 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1296 FOMO alerts logged, 22 bought; 162 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1297 FOMO alerts logged, 22 bought; 162 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 1156 | -29% | -41% | 21% | -24% | -29% |
-| 6 hours | 1081 | -47% | -76% | 16% | -70% | -47% |
+| 1 hour | 1157 | -29% | -41% | 21% | -24% | -29% |
+| 6 hours | 1083 | -48% | -76% | 16% | -70% | -47% |
 | 24 hours | 542 | -61% | -82% | 9% | -90% | -61% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,13 +37,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 519 | -23% | -32% | 23% |
+| 1 hour | Trending | 520 | -23% | -32% | 22% |
 | 1 hour | Not trending | 634 | -34% | -51% | 20% |
-| 1 hour | Graduated | 937 | -18% | -27% | 24% |
+| 1 hour | Graduated | 938 | -18% | -27% | 24% |
 | 1 hour | Still bonding | 218 | -79% | -100% | 7% |
 | 6 hours | Trending | 492 | -44% | -71% | 18% |
-| 6 hours | Not trending | 585 | -51% | -80% | 15% |
-| 6 hours | Graduated | 888 | -41% | -65% | 19% |
+| 6 hours | Not trending | 587 | -51% | -80% | 15% |
+| 6 hours | Graduated | 890 | -41% | -65% | 19% |
 | 6 hours | Still bonding | 192 | -78% | -100% | 4% |
 | 24 hours | Trending | 249 | -62% | -85% | 7% |
 | 24 hours | Not trending | 289 | -60% | -80% | 10% |
@@ -55,9 +55,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 302 | -13% | -33% | 19% |
-| 1 hour | Not copycat | 854 | -35% | -45% | 22% |
-| 6 hours | Copycat | 292 | -40% | -77% | 16% |
-| 6 hours | Not copycat | 789 | -50% | -75% | 16% |
+| 1 hour | Not copycat | 855 | -35% | -45% | 22% |
+| 6 hours | Copycat | 293 | -40% | -77% | 16% |
+| 6 hours | Not copycat | 790 | -50% | -76% | 16% |
 | 24 hours | Copycat | 133 | -56% | -81% | 8% |
 | 24 hours | Not copycat | 409 | -62% | -83% | 9% |
 
@@ -65,9 +65,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 531 | -28% | -33% | -48% | -73% | -64% | -81% |
+| skip: under … FOMO traders | 531 | -28% | -33% | -49% | -73% | -64% | -81% |
 | skip: top traders already selling | 307 | -41% | -51% | -66% | -77% | -81% | -88% |
-| skip: only … top traders still holding | 250 | -20% | -76% | -21% | -85% | -45% | -88% |
+| skip: only … top traders still holding | 251 | -20% | -76% | -21% | -85% | -45% | -88% |
 | skip: coin is … min old | 112 | -14% | -9% | -29% | -20% | -41% | -53% |
 | skip: liquidity only $… | 78 | -78% | -100% | -88% | -100% | -87% | -100% |
 | skip: no DEX Screener price yet | 48 | - | - | - | - | - | - |
@@ -77,7 +77,7 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | - | - |
 | skip: bought it recently | 5 | -43% | -43% | -55% | -43% | - | - |
 | skip: bet $… is under the $… minimum buy | 3 | -1% | -4% | - | - | - | - |
-| skip: already up …% since the alert | 1 | -91% | -91% | - | - | - | - |
+| skip: already up …% since the alert | 1 | -91% | -91% | -87% | -87% | - | - |
 | skip: big-name copycat (…) | 1 | -50% | -50% | -50% | -50% | - | - |
 
 ## Coinbase trend rules
