@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 07:25 UTC. Fake money only.
+Updated 2026-12-01 07:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -21,7 +21,7 @@ Updated 2026-12-01 07:25 UTC. Fake money only.
 | 11-30 14:45 | fuck | -$4.02 | stop loss (-100%) |
 | 12-01 00:20 | 🟢 | -$2.14 | stop loss (-58%) |
 
-**Alert scorecard** (603 FOMO alerts logged, 8 bought; 310 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (604 FOMO alerts logged, 8 bought; 310 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -63,9 +63,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 310 | -16% | -15% | -29% | -26% | -57% | -71% |
+| skip: under … FOMO traders | 310 | -16% | -15% | -29% | -27% | -57% | -71% |
 | skip: top traders already selling | 183 | -39% | -50% | -66% | -78% | -80% | -87% |
-| skip: only … top traders still holding | 146 | +14% | -60% | -5% | -82% | -48% | -87% |
+| skip: only … top traders still holding | 147 | +14% | -60% | -5% | -82% | -48% | -87% |
 | skip: coin is … min old | 90 | -15% | -10% | -32% | -26% | -38% | -45% |
 | skip: liquidity only $… | 86 | -53% | -59% | -56% | -83% | -62% | -93% |
 | skip: top traders only bought $… | 34 | -26% | -17% | -40% | -100% | -7% | -7% |
@@ -79,7 +79,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $51.01 (+2.0%)
+- Buy and hold: $51.03 (+2.1%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
