@@ -554,3 +554,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T21:10:37Z,2026-12-01T21:10:24Z,WOLF,AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3,jup_trend,6.114,,38277,yes,,,skip,already graduated
 2026-12-01T21:15:35Z,2026-12-01T21:15:21Z,OPTIMIST,Az52gxY1jjethHRhwB7AnUZ8g3v7iqMrW5KkJ9nvsBfg,copytop,17.26,,20588,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T21:15:35Z,2026-12-01T21:15:21Z,MEMSYNC,2tHu2hyTFRVKTnmLPeadN2xivajbwsYeCWV7rQzKSYNC,copytop,1.326e+04,,9556,yes,,,skip,already graduated
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,NotThisAgain,3wxV9pxXYHEh2Do7SaaRm3V9e7aMQzQJusuCfBTupump,soltracker,31.16,71.51,13665,no,,,skip,bonding curve only 71.51%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,Ape,3qgNUR9U13AM4atA7fFhfwC4qniiEU8eWz8kPGWXpump,soltracker,8.726,68.12,8238,no,,,skip,bonding curve only 68.12%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,Rally,HREL6ZrsuhdyFJyctxZ5pYDJr1hd8fmjxAC2brxf5M6i,soltracker,4.243,66.15,6492,no,,,skip,bonding curve only 66.15%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,JINGLE,EaRdAWy9xXBZqvuzTBnTwvQkx2G5m4GRLe3SMSAWpump,soltracker,28.01,65.23,9230,no,,,skip,bonding curve only 65.23%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,PQB,8PRJY9jUpCc1JnbtzGrvUyg1MEecyirckQFmaxS2pump,soltracker,1.059,65.02,7398,no,,,skip,bonding curve only 65.02%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,WI,7So8iPVpfDMedNAnWciar9ZyzhHpPCrkGQj8JXm3pump,soltracker,3.943,60.26,6357,no,,,skip,bonding curve only 60.26%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,EmoTrump,HrqwEinUxAjAU48Pd6kCe2YiGmgpybPZwfyPtCVApump,soltracker,76.92,55.39,10404,no,,,skip,bonding curve only 55.39%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,PHOBOS,H6n6s2x2y5zVAdz8hu2BPiycb7521Vnp2DDvSgZfpump,soltracker,32.27,52.92,4391,no,,,skip,bonding curve only 52.92%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,WATER,2FEskjJyjZsEfQFE7hL7JHMBQmmUSFr5bA7EZXpypump,soltracker,5.259,44.42,3923,no,,,skip,bonding curve only 44.42%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,WEC,DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump,soltracker,139.9,43.83,4463,no,,,skip,bonding curve only 43.83%
+2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,CellGemma,H3VXj6ijM72einSj9bYHd9CgtqLVziHXrGaHiJ2Wpump,soltracker,40.22,42.77,6543,no,,,skip,bonding curve only 42.77%
