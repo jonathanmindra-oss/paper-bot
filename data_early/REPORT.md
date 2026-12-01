@@ -1,22 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-01 03:35 UTC. Fake money only.
+Updated 2026-12-01 03:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $32.71 (-34.6%) = cash $31.34 + open coins $1.37 (started $50.00)
-- Closed trades: 21 | wins 4 | open 1
-- Profit: -$16.52 | average win +$4.58 | average loss -$2.05
-- Profit without the single best trade: -$22.26
-- How trades ended: stop loss 17, take profit 4
-
-| Holding | Bought (UTC) | In | Now |
-|---|---|---|---|
-| LMSM | 12-01 01:55 | $2.14 | -35% |
+- Account value: $32.51 (-35.0%) = cash $32.51 + open coins $0.00 (started $50.00)
+- Closed trades: 22 | wins 4 | open 0
+- Profit: -$17.49 | average win +$4.58 | average loss -$1.99
+- Profit without the single best trade: -$23.23
+- How trades ended: stop loss 18, take profit 4
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 11-30 21:05 | DOG | -$0.96 | stop loss (-40%) |
 | 11-30 21:25 | Winston | -$1.06 | stop loss (-45%) |
 | 11-30 21:25 | geeg | +$5.74 | take profit (+261%) |
 | 11-30 21:20 | PQCWALLET | -$1.25 | stop loss (-55%) |
@@ -25,13 +20,14 @@ Updated 2026-12-01 03:35 UTC. Fake money only.
 | 11-30 23:05 | MOG | -$1.17 | stop loss (-46%) |
 | 11-30 23:35 | Uribo | -$1.15 | stop loss (-49%) |
 | 12-01 02:40 | pork | -$0.95 | stop loss (-43%) |
+| 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1222 FOMO alerts logged, 22 bought; 136 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1222 FOMO alerts logged, 22 bought; 137 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 1079 | -29% | -40% | 21% | -24% | -29% |
+| 1 hour | 1083 | -30% | -41% | 21% | -24% | -30% |
 | 6 hours | 905 | -47% | -78% | 17% | -71% | -46% |
 | 24 hours | 434 | -58% | -81% | 10% | -95% | -58% |
 
@@ -42,9 +38,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 496 | -23% | -33% | 22% |
-| 1 hour | Not trending | 580 | -35% | -51% | 20% |
+| 1 hour | Not trending | 584 | -35% | -51% | 20% |
 | 1 hour | Graduated | 889 | -19% | -27% | 24% |
-| 1 hour | Still bonding | 189 | -78% | -100% | 7% |
+| 1 hour | Still bonding | 193 | -78% | -100% | 7% |
 | 6 hours | Trending | 408 | -41% | -73% | 19% |
 | 6 hours | Not trending | 493 | -51% | -83% | 16% |
 | 6 hours | Graduated | 752 | -39% | -69% | 20% |
@@ -58,8 +54,8 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 293 | -11% | -32% | 19% |
-| 1 hour | Not copycat | 786 | -36% | -46% | 22% |
+| 1 hour | Copycat | 296 | -12% | -32% | 19% |
+| 1 hour | Not copycat | 787 | -36% | -46% | 22% |
 | 6 hours | Copycat | 258 | -40% | -80% | 17% |
 | 6 hours | Not copycat | 647 | -49% | -77% | 18% |
 | 24 hours | Copycat | 115 | -51% | -80% | 9% |
@@ -69,9 +65,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 505 | -28% | -34% | -47% | -73% | -66% | -83% |
+| skip: under … FOMO traders | 506 | -28% | -34% | -47% | -73% | -66% | -83% |
 | skip: top traders already selling | 287 | -45% | -55% | -67% | -81% | -79% | -86% |
-| skip: only … top traders still holding | 217 | -15% | -75% | -19% | -85% | -24% | -81% |
+| skip: only … top traders still holding | 217 | -16% | -75% | -19% | -85% | -24% | -81% |
 | skip: coin is … min old | 106 | -14% | -8% | -33% | -29% | -41% | -53% |
 | skip: liquidity only $… | 72 | -76% | -100% | -87% | -100% | -84% | -100% |
 | skip: no DEX Screener price yet | 47 | - | - | - | - | - | - |
