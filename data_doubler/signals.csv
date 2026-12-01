@@ -566,3 +566,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,WEC,DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump,soltracker,139.9,43.83,4463,no,,,skip,bonding curve only 43.83%
 2026-12-01T21:20:42Z,2026-12-01T21:20:26Z,CellGemma,H3VXj6ijM72einSj9bYHd9CgtqLVziHXrGaHiJ2Wpump,soltracker,40.22,42.77,6543,no,,,skip,bonding curve only 42.77%
 2026-12-01T21:25:33Z,2026-12-01T21:25:20Z,wifout,6JrR1iqPdinYTNvNPWTR2P7e2wSJ1rwdsrKGyhnzjUVr,jup_trend,1.181e+05,,59777,yes,,,skip,already graduated
+2026-12-01T21:30:49Z,2026-12-01T21:30:33Z,LION,9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG,copytop,10.21,,31470,yes,,,skip,already graduated
+2026-12-01T21:30:49Z,2026-12-01T21:30:33Z,Town,73Ku6hbDFRFh7vymND9sXGSNXqtDpCnCqikqbDVRpump,copytop,4.827e+04,,12299,yes,,,skip,already graduated
+2026-12-01T21:30:49Z,2026-12-01T21:30:33Z,stonker,Fj1Ynt5nqHKtFoHumWPezuthvmfVtuqcNDybrCC4nCpm,jup_trend,11.81,,65714,yes,,,skip,already graduated
