@@ -445,3 +445,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T18:25:39Z,2026-12-01T18:25:25Z,BABYCLAUDIA,6ic871aCJ5PMWVwZtGrpQPhgwjeY8MRmeqbhsKuMpump,copytop,9923,,12822,yes,,,skip,already graduated
 2026-12-01T18:25:39Z,2026-12-01T18:25:25Z,ASTEROID,F1ppSHedBsGGwEKH78JVgoqr4xkQHswtsGGLpgM7bCP2,jup_trend,3.292e+05,,36730,yes,,,skip,already graduated
 2026-12-01T18:25:39Z,2026-12-01T18:25:25Z,slopcannon,55Vr2VpSwxsDkB6uGGHAvRv86K6zax2Zb4TT8ivwDEzW,jup_trend,9.568e+04,,38778,yes,,,skip,already graduated
+2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,CLAUDIA,G2x8ZNu9LLFC5ZZFfMG1d9u4TNawX6psHRhA4JoGpump,copytop,6.974e+04,,5108,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,SFT,EA6zCDTYR8GYJh2bNFeiczxoyyqz4xS4RmANe15zpump,jup_trend,13.81,,60278,yes,,,skip,already graduated
+2026-12-01T18:30:39Z,2026-12-01T18:30:25Z,MOLT,EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6,jup_trend,171.1,,153408,yes,,,skip,already graduated
