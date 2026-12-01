@@ -195,3 +195,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T12:05:30Z,2026-12-01T12:05:18Z,SLOPAGANDA,CDshu5tY1A1444bwENmRHBP8rB7vxJVA1z9Uysxjpump,copytop,3.27,,4597,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-01T12:05:30Z,2026-12-01T12:05:18Z,RAWR,4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta,jup_trend,3.021e+05,,1134048,yes,,,skip,already graduated
 2026-12-01T12:05:30Z,2026-12-01T12:05:18Z,BTC2,G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD,jup_trend,1.294e+05,,54834,yes,,,skip,already graduated
+2026-12-01T12:10:29Z,2026-12-01T12:10:22Z,GROKCHI,GgnJtQom4ppyVyXEf2kp1ifQS8ZxMKkNifhH3ae5pump,copytop,7.728,,17090,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T12:10:29Z,2026-12-01T12:10:22Z,FIGHT,8WZU5kiu9NXfkiD8oA8RTYgzrNc2vyBKeg7o9W52pump,copytop,5.111,,17733,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T12:10:29Z,2026-12-01T12:10:22Z,AFRICA,HkQeu1qNSFYmpidYBQeSzDVx5Lzpz58UEEwbNe4DNET1,jup_trend,8.978e+04,,66665,yes,,,skip,already graduated
