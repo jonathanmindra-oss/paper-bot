@@ -430,3 +430,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T18:00:48Z,2026-12-01T18:00:38Z,IBM,BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk,jup_trend,1.423e+05,,116935,yes,,,skip,already graduated
 2026-12-01T18:00:48Z,2026-12-01T18:00:38Z,TUESDAY,4epkgPVEbgeD63UVjCRchE8ZNjzdpVBF6t8PeJoeTXcE,soltracker,9.187,77.52,10997,no,1.099e-05,0,skip,"market cap $10,997 outside range"
 2026-12-01T18:00:48Z,2026-12-01T18:00:38Z,WALL,9V5sHnbbLuTTNNMRUkvEtKDehQZWMWXQ31nHVBpypump,soltracker,1.804,75.97,14437,no,1.443e-05,0,BOUGHT,
+2026-12-01T18:05:36Z,2026-12-01T18:05:22Z,COMPUTER,7GSVfYo715E5FnTyT29XnBzCjyXkdjAQyeubYyK3STNK,copytop,1.108e+05,,45661,yes,,,skip,already graduated
+2026-12-01T18:05:36Z,2026-12-01T18:05:22Z,CATJAM,8xyVuQeRhEbWTEnNn4VcrauWC4eWUsUHVe6rhBZy3erN,jup_trend,4.14,,21365,yes,,,skip,already graduated
+2026-12-01T18:05:36Z,2026-12-01T18:05:22Z,LMTLESS,LMTLESSmmQrL2pSLUD6qjckwf5gFAePYAoCL2evhD1h,jup_trend,2.695e+05,,187170,yes,,,skip,already graduated
+2026-12-01T18:05:36Z,2026-12-01T18:05:22Z,POPLON,9mHVkDyNqBR7kManTmwooMy81VEMcTDp5GtD6LL2jHjj,jup_trend,3.374,,9315,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
