@@ -4,6 +4,7 @@ Two bots trade **fake money** and log everything, so you can see whether they'd 
 
 1. **Meme coins: copy FOMO's top traders.** copy.top, a free tracker, sends an alert when 2+ top traders buy the same coin. The bot only uses Solana alerts where at least 2 of the buyers are FOMO traders. It paper-buys $5 at the live DEX Screener price, paying FOMO-style fees plus 1% slippage. It sells at +100%, at −40%, after 48 hours, or when the coin rugs. Every alert, bought or skipped, also gets its price checked 1h, 6h and 24h later, so you can see whether the signal itself is any good.
 2. **Coinbase trend rules.** BTC, ETH and SOL: hold a coin while its 20-day average price is above its 50-day average, sit in cash otherwise. Scored against just buying and holding.
+3. **Doubler (paper only).** After each tracker run, it looks at coins the tracker just logged. It paper-buys those that are 20 minutes old or less, have a market cap between $12,500 and $50,000, and were at least 72% of the way up the pump.fun bonding curve (the tracker stores that as `curve_pct`, from Solana Tracker). Each buy is 5% of a $100 bankroll (minimum $2), at most 15 coins at once. It sells at +100%, at −40%, or after 1 hour, with the same 0.5% fee and 1% slippage as the meme bots. Logs are in `data_doubler/`.
 
 No wallet, no keys, no real orders.
 
@@ -60,6 +61,7 @@ Pick your settings early and leave them. Changing the exit rules halfway mixes t
 - `data/meme_signals.csv`: every FOMO alert, what the bot decided and why, and the later prices.
 - `data/meme_trades.csv`: every meme paper trade.
 - `data/coinbase_trades.csv`, `data/coinbase_equity.csv`, `data/BACKTEST.md`: Coinbase trades, daily value, and a replay of the last year.
+- `data_doubler/REPORT.md`, `data_doubler/trades.csv`: the doubler paper bot's scoreboard (with DEX Screener links) and its trades.
 
 ## Before using real money
 
