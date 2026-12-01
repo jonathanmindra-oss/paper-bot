@@ -8,3 +8,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-01T05:55:33Z,2026-12-01T05:50:18Z,wobbles,9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump,jup_trend,5.705e+05,,851498,yes,,,skip,already graduated
 2026-12-01T05:55:33Z,2026-12-01T05:55:18Z,小白,6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump,copytop,1.065e+05,,8873,yes,,,skip,already graduated
 2026-12-01T05:55:33Z,2026-12-01T05:55:18Z,frinkcoin,8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump,jup_trend,23.33,,16033,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,HELA,CiGrUcYzjD9ftcb9cY8pMwmdbuA3FMaUsCD7SUd7pump,soltracker,107.1,83.7,14042,no,,,skip,coin is 107 min old
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,TRENCHMAS,AQw3rE6CVTUAZAvgnzDqShPYkXxx8xi7coztvjVbtmas,soltracker,35.5,72.17,9551,no,,,skip,coin is 35 min old
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,GLUMLOT,9Mq4jPPodyoWkedVXc37CNSx2sk64pte3E1bhrXepump,soltracker,30.27,59.01,6521,no,,,skip,bonding curve only 59.01%
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,PP,7n3E4obtYuLTgK7doinvzvkg3HHrk4jTWtAL5b8ypump,soltracker,15.07,54.65,6037,no,,,skip,bonding curve only 54.65%
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,chris,81JeF8qzgi9beEaLxPbWxT3H3mSmDnknauCtFLMMpump,soltracker,6.9,53.14,3222,no,,,skip,bonding curve only 53.14%
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,Prognosticoin,85LehNvxeU45U31vYdPwDYKVhgspf7byint4e6ANpump,soltracker,18.67,43.69,5122,no,,,skip,bonding curve only 43.69%
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,xoxa,7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump,jup_trend,1.446e+04,,22316,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,PEARL,PEARL7aD2Wrptm5Hjse2PrGojtJQufUzi4Lj4rLnjyN,jup_trend,4.685e+04,,75155,yes,,,skip,already graduated
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,tygary,A95kXpCnDtbmnj7HqVczRCNKDjVMdKy9vu1tri1vpump,jup_trend,2.064e+05,,49448,yes,,,skip,already graduated
+2026-12-01T06:00:43Z,2026-12-01T06:00:29Z,CRYPTOBLVD,GiGvP4uHsNTp7bcXqNhGWSoMN2BdvpN2aYFykZp3pump,soltracker,4.999,72.93,10364,no,1.036e-05,0,skip,"market cap $10,364 outside range"
