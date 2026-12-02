@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 17:20 UTC. Fake money only.
+Updated 2026-12-02 17:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-02 17:20 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (2419 FOMO alerts logged, 22 bought; 402 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2421 FOMO alerts logged, 22 bought; 402 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -66,13 +66,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 771 | -30% | -40% | -40% | -77% | -58% | -86% |
-| skip: top traders already selling | 609 | -38% | -51% | -50% | -78% | -69% | -88% |
+| skip: top traders already selling | 610 | -38% | -51% | -50% | -78% | -69% | -88% |
 | skip: only … top traders still holding | 602 | -27% | -64% | -41% | -83% | -56% | -90% |
 | skip: coin is … min old | 233 | -8% | -8% | -27% | -26% | -38% | -51% |
 | skip: market cap $… outside range | 202 | -5% | -1% | -16% | -3% | -15% | -4% |
 | skip: liquidity only $… | 138 | -67% | -100% | -72% | -100% | -70% | -100% |
 | skip: no DEX Screener price yet | 88 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 69 | -26% | -3% | -33% | -34% | -50% | -74% |
+| skip: top traders only bought $… | 70 | -26% | -3% | -33% | -34% | -50% | -74% |
 | skip: bet $… is under the $… minimum buy | 51 | -21% | -52% | -17% | -81% | -62% | -62% |
 | skip: already holding it | 15 | -16% | -38% | -59% | -73% | -71% | -88% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
