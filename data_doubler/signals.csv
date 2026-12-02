@@ -1477,3 +1477,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T23:10:34Z,2026-12-02T23:10:23Z,Doxxed,7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump,soltracker,11.71,75.8,10303,no,1.03e-05,0,skip,"market cap $10,303 outside range"
 2026-12-02T23:15:39Z,2026-12-02T23:15:28Z,GHOST,BBKPiLM9KjdJW7oQSKt99RVWcZdhF6sEHRKnwqeBGHST,jup_trend,5.849e+05,,359477,yes,,,skip,already graduated
 2026-12-02T23:20:33Z,2026-12-02T23:20:21Z,CHUD,12WCpy9SbASzWaSGt3cXkU8bhHbzKtzCpHD3ZGWEJjsu,jup_trend,3.29,,113846,yes,,,skip,already graduated
+2026-12-02T23:25:32Z,2026-12-02T23:25:18Z,Omni,3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU,copytop,7.083,,12532,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:25:32Z,2026-12-02T23:25:18Z,FWIP,AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp,copytop,14.64,,14062,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:25:32Z,2026-12-02T23:25:18Z,X,4Nof6nmDQdwgSNfsoLJRHDQMKHxfXifKdW2uKb71pump,copytop,4.083,,10102,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:25:32Z,2026-12-02T23:25:18Z,GOHOME,2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD,jup_trend,9.794e+05,,656040393,yes,,,skip,already graduated
