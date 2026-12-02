@@ -807,3 +807,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,Scat,D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump,copytop,3.878e+04,,41019,yes,,,skip,already graduated
 2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,SCRAP,BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump,jup_trend,1.044e+04,,60721,yes,,,skip,already graduated
 2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,memecoin,4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk,jup_trend,8.358e+05,,28927,yes,,,skip,already graduated
+2026-12-02T03:35:49Z,2026-12-02T03:35:42Z,BaoBao,GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk,jup_trend,15.33,,24003,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T03:35:49Z,2026-12-02T03:35:42Z,lola,4MeqZ8v3XbNVVX6B69XxXaymoTX6DbK8iZgaGngCbonk,jup_trend,8.387e+05,,25546,yes,,,skip,already graduated
+2026-12-02T03:35:49Z,2026-12-02T03:35:42Z,FINANCE,FSQ4CBemMh7SBAC6odzCaRCvQZPc5i4QTLTFTSAdpump,jup_trend,7.619e+05,,16354,yes,,,skip,already graduated
+2026-12-02T03:35:49Z,2026-12-02T03:35:42Z,NOM,2MDr15dTn6km3NWusFcnZyhq3vWpYDg7vWprghpzbonk,jup_trend,8.426e+05,,43803,yes,,,skip,already graduated
