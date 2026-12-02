@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 00:55 UTC. Fake money only.
+Updated 2026-12-02 01:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-02 00:55 UTC. Fake money only.
 | 12-01 23:05 | DELULU | -$1.36 | stop loss (-45%) |
 | 12-01 23:35 | Warren | -$1.27 | stop loss (-44%) |
 
-**Alert scorecard** (910 FOMO alerts logged, 12 bought; 387 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (911 FOMO alerts logged, 12 bought; 388 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,9 +65,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 387 | -18% | -17% | -34% | -38% | -38% | -54% |
+| skip: under … FOMO traders | 388 | -18% | -17% | -34% | -37% | -38% | -54% |
 | skip: top traders already selling | 275 | -35% | -47% | -63% | -78% | -76% | -87% |
-| skip: only … top traders still holding | 198 | -1% | -55% | -15% | -78% | -34% | -83% |
+| skip: only … top traders still holding | 199 | -1% | -55% | -15% | -78% | -34% | -83% |
 | skip: coin is … min old | 127 | -10% | -8% | -33% | -32% | -43% | -53% |
 | skip: liquidity only $… | 114 | -50% | -50% | -53% | -79% | -63% | -87% |
 | skip: market cap $… outside range | 98 | -1% | +0% | -23% | -6% | -50% | -100% |
@@ -81,7 +81,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.31 (+0.6%)
+- Buy and hold: $50.33 (+0.7%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md

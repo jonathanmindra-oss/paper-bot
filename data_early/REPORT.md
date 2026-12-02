@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 00:55 UTC. Fake money only.
+Updated 2026-12-02 01:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-02 00:55 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1895 FOMO alerts logged, 22 bought; 269 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1898 FOMO alerts logged, 22 bought; 269 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 1680 | -30% | -37% | 22% | -24% | -30% |
 | 6 hours | 1465 | -48% | -74% | 16% | -70% | -47% |
-| 24 hours | 1058 | -55% | -85% | 11% | -65% | -55% |
+| 24 hours | 1064 | -55% | -85% | 11% | -65% | -55% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,9 +45,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 809 | -51% | -78% | 14% |
 | 6 hours | Graduated | 1170 | -41% | -61% | 19% |
 | 6 hours | Still bonding | 294 | -75% | -100% | 5% |
-| 24 hours | Trending | 482 | -49% | -85% | 12% |
-| 24 hours | Not trending | 572 | -60% | -85% | 10% |
-| 24 hours | Graduated | 870 | -50% | -80% | 12% |
+| 24 hours | Trending | 485 | -49% | -85% | 12% |
+| 24 hours | Not trending | 575 | -60% | -85% | 10% |
+| 24 hours | Graduated | 876 | -50% | -80% | 12% |
 | 24 hours | Still bonding | 187 | -76% | -100% | 5% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -58,8 +58,8 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not copycat | 1215 | -35% | -40% | 22% |
 | 6 hours | Copycat | 389 | -40% | -75% | 18% |
 | 6 hours | Not copycat | 1076 | -51% | -73% | 15% |
-| 24 hours | Copycat | 289 | -56% | -85% | 11% |
-| 24 hours | Not copycat | 769 | -55% | -85% | 11% |
+| 24 hours | Copycat | 290 | -56% | -85% | 11% |
+| 24 hours | Not copycat | 774 | -55% | -85% | 11% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
@@ -67,13 +67,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 638 | -28% | -37% | -52% | -76% | -54% | -84% |
 | skip: top traders already selling | 485 | -40% | -51% | -64% | -76% | -66% | -87% |
-| skip: only … top traders still holding | 392 | -32% | -70% | -40% | -86% | -38% | -88% |
+| skip: only … top traders still holding | 394 | -32% | -70% | -40% | -86% | -39% | -88% |
 | skip: coin is … min old | 177 | -10% | -8% | -28% | -22% | -42% | -53% |
-| skip: market cap $… outside range | 145 | -4% | -0% | -19% | -5% | -25% | -24% |
+| skip: market cap $… outside range | 145 | -4% | -0% | -19% | -5% | -24% | -12% |
 | skip: liquidity only $… | 119 | -72% | -100% | -72% | -100% | -86% | -100% |
 | skip: no DEX Screener price yet | 68 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 55 | -29% | -10% | -35% | -51% | -58% | -97% |
-| skip: bet $… is under the $… minimum buy | 30 | -33% | -61% | -44% | -68% | - | - |
+| skip: bet $… is under the $… minimum buy | 31 | -33% | -61% | -44% | -68% | - | - |
 | skip: already holding it | 15 | -16% | -38% | -59% | -73% | -59% | -75% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
 | skip: bought it recently | 5 | -43% | -43% | -55% | -43% | -53% | -56% |
