@@ -757,3 +757,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T02:00:53Z,2026-12-02T02:00:29Z,SAVIOUR,Aar85Kd2TxZrvm69c3bz42XiUiXnWFJBkWFfw1Ewbonk,copytop,33.29,,16096,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T02:00:53Z,2026-12-02T02:00:29Z,BUFFETTPAD,6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump,copytop+jup_trend,7.435,,15475,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T02:10:32Z,2026-12-02T02:10:20Z,PWC42,FWbLDtgFR2cQr6JnZLwnLs3PZfGZKVe6sXPdPPxCBuqQ,copytop+jup_trend,7.255,,41357,yes,,,skip,already graduated
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,Present,3KhkvKHwgwemH1WvSx7eNgVVTi62J3ZvqVKUPcrzpump,copytop+soltracker,4.884,52.59,4073,no,,,skip,bonding curve only 52.59%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,Mouse,CPTHgCrguwdZreEvKfzXipwjTMv4yDL7URDDEov5pnSU,soltracker,15.18,62.06,4786,no,,,skip,bonding curve only 62.06%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,Pigeon,GbMHJTKwWLag5BXo1KXmELY6dMMLCZJAV4uegJR3pump,soltracker,0.8507,61.84,7204,no,,,skip,bonding curve only 61.84%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,Froge,DQwnCCHj5d73LFUAVhnHjgHZLvoPyvzRAwqXvdnApump,soltracker,4.351,61.46,5837,no,,,skip,bonding curve only 61.46%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,BUFFETT,DZcvoGFSQVYRaaVAJWEc2c7HFuMBYH1em2REi4zfpump,soltracker,16.25,57.92,6178,no,,,skip,bonding curve only 57.92%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,BUFFETT,Hja3oN7W1SDD71NfdQP8nLjrreyt4kejpayA8fSbpump,soltracker,14.37,56.79,6028,no,,,skip,bonding curve only 56.79%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,buffcat,3sKJgRLKpZPwxUoscwuQ746NiHC1HAjYELfY9rD7pump,soltracker,8.401,50.62,5060,no,,,skip,bonding curve only 50.62%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,LURKCHAIN,91cYef6WhnN2nZk74nw2Pp9PsSFZmabFzv2L3bHSpump,soltracker,1.734,49.02,4332,no,,,skip,bonding curve only 49.02%
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,TERAFAB,EncFm8nRh1VBwcRmGugTUzoGsC1n2srWesKDkiMAYWLt,jup_trend,3.78e+05,,59494,yes,,,skip,already graduated
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,BUFFETT,8siGU29CxmFMK3MQxxzaH7s9mPtNgmqApPWtaZK8pump,soltracker,15.16,89.09,17221,no,1.722e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-02T02:20:40Z,2026-12-02T02:20:26Z,Froge,8Tnyy1VVv5nxdkrYHxufn7DRHvCx2gzG8ujFeU7fpump,soltracker,1.607,86.7,19526,no,1.952e-05,0,skip,bet $1.99 is under the $2 minimum buy
