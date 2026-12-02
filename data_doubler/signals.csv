@@ -1272,3 +1272,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,WEALTH,8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump,jup_trend,3.91e+04,,37530,yes,,,skip,already graduated
 2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,STINK,FFgjwTgfVP7YZyUSn2VBQvbSz5P7EjWnhJW3bVSMSTNK,jup_trend,1.247e+05,,27970,yes,,,skip,already graduated
 2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,CHOP,GH37DfLYgT9wPNzzE1TSvBKH4cCRndJwT1M2pRrPpump,jup_trend,1.251e+05,,130613,yes,,,skip,already graduated
+2026-12-02T18:45:33Z,2026-12-02T18:45:21Z,charitypump,9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed,jup_trend,3.536,,15372,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T18:45:33Z,2026-12-02T18:45:21Z,GORK,7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump,jup_trend,3.436,,13271,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T18:45:33Z,2026-12-02T18:45:21Z,haMSTR,A4BreBGdt4ia1x9HG3ZJAiZQq2XgRD1KSXUt3Cy8ngod,jup_trend,1.23e+05,,17543,yes,,,skip,already graduated
