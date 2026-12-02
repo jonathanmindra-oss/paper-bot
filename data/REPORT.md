@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 08:10 UTC. Fake money only.
+Updated 2026-12-02 08:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,9 +27,9 @@ Updated 2026-12-02 08:10 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 904 | -19% | -29% | 25% | -39% | -19% |
-| 6 hours | 818 | -34% | -64% | 19% | -84% | -33% |
-| 24 hours | 555 | -58% | -85% | 10% | -53% | -58% |
+| 1 hour | 906 | -19% | -29% | 25% | -39% | -19% |
+| 6 hours | 821 | -33% | -64% | 19% | -84% | -33% |
+| 24 hours | 556 | -58% | -85% | 10% | -53% | -59% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,29 +37,29 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 390 | -17% | -21% | 27% |
+| 1 hour | Trending | 392 | -17% | -21% | 27% |
 | 1 hour | Not trending | 494 | -21% | -38% | 24% |
-| 1 hour | Graduated | 747 | -14% | -19% | 28% |
+| 1 hour | Graduated | 749 | -14% | -19% | 28% |
 | 1 hour | Still bonding | 140 | -47% | -100% | 11% |
-| 6 hours | Trending | 354 | -21% | -52% | 21% |
-| 6 hours | Not trending | 463 | -43% | -73% | 18% |
-| 6 hours | Graduated | 692 | -27% | -53% | 22% |
-| 6 hours | Still bonding | 126 | -70% | -100% | 6% |
+| 6 hours | Trending | 356 | -21% | -52% | 21% |
+| 6 hours | Not trending | 464 | -43% | -72% | 18% |
+| 6 hours | Graduated | 694 | -27% | -53% | 22% |
+| 6 hours | Still bonding | 127 | -67% | -100% | 6% |
 | 24 hours | Trending | 184 | -51% | -79% | 13% |
-| 24 hours | Not trending | 352 | -64% | -89% | 9% |
-| 24 hours | Graduated | 424 | -53% | -80% | 11% |
+| 24 hours | Not trending | 353 | -64% | -89% | 9% |
+| 24 hours | Graduated | 425 | -53% | -80% | 11% |
 | 24 hours | Still bonding | 115 | -80% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 244 | +4% | -24% | 30% |
-| 1 hour | Not copycat | 660 | -28% | -32% | 24% |
+| 1 hour | Copycat | 245 | +4% | -24% | 29% |
+| 1 hour | Not copycat | 661 | -28% | -32% | 24% |
 | 6 hours | Copycat | 236 | -9% | -69% | 22% |
-| 6 hours | Not copycat | 582 | -44% | -59% | 18% |
+| 6 hours | Not copycat | 585 | -43% | -59% | 18% |
 | 24 hours | Copycat | 147 | -56% | -85% | 11% |
-| 24 hours | Not copycat | 408 | -59% | -85% | 10% |
+| 24 hours | Not copycat | 409 | -59% | -86% | 10% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
@@ -68,9 +68,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | skip: under … FOMO traders | 413 | -17% | -17% | -32% | -42% | -43% | -68% |
 | skip: top traders already selling | 311 | -35% | -47% | -37% | -77% | -77% | -88% |
 | skip: only … top traders still holding | 229 | +2% | -54% | -22% | -77% | -39% | -86% |
-| skip: coin is … min old | 137 | -11% | -9% | -32% | -32% | -51% | -61% |
-| skip: liquidity only $… | 129 | -45% | -50% | -55% | -80% | -64% | -88% |
-| skip: market cap $… outside range | 113 | -1% | +0% | -15% | -4% | -44% | -100% |
+| skip: coin is … min old | 137 | -11% | -9% | -31% | -31% | -51% | -61% |
+| skip: liquidity only $… | 129 | -45% | -49% | -52% | -79% | -64% | -88% |
+| skip: market cap $… outside range | 113 | -1% | +0% | -15% | -4% | -47% | -99% |
 | skip: no DEX Screener price yet | 42 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 38 | -25% | -17% | -39% | -94% | -57% | -78% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
