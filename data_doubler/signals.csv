@@ -1439,3 +1439,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T22:35:34Z,2026-12-02T22:35:20Z,Sola-tan,CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit,copytop+jup_trend,82.25,,28123,yes,,,skip,already graduated
 2026-12-02T22:35:34Z,2026-12-02T22:35:20Z,SGI,DFPqpwmXLbge1kJhDu2g85PHJKoQwmBV2jEMoRyJumuo,copytop,3.957,,11997,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T22:35:34Z,2026-12-02T22:35:20Z,ROCK,7LxC96Ag4DnBotK6bMMUj4kdneAo1kdV1xHnzVF5s7W2,jup_trend,1.205e+05,,20322,yes,,,skip,already graduated
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,DONTCALL,9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump,soltracker,53.06,94.57,20907,no,,,skip,coin is 53 min old
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,HEXIECS,7SPmaAMpdgbodVEcS9YkCWpbpUppFouWaotgkNcypump,soltracker,1.71,65.76,10169,no,,,skip,bonding curve only 65.76%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,뚝딱감자,Btd66swtc91txbFcgaoSnsg5ueird2s8FPygFa7eDzVv,soltracker,9.56,64.07,8047,no,,,skip,bonding curve only 64.07%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,TUKTAKPOTATO,D75QFn5R7Yr3o4VymGFTNFTMFSZAJAN8SsZS441qhpVe,soltracker,25.28,60.68,6558,no,,,skip,bonding curve only 60.68%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,BUFFVAULT,6cazFyj3xh4UNnPaxVkGCo5KBGenfYBENZnhZ1njpump,soltracker,1.01,59.14,6184,no,,,skip,bonding curve only 59.14%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,ZAZU,8vBuqrmjk2ftdkg4EEXa5G6UpGjqUpKrFsgDGj8APUMP,soltracker,5.16,58.8,9566,no,,,skip,bonding curve only 58.8%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,AR15,4FnqoKEF4ysy6ELgAKSs4CSx3oRuHoJY7xmC9zzEpump,soltracker,3.127,56.46,5504,no,,,skip,bonding curve only 56.46%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,GROKAMI,9ryHxdRKBGbKfjqjnpsPvNfGWSt7Kg3NFeXDNSjQpump,soltracker,212.7,53.62,6298,no,,,skip,bonding curve only 53.62%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,Moriah,7v3XyPgcy6rCejEPxSTEJJY8sEzhhTyggjBy1VnFpump,soltracker,4.044,41.69,4109,no,,,skip,bonding curve only 41.69%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,BFT's Legacy,HwFY5houNYKHwPvRDAnnTTZqYRN2KDN54y2nji8Kpump,soltracker,204.6,41.53,4178,no,,,skip,bonding curve only 41.53%
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,TRENCHPAL,4hEsU2vkR8hEaosNRDScqCunMfXyGNNpxJoMdEGEpump,soltracker,7.486,84.39,12131,no,1.213e-05,0,skip,"market cap $12,131 outside range"
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,Mariah,Fcp5JR8r62zEpjfzwg7QZzgpjGLxSQzWaUADLP6ceAaA,soltracker,8.72,83.43,12867,no,1.286e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,DOPE,79f8vFhPp15hMgbneUrXHEdT2kJdTGhXn5EpzDSZpump,soltracker,14.44,72.01,10218,no,1.021e-05,0,skip,"market cap $10,218 outside range"
