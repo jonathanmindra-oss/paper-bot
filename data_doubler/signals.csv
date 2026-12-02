@@ -847,3 +847,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T04:35:36Z,2026-12-02T04:35:20Z,CORTEX,4GupffJCmSPugRxSMaen22L16Yx7vFs6zk6Epayjpump,soltracker,8.548,78.76,12456,no,1.245e-05,0,skip,"market cap $12,456 outside range"
 2026-12-02T04:45:36Z,2026-12-02T04:45:21Z,Barkshire,8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk,copytop,9.626,,18314,yes,,,skip,already graduated
 2026-12-02T04:45:36Z,2026-12-02T04:45:21Z,BNB,7x4EfRQCFG1id7YZDNMbfcaZPMiaoNCZy6vTtXXmpump,jup_trend,6.095e+04,,37027,yes,,,skip,already graduated
+2026-12-02T04:55:34Z,2026-12-02T04:55:20Z,GROKTIMUS,7V2oM1BRSxJyD5hFPdS26hXgyCGm1YpFcYjLtjjXpump,copytop,4.038,,33038,yes,,,skip,already graduated
+2026-12-02T04:55:34Z,2026-12-02T04:55:20Z,SPANKMAS,GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8,copytop,680.1,,65957,yes,,,skip,already graduated
