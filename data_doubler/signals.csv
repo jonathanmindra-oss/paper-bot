@@ -1241,3 +1241,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MAPLE,8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi,jup_trend,8.503,,36740,yes,,,skip,already graduated
 2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,GROKLET,HWiX9tAavrGYA2HJ5f4cThsoGqLK4PP4iiemc6ALpump,soltracker,13.03,72.18,15521,no,1.552e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T17:50:35Z,2026-12-02T17:50:22Z,TIT,FcEgR6qoAVKtjUjV7JYgtaapXEiAHqFJhYWpJHRHjUc2,jup_trend,4.745,,10536,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T17:55:32Z,2026-12-02T17:55:17Z,jelq,2ZxSEvE7uUkfcXtm5Fofx2nDoN1vdv5ZJNMqHtirLaSj,copytop,7.841,,4843,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T17:55:32Z,2026-12-02T17:55:17Z,ABTC,FaDs4fnggDKo8Zkw3aVhYJsFGA2tF9YJ9GS4FzkZpump,jup_trend,1.076e+06,,12377,yes,,,skip,already graduated
+2026-12-02T17:55:32Z,2026-12-02T17:55:17Z,VEXA,5ijcUtBJt67661q8RToziZrquQh8L9dQuQG1izVpump,jup_trend,3.023e+04,,29454,yes,,,skip,already graduated
