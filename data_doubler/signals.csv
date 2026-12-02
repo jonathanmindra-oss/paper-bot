@@ -789,3 +789,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T03:05:36Z,2026-12-02T03:05:24Z,Bepe,61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk,jup_trend,2.282e+05,,18304,yes,,,skip,already graduated
 2026-12-02T03:10:34Z,2026-12-02T03:10:22Z,CONK,DShht9B8wCRe5t3oqdPB77PnjJbKxbYaZyuWpZQjbonk,jup_trend,1.475e+05,,21639,yes,,,skip,already graduated
 2026-12-02T03:15:32Z,2026-12-02T03:15:20Z,AMD,HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump,jup_trend,4.049e+04,,287914,yes,,,skip,already graduated
+2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,3MG,CZiKhMmpsSC3zxTYxZufPHGCoRV8S1KZyBqEQ4oJpump,jup_trend,5.763e+04,,448206,yes,,,skip,already graduated
+2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,IKUN,AtortPA9SVbkKmdzu5zg4jxgkR4howvPshorA9jYbonk,jup_trend,8.192e+05,,44802,yes,,,skip,already graduated
+2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,CAPY,7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk,jup_trend,7.367e+05,,160573,yes,,,skip,already graduated
+2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,Monero,moJA7YR7ZfCsfAnjQwR94zjmn886ik9KchMjBnrpump,jup_trend,1.719e+05,,30404,yes,,,skip,already graduated
