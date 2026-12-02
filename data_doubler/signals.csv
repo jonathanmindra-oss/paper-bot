@@ -947,3 +947,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T09:20:42Z,2026-12-02T09:20:37Z,FRIES,7hGgx1VtNTj193fFXXuMEkp1MRV6JbWYgMBhHRYxaxu2,jup_trend,1.705e+05,,48428,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T09:25:26Z,2026-12-02T09:25:20Z,Moohan,Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump,jup_trend,8.133,,31319,yes,,,skip,already graduated
 2026-12-02T09:25:26Z,2026-12-02T09:25:20Z,AGENTLAYER,444DPguaifQZ5NicFicD9Kni6emKexyqqG4dEkUaBAGS,jup_trend,3.711e+05,,137796,yes,,,skip,already graduated
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,Warren,EJSqSrkARGVC6zzn1p5uVJkZVoAVdsRXt2J4RL2Spump,copytop,3.788,,2033,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,VIBESTACK,AuKh9LhqL4xTD18thUTKbXuNMAcVhpEfMMXg5qbipump,soltracker,170.2,71.22,8882,no,,,skip,bonding curve only 71.22%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,Ziyu&Xingyun,57KJqY7sJWuDxzLTgJYgbg75bRLker1A4sDVwQxxpump,soltracker,7.322,67.91,8254,no,,,skip,bonding curve only 67.91%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,QLABS,3PH5A5ZcfR5AEiGEwdb7anvXMn2MHY5ELw73HhZZpump,soltracker,11.87,63.76,7220,no,,,skip,bonding curve only 63.76%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,FossilBag,32Y1cevJTCTtaBbmmSzQz3F5JYrk2vrbitKD2bLFpump,soltracker,64.89,52.04,5354,no,,,skip,bonding curve only 52.04%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,IMONEY,7sbJSiNTE3NHpiQN3C4Ahs3DyA3348Lfc5nYbytnpump,soltracker,4.572,49.64,2644,no,,,skip,bonding curve only 49.64%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,TRENCHMAS,JHewHokRgfET7Y14C5TwRn2puantsREWWTDuaDhHnND,soltracker,1.922,47.28,4795,no,,,skip,bonding curve only 47.28%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,RENEWD,7tD3YDnfagYUYPR3pxd9a5dETCzy4hNHUKFRc2A1pump,soltracker,0.5883,46.84,4802,no,,,skip,bonding curve only 46.84%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,芸術作品,28NGScQ278ZjGjuZhGYucQP5AuuceC2a4hXeWWZfpump,soltracker,1184,41.74,4272,no,,,skip,bonding curve only 41.74%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,子羽星运,He62XfC9VXCuYgpMB5s9rPjo9ALxRVkACruM474AurEK,soltracker,1131,41.37,4183,no,,,skip,bonding curve only 41.37%
+2026-12-02T09:30:46Z,2026-12-02T09:30:38Z,Snowflake,7cZm1Cqj6te5dEj8KBVEQNK1nrBt6ydNKFPRd7Tepump,soltracker,9.49,77.94,9382,no,9.382e-06,0,skip,"market cap $9,382 outside range"
