@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 06:40 UTC. Fake money only.
+Updated 2026-12-02 06:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-02 06:40 UTC. Fake money only.
 | 12-01 23:05 | DELULU | -$1.36 | stop loss (-45%) |
 | 12-01 23:35 | Warren | -$1.27 | stop loss (-44%) |
 
-**Alert scorecard** (1008 FOMO alerts logged, 12 bought; 410 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1009 FOMO alerts logged, 12 bought; 411 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,9 +65,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 410 | -18% | -17% | -32% | -41% | -43% | -68% |
+| skip: under … FOMO traders | 411 | -18% | -17% | -32% | -41% | -43% | -68% |
 | skip: top traders already selling | 311 | -35% | -47% | -42% | -76% | -77% | -88% |
-| skip: only … top traders still holding | 224 | +5% | -52% | -21% | -77% | -39% | -86% |
+| skip: only … top traders still holding | 225 | +5% | -52% | -21% | -77% | -39% | -86% |
 | skip: coin is … min old | 137 | -11% | -9% | -33% | -33% | -50% | -59% |
 | skip: liquidity only $… | 120 | -45% | -50% | -55% | -80% | -64% | -88% |
 | skip: market cap $… outside range | 111 | -1% | +0% | -15% | -5% | -44% | -100% |
@@ -81,7 +81,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.34 (+0.7%)
+- Buy and hold: $50.37 (+0.7%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
