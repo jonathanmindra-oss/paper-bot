@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 09:00 UTC. Fake money only.
+Updated 2026-12-02 09:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-02 09:00 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (2126 FOMO alerts logged, 22 bought; 339 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2130 FOMO alerts logged, 22 bought; 339 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -66,10 +66,10 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 708 | -29% | -39% | -41% | -76% | -56% | -85% |
-| skip: top traders already selling | 549 | -40% | -52% | -50% | -77% | -68% | -88% |
-| skip: only … top traders still holding | 485 | -31% | -69% | -44% | -84% | -50% | -92% |
+| skip: top traders already selling | 551 | -40% | -52% | -50% | -77% | -68% | -88% |
+| skip: only … top traders still holding | 486 | -31% | -69% | -44% | -84% | -50% | -92% |
 | skip: coin is … min old | 189 | -10% | -8% | -28% | -25% | -46% | -58% |
-| skip: market cap $… outside range | 168 | -5% | -1% | -13% | -2% | -26% | -12% |
+| skip: market cap $… outside range | 169 | -5% | -1% | -13% | -2% | -26% | -12% |
 | skip: liquidity only $… | 126 | -66% | -100% | -72% | -100% | -63% | -100% |
 | skip: no DEX Screener price yet | 79 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 58 | -28% | -10% | -35% | -38% | -58% | -86% |
