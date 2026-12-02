@@ -1228,3 +1228,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T17:30:41Z,2026-12-02T17:30:27Z,jeff,HAsTKXYvv65zM7J6Cu5o5PcZsiKMQYo5oz4WPjgqwP6k,copytop,5.14e+04,,18403,yes,,,skip,already graduated
 2026-12-02T17:30:41Z,2026-12-02T17:30:27Z,COMMUNITY,KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK,copytop,34.78,,16231,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T17:35:35Z,2026-12-02T17:35:21Z,RUNNER,CnHRVgjyXQf26v2Fmq2cF7h6d4RQ1p9kU4P1CsNZZuC6,copytop,5.847,,8090,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,GIFTEE,4HpsQ4xKQhr4PtFrxHfqGteADCRYX5ZdfUdtCN7kpump,soltracker,48.2,73.51,9676,no,,,skip,coin is 48 min old
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,Neggnog,9NjL8rdtPQsvorqhecJEaqTDEaHAmwi52s9L5DJRpump,soltracker,2.47,65.77,7291,no,,,skip,bonding curve only 65.77%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MUSKDI,2KoEdNM3pvXqMxYJNPFF2S9k2eU1SisAehFmXn2Upump,soltracker,27.99,60.1,6524,no,,,skip,bonding curve only 60.1%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MUSKDI,FFvjJ8rYgrXVdrPi4412A1eBgaqJKnUHL6tgazzEpump,soltracker,13.12,59.6,6480,no,,,skip,bonding curve only 59.6%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MUSKDI,7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump,soltracker,25.59,56.17,5914,no,,,skip,bonding curve only 56.17%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,SUS,DM67kBrovRz8M62VVHA9mSh499oNwuyBGBoMDy7Xpump,soltracker,0.5859,55.94,6826,no,,,skip,bonding curve only 55.94%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MUSKDI,7ddFHKvfztrY7zyxgxdpnxdwBvPLnmjoQN94DW9zpump,soltracker,2.236,55.89,5809,no,,,skip,bonding curve only 55.89%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,IRONMAN,6rw9hf6QFFTWSSDc2vSuu8U3xoHYj5GLNJFxSkPx9Rct,soltracker,36.99,53.45,5534,no,,,skip,bonding curve only 53.45%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,KISSMEOW,piqzPCQHLPYGUN8ws6Wdk2FGq83ZysQGt8XRUiRpump,soltracker,1.786,46.72,4560,no,,,skip,bonding curve only 46.72%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,Soratan,AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump,soltracker,27.04,40.71,6270,no,,,skip,bonding curve only 40.71%
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,MAPLE,8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi,jup_trend,8.503,,36740,yes,,,skip,already graduated
+2026-12-02T17:45:39Z,2026-12-02T17:45:24Z,GROKLET,HWiX9tAavrGYA2HJ5f4cThsoGqLK4PP4iiemc6ALpump,soltracker,13.03,72.18,15521,no,1.552e-05,0,skip,bet $1.99 is under the $2 minimum buy
