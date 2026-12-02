@@ -2687,3 +2687,5 @@ ev_d30bf807e4a0bf16,2026-12-02T14:39:29Z,2026-12-02T14:40:24Z,Warren,F48FcVZSX7y
 ev_b1c10f5d64ceb882,2026-12-02T14:44:03Z,2026-12-02T14:45:16Z,PI,48EeC1YQfmkca8dZHp9p3KrmqwCbQnFgxBQ5kut2rD8C,nova6,6,4,2556,803,20328,1.924e-05,0,19243,skip: liquidity only $0,,,,yes,no,,no
 ev_6ed201867b86f96d,2026-12-02T14:44:44Z,2026-12-02T14:50:19Z,Pois,CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump,RustyR,2,2,3109,0,1209212,0.001211,98212,1209212,"skip: market cap $1,209,212 outside range",,,,yes,yes,624078,no
 ev_f120b4569000e5c9,2026-12-02T14:49:59Z,2026-12-02T14:50:19Z,charity,8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump,tontheneko,3,3,12836,2405,86773,0.0001175,25777,117595,skip: coin is 1143 min old,,,,yes,yes,1143,yes
+ev_e4ad0118fb619acc,2026-12-02T14:52:07Z,2026-12-02T14:55:13Z,CHARITY,CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump,OvertradeMcGee,9,2,3309,2479,20395,2.153e-05,0,21530,skip: top traders already selling,,,,yes,no,,yes
+ev_b6c9ea6165b4eb48,2026-12-02T14:53:54Z,2026-12-02T14:55:13Z,PI,48EeC1YQfmkca8dZHp9p3KrmqwCbQnFgxBQ5kut2rD8C,nova6,7,2,4271,2423,9322,9.391e-06,0,9391,skip: top traders already selling,,,,no,no,,no
