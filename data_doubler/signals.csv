@@ -1355,3 +1355,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T20:35:39Z,2026-12-02T20:35:24Z,Spiral,Gqrk2mNcYZfzGdqeB1cyhCmcuLGj5eUj48DggbKKpump,soltracker,4.652,73.17,9328,no,9.328e-06,0,skip,"market cap $9,328 outside range"
 2026-12-02T20:40:35Z,2026-12-02T20:40:23Z,STONKGUY,HjDHuWAnu4GJXPawCuEBiHZ8sjq3HzGPGsuaXRcRD1LE,jup_trend,1472,,53163,yes,,,skip,already graduated
 2026-12-02T20:45:34Z,2026-12-02T20:45:21Z,INUPCS,GSdBJ6kgZyTqKSeW2SmLYMMDDC7WJEkL7xiY91N4STNK,copytop,1.099e+05,,1906,yes,,,skip,already graduated
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,CASH,GAUPM6Te66F6jGGdyfgKFZ1U3iD25vjg4RYQnhqRYbed,copytop,1.699e+05,,8588,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,Milly,DpHmKAQM9vRextTGMNq3v2Fu9Snkaup7ESEJY8athzsQ,copytop,1.269,,32892,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,INSCRIBOOR,3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH,copytop,1.867e+04,,9530,yes,,,skip,already graduated
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,NVDGE,CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56,jup_trend,5.469,,44482,yes,,,skip,already graduated
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,Apple,Aw5SxKyYhXFdZj2BHCqs11UaV5ohwpFQjauB9jFhpump,jup_trend,3.055e+05,,16699,yes,,,skip,already graduated
+2026-12-02T20:50:37Z,2026-12-02T20:50:22Z,AURA,6ZjXu9fMvvEWwpZFTvNaGfkYQU48VvHLYWmb5Uqbco3C,jup_trend,7.94e+04,,17463,yes,,,skip,already graduated
