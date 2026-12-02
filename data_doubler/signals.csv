@@ -943,3 +943,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T09:00:50Z,2026-12-02T09:00:34Z,GREMLIN,5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU,soltracker,19.42,95.48,23756,no,2.375e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T09:05:30Z,2026-12-02T09:05:20Z,DAEMON,5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump,jup_trend,4.743e+04,,2410,yes,,,skip,already graduated
 2026-12-02T09:05:30Z,2026-12-02T09:05:20Z,MESA,5wVtfsFhLjxm27K9mN3ziYWCCpQwXXq7HWUiRMW7pump,jup_trend,6.327e+05,,61177,yes,,,skip,already graduated
+2026-12-02T09:10:33Z,2026-12-02T09:10:23Z,Lobstar,AVF9F4C4j8b1Kh4BmNHqybDaHgnZpJ7W7yLvL7hUpump,jup_trend,4.107e+05,,41997,yes,,,skip,already graduated
