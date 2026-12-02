@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 08:20 UTC. Fake money only.
+Updated 2026-12-02 08:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
