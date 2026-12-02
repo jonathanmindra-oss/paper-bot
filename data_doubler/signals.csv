@@ -845,3 +845,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T04:35:36Z,2026-12-02T04:35:20Z,CRAMER,peV9vtCTYauAHPmxmcyGM36U5JAhwPupNfsvPaLDe8U,jup_trend,4.658e+04,,14168,yes,,,skip,already graduated
 2026-12-02T04:35:36Z,2026-12-02T04:35:20Z,LAURA,7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump,soltracker,15.33,93.53,20371,no,2.037e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T04:35:36Z,2026-12-02T04:35:20Z,CORTEX,4GupffJCmSPugRxSMaen22L16Yx7vFs6zk6Epayjpump,soltracker,8.548,78.76,12456,no,1.245e-05,0,skip,"market cap $12,456 outside range"
+2026-12-02T04:45:36Z,2026-12-02T04:45:21Z,Barkshire,8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk,copytop,9.626,,18314,yes,,,skip,already graduated
+2026-12-02T04:45:36Z,2026-12-02T04:45:21Z,BNB,7x4EfRQCFG1id7YZDNMbfcaZPMiaoNCZy6vTtXXmpump,jup_trend,6.095e+04,,37027,yes,,,skip,already graduated
