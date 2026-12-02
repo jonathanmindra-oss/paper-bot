@@ -22,21 +22,28 @@ SOURCES
               (free plan is 2,500 requests a month).
   jup_recent  Jupiter /tokens/v2/recent (brand-new launches, no curve %). Off unless
               TRACKER_JUP_RECENT=1, because it adds ~30 seconds-old coins every run.
-  fomo        FOMO filterTokens (Bonding / Graduated / Trending). Only if FOMO_SESSION
-              is set AND tracker_fomo.json is filled in and enabled. At most every 5 min.
+  fomo        FOMO websocket (Bonding / Graduated / Trending snapshots). Only if FOMO_SESSION
+              is set AND tracker_fomo.json is enabled. One short connection, at most every
+              5 min, 20 s hard limit; any refusal or error just skips FOMO for the run.
 """
 
+import base64
 import csv
+import hashlib
 import json
 import os
 import re
+import socket
+import ssl
 import statistics
+import struct
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import Request, urlopen
 
 DATA = Path(os.environ.get("TRACKER_DATA", "data_tracker"))
@@ -50,13 +57,16 @@ COPYTOP_API = "https://copy.top/v1"
 DEX_API = "https://api.dexscreener.com"
 JUP_API = "https://lite-api.jup.ag"
 ST_API = "https://data.solanatracker.io"
-FOMO_URL = "https://prod-api.fomo.family/proxy/filterTokens"   # the only FOMO URL ever called
+FOMO_WS_URL = "wss://prod-api.fomo.family/ws"   # the only FOMO URL ever called
+FOMO_ORIGIN = "https://fomo.family"
+FOMO_SOLANA_CHAIN = "1399811149"
 USER_AGENT = "paperbot-tracker/1.0 (tracking only; read-only data)"
 
 BUDGET_S = float(os.environ.get("TRACKER_BUDGET_S", 45))         # stop starting new work after this
 MAX_NEW_PER_RUN = int(os.environ.get("TRACKER_MAX_NEW", 60))      # new coins logged per run
 MAX_PRICE_LOOKUPS = int(os.environ.get("TRACKER_MAX_PRICED", 400))  # outcome samples per run
 ST_EVERY_MIN = float(os.environ.get("TRACKER_ST_EVERY_MIN", 30))
+FOMO_WS_TIMEOUT_S = 20             # hard cap for the whole FOMO websocket exchange
 FOMO_EVERY_S = 300                 # at most once every 5 minutes
 FOMO_BACKOFF_S = 3600              # after unauthorized/blocked, leave FOMO alone for an hour
 FOMO_CACHE_S = 15 * 60             # on_fomo uses the last good FOMO lists up to 15 min old
@@ -352,6 +362,43 @@ def src_soltracker(found, state, now):
 
 
 # ---------------------------------------------------------------- FOMO (read-only, opt-in)
+# Websocket, read-only: log in with the JWT from FOMO_SESSION, subscribe to the three list
+# topics, keep each first snapshot, disconnect. Never sends anything else; never trades.
+
+class FomoSkip(Exception):
+    """Skip FOMO this run. .reason is short and secret-free; .backoff = leave FOMO alone for a while."""
+    def __init__(self, reason, backoff=False):
+        super().__init__(reason)
+        self.reason = reason
+        self.backoff = backoff
+
+
+JWT_RE = re.compile(r"[A-Za-z0-9_-]{4,}\.[A-Za-z0-9_-]{4,}\.[A-Za-z0-9_-]{4,}")
+
+
+def fomo_jwt(session):
+    """The JWT inside FOMO_SESSION (bare token, 'Bearer <jwt>', or a cookie string holding one)."""
+    s = (session or "").strip()
+    if s.lower().startswith("bearer "):
+        s = s[7:].strip()
+    if JWT_RE.fullmatch(s):
+        return s
+    if "=" in s or ";" in s:
+        m = JWT_RE.search(s)
+        if m:
+            return m.group(0)
+    return None
+
+
+def fomo_jwt_exp(jwt):
+    """exp (epoch seconds) from the JWT payload, or None. Decoded locally; nothing is logged here."""
+    try:
+        part = jwt.split(".")[1]
+        data = json.loads(base64.urlsafe_b64decode(part + "=" * (-len(part) % 4)))
+        return num(data.get("exp"))
+    except Exception:
+        return None
+
 
 def load_fomo_config():
     try:
@@ -363,37 +410,212 @@ def load_fomo_config():
     return cfg
 
 
-def fomo_auth_header(cfg, session):
-    mode = str((cfg.get("auth") or {}).get("mode") or "").lower()
-    if mode == "cookie":
-        return {"Cookie": session}
-    if mode == "bearer":
-        return {"Authorization": "Bearer " + session}
-    if mode == "header":
-        name = str((cfg.get("auth") or {}).get("header_name") or "").strip()
-        if re.fullmatch(r"[A-Za-z0-9-]{1,64}", name or ""):
-            return {name: session}
-    return None
+class WS:
+    """Minimal RFC 6455 client (text frames, ping/pong, close) on the standard library."""
+
+    def __init__(self, url, deadline, origin=FOMO_ORIGIN):
+        u = urlparse(url)
+        tls = u.scheme == "wss"
+        host, port = u.hostname, u.port or (443 if tls else 80)
+        self.deadline = deadline
+        self.buf = b""
+        sock = socket.create_connection((host, port), timeout=self._left())
+        try:
+            if tls:
+                sock = ssl.create_default_context().wrap_socket(sock, server_hostname=host)
+            self.sock = sock
+            key = base64.b64encode(os.urandom(16)).decode()
+            path = (u.path or "/") + ("?" + u.query if u.query else "")
+            req = (f"GET {path} HTTP/1.1\r\nHost: {u.netloc}\r\nUpgrade: websocket\r\n"
+                   f"Connection: Upgrade\r\nSec-WebSocket-Key: {key}\r\nSec-WebSocket-Version: 13\r\n"
+                   f"Origin: {origin}\r\nUser-Agent: {USER_AGENT}\r\n\r\n")
+            self._send_raw(req.encode())
+            head = b""
+            while b"\r\n\r\n" not in head:
+                chunk = self._recv_some()
+                head += chunk
+                if len(head) > 16384:
+                    raise FomoSkip("handshake too long")
+            head, _, self.buf = head.partition(b"\r\n\r\n")
+            lines = head.decode("latin-1").split("\r\n")
+            parts = lines[0].split(" ", 2)
+            code = parts[1] if len(parts) > 1 else "?"
+            if code != "101":
+                raise FomoSkip(f"handshake refused (HTTP {code})", backoff=code in ("401", "403", "429", "431"))
+            hdrs = {l.split(":", 1)[0].strip().lower(): l.split(":", 1)[1].strip() for l in lines[1:] if ":" in l}
+            want = base64.b64encode(hashlib.sha1((key + "258EAFA5-E914-47DA-95CA-C5AB0DC85B11").encode()).digest()).decode()
+            if hdrs.get("sec-websocket-accept") != want:
+                raise FomoSkip("bad handshake answer")
+        except BaseException:
+            self.close_quietly(sock)
+            raise
+
+    def _left(self):
+        left = self.deadline - time.monotonic()
+        if left <= 0:
+            raise FomoSkip("timeout")
+        return left
+
+    def _send_raw(self, data):
+        self.sock.settimeout(self._left())
+        self.sock.sendall(data)
+
+    def _recv_some(self):
+        self.sock.settimeout(self._left())
+        chunk = self.sock.recv(65536)
+        if not chunk:
+            raise FomoSkip("connection closed")
+        return chunk
+
+    def _recv_exact(self, n):
+        while len(self.buf) < n:
+            self.buf += self._recv_some()
+        out, self.buf = self.buf[:n], self.buf[n:]
+        return out
+
+    def send(self, obj, opcode=1):
+        payload = json.dumps(obj).encode() if opcode == 1 else obj
+        mask = os.urandom(4)
+        n = len(payload)
+        head = bytes([0x80 | opcode])
+        if n < 126:
+            head += bytes([0x80 | n])
+        elif n < 65536:
+            head += bytes([0x80 | 126]) + struct.pack(">H", n)
+        else:
+            head += bytes([0x80 | 127]) + struct.pack(">Q", n)
+        masked = bytes(b ^ mask[i % 4] for i, b in enumerate(payload))
+        self._send_raw(head + mask + masked)
+
+    def recv_json(self, max_bytes=8_000_000):
+        """Next text message parsed as JSON (None if it is not a JSON object). Answers pings."""
+        msg, op0 = b"", None
+        while True:
+            b0, b1 = self._recv_exact(2)
+            fin, op = b0 & 0x80, b0 & 0x0F
+            n = b1 & 0x7F
+            if n == 126:
+                n = struct.unpack(">H", self._recv_exact(2))[0]
+            elif n == 127:
+                n = struct.unpack(">Q", self._recv_exact(8))[0]
+            if n > max_bytes:
+                raise FomoSkip("message too large")
+            mask = self._recv_exact(4) if b1 & 0x80 else None
+            data = self._recv_exact(n)
+            if mask:
+                data = bytes(b ^ mask[i % 4] for i, b in enumerate(data))
+            if op == 8:
+                raise FomoSkip("server closed the connection")
+            if op == 9:
+                self.send(data, opcode=10)
+                continue
+            if op == 10:
+                continue
+            if op in (1, 2):
+                msg, op0 = data, op
+            elif op == 0 and op0 is not None:
+                msg += data
+                if len(msg) > max_bytes:
+                    raise FomoSkip("message too large")
+            else:
+                raise FomoSkip("unexpected frame")
+            if fin:
+                try:
+                    obj = json.loads(msg.decode("utf-8"))
+                except Exception:
+                    return None
+                return obj if isinstance(obj, dict) else None
+
+    @staticmethod
+    def close_quietly(sock):
+        try:
+            sock.close()
+        except Exception:
+            pass
+
+    def close(self):
+        try:
+            self.send(struct.pack(">H", 1000), opcode=8)
+        except Exception:
+            pass
+        self.close_quietly(self.sock)
 
 
-def fomo_tokens(obj, depth=0):
-    """Walk an unknown JSON response and yield dicts that look like Solana tokens."""
-    if depth > 6:
+FOMO_REJECT_TYPES = {"error", "challengeRejected", "challengeFailed", "unauthorized", "authError"}
+
+
+def fomo_ws_fetch(url, jwt, topic_id, topic_types, deadline):
+    """{list name: snapshot payload dict}. Raises FomoSkip (short reason, never the token)."""
+    try:
+        ws = WS(url, deadline)
+    except FomoSkip:
+        raise
+    except Exception as e:
+        raise FomoSkip("timeout" if isinstance(e, TimeoutError) else f"connect error ({type(e).__name__})")
+    try:
+        ws.send({"type": "challengeResponse", "jwt": jwt})
+        seen = []
+        while True:
+            m = ws.recv_json()
+            t = str((m or {}).get("type") or "?")
+            if t == "challengeAccepted":
+                break
+            if t in FOMO_REJECT_TYPES:
+                raise FomoSkip(f"login refused ({t})", backoff=True)
+            if t not in seen and len(seen) < 5:
+                seen.append(t)
+                log(f"FOMO: waiting for challengeAccepted, got '{t[:30]}'")
+        for tt in topic_types.values():
+            ws.send({"type": "subscribe", "topicType": tt, "topicId": topic_id})
+        by_topic = {tt: name for name, tt in topic_types.items()}
+        snaps = {}
+        while len(snaps) < len(by_topic):
+            m = ws.recv_json() or {}
+            t = m.get("type")
+            if t in FOMO_REJECT_TYPES:
+                raise FomoSkip(f"subscribe refused ({str(t)[:30]})", backoff=True)
+            pl = m.get("payload")
+            if t == "data" and m.get("topicType") in by_topic and isinstance(pl, dict) \
+                    and pl.get("kind") == "snapshot":
+                snaps.setdefault(by_topic[m["topicType"]], pl)     # later updates/removes are ignored
+        return snaps
+    except FomoSkip:
+        raise
+    except Exception as e:
+        raise FomoSkip("timeout" if isinstance(e, TimeoutError) else f"websocket error ({type(e).__name__})")
+    finally:
+        ws.close()
+
+
+def fomo_snapshot_tokens(payload):
+    """Yield (mint, token dict) for the Solana entries of a snapshot. Keys look like '<mint>:1399811149'."""
+    toks = (payload or {}).get("tokens")
+    if isinstance(toks, dict):
+        items = list(toks.items())
+    elif isinstance(toks, list):
+        items = [(None, t) for t in toks]
+    else:
         return
-    if isinstance(obj, list):
-        for x in obj:
-            yield from fomo_tokens(x, depth + 1)
-    elif isinstance(obj, dict):
-        chain = str(obj.get("chain") or obj.get("network") or "solana").lower()
-        for k in ("mint", "address", "tokenAddress", "token_address", "mintAddress", "ca",
-                  "contractAddress", "id"):
-            v = obj.get(k)
-            if isinstance(v, str) and MINT_RE.match(v) and chain in ("solana", "sol"):
-                yield v, obj
-                return
-        for v in obj.values():
-            if isinstance(v, (list, dict)):
-                yield from fomo_tokens(v, depth + 1)
+    for k, tok in items:
+        try:
+            if not isinstance(tok, dict):
+                continue
+            if isinstance(tok.get("token"), dict):
+                tok = {**tok, **tok["token"]}
+            key = k
+            if not isinstance(key, str):
+                key = next((tok[f] for f in ("key", "id", "tokenKey", "tokenId", "address", "mint",
+                                            "tokenAddress") if isinstance(tok.get(f), str)), None)
+            if not key:
+                continue
+            mint, _, chain = key.partition(":")
+            chain = chain or str(tok.get("chainId") or tok.get("chain") or "")
+            if chain and chain.lower() not in (FOMO_SOLANA_CHAIN, "solana", "sol"):
+                continue
+            if MINT_RE.match(mint):
+                yield mint, tok
+        except Exception:
+            continue
 
 
 def fomo_curve_hint(tok):
@@ -417,10 +639,25 @@ def src_fomo(found, state, now):
 
     if not session or not cfg:
         return None
-    headers = fomo_auth_header(cfg, session)
-    if not headers:
-        log("FOMO: auth.mode not set in tracker_fomo.json; skipping")
+    if str(cfg.get("url") or "") != FOMO_WS_URL:
+        log("FOMO: tracker_fomo.json url is not the allowed FOMO websocket; skipping")
         return None
+    topic_id = str(cfg.get("topicId") or "")
+    topic_types = {n: str(t) for n, t in (cfg.get("topicTypes") or {}).items()
+                   if n in ("bonding", "graduated", "trending") and t}
+    if not topic_id or not topic_types:
+        log("FOMO: topicId/topicTypes missing in tracker_fomo.json; skipping")
+        return None
+    jwt = fomo_jwt(session)
+    if not jwt:
+        log("FOMO: session is not a JWT; skipping")
+        return None
+    exp = fomo_jwt_exp(jwt)
+    if exp is not None:
+        if exp <= now.timestamp():
+            log("FOMO: token expired; skipping (refresh the FOMO_SESSION secret)")
+            return None
+        log("FOMO: token expires " + iso(datetime.fromtimestamp(exp, timezone.utc)))
     if seconds_since(state, "fomo_backoff_until", now) < 0:
         log("FOMO: backing off after an earlier refusal; skipping")
         return cached()
@@ -428,29 +665,33 @@ def src_fomo(found, state, now):
         return cached()
     state["fomo_last_poll"] = iso(now)
 
-    lists = {}
-    for name in ("bonding", "graduated", "trending"):
-        body = ((cfg.get("lists") or {}).get(name) or {}).get("body")
-        if not isinstance(body, dict) or not body:
-            continue          # payload not filled in yet
+    # Hard overall cap: the whole exchange runs in a daemon thread we stop waiting for.
+    box = {}
+
+    def work():
         try:
-            data = http_json(FOMO_URL, headers=headers, body=body, timeout=10)
-        except HTTPError as e:
-            log(f"FOMO {name}: refused ({why(e)}); skipping FOMO this run, no retry")
-            if e.code in (401, 403, 429, 431):
-                state["fomo_backoff_until"] = iso(datetime.fromtimestamp(now.timestamp() + FOMO_BACKOFF_S,
-                                                                         timezone.utc))
-            return cached()
-        except Exception as e:   # includes a Cloudflare HTML challenge (not JSON)
-            log(f"FOMO {name}: unusable answer ({why(e)}); skipping FOMO this run, no retry")
-            return cached()
-        if isinstance(data, dict) and data.get("error"):
-            log(f"FOMO {name}: error answer; skipping FOMO this run, no retry")
+            box["snaps"] = fomo_ws_fetch(FOMO_WS_URL, jwt, topic_id, topic_types,
+                                         time.monotonic() + FOMO_WS_TIMEOUT_S)
+        except FomoSkip as e:
+            box["skip"] = e
+        except BaseException as e:
+            box["skip"] = FomoSkip(f"error ({type(e).__name__})")
+
+    th = threading.Thread(target=work, daemon=True)
+    th.start()
+    th.join(FOMO_WS_TIMEOUT_S + 2)
+    skip = box.get("skip") or (None if "snaps" in box else FomoSkip("timeout"))
+    if skip:
+        log(f"FOMO: {skip.reason}; skipping FOMO this run, no retry")
+        if skip.backoff:
             state["fomo_backoff_until"] = iso(datetime.fromtimestamp(now.timestamp() + FOMO_BACKOFF_S,
                                                                      timezone.utc))
-            return cached()
+        return cached()
+
+    lists = {}
+    for name, payload in box["snaps"].items():
         n = 0
-        for mint, tok in fomo_tokens(data):
+        for mint, tok in fomo_snapshot_tokens(payload):
             lists.setdefault(mint, set()).add(name)
             add(found, mint, "fomo", symbol=tok.get("symbol") or tok.get("ticker"),
                 fomo_curve=fomo_curve_hint(tok))
