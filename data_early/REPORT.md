@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 23:25 UTC. Fake money only.
+Updated 2026-12-02 23:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-02 23:25 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (2801 FOMO alerts logged, 22 bought; 444 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2806 FOMO alerts logged, 22 bought; 445 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 2431 | -28% | -36% | 23% | -24% | -28% |
-| 6 hours | 2166 | -41% | -69% | 17% | -70% | -41% |
+| 1 hour | 2436 | -28% | -36% | 23% | -24% | -28% |
+| 6 hours | 2168 | -41% | -69% | 17% | -70% | -41% |
 | 24 hours | 1669 | -53% | -83% | 12% | -69% | -52% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,13 +37,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 1131 | -19% | -25% | 27% |
-| 1 hour | Not trending | 1296 | -36% | -50% | 20% |
-| 1 hour | Graduated | 1941 | -17% | -21% | 27% |
-| 1 hour | Still bonding | 488 | -72% | -100% | 8% |
-| 6 hours | Trending | 983 | -32% | -62% | 20% |
+| 1 hour | Trending | 1134 | -19% | -25% | 27% |
+| 1 hour | Not trending | 1298 | -36% | -50% | 20% |
+| 1 hour | Graduated | 1945 | -17% | -21% | 27% |
+| 1 hour | Still bonding | 489 | -72% | -100% | 8% |
+| 6 hours | Trending | 985 | -32% | -62% | 19% |
 | 6 hours | Not trending | 1178 | -50% | -75% | 16% |
-| 6 hours | Graduated | 1740 | -33% | -55% | 20% |
+| 6 hours | Graduated | 1742 | -33% | -55% | 20% |
 | 6 hours | Still bonding | 424 | -76% | -100% | 5% |
 | 24 hours | Trending | 754 | -47% | -80% | 14% |
 | 24 hours | Not trending | 911 | -57% | -85% | 11% |
@@ -54,10 +54,10 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 728 | -17% | -26% | 26% |
-| 1 hour | Not copycat | 1703 | -33% | -43% | 22% |
+| 1 hour | Copycat | 731 | -17% | -26% | 26% |
+| 1 hour | Not copycat | 1705 | -33% | -43% | 22% |
 | 6 hours | Copycat | 610 | -27% | -67% | 21% |
-| 6 hours | Not copycat | 1556 | -47% | -70% | 16% |
+| 6 hours | Not copycat | 1558 | -47% | -70% | 16% |
 | 24 hours | Copycat | 449 | -47% | -82% | 14% |
 | 24 hours | Not copycat | 1220 | -54% | -84% | 12% |
 
@@ -65,14 +65,14 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 813 | -30% | -41% | -42% | -78% | -55% | -86% |
-| skip: top traders already selling | 727 | -38% | -55% | -49% | -78% | -65% | -87% |
+| skip: under … FOMO traders | 814 | -30% | -41% | -42% | -78% | -55% | -86% |
+| skip: top traders already selling | 730 | -38% | -55% | -48% | -78% | -65% | -87% |
 | skip: only … top traders still holding | 693 | -30% | -65% | -44% | -82% | -57% | -90% |
-| skip: coin is … min old | 313 | -9% | -8% | -19% | -20% | -38% | -48% |
+| skip: coin is … min old | 314 | -9% | -8% | -19% | -20% | -38% | -48% |
 | skip: market cap $… outside range | 242 | -5% | -1% | -16% | -5% | -6% | -5% |
 | skip: liquidity only $… | 158 | -64% | -100% | -70% | -100% | -60% | -100% |
-| skip: no DEX Screener price yet | 95 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 78 | -31% | -10% | -31% | -33% | -42% | -52% |
+| skip: no DEX Screener price yet | 96 | - | - | - | - | - | - |
+| skip: top traders only bought $… | 78 | -31% | -10% | -33% | -34% | -42% | -52% |
 | skip: bet $… is under the $… minimum buy | 67 | -10% | -52% | -21% | -82% | -68% | -67% |
 | skip: already holding it | 15 | -16% | -38% | -59% | -73% | -71% | -88% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
