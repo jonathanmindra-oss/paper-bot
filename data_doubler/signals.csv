@@ -921,3 +921,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T08:10:33Z,2026-12-02T08:10:21Z,INSIDOOR,AWJ54kUTVtGAfGVw3Wup58NBsFA4dGToZCKSZLrJAwH7,copytop,1.702e+05,,18446,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T08:15:27Z,2026-12-02T08:15:20Z,RSI,DftSHHaC4NV1Aew9WbAmtmYeFLdcjf8mfiDm2vNr3iZb,copytop,1.044e+05,,10074,yes,,,skip,already graduated
 2026-12-02T08:15:27Z,2026-12-02T08:15:20Z,RUGRIOT,EWuKfiF8mQFo4YWtKbALzyFtYMhxePjs1HJ4eCG9pump,jup_trend,7.869e+04,,349017,yes,,,skip,already graduated
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,ハキミ,3NG4c9iqjjofRG988dgKyUHf28wMxXQ9B9SsNnt1pump,soltracker,4.448,64.6,7335,no,,,skip,bonding curve only 64.6%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,QBot,5qtrFdnrzGAX9Aah5CjYBcQZN5iRg6zuFC5JWRKMpump,jup_trend+soltracker,11.48,60.14,9882,no,,,skip,bonding curve only 60.14%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,QBot,GcjqMLFhgnDiogjTRixipfynkzYoqxM1KbHLqvP3pump,soltracker,12.37,57.06,9419,no,,,skip,bonding curve only 57.06%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,HUHU,AVMXQUFCzQ6J6VZZxZT3AsEbZL17mGKXgS8kvL3Dpump,soltracker,0.7648,47.73,4871,no,,,skip,bonding curve only 47.73%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,AXERA,nR2Md8dzTeSnq4QLXt8Ud4rdcuK3HSukWG78zo5pump,soltracker,1308,47.34,4837,no,,,skip,bonding curve only 47.34%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,Shai-Hulud,HjnqbuXrYHiKLUvU1AVHqbGHieASsMMM9hsN9rhMpump,soltracker,926.6,46.5,6998,no,,,skip,bonding curve only 46.5%
+2026-12-02T08:30:37Z,2026-12-02T08:30:28Z,Artwork,BWXefVY2D8nAArmavz4pgyqUt8EpZD8wHdV8iYjTpump,soltracker,1129,45.32,4629,no,,,skip,bonding curve only 45.32%
