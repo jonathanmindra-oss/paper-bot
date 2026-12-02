@@ -2604,3 +2604,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-02T07:25:19Z,soltracker,501,501 by Toly,566m6cREKqgtdvWpPX1CDgWSeNjLJDaTwKgSmbXUpump,1.147,4083,3172,23,33,0,16.99,0,5,off,off,0,38,19,3042,38,19,3042,yes,no,yes,no,no,43.5,,,,4.0825215e-06,fail,top10 33%
 2026-12-02T07:25:19Z,soltracker,Jellykit,Jellykit,As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump,20.3,4411,3229,25,25,0,0,0,6,off,off,0,20,11,940.56,90,67,6307,yes,no,yes,no,no,42.97,,,,4.4106675e-06,pass,ok
 2026-12-02T07:25:19Z,soltracker,krooby,krooby,5xxrhkKJTinzrZuWLdwckGVBcVFT2zBKyUG5kja6pump,30.46,4306,3181,38,21.08,2.593,2.104,0.3182,10,off,off,0,31,9,1160,97,72,5828,no,no,yes,no,no,40.9,,,,4.3062118e-06,fail,risk 10/10
+2026-12-02T07:30:30Z,jup_trend,SHHFT,shhft,GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6,11260,23315,5635,256,25.61,,,,,off,off,0,1,0,19.5465,13,3,418.26,yes,no,yes,yes,yes,,,,,2.3515515e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
