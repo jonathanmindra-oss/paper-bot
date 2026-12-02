@@ -909,3 +909,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T07:30:35Z,2026-12-02T07:30:30Z,SHHFT,GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6,jup_trend,1.126e+04,,23315,yes,,,skip,already graduated
 2026-12-02T07:35:29Z,2026-12-02T07:35:19Z,Hosico,Dx2bQe2UPv4k3BmcW8G2KhaL5oKsxduM5XxLSV3Sbonk,jup_trend,4.86e+05,,571537,yes,,,skip,already graduated
 2026-12-02T07:40:32Z,2026-12-02T07:40:20Z,JELLYKIT,7ctQf8xdW4LNyEUsMcGt4AYnUS2zfTHQci4g7hhqpump,copytop,12.92,,17314,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T07:45:35Z,2026-12-02T07:45:23Z,NiggaButt,8fZL148nnC168RAVCZh4PkjvMZmxMEfMLDhoziWVPnqf,copytop,1.431e+06,,204862,yes,,,skip,already graduated
+2026-12-02T07:45:35Z,2026-12-02T07:45:23Z,GTA6 Coin,5QGZBhtktywhStYdRy14Ytje3XAV9uoSpPVk3M2wpump,copytop,5.55,,32317,yes,,,skip,already graduated
