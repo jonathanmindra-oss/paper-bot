@@ -859,3 +859,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T05:10:37Z,2026-12-02T05:10:23Z,BUFFETT,BdcHNrT8txZis1QyGpsdWtWhusqrxw1YGaR8cWLYpump,soltracker,4.214,95.66,23578,no,2.357e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T05:10:37Z,2026-12-02T05:10:23Z,Sinu,b33hQyQRHai3TTzQzVK6dDjpULQrj4NtBs88R5mpump,soltracker,19.01,76.16,8087,no,,,skip,no DEX Screener price yet
 2026-12-02T05:15:38Z,2026-12-02T05:15:24Z,SBALL,8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS,copytop,136.5,,31838,yes,,,skip,already graduated
+2026-12-02T05:20:52Z,2026-12-02T05:20:38Z,Time,HSLvnByaKiPTy9H19yVX22zBLyfs55aZgB3oVfx4bonk,copytop,8.995,,3216,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
