@@ -683,3 +683,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T00:10:38Z,2026-12-02T00:10:23Z,Wrapped,6xuR5bKpUQbpoQhi1B9PnYD3LYkB8mF8usnquBimpump,soltracker,2.588,81.74,7981,no,7.98e-06,0,skip,"market cap $7,981 outside range"
 2026-12-02T00:10:38Z,2026-12-02T00:10:23Z,SUSAN,5GZNsxw9sJs7Mo3tvYrbFHXHjJbNWarFdvEZcqjapump,soltracker,1.088,81.31,8167,no,8.166e-06,0,skip,"market cap $8,167 outside range"
 2026-12-02T00:15:36Z,2026-12-02T00:15:24Z,Pistacio,FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2,jup_trend,1.414e+05,,49021,yes,,,skip,already graduated
+2026-12-02T00:20:40Z,2026-12-02T00:20:26Z,GOAT,GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump,copytop,54.06,,224041,yes,,,skip,already graduated
+2026-12-02T00:20:40Z,2026-12-02T00:20:26Z,YZY,9gyfbPVwwZx4y1hotNSLcqXCQNpNqqz6ZRvo8yTLpump,jup_trend,9.071e+05,,648478,yes,,,skip,already graduated
+2026-12-02T00:20:40Z,2026-12-02T00:20:26Z,NLM,CpyMdaFjzP3oJfQnAnTAjXtcAwB85FppZwqCb8nBpump,jup_trend,7.574,,28374,yes,,,skip,already graduated
