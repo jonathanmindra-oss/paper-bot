@@ -1338,3 +1338,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T20:15:36Z,2026-12-02T20:15:24Z,Retardmaxx,3Y7uP2UhEE68dpyAmWfXc7biSQmQqQonCiyDp6KYpump,jup_trend,7.655e+05,,30932,yes,,,skip,already graduated
 2026-12-02T20:20:37Z,2026-12-02T20:20:23Z,CHARITY,5yH5nW9UQDw2EVKiEdHN6Scbun8B6Xzta2xAXpS5pump,copytop,9.611,,2564,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T20:20:37Z,2026-12-02T20:20:23Z,Milo,6PXL6UCkw2QXkE8Y4e6ViFfgUhqZDFnjs5vAAZGnpump,jup_trend,1.327,,47869,yes,,,skip,already graduated
+2026-12-02T20:30:38Z,2026-12-02T20:30:26Z,Sola-tan,99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4,jup_trend,14.43,,20423,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
