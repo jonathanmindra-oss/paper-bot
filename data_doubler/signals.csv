@@ -750,3 +750,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T01:45:37Z,2026-12-02T01:45:28Z,SANTA,DCCWNw9VCu9XPJNc9vESnpCNrfmubb4kGt3LFsHVpump,soltracker,5.668,43.62,4534,no,,,skip,bonding curve only 43.62%
 2026-12-02T01:45:37Z,2026-12-02T01:45:28Z,CAN,EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump,soltracker,10.26,43.18,6396,no,,,skip,bonding curve only 43.18%
 2026-12-02T01:50:38Z,2026-12-02T01:50:25Z,STAR,StargWr5r6r8gZSjmEKGZ1dmvKWkj79r2z1xqjFstar,jup_trend,4.67e+05,,332716,yes,,,skip,already graduated
+2026-12-02T01:55:41Z,2026-12-02T01:55:33Z,Sheep,Dz2iVSLXFp7dXowD1nybWyCXuUcpV7cBZu68YPV5pump,jup_trend,1.654e+05,,14496,yes,,,skip,already graduated
+2026-12-02T01:55:41Z,2026-12-02T01:55:33Z,TCG,DLGRpmkMGr7J4KD1xR5x2XjaGeQH64PLFQkyxNNSpump,jup_trend,5.261e+05,,831824,yes,,,skip,already graduated
+2026-12-02T01:55:41Z,2026-12-02T01:55:33Z,GRAMS,G1jonmoSEbMJSwEg1AmgDAJq2utmuBSZct8oqttBf9rT,jup_trend,1.171e+05,,147043,yes,,,skip,already graduated
+2026-12-02T01:55:41Z,2026-12-02T01:55:33Z,FOCO,7ttfwuBSnbNTgf32gUAT7v9bjdDWsn6pYpp7nmGmpump,jup_trend,5.652e+04,,72685,yes,,,skip,already graduated
