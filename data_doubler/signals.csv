@@ -1454,3 +1454,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T22:40:36Z,2026-12-02T22:40:23Z,DOPE,79f8vFhPp15hMgbneUrXHEdT2kJdTGhXn5EpzDSZpump,soltracker,14.44,72.01,10218,no,1.021e-05,0,skip,"market cap $10,218 outside range"
 2026-12-02T22:50:36Z,2026-12-02T22:50:21Z,MOCHI,DtW6PfBASP5SccFEAiv7vC57wLZz9nRpGpd1MASXpump,copytop,1.617,,2268,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T22:50:36Z,2026-12-02T22:50:21Z,MI,HcqbE6TdtdqpXk3VUU5mz3B9NHuVNUkUotRAd2rXSTNK,copytop,15.02,,16251,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,CLOUT,BHyQZ2XWuC8kaSdh2zi33AMyZmyzW55yJAoxJToxpHjU,copytop,8.955,,68635,yes,,,skip,already graduated
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,Japan-da,H5CwoBNvDzWy33hUibQ4BMK7XVBXrBtQCodDHHVZPZBP,copytop,106.3,,14881,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,SKYNET,8yTz77oEhBPxbfQE4YHYrxjiN12x8BeTX5xP1u7ftxA9,copytop,1.301e+04,,12504,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,plumber,9a13W5HdqE95g3YE8Dk9wCHPucrCH33h6BTfdFvRpump,jup_trend,2.887e+04,,19107,yes,,,skip,already graduated
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,AURA,EvbSSzACWAxqFhXdiPypjv6jMhRfHU257x65oFrjpump,jup_trend,2.747e+04,,5491,yes,,,skip,already graduated
+2026-12-02T23:00:43Z,2026-12-02T23:00:29Z,ANT,7PLFUMueEkMDc9dNoCnL5kG3aoLixML1iG5nA9ojpump,jup_trend,1.109e+06,,13932,yes,,,skip,already graduated
