@@ -912,3 +912,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T07:45:35Z,2026-12-02T07:45:23Z,NiggaButt,8fZL148nnC168RAVCZh4PkjvMZmxMEfMLDhoziWVPnqf,copytop,1.431e+06,,204862,yes,,,skip,already graduated
 2026-12-02T07:45:35Z,2026-12-02T07:45:23Z,GTA6 Coin,5QGZBhtktywhStYdRy14Ytje3XAV9uoSpPVk3M2wpump,copytop,5.55,,32317,yes,,,skip,already graduated
 2026-12-02T07:50:36Z,2026-12-02T07:50:31Z,Chog,GYFGHK9eiuwB8UJ3FqTSpGeUsykTxH97MfXBGDchpump,jup_trend,5.567e+04,,2530,yes,,,skip,already graduated
+2026-12-02T07:55:32Z,2026-12-02T07:55:19Z,2$,ApyW9sWBKCCbJSb3b3Xjd5PSdxydpxZukFzQiVvEpump,soltracker,41,86.94,12149,no,,,skip,coin is 41 min old
+2026-12-02T07:55:32Z,2026-12-02T07:55:19Z,SI,phUtUiQbmQfF8LmpRuocGo3pEWMRbcZB55RCha2pump,soltracker,58.96,80.49,15098,no,,,skip,coin is 59 min old
+2026-12-02T07:55:32Z,2026-12-02T07:55:19Z,1BUFFETT,9FquUMMj9UwVe9kfrgsX13WyZpu8TckNvQ51D3HV3Te5,soltracker,424,42.52,4606,no,,,skip,bonding curve only 42.52%
+2026-12-02T07:55:32Z,2026-12-02T07:55:19Z,Cockroach,613fJurdaTmMxEXBiWb8jtQ5awV6rgMcVnTY91mQpump,soltracker,6.017,41.56,4620,no,,,skip,bonding curve only 41.56%
+2026-12-02T07:55:32Z,2026-12-02T07:55:19Z,EMBER,zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump,soltracker,4.24,72.79,9762,no,9.761e-06,0,skip,"market cap $9,762 outside range"
