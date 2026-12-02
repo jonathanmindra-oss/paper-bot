@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 11:10 UTC. Fake money only.
+Updated 2026-12-02 11:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-02 11:10 UTC. Fake money only.
 | 12-01 23:05 | DELULU | -$1.36 | stop loss (-45%) |
 | 12-01 23:35 | Warren | -$1.27 | stop loss (-44%) |
 
-**Alert scorecard** (1063 FOMO alerts logged, 12 bought; 425 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1064 FOMO alerts logged, 12 bought; 426 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 934 | -18% | -28% | 26% | -39% | -18% |
-| 6 hours | 864 | -33% | -62% | 20% | -84% | -32% |
+| 1 hour | 935 | -18% | -27% | 26% | -39% | -18% |
+| 6 hours | 865 | -33% | -62% | 20% | -84% | -32% |
 | 24 hours | 565 | -59% | -85% | 10% | -53% | -59% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,13 +37,13 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 412 | -13% | -18% | 29% |
+| 1 hour | Trending | 413 | -13% | -16% | 29% |
 | 1 hour | Not trending | 502 | -22% | -39% | 24% |
-| 1 hour | Graduated | 774 | -12% | -18% | 29% |
+| 1 hour | Graduated | 775 | -12% | -17% | 29% |
 | 1 hour | Still bonding | 143 | -48% | -100% | 11% |
 | 6 hours | Trending | 380 | -22% | -51% | 21% |
-| 6 hours | Not trending | 483 | -41% | -70% | 19% |
-| 6 hours | Graduated | 731 | -27% | -52% | 22% |
+| 6 hours | Not trending | 484 | -41% | -70% | 19% |
+| 6 hours | Graduated | 732 | -28% | -52% | 22% |
 | 6 hours | Still bonding | 133 | -63% | -100% | 8% |
 | 24 hours | Trending | 187 | -51% | -78% | 13% |
 | 24 hours | Not trending | 359 | -64% | -89% | 9% |
@@ -55,9 +55,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 247 | +4% | -24% | 30% |
-| 1 hour | Not copycat | 687 | -26% | -31% | 25% |
+| 1 hour | Not copycat | 688 | -26% | -31% | 25% |
 | 6 hours | Copycat | 244 | -10% | -69% | 22% |
-| 6 hours | Not copycat | 620 | -42% | -58% | 19% |
+| 6 hours | Not copycat | 621 | -42% | -58% | 19% |
 | 24 hours | Copycat | 149 | -57% | -85% | 11% |
 | 24 hours | Not copycat | 416 | -60% | -86% | 10% |
 
@@ -65,10 +65,10 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 425 | -15% | -16% | -32% | -42% | -43% | -67% |
+| skip: under … FOMO traders | 426 | -15% | -16% | -32% | -42% | -43% | -67% |
 | skip: top traders already selling | 320 | -33% | -47% | -39% | -77% | -77% | -88% |
 | skip: only … top traders still holding | 243 | +2% | -54% | -20% | -74% | -40% | -87% |
-| skip: coin is … min old | 140 | -9% | -9% | -32% | -33% | -51% | -60% |
+| skip: coin is … min old | 141 | -9% | -9% | -32% | -33% | -51% | -60% |
 | skip: liquidity only $… | 136 | -41% | -43% | -51% | -79% | -64% | -87% |
 | skip: market cap $… outside range | 115 | -1% | +0% | -13% | -3% | -47% | -99% |
 | skip: no DEX Screener price yet | 45 | - | - | - | - | - | - |
