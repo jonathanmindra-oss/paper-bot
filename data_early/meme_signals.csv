@@ -2880,3 +2880,7 @@ ev_6be3c9d2a01eb3ae,2026-12-02T18:47:55Z,2026-12-02T18:50:24Z,GROKAMI,9myCGHyL53
 ev_774e8facd3a795d7,2026-12-02T18:48:54Z,2026-12-02T18:50:24Z,9RDrQtW5,9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed,dr_crypto_calls,5,3,4655,2852,12644,1.219e-05,0,12199,skip: top traders already selling,,,,yes,no,,no
 ev_6f335d1cefb3c9b7,2026-12-02T18:49:06Z,2026-12-02T18:50:24Z,2MxFszg1,2MxFszg1RkLZnyf7eegyJFAZwEhudL4TyEQnpknZpump,leweegi,3,2,620,266,0,9.69e-06,0,9690,skip: liquidity only $0,,,,no,no,,no
 ev_3d77892910d696e3,2026-12-02T18:49:44Z,2026-12-02T18:50:24Z,EaMjuSVD,EaMjuSVDYRoXeocmns1NDts9P2X8CKk4N7AeQSpFpump,anyway technologically,3,2,1142,444,0,5.91e-06,0,5911,skip: liquidity only $0,,,,no,no,,no
+ev_6304ebbe2ff7cb68,2026-12-02T18:48:26Z,2026-12-02T18:55:14Z,charitypump,9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed,dr_crypto_calls,5,2,4719,3105,10812,1.077e-05,0,10770,skip: top traders already selling,,,,no,no,,no
+ev_427863a0ff60c2e9,2026-12-02T18:52:33Z,2026-12-02T18:55:14Z,XWRAPPED,F4RiUeFpe42k7iJrSxYKtUDXDb7eTRhxP2v2nnbMBAGS,tontheneko,3,1,2894,1998,4901,4.901e-06,11,4901,skip: only 1 top traders still holding,,,,no,no,,yes
+ev_e80f381524c5e0dd,2026-12-02T18:52:45Z,2026-12-02T18:55:14Z,GROKAMI,9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx,fauni,8,4,27554,23173,28688,1.762e-05,9360,17620,skip: top traders already selling,,,,yes,yes,37,yes
+ev_e50b8c970bdbe4a7,2026-12-02T18:51:36Z,2026-12-02T18:55:14Z,GORK,7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump,,4,2,7821,8182,26836,2.029e-05,8914,20291,skip: under 1 FOMO traders,,,,no,yes,4,no
