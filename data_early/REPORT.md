@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 07:20 UTC. Fake money only.
+Updated 2026-12-02 07:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-02 07:20 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (2092 FOMO alerts logged, 22 bought; 335 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2094 FOMO alerts logged, 22 bought; 335 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 1845 | -29% | -36% | 22% | -24% | -29% |
 | 6 hours | 1743 | -44% | -71% | 16% | -70% | -43% |
-| 24 hours | 1181 | -56% | -87% | 10% | -69% | -56% |
+| 24 hours | 1183 | -56% | -87% | 10% | -69% | -56% |
 
 Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,9 +45,9 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 935 | -51% | -76% | 14% |
 | 6 hours | Graduated | 1418 | -36% | -59% | 19% |
 | 6 hours | Still bonding | 324 | -76% | -100% | 5% |
-| 24 hours | Trending | 524 | -52% | -86% | 11% |
-| 24 hours | Not trending | 653 | -60% | -87% | 9% |
-| 24 hours | Graduated | 956 | -53% | -81% | 11% |
+| 24 hours | Trending | 525 | -52% | -86% | 11% |
+| 24 hours | Not trending | 654 | -60% | -87% | 9% |
+| 24 hours | Graduated | 958 | -53% | -81% | 11% |
 | 24 hours | Still bonding | 224 | -70% | -100% | 5% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,7 +59,7 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 497 | -28% | -73% | 19% |
 | 6 hours | Not copycat | 1246 | -50% | -70% | 15% |
 | 24 hours | Copycat | 311 | -52% | -86% | 11% |
-| 24 hours | Not copycat | 870 | -58% | -87% | 10% |
+| 24 hours | Not copycat | 872 | -57% | -87% | 10% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
@@ -67,13 +67,13 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 704 | -29% | -39% | -41% | -77% | -56% | -85% |
 | skip: top traders already selling | 546 | -40% | -52% | -49% | -77% | -68% | -88% |
-| skip: only … top traders still holding | 470 | -29% | -66% | -44% | -84% | -48% | -90% |
+| skip: only … top traders still holding | 471 | -29% | -66% | -44% | -84% | -48% | -90% |
 | skip: coin is … min old | 188 | -10% | -8% | -29% | -26% | -45% | -58% |
-| skip: market cap $… outside range | 163 | -4% | -0% | -14% | -2% | -22% | -10% |
+| skip: market cap $… outside range | 163 | -4% | -0% | -14% | -2% | -22% | -8% |
 | skip: liquidity only $… | 124 | -65% | -100% | -75% | -100% | -63% | -100% |
 | skip: no DEX Screener price yet | 78 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 58 | -28% | -10% | -35% | -38% | -58% | -86% |
-| skip: bet $… is under the $… minimum buy | 38 | -26% | -55% | -4% | -73% | -70% | -62% |
+| skip: bet $… is under the $… minimum buy | 39 | -26% | -55% | -4% | -73% | -70% | -62% |
 | skip: already holding it | 15 | -16% | -38% | -59% | -73% | -71% | -88% |
 | skip: too big too young | 8 | -51% | -100% | -100% | -100% | -100% | -100% |
 | skip: big-name copycat (…) | 6 | -17% | -22% | -69% | -78% | -72% | -72% |

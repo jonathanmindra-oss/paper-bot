@@ -896,3 +896,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T07:00:52Z,2026-12-02T07:00:46Z,Chud,6yjNqPzTSanBWSa6dxVEgTjePXBrZ2FoHLDQwYwEsyM6,jup_trend,1.355e+06,,670456,yes,,,skip,already graduated
 2026-12-02T07:10:33Z,2026-12-02T07:10:28Z,BILL,NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump,jup_trend,14.17,,24555,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T07:20:33Z,2026-12-02T07:20:23Z,Ghibli,4TBi66vi32S7J8X1A6eWfaLHYmUXu7CStcEmsJQdpump,jup_trend,8.869e+05,,44206,yes,,,skip,already graduated
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,EA,2ehUvx6DXjF382LdT23d6Rzf7eqsBwqLEhBZ3EETpump,soltracker,12.12,62.27,7597,no,,,skip,bonding curve only 62.27%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,2,B9z3g4KQqZWoTB7jLTk9jSwNEXPnSuH41TLcEeHwpump,soltracker,2.8,55.25,3646,no,,,skip,bonding curve only 55.25%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,buffcat,CQActLkcNg6VY5A2gfQBqiBuwAWPFQpNoZwQUrhBpump,soltracker,10.75,54.87,5715,no,,,skip,bonding curve only 54.87%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,OPA,anrNvEJbiH4WWuUdraPGy484ipduXvTJuYMKHq8pump,soltracker,10.29,47,4961,no,,,skip,bonding curve only 47%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,Floki,25uF8UzipSQPZuzK69X3qtWuXkobTP4Ni3AHFZyYpump,soltracker,26.1,45.6,6489,no,,,skip,bonding curve only 45.6%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,501,566m6cREKqgtdvWpPX1CDgWSeNjLJDaTwKgSmbXUpump,soltracker,1.383,43.5,4083,no,,,skip,bonding curve only 43.5%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,Jellykit,As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump,soltracker,20.54,42.97,4411,no,,,skip,bonding curve only 42.97%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,krooby,5xxrhkKJTinzrZuWLdwckGVBcVFT2zBKyUG5kja6pump,soltracker,30.7,40.9,4306,no,,,skip,bonding curve only 40.9%
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,FOMO,ntpEi4eLYi4UWbjvvteg7Scs9BJUFiWR8YMZxg3pump,soltracker,4.819,85.96,15209,no,1.52e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-02T07:25:33Z,2026-12-02T07:25:19Z,2027,J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump,soltracker,5.769,82.89,12824,no,1.282e-05,0,skip,bet $1.99 is under the $2 minimum buy
