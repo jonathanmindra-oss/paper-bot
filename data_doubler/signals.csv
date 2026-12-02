@@ -1417,3 +1417,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T22:00:44Z,2026-12-02T22:00:29Z,Shekel,8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump,jup_trend,5.989,,55885,yes,,,skip,already graduated
 2026-12-02T22:05:32Z,2026-12-02T22:05:20Z,DOTS,7MYpDaZ1Uorg1QtkjWK25X2K4UoNk88854jfopAXxNKs,copytop+jup_trend,9.434e+04,,20922,yes,,,skip,already graduated
 2026-12-02T22:05:32Z,2026-12-02T22:05:20Z,LC,43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump,jup_trend,9.719e+05,,606195,yes,,,skip,already graduated
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,Bitcoin D,2Etw2aRsEK5CuErWXaS4kuEVScnCxQSWdDB1ogA1pump,soltracker,38.9,83.27,13460,no,,,skip,coin is 39 min old
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,INVEST,22EoLqeS29pkmaaCarH916JD5QPasGdvtJYbwKwHpump,soltracker,7.854,71.27,8449,no,,,skip,bonding curve only 71.27%
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,Term,termZV4rJCKzrsK6bTqt64NaGsbyYzeK7jVdskFHeWw,soltracker,24.07,63.32,7077,no,,,skip,bonding curve only 63.32%
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,GELT,217VjZCf23aRwGpVZwD5g1rWQki5Fdq2EfNERiBRpump,soltracker,6.821,52.66,5544,no,,,skip,bonding curve only 52.66%
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,BFT's Legacy,CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump,soltracker,26.69,42.82,4283,no,,,skip,bonding curve only 42.82%
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,RALLY,Ef9jZzyNkDL3qTLa2PVhCaEgJZBwnRqM1pot88f1pump,soltracker,10.05,41.94,6330,no,,,skip,bonding curve only 41.94%
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,JEW,7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump,jup_trend,7.704,,38853,yes,,,skip,already graduated
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,AMC,9jaZhJM6nMHTo4hY9DGabQ1HNuUWhJtm7js1fmKMVpkN,jup_trend,1.497e+06,,163378,yes,,,skip,already graduated
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,poop,2KiHzSXdnenDoDNsVsjU6VcvgyyDK27iSoZv6TNDpump,jup_trend,7.514e+05,,24496,yes,,,skip,already graduated
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,JEW,3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump,soltracker,2.335,93.79,21287,no,2.128e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,Shiloh,77CuHvCbXKCevyJqEtgQ2VV4XnDaP9gE6DxeY7S5pump,soltracker,7.635,77.69,11081,no,1.108e-05,0,skip,"market cap $11,081 outside range"
+2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,ETRAIL,8GBxURhgJY5HnEbBTusypJp8gyHrnndERGyyCV3opump,soltracker,1.201,77.45,10906,no,1.09e-05,0,skip,"market cap $10,906 outside range"
