@@ -1497,3 +1497,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,SHIBU,7Mxvi7bi5bnjELB4QNzQ4VrQEPeBgPbWwbfwE1ydBAGS,jup_trend,6.99e+05,,42041,yes,,,skip,already graduated
 2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,BAG,A2s3QJiKzLPQohHeH3n8miWkvMTN9otkNu51X8pgpump,soltracker,2.923,95.34,23791,no,2.379e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,WINTER,2dEsnNMNhJoeivXA54qzWCvMfUavr5NgsfYNAyKgpump,soltracker,3.74,79.91,9890,no,9.889e-06,0,skip,"market cap $9,890 outside range"
+2026-12-02T23:45:40Z,2026-12-02T23:45:23Z,X,7bAz9hMAVKnLiypne4hiXUsEfk4Jbj5BC48TUhDPSTNK,copytop,32.29,,7865,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:45:40Z,2026-12-02T23:45:23Z,Hotdog,CJaEB444apkCEVKBSjNk3tbsNQuc9NuXC5P1PB9sXAfS,jup_trend,1.213e+05,,16245,yes,,,skip,already graduated
+2026-12-02T23:45:40Z,2026-12-02T23:45:23Z,FitGirl,EgrWay6HeQV7VeZ6CiKuLaMJDESZa1woKuznhyTEpump,jup_trend,3.935e+05,,48960,yes,,,skip,already graduated
