@@ -689,3 +689,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T00:25:33Z,2026-12-02T00:25:19Z,NLM,7QhD3EiUHXHwBMBFJzXg8hT6hn4BHEVHxrWcUSyNpump,copytop,11.51,,1439,yes,,,skip,already graduated
 2026-12-02T00:25:33Z,2026-12-02T00:25:19Z,sUSD.infra,GvEMgNT6GKiYTvg7TskDio6RKzQdCuhwmH55tVCLaJTe,jup_trend,1.229e+05,,9879373,yes,,,skip,already graduated
 2026-12-02T00:25:33Z,2026-12-02T00:25:19Z,MRPENIS,HFcyhe28iLYRhac2W5FBdtDGFunWDJesCR7f6EZJpump,jup_trend,2.862e+04,,21878,yes,,,skip,already graduated
+2026-12-02T00:30:43Z,2026-12-02T00:30:31Z,MGM,MGMuubtUEirmkhfEQdmGUh4pr7HuUdMWcZXFtpPbVJD,jup_trend,1.427e+05,,41774,yes,,,skip,already graduated
+2026-12-02T00:30:43Z,2026-12-02T00:30:31Z,FRUG,EBnA9HbJkhRTP1n1ZCkZzNCGjLssRWTetBFL9nzPpump,jup_trend,4.787e+05,,25769,yes,,,skip,already graduated
+2026-12-02T00:30:43Z,2026-12-02T00:30:31Z,SC,6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui,jup_trend,1.412e+06,,595400,yes,,,skip,already graduated

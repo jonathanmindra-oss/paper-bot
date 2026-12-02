@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 00:25 UTC. Fake money only.
+Updated 2026-12-02 00:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-02 00:25 UTC. Fake money only.
 | 12-01 03:40 | LMSM | -$0.97 | stop loss (-44%) |
 | 12-01 02:25 | Hanami | -$1.26 | stop loss (-58%) |
 
-**Alert scorecard** (1876 FOMO alerts logged, 22 bought; 267 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1879 FOMO alerts logged, 22 bought; 267 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -66,11 +66,11 @@ Fees + slippage on a $3 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 636 | -30% | -37% | -52% | -77% | -54% | -84% |
-| skip: top traders already selling | 475 | -40% | -50% | -65% | -77% | -66% | -87% |
-| skip: only … top traders still holding | 388 | -32% | -70% | -40% | -86% | -37% | -89% |
+| skip: top traders already selling | 476 | -40% | -50% | -65% | -77% | -66% | -87% |
+| skip: only … top traders still holding | 389 | -32% | -70% | -40% | -86% | -37% | -89% |
 | skip: coin is … min old | 176 | -10% | -8% | -28% | -22% | -41% | -51% |
 | skip: market cap $… outside range | 145 | -4% | -0% | -20% | -1% | -26% | -45% |
-| skip: liquidity only $… | 118 | -71% | -100% | -72% | -100% | -86% | -100% |
+| skip: liquidity only $… | 119 | -71% | -100% | -72% | -100% | -86% | -100% |
 | skip: no DEX Screener price yet | 67 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 55 | -28% | -10% | -35% | -58% | -58% | -97% |
 | skip: bet $… is under the $… minimum buy | 28 | -51% | -61% | -44% | -68% | - | - |
