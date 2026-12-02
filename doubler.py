@@ -90,6 +90,7 @@ SIGNAL_FIELDS = [
     "curve_pct", "mcap_usd", "graduated", "price", "liquidity", "decision", "reason",
 ]
 DEX_LINK = "https://dexscreener.com/solana/{mint}"
+FOMO_LINK = "https://fomo.family/tokens/solana/{mint}"
 
 
 # --------------------------------------------------------------------------
@@ -98,6 +99,65 @@ DEX_LINK = "https://dexscreener.com/solana/{mint}"
 
 def log(msg):
     print(f"[doubler] {msg}", flush=True)
+
+
+def notify(text):
+    """Send a Telegram message if TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are set.
+
+    Missing secrets skip quietly. Failures are caught and never raised.
+    The token is never printed or logged.
+    """
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat or not text:
+        return
+    try:
+        body = urlencode({"chat_id": chat, "text": text[:3900]}).encode()
+        req = Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body,
+                      headers={"User-Agent": USER_AGENT})
+        urlopen(req, timeout=10).read()
+    except Exception:
+        log("telegram failed")
+
+
+def sell_result(reason):
+    """Map an exit reason to take profit / stop loss / rugged / time limit."""
+    key = (reason or "").split(" (")[0].strip().lower()
+    if key in ("take profit", "stop loss", "rugged", "time limit"):
+        return key
+    return key or "sold"
+
+
+def buy_alert_text(symbol, mcap, price, curve, mint):
+    mcap_s = f"${mcap:,.0f}" if mcap is not None else "unknown"
+    if price is None:
+        price_s = "unknown"
+    else:
+        price_s = f"${price:.8g}"
+    curve_s = f"{curve}%" if curve not in (None, "") else "unknown"
+    mint = mint or ""
+    return "\n".join([
+        f"Doubler PAPER BUY {symbol}",
+        f"Market cap: {mcap_s}",
+        f"Price: {price_s}",
+        f"Curve: {curve_s}",
+        f"Mint: {mint}",
+        f"FOMO: {FOMO_LINK.format(mint=mint)}",
+        f"DEX: {DEX_LINK.format(mint=mint)}",
+    ])
+
+
+def sell_alert_text(symbol, reason, usd_in, pnl):
+    result = sell_result(reason)
+    if usd_in:
+        pct = f"{pnl / usd_in:+.0%}"
+    else:
+        pct = "n/a"
+    return "\n".join([
+        f"Doubler PAPER SELL {symbol}",
+        result,
+        f"P&L: {pct}",
+    ])
 
 
 def utcnow():
@@ -295,6 +355,7 @@ def close_trade(t, price, reason, now):
     t.update(status="closed", exit_reason=reason, closed_utc=iso(now),
              exit_price=f"{price:.10g}", usd_out=f"{usd_out:.2f}", fee_out=f"{fee:.2f}",
              pnl=f"{pnl:.2f}", hours_held=f"{hours:.1f}")
+    notify(sell_alert_text(t["symbol"], reason, fnum(t["usd_in"]), pnl))
     return f"PAPER SELL {t['symbol']}: {reason}, P&L {pnl:+.2f}"
 
 
@@ -415,7 +476,10 @@ def maybe_close(t, quotes, checked, now, news):
     """Exit rules copied from paperbot.run_memes, with this bot's 1-hour limit."""
     q = quotes.get(t["mint"])
     hours = (now - parse_time(t["opened_utc"])).total_seconds() / 3600
-    if q and q["liq"] < RUG_LIQUIDITY:
+    # DEX Screener reports no liquidity for pump.fun bonding-curve pairs, so
+    # liq is 0 there even when the coin trades fine. Only use the liquidity
+    # rug check on real pools; curve coins exit via stop/take profit/time.
+    if q and q["liq"] < RUG_LIQUIDITY and q.get("dex_id") != "pumpfun":
         # liquidity gone. Wait one more check 10+ min later: a pump.fun coin
         # moving to its new pool can look like this for a minute.
         if not t.get("low_liq_utc"):
@@ -578,6 +642,7 @@ def run():
             n_bought += 1
             news.append(f"PAPER BUY {sym} ${usd:.2f} @ ${q['price']:.8g} | "
                         f"mcap ${q['mcap']:,.0f} | curve {row.get('curve_pct')}% | age {age:.1f} min")
+            notify(buy_alert_text(sym, q.get("mcap"), q.get("price"), row.get("curve_pct"), mint))
             log_signal(row, "BOUGHT", "", age, q)
         else:
             log_signal(row, "skip", reason, age, q)
