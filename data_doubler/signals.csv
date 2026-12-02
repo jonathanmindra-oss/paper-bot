@@ -1485,3 +1485,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T23:35:30Z,2026-12-02T23:35:18Z,SOLANA,GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump,copytop+jup_trend,5.317,,80058,yes,,,skip,already graduated
 2026-12-02T23:35:30Z,2026-12-02T23:35:18Z,SM,Aqv8Gj8MesSzuEsgigq4kEDWVRFHgPUZq4Po4Q1Mpump,jup_trend,8.459e+04,,22247,yes,,,skip,already graduated
 2026-12-02T23:35:30Z,2026-12-02T23:35:18Z,PDAO,9isGuumtaqvJeJeyLF44fvfskk2cv5mYsopexMBfpump,jup_trend,2.348e+05,,25507,yes,,,skip,already graduated
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,PUMP,8uttHAVDjyyNfEh96G8k1DqgLUho8VzB54hHhxsgpump,copytop,3.665,,1981,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,BALTHAZAR,JECnSMy94ZPMNEWNYzRJYqzY5PGyqk8SWoz7DmR4pump,soltracker,23.44,74.8,9850,no,,,skip,coin is 23 min old
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,caT,caTtBc8kNpRs63PHF21kxtvNmxNsbr7To8wPEmemzYf,soltracker,1.681,68.22,6207,no,,,skip,bonding curve only 68.22%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,BUFFVAULT,6y82SHRzfPTUSvMysScs1F5ogVXcnZAknw27pncBpump,soltracker,19.51,62.13,6748,no,,,skip,bonding curve only 62.13%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,woblie,28QEKXa5rkx9eNBNcrYfmy3jCaT45ynuD7aqTzmXpump,soltracker,3.281,59.93,6406,no,,,skip,bonding curve only 59.93%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,BUFFVAULT,32EuFUJjtTPa7GjFLPX2LrdvhC2GQA9axyw4N6AKpump,soltracker,15.21,54.5,5542,no,,,skip,bonding curve only 54.5%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,HAPPENS,AXpfKDVfbYKrCSPJKo1Y7uj1xiTUgVzermMLyhV2pump,soltracker,9.581,54.03,5471,no,,,skip,bonding curve only 54.03%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,ODIE,HwYnRUYx47mG6NH1dSsKb4J2jM896kyCCdfZq7fNrr9q,soltracker,8.531,52.49,5723,no,,,skip,bonding curve only 52.49%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,Winter,9CMoUb6sG2E5tvbb5Kss9zpZiKfjaECUcQHhMpXQpump,soltracker,3.515,43.29,4356,no,,,skip,bonding curve only 43.29%
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,SHIBU,7Mxvi7bi5bnjELB4QNzQ4VrQEPeBgPbWwbfwE1ydBAGS,jup_trend,6.99e+05,,42041,yes,,,skip,already graduated
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,BAG,A2s3QJiKzLPQohHeH3n8miWkvMTN9otkNu51X8pgpump,soltracker,2.923,95.34,23791,no,2.379e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-02T23:40:33Z,2026-12-02T23:40:23Z,WINTER,2dEsnNMNhJoeivXA54qzWCvMfUavr5NgsfYNAyKgpump,soltracker,3.74,79.91,9890,no,9.889e-06,0,skip,"market cap $9,890 outside range"
