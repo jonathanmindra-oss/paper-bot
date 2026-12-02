@@ -1429,3 +1429,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,JEW,3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump,soltracker,2.335,93.79,21287,no,2.128e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,Shiloh,77CuHvCbXKCevyJqEtgQ2VV4XnDaP9gE6DxeY7S5pump,soltracker,7.635,77.69,11081,no,1.108e-05,0,skip,"market cap $11,081 outside range"
 2026-12-02T22:10:38Z,2026-12-02T22:10:23Z,ETRAIL,8GBxURhgJY5HnEbBTusypJp8gyHrnndERGyyCV3opump,soltracker,1.201,77.45,10906,no,1.09e-05,0,skip,"market cap $10,906 outside range"
+2026-12-02T22:15:35Z,2026-12-02T22:15:21Z,BTV,AUxujsPM4sajN39271c2Noz67WnKC8LTDoutn4FQBAGS,copytop,3.287,,12114,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T22:15:35Z,2026-12-02T22:15:21Z,KEKW,4HS4oza8YdXCHTWP3ToCrPkYUm9Afv7aV3y6up5Upump,copytop,9913,,40461,yes,,,skip,already graduated
+2026-12-02T22:15:35Z,2026-12-02T22:15:21Z,Neko,8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9,copytop,79.57,,20606,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T22:15:35Z,2026-12-02T22:15:21Z,BTV,GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump,jup_trend,1.27,,28259,yes,,,skip,already graduated
