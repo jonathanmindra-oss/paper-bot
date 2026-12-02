@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-02 12:55 UTC. Fake money only.
+Updated 2026-12-02 13:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,8 +27,8 @@ Updated 2026-12-02 12:55 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 959 | -18% | -27% | 27% | -39% | -18% |
-| 6 hours | 878 | -33% | -62% | 19% | -84% | -33% |
+| 1 hour | 963 | -18% | -27% | 27% | -39% | -18% |
+| 6 hours | 880 | -33% | -62% | 19% | -84% | -33% |
 | 24 hours | 567 | -59% | -85% | 10% | -53% | -59% |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,14 +37,14 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 428 | -12% | -15% | 30% |
-| 1 hour | Not trending | 511 | -23% | -41% | 23% |
-| 1 hour | Graduated | 795 | -12% | -16% | 29% |
+| 1 hour | Trending | 430 | -12% | -15% | 30% |
+| 1 hour | Not trending | 513 | -23% | -41% | 23% |
+| 1 hour | Graduated | 799 | -12% | -17% | 29% |
 | 1 hour | Still bonding | 147 | -49% | -100% | 11% |
 | 6 hours | Trending | 383 | -22% | -51% | 21% |
-| 6 hours | Not trending | 493 | -42% | -70% | 18% |
-| 6 hours | Graduated | 741 | -28% | -52% | 22% |
-| 6 hours | Still bonding | 136 | -63% | -100% | 7% |
+| 6 hours | Not trending | 495 | -42% | -70% | 18% |
+| 6 hours | Graduated | 742 | -28% | -52% | 22% |
+| 6 hours | Still bonding | 137 | -64% | -100% | 7% |
 | 24 hours | Trending | 189 | -51% | -78% | 13% |
 | 24 hours | Not trending | 359 | -64% | -89% | 9% |
 | 24 hours | Graduated | 431 | -54% | -80% | 11% |
@@ -54,10 +54,10 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 248 | +4% | -24% | 29% |
-| 1 hour | Not copycat | 711 | -25% | -31% | 26% |
+| 1 hour | Copycat | 249 | +4% | -23% | 29% |
+| 1 hour | Not copycat | 714 | -26% | -31% | 26% |
 | 6 hours | Copycat | 244 | -10% | -69% | 22% |
-| 6 hours | Not copycat | 634 | -42% | -58% | 19% |
+| 6 hours | Not copycat | 636 | -42% | -58% | 19% |
 | 24 hours | Copycat | 149 | -57% | -85% | 11% |
 | 24 hours | Not copycat | 418 | -60% | -86% | 10% |
 
@@ -65,9 +65,9 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 437 | -16% | -16% | -31% | -41% | -43% | -67% |
+| skip: under … FOMO traders | 437 | -16% | -16% | -31% | -41% | -42% | -67% |
 | skip: top traders already selling | 321 | -33% | -47% | -39% | -77% | -77% | -88% |
-| skip: only … top traders still holding | 255 | +2% | -53% | -21% | -73% | -40% | -87% |
+| skip: only … top traders still holding | 255 | +1% | -54% | -22% | -73% | -40% | -87% |
 | skip: coin is … min old | 147 | -8% | -9% | -32% | -33% | -51% | -60% |
 | skip: liquidity only $… | 136 | -43% | -49% | -52% | -79% | -65% | -88% |
 | skip: market cap $… outside range | 121 | -1% | +0% | -13% | -3% | -47% | -99% |
@@ -81,7 +81,7 @@ Fees + slippage on a $5 paper trade cost about 3% round trip, so alerts need to 
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $50.57 (+1.1%)
+- Buy and hold: $50.48 (+1.0%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
