@@ -2280,3 +2280,9 @@ ev_e509603be06c2ff8,2026-12-02T03:33:20Z,2026-12-02T03:40:25Z,Warren,F48FcVZSX7y
 ev_32386cae13a19efc,2026-12-02T03:36:22Z,2026-12-02T03:40:25Z,3wxxvJzJ,3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH,heat,6,3,3984,3537,0,,,,skip: top traders already selling,,,,no,no,,no
 ev_d63cdd5e1f382db2,2026-12-02T03:30:47Z,2026-12-02T03:40:25Z,Bepe,61qNX1UoKDMypgDJzNGFra3Mb6DQPyUmf6zDayZ7bonk,,7,2,3410,1099,32540,3.254e-05,27020,32540,skip: under 1 FOMO traders,,,,yes,yes,228180,no
 ev_4d124b57c1278614,2026-12-02T03:33:35Z,2026-12-02T03:40:25Z,SCRAP,BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump,,7,1,3692,1789,68862,6.785e-05,20370,67850,skip: under 1 FOMO traders,,,,yes,yes,5,no
+ev_6f1fb443cdb54595,2026-12-02T03:41:20Z,2026-12-02T03:45:19Z,SCRAP,BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump,Bayc364,7,1,3886,1789,70207,7.348e-05,21295,73484,skip: only 1 top traders still holding,,,,yes,yes,13,no
+ev_ab63fc488e668341,2026-12-02T03:42:19Z,2026-12-02T03:45:19Z,LUCKYDOG,8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk,0xsneakky anyway,18,6,16792,9672,47852,4.666e-05,17855,46669,skip: top traders already selling,,,,yes,yes,46,no
+ev_9d9bec113d80f334,2026-12-02T03:42:22Z,2026-12-02T03:45:19Z,BRK,E9e7i6EFjCuJp1o1dXYGy153LhcRRMdxuLoLzZeNbonk,premiumape79628,2,0,1407,744,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
+ev_2ce89efde647a465,2026-12-02T03:44:00Z,2026-12-02T03:45:19Z,KNOB,3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH,heat,11,8,7081,5900,0,4.82e-05,16547,48207,skip: top traders already selling,,,,yes,yes,1,yes
+ev_18b6c8fe8f40ea85,2026-12-02T03:44:50Z,2026-12-02T03:45:19Z,BUFFETT,GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump,LeftAboveEagle,5,2,14334,8671,0,,,,skip: top traders already selling,,,,no,yes,279,yes
+ev_b60452896be2c4ce,2026-12-02T03:43:00Z,2026-12-02T03:45:19Z,GjjyL6tm,GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk,,6,0,4270,3749,0,2.179e-05,10626,21795,skip: under 1 FOMO traders,,,,yes,yes,0,no
