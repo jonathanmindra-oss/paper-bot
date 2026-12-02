@@ -1022,3 +1022,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T11:50:40Z,2026-12-02T11:50:27Z,ChiefPussy,DRtvTCzfiKGhCVREmBbZdN9sB8PHeq9KdRZ3VmFhpump,jup_trend,4.541e+05,,192122,yes,,,skip,already graduated
 2026-12-02T11:55:38Z,2026-12-02T11:55:27Z,Warren,G6uEM6H8fZUgvMVguMscBDwY7PCcXBwDQSVExAx1pump,copytop,1.43,,14600,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T12:00:40Z,2026-12-02T12:00:30Z,JOHN,BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump,jup_trend,1.753,,18433,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T12:05:37Z,2026-12-02T12:05:25Z,Warren,64B5QmiHeKN3VZEFqTZ1UvLy2eej1rDXRdBVhczupump,copytop,2.616,,32484,yes,,,skip,already graduated
+2026-12-02T12:05:37Z,2026-12-02T12:05:25Z,BPROP,7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK,copytop,691.9,,9609,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T12:05:37Z,2026-12-02T12:05:25Z,MAG7,MAG7thcoWx4Q77jkmWDzjcTstsMkExUiMhc7sMSwxtg,jup_trend,2.702e+04,,18062,yes,,,skip,already graduated
