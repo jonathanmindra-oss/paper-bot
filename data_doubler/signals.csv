@@ -707,3 +707,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T00:45:36Z,2026-12-02T00:45:21Z,BOFET,3sfoYTxR2s3Jpwai6SRwpNskJv1b7CCNa3ybfMYVpump,soltracker,19.8,40.55,4096,no,,,skip,bonding curve only 40.55%
 2026-12-02T00:45:36Z,2026-12-02T00:45:21Z,RIPBUFFETT,EuHxA9qo4svGWaCpZ5c1k1MTNDoYsTyzsNDfwJ5AfrPW,soltracker,1.159,90.15,17210,no,1.72e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-02T00:45:36Z,2026-12-02T00:45:21Z,BUFFETTCO,5qHcn9ubFCia4j9vpemhYL8kkogvvKCgCDtD337ppump,soltracker,13.51,78.73,11585,no,1.158e-05,0,skip,"market cap $11,585 outside range"
+2026-12-02T00:50:35Z,2026-12-02T00:50:23Z,BuffetBank,HJbh7NcySkG9GEdM65XDb9p44FhpSc7cxcTrb3PBpump,jup_trend,3.235,,19225,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
