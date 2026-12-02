@@ -1073,3 +1073,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T13:15:36Z,2026-12-02T13:15:23Z,bloodcoin,FcgtWfJxLM7URbg4cyZ56aRRAztVWvPFUV7qpNCWpump,jup_trend,23.65,,54363,yes,,,skip,already graduated
 2026-12-02T13:20:35Z,2026-12-02T13:20:22Z,Solkit,3exP2uU1Xs8oYn8da72ykXvySSPRhwRhdsUT7sPvpump,copytop,4.071,,7440,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-02T13:20:35Z,2026-12-02T13:20:22Z,ASPEN,B2kT96WGgDes667DJJZsCFu3s26hN3J1pEAHm8gdpump,jup_trend,7.571,,22297,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-02T13:30:35Z,2026-12-02T13:30:25Z,KVT,GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA,jup_trend,7.491,,35852,yes,,,skip,already graduated
