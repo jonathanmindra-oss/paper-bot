@@ -1269,3 +1269,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T18:30:45Z,2026-12-02T18:30:31Z,JOB,CLuL5fpfQds1RrREz5ZVDoM1frETjj5pfeVc55xupump,copytop,5.458,,31290,yes,,,skip,already graduated
 2026-12-02T18:30:45Z,2026-12-02T18:30:31Z,WOW,72yxYmhLgDGwdyi2b9GjDynBB6VuG3kDxNKqDbzXh5bi,jup_trend,1.148e+05,,134381,yes,,,skip,already graduated
 2026-12-02T18:35:30Z,2026-12-02T18:35:18Z,MARINE,F8Sc8HoZvJcMrTY6vBsetTqGPv6XQmM2XgVAZo1sSTNK,jup_trend,1.151e+05,,115857,yes,,,skip,already graduated
+2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,WEALTH,8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump,jup_trend,3.91e+04,,37530,yes,,,skip,already graduated
+2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,STINK,FFgjwTgfVP7YZyUSn2VBQvbSz5P7EjWnhJW3bVSMSTNK,jup_trend,1.247e+05,,27970,yes,,,skip,already graduated
+2026-12-02T18:40:39Z,2026-12-02T18:40:27Z,CHOP,GH37DfLYgT9wPNzzE1TSvBKH4cCRndJwT1M2pRrPpump,jup_trend,1.251e+05,,130613,yes,,,skip,already graduated
