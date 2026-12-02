@@ -793,3 +793,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,IKUN,AtortPA9SVbkKmdzu5zg4jxgkR4howvPshorA9jYbonk,jup_trend,8.192e+05,,44802,yes,,,skip,already graduated
 2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,CAPY,7VENy6wCjBChAMGpjPQCPYJDeYJGFr5NZUxk7uQ7bonk,jup_trend,7.367e+05,,160573,yes,,,skip,already graduated
 2026-12-02T03:20:37Z,2026-12-02T03:20:25Z,Monero,moJA7YR7ZfCsfAnjQwR94zjmn886ik9KchMjBnrpump,jup_trend,1.719e+05,,30404,yes,,,skip,already graduated
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,WBH,CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump,soltracker,12.06,62.85,6893,no,,,skip,bonding curve only 62.85%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,RIP.BUFFETT,HfWJKWuD7qYzpcuHVQE24asAvyCjDJX3gHeiJa9Cpump,soltracker,11.68,59.76,6493,no,,,skip,bonding curve only 59.76%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,RIPBUFFETT,2jEZvYviTNCEgRo9BrX2e4oeD5BU6KboVsY7cBxrUdik,soltracker,10.24,59.71,6463,no,,,skip,bonding curve only 59.71%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,FIGHT,5o2P3GBsbXCFkobChm6fCMHp4tXf8ZsXbLcgysWpump,soltracker,28.33,58.4,6266,no,,,skip,bonding curve only 58.4%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,ミロ,4y2cR8p7fEVWUH1U9GBYDgv8qNyjCcyUUnSfLwGPpump,soltracker,5.576,55.82,4681,no,,,skip,bonding curve only 55.82%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,RIP.BUFFETT,ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump,soltracker,35.46,54.36,5649,no,,,skip,bonding curve only 54.36%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,LUMI,C1JLZJQgaRg6Vc3sBFE45rdjb9vVCvXVK4FcR8Jpump,soltracker,10.51,50.08,4465,no,,,skip,bonding curve only 50.08%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,BOOFET,8EmFkjoU2JAMdYp11nwfo62yVU8e6XjnHFRc9Zn7pump,soltracker,213.8,40.94,2355,no,,,skip,bonding curve only 40.94%
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,Grrr,DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump,jup_trend,1.171e+06,,118673,yes,,,skip,already graduated
+2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,NOTHING,F7pB3ZdfBnyFw2LRHydWEn9BmhEa5XihXLjhySFRpump,jup_trend,5.548e+05,,119886,yes,,,skip,already graduated
