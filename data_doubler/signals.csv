@@ -803,3 +803,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,BOOFET,8EmFkjoU2JAMdYp11nwfo62yVU8e6XjnHFRc9Zn7pump,soltracker,213.8,40.94,2355,no,,,skip,bonding curve only 40.94%
 2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,Grrr,DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump,jup_trend,1.171e+06,,118673,yes,,,skip,already graduated
 2026-12-02T03:25:41Z,2026-12-02T03:25:27Z,NOTHING,F7pB3ZdfBnyFw2LRHydWEn9BmhEa5XihXLjhySFRpump,jup_trend,5.548e+05,,119886,yes,,,skip,already graduated
+2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,DATALOOM,8SymmzsWdQBweqCK1p35MGNCwgw8FgPRdL4KPckdata,copytop,4.238e+04,,87596,yes,,,skip,already graduated
+2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,Scat,D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump,copytop,3.878e+04,,41019,yes,,,skip,already graduated
+2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,SCRAP,BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump,jup_trend,1.044e+04,,60721,yes,,,skip,already graduated
+2026-12-02T03:30:41Z,2026-12-02T03:30:28Z,memecoin,4daoTLufDmV3ods48Zh8rymaZKBLtgEvuH9qALYLbonk,jup_trend,8.358e+05,,28927,yes,,,skip,already graduated
