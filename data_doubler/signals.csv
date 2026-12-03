@@ -145,3 +145,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T08:15:34Z,2026-12-03T08:15:22Z,QOOMER,BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH,jup_trend,3343,,35669,yes,,,skip,already graduated
 2026-12-03T08:15:34Z,2026-12-03T08:15:22Z,SCAT,BSjTbWDokgTnzwBT3vQpVePxUT4pDx8YevXLrtT6ZpEP,jup_trend,7.918e+04,,26037,yes,,,skip,already graduated
 2026-12-03T08:25:33Z,2026-12-03T08:25:19Z,CITADEL,HkRAqpiyW1zER9h7syyZJmC33XhpHmoHR49HKPCJpump,copytop,10.07,,8859,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,Jarvis,9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT,copytop,7.875e+04,,17325,yes,,,skip,already graduated
+2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,QOOMER,GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f,copytop,22.51,,6270,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,CNDL,9dXSV8VWuYvGfTzqvkBeoFwH9ihVTybDuWo5VaJPCNDL,jup_trend,4.141e+05,,951230,yes,,,skip,already graduated
