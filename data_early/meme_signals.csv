@@ -212,3 +212,6 @@ ev_ab5a8018f5ccb5d3,2026-12-03T08:41:20Z,2026-12-03T08:45:19Z,QTC,Bn9oW3GVKQdgNJ
 ev_ab743a449da0e5c5,2026-12-03T08:42:23Z,2026-12-03T08:45:19Z,PQSOL,5gi6mwCaBbvADsurpZi133ivnEf92JuP7TXY8cC5Lmsu,xbrazilzz,11,2,10363,6814,10100,9.525e-06,5578,9526,skip: top traders already selling,,,,no,yes,49,no
 ev_2bf79ae0e01bef8c,2026-12-03T08:43:16Z,2026-12-03T08:45:19Z,ACT:Q,9ciru1Qmej2oYcXAWaEkrbi7EhYV2kKEBwQQ2xkxpump,Jeff___86 RustyR,4,2,1287,509,7471,7.442e-06,0,7442,skip: liquidity only $0,,,,no,no,,no
 ev_346ac79fffa474ff,2026-12-03T08:43:37Z,2026-12-03T08:45:19Z,mihao,4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump,bronbroncore,6,6,12985,0,3460135,0.003677,238372,3460135,"skip: market cap $3,460,135 outside range",,,,yes,yes,55680,no
+ev_5e9c0803476a612a,2026-12-03T08:45:52Z,2026-12-03T08:50:17Z,PQC,7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh,chromexoweb3,4,3,10790,7405,289881,0.0003328,63646,318433,skip: top traders already selling,,,,no,yes,81002,yes
+ev_b5c53a837fd4a1fd,2026-12-03T08:47:02Z,2026-12-03T08:50:17Z,PQB,54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD,aiwass,2,2,3546,647,68727,5.549e-05,15672,55482,skip: coin is 1868 min old,,,,yes,yes,1865,yes
+ev_36d6dd58c663e740,2026-12-03T08:44:31Z,2026-12-03T08:50:17Z,q/acc,4N3f4AdRYXfK8zSpm8mvNd1paYuYa4D6dbbqjbuh8ypo,,5,2,9315,8272,21133,2.278e-05,11378,22784,skip: under 1 FOMO traders,,,,yes,yes,14,yes
