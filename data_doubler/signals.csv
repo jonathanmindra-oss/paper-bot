@@ -587,3 +587,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T19:55:41Z,2026-12-03T19:55:27Z,QOGE,7Y1Pug7sqG9ktKGvS1A8HvDZJrcKCYajoqExbAtpHCRY,jup_trend,21.09,,20141,yes,,,skip,already graduated
 2026-12-03T19:55:41Z,2026-12-03T19:55:27Z,2FA,Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump,jup_trend+soltracker,7.259,88.56,16017,no,1.601e-05,0,BOUGHT,
 2026-12-03T19:55:41Z,2026-12-03T19:55:27Z,Rise,D2n54cXf4FkAszYAwFmvGRY4rZfMAZ2dEzHSfz6Dpump,soltracker,2.725,72.01,9401,no,9.401e-06,0,skip,"market cap $9,401 outside range"
+2026-12-03T20:05:32Z,2026-12-03T20:05:20Z,FORTNITE,EvgydL5asp4m6sUkjqWETGikZ5nRMoQfoKHKBXsxNZ4c,jup_trend,6.735,,26493,yes,,,skip,already graduated
