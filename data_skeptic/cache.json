@@ -205,6 +205,25 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump": {
+   "bundler_pct": "9.86",
+   "buys": "",
+   "unique_buyers": "",
+   "unique_ratio": "",
+   "buy_cv": "",
+   "same_size_share": "",
+   "dev_wallet": "",
+   "dev_coins": "",
+   "dev_rugs": "",
+   "sniper_pct": "0",
+   "insider_pct": "0",
+   "t": "2026-12-03T12:20:39Z",
+   "flagged": true,
+   "rules": "bundlers",
+   "reasons": [
+    "bundlers hold 9.9% of supply (over 5%)"
+   ]
   }
  },
  "devs": {
