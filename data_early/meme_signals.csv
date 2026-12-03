@@ -228,8 +228,8 @@ ev_fabe369a5a8f3f54,2026-12-03T08:54:58Z,2026-12-03T09:00:24Z,q/acc,4N3f4AdRYXfK
 ev_62e53d8f37060722,2026-12-03T08:55:25Z,2026-12-03T09:00:24Z,Jellykit,As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump,,3,3,2546,0,278049,0.0002744,45868,274494,skip: under 1 FOMO traders,0.0002141,,,no,yes,1509,no
 ev_8f9f860b90138d3d,2026-12-03T08:55:36Z,2026-12-03T09:00:24Z,PQB,HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump,,11,2,11911,10906,20261,2.077e-05,8834,20774,skip: under 1 FOMO traders,9.5e-06,,,no,yes,44,yes
 ev_735fc784ed0f7680,2026-12-03T08:57:49Z,2026-12-03T09:00:24Z,q/acc,HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump,,5,4,22070,14010,199483,0.000191,30716,191048,skip: under 1 FOMO traders,0.0003017,,,yes,yes,77,yes
-ev_e29b7d5b5c4a591d,2026-12-03T09:01:35Z,2026-12-03T09:05:15Z,SI,4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump,Crypton_on_x,2,2,872,0,12985,1.365e-05,0,13654,skip: liquidity only $0,,,,no,no,,yes
-ev_3fa0ff1e6171e3e7,2026-12-03T09:02:40Z,2026-12-03T09:05:15Z,PQC,646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump,Jeff___86 RustyR,2,2,986,632,6574,6.016e-06,0,6016,skip: top traders already selling,,,,no,no,,yes
+ev_e29b7d5b5c4a591d,2026-12-03T09:01:35Z,2026-12-03T09:05:15Z,SI,4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump,Crypton_on_x,2,2,872,0,12985,1.365e-05,0,13654,skip: liquidity only $0,0,,,no,no,,yes
+ev_3fa0ff1e6171e3e7,2026-12-03T09:02:40Z,2026-12-03T09:05:15Z,PQC,646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump,Jeff___86 RustyR,2,2,986,632,6574,6.016e-06,0,6016,skip: top traders already selling,0,,,no,no,,yes
 ev_c63d58e8f8257bba,2026-12-03T09:01:07Z,2026-12-03T09:05:15Z,q/acc,HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump,,3,1,19763,11754,195131,0.0002234,33496,223475,skip: under 1 FOMO traders,0.0002827,,,yes,yes,81,yes
 ev_b8bafe680832571c,2026-12-03T09:06:39Z,2026-12-03T09:10:18Z,SI,4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump,Crypton_on_x,3,3,1122,123,15659,1.655e-05,0,16556,skip: liquidity only $0,,,,yes,no,,yes
 ev_d7e68d36f1d28296,2026-12-03T09:07:23Z,2026-12-03T09:10:18Z,QOOMER,GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f,RedCorvette,8,6,5547,3108,0,,,,skip: top traders already selling,,,,no,no,,yes
@@ -267,3 +267,7 @@ ev_63526a928000b863,2026-12-03T10:02:53Z,2026-12-03T10:05:16Z,QCAT,9VcsCknWu1o8c
 ev_ed5232f9d8b527b7,2026-12-03T10:04:09Z,2026-12-03T10:05:16Z,tardigrade,9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v,,11,3,9472,7014,23075,2.251e-05,11366,22495,skip: under 1 FOMO traders,,,,yes,yes,44,yes
 ev_f0877bbfb7363747,2026-12-03T10:11:03Z,2026-12-03T10:15:21Z,QTC,Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8,RedCorvette technologically A215 BoughtEm,2,2,11803,6668,26134396,69.36,1875595,26168675,skip: top traders already selling,,,,yes,yes,,no
 ev_4717e5527fa845f3,2026-12-03T10:13:06Z,2026-12-03T10:15:21Z,PQI,C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6,_benjitrades,2,0,819,660,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
+ev_e6abda8a85042d01,2026-12-03T10:16:13Z,2026-12-03T10:20:20Z,TERMINUS,6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR,OptimusVibee chanchan42x,2,2,1952,474,182738,0.0001827,34273,182775,skip: coin is 803 min old,,,,no,yes,799,no
+ev_e13cb6c2f8aacc31,2026-12-03T10:18:12Z,2026-12-03T10:20:20Z,PQI,C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6,ohio_bull,2,0,1054,660,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
+ev_25cc965194bb9d4d,2026-12-03T10:18:24Z,2026-12-03T10:20:20Z,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,midmighty babycakez wenmoonler,2,2,1233,0,16881507,0.01688,495643,16881507,"skip: market cap $16,881,507 outside range",,,,no,no,,no
+ev_2d94062e11977f72,2026-12-03T10:19:34Z,2026-12-03T10:20:20Z,Decembear,53ghYQ39EREKC4rL2WfPDa3Pt7q6KDcMf11LDFvfpump,Naomixx,3,0,901,544,0,4.95e-06,0,4950,skip: only 0 top traders still holding,,,,no,no,,no
