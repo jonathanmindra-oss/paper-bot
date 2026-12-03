@@ -686,3 +686,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T22:25:30Z,2026-12-03T22:25:17Z,Shrincs,HkbQzP5zr4kzekfc6y19RtxxmePzqso1Ki5Vidn8pump,jup_trend,1.413e+05,,15995,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T22:25:30Z,2026-12-03T22:25:17Z,NUMMUS,9JK2U7aEkp3tWaFNuaJowWRgNys5DVaKGxWk73VT5ray,jup_trend,8.099e+05,,538599,yes,,,skip,already graduated
 2026-12-03T22:30:37Z,2026-12-03T22:30:25Z,CURVE,7ioeSgzfSKHMnpgfPpgRFsekMBGiu9oi6t6GeqYtNbbh,jup_trend,9.948e+04,,55626,yes,,,skip,already graduated
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,HAPPENS,Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump,soltracker,25.79,68.34,7580,no,,,skip,bonding curve only 68.34%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,FLOKIMAS,t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump,soltracker,11.97,67.4,7795,no,,,skip,bonding curve only 67.4%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,PQBVault,8VkSKcGVoUaFCfCrme6Rxf4ARw28qY9NZZkxG38Qpump,soltracker,8.908,66.23,8002,no,,,skip,bonding curve only 66.23%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,Anthropic,JaR5dUcTBiiDpzfXyy3PTctLyDBjg8jfPg5vB38pump,soltracker,14.32,60.27,6392,no,,,skip,bonding curve only 60.27%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,FIGHT,4BzV72nzNNVv8bQfCDQdH2T4FhkzpkKHxcvRqe4Epump,soltracker,10.59,57.75,5996,no,,,skip,bonding curve only 57.75%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,MIC,ER3crUokJTigKC37jafzi6MqbibcGJ8KXj8pX3ejf3jJ,soltracker,9.608,45.62,6444,no,,,skip,bonding curve only 45.62%
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,WORSE,7nrMnNUatrnxP86jh7cUW74RV9S4k1KSyWTevjJtpump,jup_trend,5.242,,59755,yes,,,skip,already graduated
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,QBTC,HTbsHaB9pmFHrSPe7HL6sCGHoTBD6H3cpLXQmavfpump,soltracker,14.52,78.39,10798,no,1.079e-05,0,skip,"market cap $10,798 outside range"
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,MIC,GVRo7wBio5RFmWF98G6s23pvSn7KvmRLUbJE4ToLpump,soltracker,8.267,77.63,15552,no,1.555e-05,0,BOUGHT,
+2026-12-03T22:40:35Z,2026-12-03T22:40:20Z,MAGICCAT,8RdCaeAdx1wXfrmhKK5a5TTZfPeWbnoeiimScnKnpump,soltracker,0.9837,77.29,9170,no,9.17e-06,0,skip,"market cap $9,170 outside range"
