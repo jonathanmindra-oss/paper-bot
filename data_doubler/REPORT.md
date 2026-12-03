@@ -1,11 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-03 10:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 10:41 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $102.89 (+2.9%) = cash $102.89 + open coins $0.00 (started $100.00)
-- Closed trades: 8 | wins 2 | win rate 25% | open 0
+- Account value: $102.82 (+2.8%) = cash $97.75 + open coins $5.07 (started $100.00)
+- Closed trades: 8 | wins 2 | win rate 25% | open 1
 - Profit: +$2.89 | average win +$14.87 | average loss -$4.47
 - How trades ended: stop loss 6, take profit 2
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| Quantcum | 12-03 10:41 | $5.14 | -1% | [DEX](https://dexscreener.com/solana/9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
