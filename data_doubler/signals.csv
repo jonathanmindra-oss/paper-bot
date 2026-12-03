@@ -590,3 +590,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T20:05:32Z,2026-12-03T20:05:20Z,FORTNITE,EvgydL5asp4m6sUkjqWETGikZ5nRMoQfoKHKBXsxNZ4c,jup_trend,6.735,,26493,yes,,,skip,already graduated
 2026-12-03T20:10:34Z,2026-12-03T20:10:20Z,QCAT,EosbW31T1WAQSiHUErogcaNHd8FBZDbjPPgQMJzXARNV,copytop,7.786e+04,,7124,yes,,,skip,already graduated
 2026-12-03T20:10:34Z,2026-12-03T20:10:20Z,SEYONG,Firp2wU7PSv1W2e7Y2tu26qxDM9x5bA9DUTUUa61QARs,jup_trend,4.984,,18579,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T20:15:35Z,2026-12-03T20:15:23Z,GTR,CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp,jup_trend,4.349e+05,,15557357,yes,,,skip,already graduated
