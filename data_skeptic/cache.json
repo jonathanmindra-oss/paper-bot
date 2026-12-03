@@ -1,22 +1,5 @@
 {
  "coins": {
-  "8RSCMKTPBBEEF24jfqHUzmMaFtJ4jko357AEJkuspump": {
-   "bundler_pct": "0.508",
-   "buys": "134",
-   "unique_buyers": "83",
-   "unique_ratio": "0.619",
-   "buy_cv": "1.37",
-   "same_size_share": "0.0597",
-   "dev_wallet": "J7W39EZHHauUmBHuGtEiGnxCFRbE2asL3h7ihB5S7iMd",
-   "dev_coins": "0",
-   "dev_rugs": "0",
-   "sniper_pct": "1.3",
-   "insider_pct": "0",
-   "t": "2026-12-03T08:35:34Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  },
   "oGW53GRbjcfJvhKVaDGEiygTTLbAwu57xwKKaJ2pump": {
    "bundler_pct": "0",
    "buys": "118",
@@ -157,11 +140,6 @@
   }
  },
  "devs": {
-  "J7W39EZHHauUmBHuGtEiGnxCFRbE2asL3h7ihB5S7iMd": {
-   "t": "2026-12-03T08:35:34Z",
-   "coins": 0,
-   "rugs": 0
-  },
   "ByGNVeyqLtUusxQ5GQVFbUYjRMVD7CqmRuR78QizEZ9o": {
    "t": "2026-12-03T09:10:36Z",
    "coins": 0,
