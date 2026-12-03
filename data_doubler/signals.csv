@@ -492,3 +492,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T18:05:36Z,2026-12-03T18:05:21Z,ACR,a4tNedA5cw71q4eWgf6QFnu4GdJuZvj9mxpmSpdpump,copytop,376,,3080,yes,,,skip,already graduated
 2026-12-03T18:05:36Z,2026-12-03T18:05:21Z,PQM,8QD88G1bSuig2NwVgcQsL8oKpQQyhkWGynxAqwgwpump,jup_trend,4.138,,57830,yes,,,skip,already graduated
 2026-12-03T18:05:36Z,2026-12-03T18:05:21Z,BOAR,5ohBqLgmccJstRhrFskitBYa7DtwQ13HZmFzH8Wepump,jup_trend,4.698e+05,,16829,yes,,,skip,already graduated
+2026-12-03T18:10:39Z,2026-12-03T18:10:23Z,DATACENTER,3a67JHqxYSyoc4Ndhkwz4nX9eog91tMiyzgRm86TA3y1,copytop,1.644e+05,,22938,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T18:10:39Z,2026-12-03T18:10:23Z,PYTHIA,CreiuhfwdWCN5mJbMJtA9bBpYQrQF2tCBuZwSPWfpump,jup_trend,1.018e+06,,100734,yes,,,skip,already graduated
+2026-12-03T18:10:39Z,2026-12-03T18:10:23Z,LASO,LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta,jup_trend,2.259e+05,,2376365,yes,,,skip,already graduated
