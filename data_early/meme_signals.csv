@@ -608,3 +608,8 @@ ev_4679a21a1eea9c7f,2026-12-03T17:36:11Z,2026-12-03T17:40:19Z,QNB,3cQVuD5niXiVrH
 ev_a67692a8f88266f1,2026-12-03T17:36:56Z,2026-12-03T17:40:19Z,QTC,FS4KJQx73pQQYHZBoVTB7skFtpCFPpyRVcENyittXrRr,sunnydog06,3,1,3379,2763,12162,,,,skip: only 1 top traders still holding,,,,no,no,,yes
 ev_c7f44217a2b46216,2026-12-03T17:37:37Z,2026-12-03T17:40:19Z,QUANTUM,56ysyK7LmKxwtSEfmitpJEi6vv341UcUXRVGYHkfumPT,heat,5,2,22090,15737,48470,6.723e-05,19017,67231,skip: top traders already selling,,,,yes,yes,16,yes
 ev_076d5663e3115621,2026-12-03T17:33:49Z,2026-12-03T17:40:19Z,QTC,CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW,,4,1,8884,5572,35319,3.191e-05,13139,31916,skip: under 1 FOMO traders,,,,yes,yes,-0,yes
+ev_95d6a889444c473a,2026-12-03T17:38:30Z,2026-12-03T17:45:20Z,BITCOPE,6VzYHHrBkkkHzWiGsgB1P8UEswfhNgX8zZdsx3qRpump,staticc nova6,4,1,1582,1788,4444,4.444e-06,0,4444,skip: only 1 top traders still holding,,,,no,no,,yes
+ev_d42a3b3706271aaf,2026-12-03T17:39:25Z,2026-12-03T17:45:20Z,SWOLF,HwJyyniKKDRLXxjRSzyLtpvxzqecqrhrbcSbKRm7STNK,kederrac,2,1,16103,6552,266423,0.0002665,43139,266593,skip: only 1 top traders still holding,,,,yes,yes,79715,no
+ev_323cda1a0517e147,2026-12-03T17:40:16Z,2026-12-03T17:45:20Z,LMEOW,476MWyHnzcUc2jAnBxdqVBFZpArT3VGGwPsUHjnjA3GC,pointfarmcap s226,3,3,12186,9319,255594,0.0002555,42423,255594,skip: top traders already selling,,,,yes,yes,127152,yes
+ev_e15a190b94a18688,2026-12-03T17:40:48Z,2026-12-03T17:45:20Z,QNB,3cQVuD5niXiVrHdVP7qQvdBgdv3Aj5P6AqBvnAXGoYLi,TheCount_,4,4,1217,675,0,,,,skip: top traders already selling,,,,no,no,,no
+ev_1be7f1d81f842c09,2026-12-03T17:43:56Z,2026-12-03T17:45:20Z,QUANTUM,56ysyK7LmKxwtSEfmitpJEi6vv341UcUXRVGYHkfumPT,heat,7,4,27501,17806,45101,4.986e-05,16660,49861,skip: top traders already selling,,,,yes,yes,22,yes
