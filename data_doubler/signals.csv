@@ -105,3 +105,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T07:05:36Z,2026-12-03T07:05:22Z,MINECRAFT2,14Z7uXkaNRBn8MTyLwgFLA4cz6hfiNoMGJZrGqD1pump,jup_trend,9.67,,30280,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T07:10:42Z,2026-12-03T07:10:27Z,AWZF,DqY1TBva4NTfWkH1gW7DtTVJwQHwksJfQsBU8dFtV1Xt,copytop,7.922e+04,,6947,yes,,,skip,already graduated
 2026-12-03T07:10:42Z,2026-12-03T07:10:27Z,meowl,8ryRQD6jWfxnSdvvVbQ8Tzwo1NgGP7w1X1nQPpb4pump,jup_trend,8.249e+05,,240305,yes,,,skip,already graduated
+2026-12-03T07:20:35Z,2026-12-03T07:20:21Z,Warren,8uZ1W1pMjWs9nBK8dqkHCSHpwj8xBNpg2HHSf2tipump,copytop,2.403,,29785,yes,,,skip,already graduated
+2026-12-03T07:20:35Z,2026-12-03T07:20:21Z,KING,4u1xmmG794nNLg3qCFb8ZSek9BAcoNua1ZYcskZrpump,jup_trend,3.836e+05,,19326,yes,,,skip,already graduated
