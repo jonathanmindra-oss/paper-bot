@@ -1,13 +1,13 @@
 # Coinbase trend rules - backtest
 
-Run on: 2026-12-02
+Run on: 2026-12-03
 
-Period: 2026-02-16 to 2026-12-01 (289 days), $50 start, 0.90% fee per trade.
+Period: 2026-02-17 to 2026-12-02 (289 days), $50 start, 0.90% fee per trade.
 
 | | Trend rules | Buy and hold |
 |---|---|---|
-| End value | $48.88 | $42.14 |
-| Return | -2.2% | -15.7% |
+| End value | $48.88 | $41.16 |
+| Return | -2.2% | -17.7% |
 | Worst drop from a high | -18.2% | -38.9% |
 | Trades | 18 | 3 |
 | Days holding any coin | 54% | 100% |
