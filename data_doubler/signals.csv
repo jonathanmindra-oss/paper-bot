@@ -1637,3 +1637,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,BUFFETT,564hyUdxYS3EohWSq1NqPdxnyr6TViCQFK5cab9kpump,copytop,2.922,,18835,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,Warren,51DeQHkRTepAcxaXSkGeg97oNUJ9CY5AgTMTxbDhpump,copytop,3.755,,31536,yes,,,skip,already graduated
 2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,GTA6 Coin,GDLTNz7avfaH4Yc4iumr2rusDYM2nc8iLYA24LsBpump,copytop,4.222,,16778,yes,,,skip,already graduated
+2026-12-03T03:50:35Z,2026-12-03T03:50:21Z,MARS,DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump,copytop,3.087,,340591,yes,,,skip,already graduated
+2026-12-03T03:50:35Z,2026-12-03T03:50:21Z,TAMBO,D4LMebqQTP7pj4rC8erLZwVfixoPxUKtM2UntxH5oxgy,copytop,6.604,,15194,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T03:50:35Z,2026-12-03T03:50:21Z,S3ND,7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump,jup_trend,5.604,,32934,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
