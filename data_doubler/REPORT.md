@@ -1,18 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-03 22:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 22:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $88.01 (-12.0%) = cash $69.22 + open coins $18.79 (started $100.00)
+- Account value: $90.91 (-9.1%) = cash $69.22 + open coins $21.69 (started $100.00)
 - Closed trades: 23 | wins 5 | win rate 22% | open 4
 - Profit: -$13.46 | average win +$10.57 | average loss -$3.69
 - How trades ended: stop loss 17, take profit 5, time limit 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| ELON | 12-03 22:05 | $4.33 | +25% | [DEX](https://dexscreener.com/solana/HM24UCT63qQ1kpJUsvD6md2VbVpbF9JbPyzNxKik37Sj) |
+| ELON | 12-03 22:05 | $4.33 | +87% | [DEX](https://dexscreener.com/solana/HM24UCT63qQ1kpJUsvD6md2VbVpbF9JbPyzNxKik37Sj) |
 | ZCOIN | 12-03 22:05 | $4.33 | +7% | [DEX](https://dexscreener.com/solana/N5kBV8QNbC1WjdGhxtoAQCPhaovjVeuS3hrkXFNpump) |
-| ZCOIN | 12-03 22:05 | $4.33 | +2% | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
-| ZCOIN | 12-03 22:05 | $4.33 | +3% | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
+| ZCOIN | 12-03 22:05 | $4.33 | +3% | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
+| ZCOIN | 12-03 22:05 | $4.33 | +7% | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
