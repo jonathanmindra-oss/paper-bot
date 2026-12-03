@@ -1634,3 +1634,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T03:40:32Z,2026-12-03T03:40:18Z,PQC,7zKdb1u2Ld45fviBKAG5adz4Pm9roCg4TGCzeiD2ev4j,jup_trend,13.93,,24139,yes,,,skip,already graduated
 2026-12-03T03:40:32Z,2026-12-03T03:40:18Z,BLK,BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf,jup_trend,1.444e+05,,119672,yes,,,skip,already graduated
 2026-12-03T03:40:32Z,2026-12-03T03:40:18Z,Y2K,7voKerVHPvbXde3bEpyNcdodVEufq17tW6eZLUUkpump,jup_trend,3.849e+05,,498764,yes,,,skip,already graduated
+2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,BUFFETT,564hyUdxYS3EohWSq1NqPdxnyr6TViCQFK5cab9kpump,copytop,2.922,,18835,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,Warren,51DeQHkRTepAcxaXSkGeg97oNUJ9CY5AgTMTxbDhpump,copytop,3.755,,31536,yes,,,skip,already graduated
+2026-12-03T03:45:36Z,2026-12-03T03:45:22Z,GTA6 Coin,GDLTNz7avfaH4Yc4iumr2rusDYM2nc8iLYA24LsBpump,copytop,4.222,,16778,yes,,,skip,already graduated
