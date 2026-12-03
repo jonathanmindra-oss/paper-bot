@@ -1,23 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-03 22:30 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 22:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $84.06 (-15.9%) = cash $70.35 + open coins $13.71 (started $100.00)
-- Closed trades: 24 | wins 5 | win rate 21% | open 3
-- Profit: -$16.66 | average win +$10.57 | average loss -$3.66
-- How trades ended: stop loss 18, take profit 5, time limit 1
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| ZCOIN | 12-03 22:05 | $4.33 | +7% | [DEX](https://dexscreener.com/solana/N5kBV8QNbC1WjdGhxtoAQCPhaovjVeuS3hrkXFNpump) |
-| ZCOIN | 12-03 22:05 | $4.33 | +4% | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
-| ZCOIN | 12-03 22:05 | $4.33 | +7% | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
+- Account value: $72.01 (-28.0%) = cash $72.01 + open coins $0.00 (started $100.00)
+- Closed trades: 27 | wins 5 | win rate 19% | open 0
+- Profit: -$27.99 | average win +$10.57 | average loss -$3.68
+- How trades ended: stop loss 21, take profit 5, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-03 12:30 | HOLD | -$2.93 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump) |
-| 12-03 13:00 | QuPad | -$2.61 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump) |
-| 12-03 14:10 | qOMPUTE | -$5.02 | stop loss (-93%) | [DEX](https://dexscreener.com/solana/AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump) |
 | 12-03 15:50 | INO | -$2.63 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump) |
 | 12-03 16:50 | FIGHT | -$4.56 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/587ZvrjtJYVx5gXbGopwqqfv6Gv6F66eAzNisCVdpump) |
 | 12-03 17:35 | BITCOPE | -$1.98 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
@@ -30,5 +21,8 @@ Updated 2026-12-03 22:30 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 21:15 | ITT | -$3.98 | stop loss (-83%) | [DEX](https://dexscreener.com/solana/HHoRgAYtSgwKhEkZMgdV5tC7nK9MuZKsZrd6XWJgpump) |
 | 12-03 21:45 | QUBIT | -$3.41 | stop loss (-75%) | [DEX](https://dexscreener.com/solana/DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump) |
 | 12-03 22:30 | ELON | -$3.20 | stop loss (-73%) | [DEX](https://dexscreener.com/solana/HM24UCT63qQ1kpJUsvD6md2VbVpbF9JbPyzNxKik37Sj) |
+| 12-03 22:35 | ZCOIN | -$3.79 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/N5kBV8QNbC1WjdGhxtoAQCPhaovjVeuS3hrkXFNpump) |
+| 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
+| 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
