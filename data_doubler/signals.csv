@@ -1608,3 +1608,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T02:55:31Z,2026-12-03T02:55:17Z,Karma,EdN7mEndu6esJox7WxDdPhGZhmhYkFN9bTgsAxnNpump,jup_trend,7.706e+05,,23474,yes,,,skip,already graduated
 2026-12-03T02:55:31Z,2026-12-03T02:55:17Z,VAULT,Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump,soltracker,16.01,83.91,20102,no,2.01e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-03T02:55:31Z,2026-12-03T02:55:17Z,BURN,3tYJtKntNjZRKVHRWqg1sVVTWWTVikkGACuCR62jpump,soltracker,1.378,75.1,10641,no,1.064e-05,0,skip,"market cap $10,641 outside range"
+2026-12-03T03:00:35Z,2026-12-03T03:00:24Z,MOTHER,3S8qX1MsMqRbiwKg2cQyx7nis1oHMgaCuc9c4VfvVdPN,jup_trend,1.322e+06,,195980,yes,,,skip,already graduated
