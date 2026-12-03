@@ -1,13 +1,13 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 09:40 UTC. Fake money only.
+Updated 2026-12-03 09:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
 - Account value: $100.00 (+0.0%) = cash $100.00 + open coins $0.00 (started $100.00)
 - Closed trades: 0 | wins 0 | open 0
 
-**Alert scorecard** (101 FOMO alerts logged, 0 bought; 62 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (102 FOMO alerts logged, 0 bought; 62 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -49,8 +49,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 62 | -13% | -28% | - | - | - | - |
 | skip: liquidity only $… | 24 | -29% | -40% | - | - | - | - |
+| skip: top traders already selling | 23 | -33% | -50% | - | - | - | - |
 | skip: market cap $… outside range | 22 | +4% | +0% | - | - | - | - |
-| skip: top traders already selling | 22 | -33% | -50% | - | - | - | - |
 | skip: only … top traders still holding | 17 | +3% | -5% | - | - | - | - |
 | skip: coin is … min old | 14 | -9% | -16% | - | - | - | - |
 | skip: no DEX Screener price yet | 2 | - | - | - | - | - | - |
@@ -59,7 +59,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $45.72 (-8.6%)
+- Buy and hold: $45.86 (-8.3%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md

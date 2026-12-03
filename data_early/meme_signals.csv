@@ -254,3 +254,6 @@ ev_0179ad33d57bf316,2026-12-03T09:34:07Z,2026-12-03T09:35:21Z,STONK,6GmAFSYs4gk3
 ev_f5917fafddc9bb4d,2026-12-03T09:33:12Z,2026-12-03T09:35:21Z,q/acc,4N3f4AdRYXfK8zSpm8mvNd1paYuYa4D6dbbqjbuh8ypo,,5,4,11207,5400,45434,4.371e-05,16919,43715,skip: under 1 FOMO traders,,,,yes,yes,63,yes
 ev_1abddbee14069cbd,2026-12-03T09:36:36Z,2026-12-03T09:40:18Z,QTC,Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8,RedCorvette technologically BoughtEm,4,3,15479,7048,24702174,65.51,1802618,24715395,"skip: market cap $24,715,395 outside range",,,,yes,yes,,no
 ev_da3a341f6d1b0332,2026-12-03T09:36:05Z,2026-12-03T09:40:18Z,q/acc,4N3f4AdRYXfK8zSpm8mvNd1paYuYa4D6dbbqjbuh8ypo,,4,3,9305,4189,39385,4.1e-05,16610,41002,skip: under 1 FOMO traders,,,,yes,yes,66,yes
+ev_fd040c13e5038921,2026-12-03T09:42:59Z,2026-12-03T09:45:18Z,PQB,54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD,kimchi1ix shimona00,2,2,2385,1291,40019,3.874e-05,12747,38741,skip: top traders already selling,,,,no,yes,1921,yes
+ev_219e22a88e16df78,2026-12-03T09:44:23Z,2026-12-03T09:45:18Z,PQI,C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6,_benjitrades,2,1,642,326,0,,,,skip: only 1 top traders still holding,,,,no,no,,no
+ev_1f5a89f75bfb0882,2026-12-03T09:42:08Z,2026-12-03T09:45:18Z,SOLQ,kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ,,5,0,789,1342,44791,4.354e-05,13098,43544,skip: under 1 FOMO traders,,,,no,yes,25,no
