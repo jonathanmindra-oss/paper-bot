@@ -119,3 +119,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T07:25:35Z,2026-12-03T07:25:20Z,COGE,BhAvqe1imcqQNC6WGWgveUkBacZ7jpAVftiNGDY9bonk,jup_trend,9.756,,18250,yes,,,skip,already graduated
 2026-12-03T07:25:35Z,2026-12-03T07:25:20Z,baton,8zTU8H7LkmRxXvYptP9LUMt86DfCN3szLAEjL7kCpump,soltracker,0.7789,77.67,10149,no,1.014e-05,0,skip,"market cap $10,149 outside range"
 2026-12-03T07:25:35Z,2026-12-03T07:25:20Z,SPC,25SmkSHXCTupt353rU7hYrd4rAfUokKKUUe39iP1pump,soltracker,10.36,74.77,8987,no,8.987e-06,0,skip,"market cap $8,987 outside range"
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,SI,9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump,copytop,1.559e+04,,15567,yes,,,skip,already graduated
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,KASPA,UKbXwN3ySC2jP5p9TyQ91yXYXmnnDsjiZQ55QCqpump,copytop,1.109e+06,,113664,yes,,,skip,already graduated
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,POLLY,7MCgYMzq3fov6oERdtTMAYbN2U9LZrrSYS1MBhjixZFr,jup_trend,1.205e+05,,169033,yes,,,skip,already graduated
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,Clussy,nWnDYs4dR57Cek8nsK1W8iWEqKiKZE1hW1CLvP3pump,jup_trend,1.632e+05,,22445,yes,,,skip,already graduated
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,ELGATO,F47vvwFYuLioQsqEVAjqdY6Yihc8wVRiUcfHGcBR9XUs,jup_trend,1.562e+06,,37958,yes,,,skip,already graduated
+2026-12-03T07:30:40Z,2026-12-03T07:30:26Z,REA,8uZieiVy2AanCpYkfxR1quKSbzPKuMUaNYwQ61mrT3iu,jup_trend,7.942e+04,,14052,yes,,,skip,already graduated
