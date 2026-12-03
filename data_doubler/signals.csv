@@ -148,3 +148,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,Jarvis,9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT,copytop,7.875e+04,,17325,yes,,,skip,already graduated
 2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,QOOMER,GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f,copytop,22.51,,6270,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T08:30:39Z,2026-12-03T08:30:24Z,CNDL,9dXSV8VWuYvGfTzqvkBeoFwH9ihVTybDuWo5VaJPCNDL,jup_trend,4.141e+05,,951230,yes,,,skip,already graduated
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,Grok AI,4oGvX43UPuzs1HQgKAJSfQUn2KmonHApvkoC3vnRpump,soltracker,25.19,94.84,20880,no,,,skip,coin is 25 min old
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,PQCMINE,PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine,soltracker,25.52,79.52,11127,no,,,skip,coin is 26 min old
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,MOTION,5FZRzSaCZQQjgxcHhnknTAe4xcSiZqSoKg8NjX7opump,soltracker,14.87,62.41,6380,no,,,skip,bonding curve only 62.41%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,QUANTA,AKADJQJtqj8u1yrG9729dRMqnjoVqyNjTpMkZ89ipump,soltracker,2.702,62.06,8235,no,,,skip,bonding curve only 62.06%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,XI,5tXNH4hRoTBR9qjD3gEJjxqWQFiYX3AXX9jLMx9Gpump,soltracker,14.17,58.32,5810,no,,,skip,bonding curve only 58.32%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,BUFFETT,J5nqPNHHHohp1aWUVby4DjRoQNG9FVjkzTAQNkJQpump,soltracker,12.05,58.01,5739,no,,,skip,bonding curve only 58.01%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,KittyQ,G7R8ZrbabidG356amhSgVoXnCrCns7cFMiJRTWKkpump,soltracker,2.169,43.07,3186,no,,,skip,bonding curve only 43.07%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,Boris,ETbKNpePESXUEK7qQAsFEeHfeUiayDRYS8Mghfnrpump,soltracker,310.5,41.63,3931,no,,,skip,bonding curve only 41.63%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,BLOCH,DBNk3c1BTTYbAMdGegzLN88SfoVBUyiHQfn8gHSXpump,soltracker,9.452,41.44,3664,no,,,skip,bonding curve only 41.44%
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,q/acc,4N3f4AdRYXfK8zSpm8mvNd1paYuYa4D6dbbqjbuh8ypo,jup_trend,44.39,,49204,yes,,,skip,already graduated
+2026-12-03T08:35:34Z,2026-12-03T08:35:19Z,PQCP,8RSCMKTPBBEEF24jfqHUzmMaFtJ4jko357AEJkuspump,soltracker,14.76,82.74,12690,no,1.268e-05,0,BOUGHT,
