@@ -1,14 +1,18 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 13:25 UTC. Fake money only.
+Updated 2026-12-03 13:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $105.69 (+5.7%) = cash $105.69 + open coins $0.00 (started $100.00)
-- Closed trades: 3 | wins 1 | open 0
+- Account value: $105.60 (+5.6%) = cash $99.35 + open coins $6.25 (started $100.00)
+- Closed trades: 3 | wins 1 | open 1
 - Profit: +$5.69 | average win +$11.52 | average loss -$2.92
 - Profit without the single best trade: -$5.83
 - How trades ended: stop loss 2, take profit 1
+
+| Holding | Bought (UTC) | In | Now |
+|---|---|---|---|
+| BPAD | 12-03 13:30 | $6.34 | -1% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -16,12 +20,12 @@ Updated 2026-12-03 13:25 UTC. Fake money only.
 | 12-03 11:45 | QAL | +$11.52 | take profit (+203%) |
 | 12-03 11:50 | PRUNCE | -$3.16 | stop loss (-53%) |
 
-**Alert scorecard** (289 FOMO alerts logged, 3 bought; 90 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (293 FOMO alerts logged, 4 bought; 91 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 233 | -21% | -20% | 29% | -18% | -21% |
-| 6 hours | 103 | -7% | -21% | 39% | - | -7% |
+| 6 hours | 111 | -6% | -21% | 40% | - | -6% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -33,9 +37,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 119 | -20% | -17% | 33% |
 | 1 hour | Graduated | 205 | -12% | -15% | 33% |
 | 1 hour | Still bonding | 28 | -87% | -100% | 4% |
-| 6 hours | Trending | 51 | -14% | -25% | 39% |
-| 6 hours | Not trending | 52 | +1% | -17% | 38% |
-| 6 hours | Graduated | 96 | +0% | -17% | 42% |
+| 6 hours | Trending | 56 | -12% | -24% | 41% |
+| 6 hours | Not trending | 55 | -0% | -19% | 38% |
+| 6 hours | Graduated | 104 | -0% | -17% | 42% |
 | 6 hours | Still bonding | 7 | -100% | -100% | 0% |
 | 24 hours | Trending | 0 | - | - | - |
 | 24 hours | Not trending | 0 | - | - | - |
@@ -48,8 +52,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 87 | -14% | -22% | 32% |
 | 1 hour | Not copycat | 146 | -25% | -19% | 27% |
-| 6 hours | Copycat | 32 | -8% | -40% | 34% |
-| 6 hours | Not copycat | 71 | -6% | -16% | 41% |
+| 6 hours | Copycat | 37 | -7% | -36% | 35% |
+| 6 hours | Not copycat | 74 | -6% | -15% | 42% |
 | 24 hours | Copycat | 0 | - | - | - |
 | 24 hours | Not copycat | 0 | - | - | - |
 
@@ -57,11 +61,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 90 | -3% | -38% | -54% | -57% | - | - |
-| skip: only … top traders still holding | 73 | -24% | -26% | +24% | -5% | - | - |
+| skip: under … FOMO traders | 91 | -3% | -38% | -55% | -57% | - | - |
+| skip: only … top traders still holding | 74 | -24% | -26% | +18% | -5% | - | - |
 | skip: top traders already selling | 66 | -35% | -56% | -17% | -37% | - | - |
-| skip: coin is … min old | 63 | -4% | -14% | -9% | -20% | - | - |
-| skip: market cap $… outside range | 60 | -4% | -2% | +10% | +16% | - | - |
+| skip: coin is … min old | 63 | -4% | -14% | -8% | -20% | - | - |
+| skip: market cap $… outside range | 62 | -4% | -2% | +11% | +16% | - | - |
 | skip: liquidity only $… | 15 | -78% | -100% | -89% | -100% | - | - |
 | skip: no DEX Screener price yet | 5 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 4 | +1% | +1% | - | - | - | - |
