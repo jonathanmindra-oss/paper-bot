@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 21:05 UTC. Fake money only.
+Updated 2026-12-03 21:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -14,7 +14,7 @@ Updated 2026-12-03 21:05 UTC. Fake money only.
 |---|---|---|---|
 | 12-03 15:10 | LMEOW | -$5.55 | stop loss (-55%) |
 
-**Alert scorecard** (322 FOMO alerts logged, 1 bought; 115 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (324 FOMO alerts logged, 1 bought; 117 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -55,9 +55,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 115 | -10% | -19% | -26% | -31% | - | - |
-| skip: market cap $… outside range | 78 | -0% | -1% | +7% | +5% | - | - |
-| skip: coin is … min old | 64 | -6% | -6% | -9% | -13% | - | - |
+| skip: under … FOMO traders | 117 | -10% | -19% | -26% | -31% | - | - |
+| skip: market cap $… outside range | 79 | -0% | -1% | +7% | +5% | - | - |
+| skip: coin is … min old | 65 | -6% | -6% | -9% | -13% | - | - |
 | skip: top traders already selling | 64 | -30% | -30% | -42% | -67% | - | - |
 | skip: only … top traders still holding | 63 | -43% | -49% | -33% | -57% | - | - |
 | skip: liquidity only $… | 44 | -27% | -47% | -38% | -49% | - | - |
@@ -69,7 +69,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $46.68 (-6.6%)
+- Buy and hold: $46.55 (-6.9%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
