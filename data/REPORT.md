@@ -1,13 +1,13 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 12:20 UTC. Fake money only.
+Updated 2026-12-03 12:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
 - Account value: $100.00 (+0.0%) = cash $100.00 + open coins $0.00 (started $100.00)
 - Closed trades: 0 | wins 0 | open 0
 
-**Alert scorecard** (132 FOMO alerts logged, 0 bought; 67 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (134 FOMO alerts logged, 0 bought; 67 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -50,9 +50,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 67 | -6% | -18% | -31% | -27% | - | - |
 | skip: market cap $… outside range | 35 | +3% | -1% | +22% | +21% | - | - |
+| skip: liquidity only $… | 26 | -32% | -41% | -11% | +0% | - | - |
 | skip: top traders already selling | 26 | -34% | -46% | -24% | -24% | - | - |
-| skip: liquidity only $… | 25 | -32% | -41% | -11% | +0% | - | - |
-| skip: coin is … min old | 21 | -9% | -11% | +19% | +16% | - | - |
+| skip: coin is … min old | 22 | -9% | -11% | +19% | +16% | - | - |
 | skip: only … top traders still holding | 21 | -2% | -10% | +52% | -13% | - | - |
 | skip: no DEX Screener price yet | 2 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 2 | +1% | +1% | - | - | - | - |
@@ -61,7 +61,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $44.72 (-10.6%)
+- Buy and hold: $44.52 (-11.0%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
