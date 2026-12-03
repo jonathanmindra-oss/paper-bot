@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 10:05 UTC. Fake money only.
+Updated 2026-12-03 10:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -54,7 +54,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 72 | +16% | -31% | - | - | - | - |
+| skip: under … FOMO traders | 72 | +14% | -29% | - | - | - | - |
 | skip: top traders already selling | 51 | -31% | -55% | - | - | - | - |
 | skip: only … top traders still holding | 50 | -12% | -20% | - | - | - | - |
 | skip: coin is … min old | 46 | -4% | -17% | - | - | - | - |
