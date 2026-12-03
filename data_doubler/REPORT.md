@@ -1,16 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-03 17:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 17:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $95.48 (-4.5%) = cash $86.06 + open coins $9.42 (started $100.00)
-- Closed trades: 14 | wins 3 | win rate 21% | open 2
-- Profit: -$4.38 | average win +$13.40 | average loss -$4.05
-- How trades ended: stop loss 11, take profit 3
+- Account value: $93.99 (-6.0%) = cash $88.36 + open coins $5.63 (started $100.00)
+- Closed trades: 15 | wins 3 | win rate 20% | open 1
+- Profit: -$6.86 | average win +$13.40 | average loss -$3.92
+- How trades ended: stop loss 12, take profit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| BITCOPE | 12-03 17:15 | $4.78 | -1% | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
-| PUMP | 12-03 17:15 | $4.78 | -1% | [DEX](https://dexscreener.com/solana/BQyWmBrTw9VVtzg5RxwJQHcqE4aiUjHLePfiUshxpump) |
+| BITCOPE | 12-03 17:15 | $4.78 | +18% | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
@@ -28,5 +27,6 @@ Updated 2026-12-03 17:15 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 14:10 | qOMPUTE | -$5.02 | stop loss (-93%) | [DEX](https://dexscreener.com/solana/AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump) |
 | 12-03 15:50 | INO | -$2.63 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump) |
 | 12-03 16:50 | FIGHT | -$4.56 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/587ZvrjtJYVx5gXbGopwqqfv6Gv6F66eAzNisCVdpump) |
+| 12-03 17:20 | PUMP | -$2.48 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/BQyWmBrTw9VVtzg5RxwJQHcqE4aiUjHLePfiUshxpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
