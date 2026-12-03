@@ -545,3 +545,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T18:55:33Z,2026-12-03T18:55:19Z,Warren,5W7EYZLWCW1NLVQmjyoJBZixG2WyXwPkB2ftWToapump,soltracker,2.22,86.16,13882,no,1.388e-05,0,BOUGHT,
 2026-12-03T18:55:33Z,2026-12-03T18:55:19Z,QC,HX5Hvvw8mGAdUrszXRzN6J7s4bLJ5r5gxog3fQR1x5jW,soltracker,12.03,77.76,8569,no,,,skip,no DEX Screener price yet
 2026-12-03T18:55:33Z,2026-12-03T18:55:19Z,COMB,BwCEL2qPRTW5zMkabfXrTJea6GHBVLNUpomBrYzqpump,soltracker,3.72,72.86,8720,no,8.719e-06,0,skip,"market cap $8,720 outside range"
+2026-12-03T19:00:45Z,2026-12-03T19:00:32Z,LAYOOO,9sfCHMLWSVy6MD6zr7pR1gD3qbT7C6K1E3dMf2ZBpump,jup_trend,1.867e+05,,107935,yes,,,skip,already graduated
