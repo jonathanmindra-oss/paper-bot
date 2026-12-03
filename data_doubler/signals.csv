@@ -263,3 +263,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,commodity,Cdm7kKtC3qEzFSUG3trAVRCP5B4FyPwHb3WPmQb8jwLK,copytop,4.775,,2064,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,DEPLAY,4MPGEXpxmi51CC1y57uP6rJ3SKUPvtca8m3tzLgQcBLV,jup_trend,7.527e+05,,38440,yes,,,skip,already graduated
 2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,Dunesday,DYHLASz36ZcWs6M5kuDp1EGk6wzEjhe5SUmCP87zpump,jup_trend,1.173e+05,,35889,yes,,,skip,already graduated
+2026-12-03T12:15:37Z,2026-12-03T12:15:22Z,QUBIT,ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit,copytop,8.004e+04,,10943,yes,,,skip,already graduated
+2026-12-03T12:15:37Z,2026-12-03T12:15:22Z,OPCAT,Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB,jup_trend,14.71,,12238,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T12:15:37Z,2026-12-03T12:15:22Z,tremp,FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv,jup_trend,1.454e+06,,114197,yes,,,skip,already graduated
+2026-12-03T12:15:37Z,2026-12-03T12:15:22Z,XAUM,5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB,jup_trend,4.453e+05,,5841934,yes,,,skip,already graduated
+2026-12-03T12:15:37Z,2026-12-03T12:15:22Z,FLOYDAI,J7tYmq2JnQPvxyhcXpCDrvJnc9R5ts8rv7tgVHDPsw7U,jup_trend,1.383e+06,,137488,yes,,,skip,already graduated
