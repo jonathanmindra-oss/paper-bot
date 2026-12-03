@@ -209,3 +209,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T10:10:33Z,2026-12-03T10:10:24Z,zero,4C1pdX1UuDNEGpVD7bahPrGDjKMA2spY9jRvWapjkbDf,soltracker,5.961,42.88,3828,no,,,skip,bonding curve only 42.88%
 2026-12-03T10:10:33Z,2026-12-03T10:10:24Z,EPEP,GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump,jup_trend,6.394,,28749,yes,,,skip,already graduated
 2026-12-03T10:10:33Z,2026-12-03T10:10:24Z,Swan,FG2Ryr7vAzTbpusCfvDHe3VdcZzxTu8iGrdbCzW6ybpU,soltracker,7.1,82.96,12801,no,1.28e-05,0,BOUGHT,
+2026-12-03T10:15:36Z,2026-12-03T10:15:24Z,Zoe,7n8kRipxAQBfpGQtcGA2AbkM2HASSVCzqZ5F3QEopump,jup_trend,1.549e+05,,22730,yes,,,skip,already graduated
+2026-12-03T10:15:36Z,2026-12-03T10:15:24Z,DCA,AXQyzYRdk6ebp3VdwSNNNFR5Ssm5rMVTP84EEg98pump,jup_trend,5.033e+05,,23291,yes,,,skip,already graduated
