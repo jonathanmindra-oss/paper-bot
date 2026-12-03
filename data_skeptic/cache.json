@@ -1,0 +1,47 @@
+{
+ "coins": {
+  "dLP3JvfpGZCCcF3vM9UgFeNwCpEj2pqW33usr1ypump": {
+   "bundler_pct": "0",
+   "buys": "144",
+   "unique_buyers": "130",
+   "unique_ratio": "0.903",
+   "buy_cv": "1.39",
+   "same_size_share": "0.0764",
+   "dev_wallet": "6mmGFP4CxeQ7T57GUAsDVsLKFGt8akE239gtS4JAe4xv",
+   "dev_coins": "0",
+   "dev_rugs": "0",
+   "sniper_pct": "7.94",
+   "insider_pct": "0",
+   "t": "2026-12-03T06:20:38Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
+  },
+  "9BUiVm4tPWcHVPni6Eg9mAZr3yGwA1XHdn2h4xNLpump": {
+   "bundler_pct": "6.18",
+   "buys": "",
+   "unique_buyers": "",
+   "unique_ratio": "",
+   "buy_cv": "",
+   "same_size_share": "",
+   "dev_wallet": "",
+   "dev_coins": "",
+   "dev_rugs": "",
+   "sniper_pct": "9.96",
+   "insider_pct": "0",
+   "t": "2026-12-03T06:20:40Z",
+   "flagged": true,
+   "rules": "bundlers",
+   "reasons": [
+    "bundlers hold 6.2% of supply (over 5%)"
+   ]
+  }
+ },
+ "devs": {
+  "6mmGFP4CxeQ7T57GUAsDVsLKFGt8akE239gtS4JAe4xv": {
+   "t": "2026-12-03T06:20:38Z",
+   "coins": 0,
+   "rugs": 0
+  }
+ }
+}

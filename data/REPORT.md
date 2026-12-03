@@ -1,13 +1,13 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 06:15 UTC. Fake money only.
+Updated 2026-12-03 06:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
 - Account value: $100.00 (+0.0%) = cash $100.00 + open coins $0.00 (started $100.00)
 - Closed trades: 0 | wins 0 | open 0
 
-**Alert scorecard** (36 FOMO alerts logged, 0 bought; 20 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (40 FOMO alerts logged, 0 bought; 20 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -49,16 +49,16 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 20 | -34% | -34% | - | - | - | - |
 | skip: liquidity only $… | 15 | -9% | -4% | - | - | - | - |
-| skip: top traders already selling | 8 | - | - | - | - | - | - |
-| skip: only … top traders still holding | 6 | -21% | -21% | - | - | - | - |
-| skip: coin is … min old | 5 | -29% | -29% | - | - | - | - |
-| skip: market cap $… outside range | 2 | - | - | - | - | - | - |
+| skip: top traders already selling | 9 | - | - | - | - | - | - |
+| skip: only … top traders still holding | 7 | -21% | -21% | - | - | - | - |
+| skip: coin is … min old | 6 | -29% | -29% | - | - | - | - |
+| skip: market cap $… outside range | 3 | - | - | - | - | - | - |
 
 ## Coinbase trend rules
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $47.29 (-5.4%)
+- Buy and hold: $47.41 (-5.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
