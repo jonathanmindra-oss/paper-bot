@@ -1578,3 +1578,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T01:50:32Z,2026-12-03T01:50:20Z,Groktimus,7ACjHwYkhaqiq27GAyfG2k8MZgsES4HGKsH4Rs2Zpump,soltracker,24.4,51.65,5227,no,,,skip,bonding curve only 51.65%
 2026-12-03T01:50:32Z,2026-12-03T01:50:20Z,Qmine,G31XxJvZe2YQU3SExQSTFnCQPZTVeMSD4wxKtTpWmine,soltracker,2.621,43.79,4111,no,,,skip,bonding curve only 43.79%
 2026-12-03T01:50:32Z,2026-12-03T01:50:20Z,XBOX,HsnuPUTuG3UkK8zzZHPmPGTsxuTAEwnqRM5uxjvppump,soltracker,6.304,42.98,3977,no,,,skip,bonding curve only 42.98%
+2026-12-03T01:55:33Z,2026-12-03T01:55:19Z,toeken,8FWGvfYzG7tBXQaQgtReAyxsTfwhG1fHJHEU6vPbSTNK,copytop,15.14,,7722,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T01:55:33Z,2026-12-03T01:55:19Z,URCOIN,CGMVxtvLpjMarSRRq6adrx7px4ducKqSp1yhf94ZA847,copytop,1.745e+05,,13774,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T01:55:33Z,2026-12-03T01:55:19Z,GTA6 Coin,Awmp1fSKgbY4rK4XJ9kMNSTqqHbxxGAAUVZkfELkpump,copytop,2.515,,2001,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
