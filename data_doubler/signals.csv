@@ -1548,3 +1548,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T01:00:39Z,2026-12-03T01:00:27Z,weenie,Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp,copytop+jup_trend,10.34,,30225,yes,,,skip,already graduated
 2026-12-03T01:10:42Z,2026-12-03T01:10:30Z,CCP,2dnL9L5UUftuUHBzUw8Ri5Pr1fCnMa8m6S4RJaMMcXWM,jup_trend,23.29,,8596,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T01:15:28Z,2026-12-03T01:15:21Z,CIGR,3P6WB3hifQ9Z38Ja5qNuaETkgstJUWmP6vf58aYupump,jup_trend,1.403e+05,,10809751,yes,,,skip,already graduated
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,forma,Aj266TibTkzLXRUqs9qAFXdmMFkkaRR2BxWe6tznpump,soltracker,22.48,78.94,11447,no,,,skip,coin is 22 min old
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,2027,45cu1NtoBLZ2kiFB2aQ1wAFZHRAx81EAWMQQuKf6pump,soltracker,21.29,73.23,9406,no,,,skip,coin is 21 min old
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,NAN,3eYrJo19rdLNZ7BCbt7p39h3HTNHc9NiDSEu1jM9pump,soltracker,26.99,69.48,8395,no,,,skip,bonding curve only 69.48%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,slopcloud,xoj7wpT4QgmqTLCppWZgXuk4Kbtg6RT1LZJXUafpump,soltracker,34.88,65.57,4854,no,,,skip,bonding curve only 65.57%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,CDARS,H4DH579vwdNuBSH42swLwtbFBBidKbLGu1GevDkGpump,soltracker,995.1,53.71,5491,no,,,skip,bonding curve only 53.71%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,Danielle,EGE5K93nTqEQJ8dahn6KYKfqNrtKBGrW6jskrvzBpump,soltracker,8.277,52.08,5230,no,,,skip,bonding curve only 52.08%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,Merlin,9FzCGE6gStWMoF9tUqWCoYyCAvAAr6hwnNk3CM2upump,soltracker,9.161,46.3,4568,no,,,skip,bonding curve only 46.3%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,forma,HQbNx6mEMwsnLtSBYu8DPTvqXkktCgrSdHVQcLkZKwi7,soltracker,10.79,45.52,4503,no,,,skip,bonding curve only 45.52%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,CHUSD,Bj8MUPUgKomcZnJV2DcMrMDQqZ18EBCMHe7m7EUpump,soltracker,0.4772,44.46,5531,no,,,skip,bonding curve only 44.46%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,鬼猫,7A1mFLK8Xz4Q7kYLPEPwEUbzFApRSf8fS997H9Fjpump,soltracker,36.04,43.93,2667,no,,,skip,bonding curve only 43.93%
+2026-12-03T01:20:28Z,2026-12-03T01:20:18Z,Dab,FccpJJCZ5r9h8EVZmZgmqNzKSidjrqcp3MnKvGjpump,soltracker,46.84,40.32,3881,no,,,skip,bonding curve only 40.32%
