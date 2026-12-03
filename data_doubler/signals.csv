@@ -1,3 +1,6 @@
 time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated,price,liquidity,decision,reason
 2026-12-03T05:15:33Z,2026-12-03T05:15:21Z,BNKR,5YfBLGhU7k5YDcfMUjNmftv7crbZCHoh2shScZVXnbKo,copytop+jup_trend,7.938e+04,,26218,yes,,,skip,already graduated
 2026-12-03T05:20:39Z,2026-12-03T05:20:27Z,Cockroach,EuXmwrSj6rAPMwqdG7tM3wrJWwvS9yvxQNo2uHj2pump,jup_trend,5.992e+05,,19105,yes,,,skip,already graduated
+2026-12-03T05:25:32Z,2026-12-03T05:25:19Z,SPCX,6ypA337BbsJG33yoBUsLXvt9c4PH6QJ7EhAvhiBmpump,jup_trend,3.605e+05,,37698,yes,,,skip,already graduated
+2026-12-03T05:25:32Z,2026-12-03T05:25:19Z,Clude,AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump,jup_trend,4.062e+05,,183378,yes,,,skip,already graduated
+2026-12-03T05:25:32Z,2026-12-03T05:25:19Z,MCAT,H9pPKejchJ9LCWpb1P8p4BmrjzCFARUmA7XtJK4pVhCZ,jup_trend,1.071e+05,,56036,yes,,,skip,already graduated
