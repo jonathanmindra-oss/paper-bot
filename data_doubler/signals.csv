@@ -1655,3 +1655,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T04:00:41Z,2026-12-03T04:00:26Z,PQC,4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj,soltracker,2.153,81.75,14806,no,1.48e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-03T04:20:38Z,2026-12-03T04:20:23Z,SCHLONG,HhXe2PbtXQHzZ5Ch46MBXf7rEbMgnYsCGaEhktyKGZNT,copytop,1.015e+05,,15805,yes,,,skip,already graduated
 2026-12-03T04:25:33Z,2026-12-03T04:25:18Z,TARD,HHVRwYW5oco4iQxhcNuZfuPEHBp6XsX6gypzrD23TyAD,copytop,8.315,,12090,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,IF,GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT,copytop,5.335e+04,,13024,yes,,,skip,already graduated
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,PQD,CWY5nv23DJ14FrvbBKxEaCJeoQqT1tuciSyt5recnbht,soltracker,22.52,77.47,23903,no,,,skip,coin is 23 min old
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,PQC,CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP,soltracker,11.05,68.11,8032,no,,,skip,bonding curve only 68.11%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,BUFFVAULT,GzMPZKKvkaQ3pNR7iXP1h2t9EJiEZAgx7E37fqwdpump,soltracker,41.54,60.12,6437,no,,,skip,bonding curve only 60.12%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,LENS,B8YRBkPLZyCzwYAR5tVEMFmaBjUaRduktbtLcBZ7pump,soltracker,3.253,55.18,5462,no,,,skip,bonding curve only 55.18%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,SOPRANOS,6BiLWSmppHRLsdkEgrNBcwZJda2m3c6dZtqvWsEmpump,soltracker,20.72,53.01,5351,no,,,skip,bonding curve only 53.01%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,Kattobu,6fLBzuAMCJm8LKFK48GN6xdguL6wN2iqy2A2e9GDpump,soltracker,12.04,49.21,4196,no,,,skip,bonding curve only 49.21%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,?,6rjVTZTafBSNqAGo2dwmCmShyvGHVW89GG7YZ9zhpump,soltracker,641.4,49.07,4839,no,,,skip,bonding curve only 49.07%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,QCAT,JykdDKZiHP5tKRbs9CQjJ1c6GEC7u1zMycUXRQNpump,soltracker,2.92,48.44,5643,no,,,skip,bonding curve only 48.44%
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,BeastMr,AgB1Yjb3EwJUcAiFAEDTVv1e5uQ4j8rmgS522oappump,soltracker,5.315,95.96,23515,no,2.351e-05,0,skip,bet $1.99 is under the $2 minimum buy
+2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,QEPE,CMQGJSuCj3nRCaCu2oPDTMj6KNSAa49DDNA4zKEipump,soltracker,9.832,81.87,13195,no,1.319e-05,0,skip,bet $1.99 is under the $2 minimum buy
