@@ -587,3 +587,6 @@ ev_78bdbc5609dabeff,2026-12-03T17:14:33Z,2026-12-03T17:15:26Z,LMEOW,476MWyHnzcUc
 ev_be913ce7d286311a,2026-12-03T17:14:56Z,2026-12-03T17:15:26Z,PUMP,BQyWmBrTw9VVtzg5RxwJQHcqE4aiUjHLePfiUshxpump,sunnydog06,2,2,1257,354,0,1.195e-05,0,11956,skip: liquidity only $0,,,,no,no,,no
 ev_1dadc3843300ea37,2026-12-03T17:15:53Z,2026-12-03T17:20:22Z,BITCOPE,8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump,0xsneakky redzzk1 xfilesboy,4,2,7377,3207,41412,4.395e-05,16934,43952,BOUGHT,,,,no,yes,0,yes
 ev_e82e440b771a93a8,2026-12-03T17:18:25Z,2026-12-03T17:20:22Z,BITCOPE,6vHJZkPoLZdooUymgdVAwSDMBxgMfgFQykAtqbTvsndp,prevaile,4,1,3475,1665,0,5.86e-06,0,5860,skip: only 1 top traders still holding,,,,no,no,,yes
+ev_be848c275b31730d,2026-12-03T17:22:27Z,2026-12-03T17:25:14Z,BITCOPE,6vHJZkPoLZdooUymgdVAwSDMBxgMfgFQykAtqbTvsndp,prevaile,4,2,3926,2478,5904,5.854e-06,0,5855,skip: top traders already selling,,,,no,no,,yes
+ev_9cf154b2b84d6cbd,2026-12-03T17:22:54Z,2026-12-03T17:25:14Z,QTC,FS4KJQx73pQQYHZBoVTB7skFtpCFPpyRVcENyittXrRr,sunnydog06,2,1,3049,1864,0,,,,skip: only 1 top traders still holding,,,,no,no,,yes
+ev_0db1967132d5ea17,2026-12-03T17:22:58Z,2026-12-03T17:25:14Z,56ysyK7L,56ysyK7LmKxwtSEfmitpJEi6vv341UcUXRVGYHkfumPT,,3,3,5069,2369,68826,7.77e-05,19976,77708,skip: under 1 FOMO traders,,,,yes,yes,1,no
