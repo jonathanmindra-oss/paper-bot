@@ -724,3 +724,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T23:10:36Z,2026-12-03T23:10:21Z,PQM,5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump,soltracker,13.77,77.04,11117,no,1.111e-05,0,skip,"market cap $11,117 outside range"
 2026-12-03T23:15:34Z,2026-12-03T23:15:21Z,HITLER,DG4kNDDBNtGvRPq4VrL4sgQ8yYhyHafL8WAMY7vhpump,jup_trend,2.851e+05,,39438,yes,,,skip,already graduated
 2026-12-03T23:20:34Z,2026-12-03T23:20:21Z,SC,BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK,jup_trend,33.2,,21456,yes,,,skip,already graduated
+2026-12-03T23:25:40Z,2026-12-03T23:25:26Z,42,FibMHnUpDLQGtg51rWZotvRX2yp45SewAU4KrCNcpump,copytop,3.022e+04,,6558,yes,,,skip,already graduated
+2026-12-03T23:25:40Z,2026-12-03T23:25:26Z,PORTALS,PRTLSwfLzpVGSAQiUfXEenJkq1cwTsEcsn1hPL9zwwg,jup_trend,6.423e+05,,1486868,yes,,,skip,already graduated
+2026-12-03T23:25:40Z,2026-12-03T23:25:26Z,ZDOG,58eo3pKwDZ2GKT2XvRumuns6RustWyvqtgfyubA3kYAJ,jup_trend,9.953e+04,,6625,yes,,,skip,already graduated
