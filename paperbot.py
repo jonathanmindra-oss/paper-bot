@@ -13,7 +13,8 @@ paperbot.py - two crypto PAPER-trading bots. Fake money only.
      Scored against simply buying and holding the same coins.
 
 No wallet, no API keys needed, no real orders. It reads public data and
-writes CSV logs into the data/ folder.
+writes CSV logs into the data/ folder. Right before each meme paper buy it asks
+skeptic.py (optional SOLANATRACKER_KEY; logs to data_skeptic/); a block is a skip.
 
 Usage:
   python3 paperbot.py all        # what the schedule runs: memes + coinbase + report
@@ -81,8 +82,8 @@ DATA_DIR = Path(os.environ.get("PAPERBOT_DATA") or Path(__file__).resolve().pare
 COPYTOP_API = os.environ.get("COPYTOP_API", "https://copy.top/v1")   # free, no key needed
 DEX_API = os.environ.get("DEX_API", "https://api.dexscreener.com")
 JUP_API = os.environ.get("JUP_API", "https://lite-api.jup.ag")  # free, no key; ~0.5 req/s
-MEME_START_BANKROLL = _env("MEME_START_BANKROLL", 50.0)
-MEME_BET = _env("MEME_BET", 0.10)                       # 10% of bankroll per coin ($5 to start)
+MEME_START_BANKROLL = _env("MEME_START_BANKROLL", 100.0)
+MEME_BET = _env("MEME_BET", 0.10)                       # 10% of bankroll per coin ($10 to start)
 MEME_MAX_OPEN = int(_env("MEME_MAX_OPEN", 5))           # at most 5 coins at once
 MEME_MIN_TOP_TRADERS = int(_env("MEME_MIN_TOP_TRADERS", 2))  # alert needs 2+ top traders buying
 MEME_MIN_FOMO_BUYERS = int(_env("MEME_MIN_FOMO_BUYERS", 2))  # ...and 2+ of the buyers are FOMO traders
@@ -260,6 +261,33 @@ def notify(text):
 # --------------------------------------------------------------------------
 # Meme bot: copy FOMO top traders
 # --------------------------------------------------------------------------
+
+def buy_amount(bankroll, cash):
+    """USD to put in: MEME_BET of bankroll, floored at MEME_MIN_BUY when cash allows."""
+    usd = min(bankroll * MEME_BET, cash)
+    if usd < MEME_MIN_BUY <= cash:
+        return MEME_MIN_BUY
+    return usd
+
+
+def skeptic_gate(mint, symbol, q):
+    """Last check before a paper buy (skeptic.py). None = buy; else a skip reason.
+
+    Never raises: if skeptic.py is missing or errors, the buy goes ahead and the
+    problem is logged (skeptic fails open by default).
+    """
+    bot = {"data": "main", "data_early": "quick"}.get(DATA_DIR.name, DATA_DIR.name)
+    try:
+        import skeptic
+        allowed, reasons, _ = skeptic.check(bot, mint, {
+            "symbol": symbol, "price": (q or {}).get("price"), "mcap": (q or {}).get("mcap")})
+    except Exception as e:
+        log(f"  skeptic: no data (skeptic unavailable: {type(e).__name__}); buy allowed")
+        return None
+    if allowed:
+        return None
+    return "skeptic: " + "; ".join(reasons or ["blocked"])
+
 
 def copytop_alerts(since):
     """Confluence alerts from copy.top (several top traders bought the same coin).
@@ -659,12 +687,14 @@ def run_memes():
             reason = "bought it recently"
         elif len(holding) >= MEME_MAX_OPEN:
             reason = f"already holding {MEME_MAX_OPEN} coins"
-        elif min(bankroll * MEME_BET, cash) < MEME_MIN_BUY:
+        elif cash < MEME_MIN_BUY:
             reason = f"bet ${min(bankroll * MEME_BET, cash):.2f} is under the ${MEME_MIN_BUY:g} minimum buy"
         else:
             reason = None
         if reason is None:
-            usd = min(bankroll * MEME_BET, cash)
+            reason = skeptic_gate(mint, sym, q)   # all buy rules passed; skeptic gets the last word
+        if reason is None:
+            usd = buy_amount(bankroll, cash)
             fee = meme_fee(usd)
             entry = q["price"] * (1 + MEME_SLIPPAGE)
             trades.append(dict(

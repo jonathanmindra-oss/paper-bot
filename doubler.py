@@ -11,8 +11,11 @@ Every run (the workflow calls it after the tracker):
   4. Write data_doubler/ (trades, signals, state, status, REPORT.md).
 
 It only reads data_tracker/; it never writes it, and it never touches data/,
-data_early/, paperbot.py or tracker.py. Lookups are optional: a failure skips
-that coin or that exit check and the run keeps going. Standard library only.
+data_early/, paperbot.py or tracker.py. Right before each paper buy it asks
+skeptic.py (which logs to data_skeptic/). In watch mode a would-block still
+buys; in block mode a skeptic hit is a normal skip. Lookups are optional: a
+failure skips that coin or that exit check and the run keeps going. Standard
+library only.
 No wallet, no keys, no real orders.
 """
 
@@ -118,6 +121,32 @@ def notify(text):
         urlopen(req, timeout=10).read()
     except Exception:
         log("telegram failed")
+
+
+def buy_amount(bankroll, cash):
+    """USD to put in: BET of bankroll, floored at MIN_BUY when cash allows."""
+    usd = min(bankroll * BET, cash)
+    if usd < MIN_BUY <= cash:
+        return MIN_BUY
+    return usd
+
+
+def skeptic_gate(mint, symbol, q):
+    """Last check before a paper buy (skeptic.py). None = buy; else a skip reason.
+
+    Never raises: if skeptic.py is missing or errors, the buy goes ahead and the
+    problem is logged (skeptic fails open by default).
+    """
+    try:
+        import skeptic
+        allowed, reasons, _ = skeptic.check("doubler", mint, {
+            "symbol": symbol, "price": (q or {}).get("price"), "mcap": (q or {}).get("mcap")})
+    except Exception as e:
+        log(f"skeptic: no data (skeptic unavailable: {type(e).__name__}); buy allowed")
+        return None
+    if allowed:
+        return None
+    return "skeptic: " + "; ".join(reasons or ["blocked"])
 
 
 def sell_result(reason):
@@ -530,7 +559,7 @@ def decide_buy(row, quote, now, holding, n_open, bankroll, cash):
         return "already holding it", age
     if n_open >= MAX_OPEN:
         return f"already holding {MAX_OPEN} coins", age
-    if min(bankroll * BET, cash) < MIN_BUY:
+    if cash < MIN_BUY:
         return f"bet ${min(bankroll * BET, cash):.2f} is under the ${MIN_BUY:g} minimum buy", age
     return None, age
 
@@ -623,7 +652,9 @@ def run():
             continue
         sym = (q or {}).get("symbol") or row.get("symbol") or (mint or "")[:6]
         if reason is None:
-            usd = min(bankroll * BET, cash)
+            reason = skeptic_gate(mint, sym, q)   # all buy rules passed; skeptic gets the last word
+        if reason is None:
+            usd = buy_amount(bankroll, cash)
             fee = fee_on(usd)
             entry = q["price"] * (1 + SLIPPAGE)
             trades.append(dict(

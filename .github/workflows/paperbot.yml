@@ -26,6 +26,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           COPYTOP_KEY: ${{ secrets.COPYTOP_KEY }}
+          SOLANATRACKER_KEY: ${{ secrets.SOLANATRACKER_KEY }}   # skeptic.py's last check before a buy
           PAPERBOT_VARS: ${{ toJSON(vars) }}   # repo Variables override the settings in paperbot.py
           MEME_MAX_MCAP: "1000000"
         run: python3 paperbot.py all
@@ -34,6 +35,7 @@ jobs:
         if: always()
         env:
           COPYTOP_KEY: ${{ secrets.COPYTOP_KEY }}
+          SOLANATRACKER_KEY: ${{ secrets.SOLANATRACKER_KEY }}   # skeptic.py's last check before a buy
           PAPERBOT_DATA: data_early
           MEME_MIN_MCAP: "20000"
           MEME_MIN_LIQUIDITY: "5000"
@@ -62,14 +64,30 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SOLANATRACKER_KEY: ${{ secrets.SOLANATRACKER_KEY }}   # skeptic.py's last check before a buy
         run: python3 doubler.py
+
+      - name: Skeptic outcomes (price 1h / 6h after each check; DEX Screener only)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 skeptic.py --update-outcomes
+
+      - name: Daily review (one Telegram message a day, first run after 8 AM PT)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 reviewer.py
 
       - name: Save the logs back to the repo
         if: always()
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          for d in data data_early data_tracker data_doubler; do
+          for d in data data_early data_tracker data_doubler data_skeptic data_reviewer; do
             if [ -d "$d" ]; then git add "$d"; fi
           done
           if git diff --cached --quiet; then
