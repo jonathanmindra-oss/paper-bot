@@ -183,3 +183,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T09:25:39Z,2026-12-03T09:25:25Z,Suki,3teWkCgy2JN8FsNmCZJq22nSqpLZPRS9YyhX4Evxpump,copytop,17.78,,32530,yes,,,skip,already graduated
 2026-12-03T09:25:39Z,2026-12-03T09:25:25Z,REVS,EyWrMXBb5DXppWs5uNa6repSEDoDSachbjeixU9KREVS,jup_trend,1.135e+05,,62950,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T09:35:38Z,2026-12-03T09:35:24Z,NECTAR,Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump,copytop,3.315,,5680,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,BUNKER,52b9rBRgFYFZg8jkF4USJt1aJeWBwDWz7KNG9YY69n8q,copytop,6.804,,6126,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,tgcat,3WSTu6AnzakHdpeUB9YikaraWgbTTBh8y99w1cM9pump,copytop+soltracker,2.904,52.42,5282,no,,,skip,bonding curve only 52.42%
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,Warren,ASL4qcemSAqdwtmGfKku5v4HHkubsU6kCMqFxRigpump,copytop,4.071,,31155,yes,,,skip,already graduated
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,fiat,75c1hDXuPsw6UHbNec6tAecbnFVXmesKZoo8XicCaAUF,soltracker,1.588,49.17,8256,no,,,skip,bonding curve only 49.17%
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,STREAM,STREAMribRwybYpMmSYoCsQUdr6MZNXEqHgm7p1gu9M,jup_trend,1.051e+06,,1420695,yes,,,skip,already graduated
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,HEHE,YzR2Qd8A8JZdBRw8Q31V1KvRn6rWysPFiY369tkpump,soltracker,6.56,94.18,19999,no,1.999e-05,0,BOUGHT,
+2026-12-03T09:40:36Z,2026-12-03T09:40:21Z,Tail,EKVkBdmWB5r8RhnocvX3mUahmtbbyW8smbSDTvZxtK4C,soltracker,9.344,76.67,9835,no,9.835e-06,0,skip,"market cap $9,835 outside range"
