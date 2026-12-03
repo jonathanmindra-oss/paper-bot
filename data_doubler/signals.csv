@@ -279,3 +279,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T12:30:43Z,2026-12-03T12:30:29Z,Geeg,2eftuch5KcLywnnJqChBHM4Zk3kcdXZ3EUbmVFWNpump,copytop,6.419,,1889,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T12:30:43Z,2026-12-03T12:30:29Z,GMICHI,7KJ72c9LSXAy7uF3gwpD5sUwU3WaUCsc4TocZ4JzsyEu,jup_trend,1.078e+05,,64723,yes,,,skip,already graduated
 2026-12-03T12:35:38Z,2026-12-03T12:35:26Z,Qsol,EcDXsGagB6t3d15VZnfTCY8yjqNJLvSHh6onfTzTpump,copytop,1.006e+06,,8564,yes,,,skip,already graduated
+2026-12-03T12:45:33Z,2026-12-03T12:45:20Z,TICKET,Dbx8J3FQnRHR1QE6AyNX9nxeC6sxdmiBZSbVL58Vpump,copytop,6.819,,3220,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T12:45:33Z,2026-12-03T12:45:20Z,WOTS,Ajhbfwj3NPbkANJV5JxYV5pP1R4GQyyC3jFkuC26pump,copytop,10.77,,13813,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T12:45:33Z,2026-12-03T12:45:20Z,jobcat,BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump,jup_trend,9.002,,18774,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
