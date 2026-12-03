@@ -1,18 +1,19 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 13:45 UTC. Fake money only.
+Updated 2026-12-03 13:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $105.53 (+5.5%) = cash $99.35 + open coins $6.18 (started $100.00)
-- Closed trades: 3 | wins 1 | open 1
+- Account value: $103.16 (+3.2%) = cash $93.01 + open coins $10.15 (started $100.00)
+- Closed trades: 3 | wins 1 | open 2
 - Profit: +$5.69 | average win +$11.52 | average loss -$2.92
 - Profit without the single best trade: -$5.83
 - How trades ended: stop loss 2, take profit 1
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| BPAD | 12-03 13:30 | $6.34 | -2% |
+| BPAD | 12-03 13:30 | $6.34 | -38% |
+| EWGqAdHA | 12-03 13:50 | $6.34 | -1% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -20,7 +21,7 @@ Updated 2026-12-03 13:45 UTC. Fake money only.
 | 12-03 11:45 | QAL | +$11.52 | take profit (+203%) |
 | 12-03 11:50 | PRUNCE | -$3.16 | stop loss (-53%) |
 
-**Alert scorecard** (304 FOMO alerts logged, 4 bought; 93 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (307 FOMO alerts logged, 5 bought; 94 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -61,14 +62,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 93 | -2% | -34% | -52% | -45% | - | - |
-| skip: only … top traders still holding | 78 | -24% | -26% | +10% | -17% | - | - |
+| skip: under … FOMO traders | 94 | -2% | -34% | -52% | -45% | - | - |
+| skip: only … top traders still holding | 79 | -24% | -26% | +10% | -17% | - | - |
 | skip: top traders already selling | 68 | -32% | -56% | -17% | -37% | - | - |
 | skip: market cap $… outside range | 65 | -4% | -2% | +8% | +16% | - | - |
 | skip: coin is … min old | 64 | -4% | -14% | -9% | -21% | - | - |
 | skip: liquidity only $… | 16 | -78% | -100% | -89% | -100% | - | - |
 | skip: no DEX Screener price yet | 5 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 4 | +1% | +1% | - | - | - | - |
+| skip: top traders only bought $… | 5 | +1% | +1% | - | - | - | - |
 
 ## Coinbase trend rules
 
