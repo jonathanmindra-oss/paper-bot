@@ -1667,3 +1667,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,BeastMr,AgB1Yjb3EwJUcAiFAEDTVv1e5uQ4j8rmgS522oappump,soltracker,5.315,95.96,23515,no,2.351e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-03T04:35:33Z,2026-12-03T04:35:19Z,QEPE,CMQGJSuCj3nRCaCu2oPDTMj6KNSAa49DDNA4zKEipump,soltracker,9.832,81.87,13195,no,1.319e-05,0,skip,bet $1.99 is under the $2 minimum buy
 2026-12-03T04:40:35Z,2026-12-03T04:40:21Z,PqSC,3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump,copytop,7.979,,19455,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T04:45:36Z,2026-12-03T04:45:22Z,BRAVO,BjFcaSPgxVmeX8RtmT4suLqDoRpB9smHtg7aRBJagpad,copytop,2.259e+04,,20225,yes,,,skip,already graduated
+2026-12-03T04:45:36Z,2026-12-03T04:45:22Z,NTH,DLPbyGn84wQpzE9uhdVn47ubnZdUXYnJrQzdysqPu9az,copytop,9.701,,6734,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T04:45:36Z,2026-12-03T04:45:22Z,QEPE,9hmMNLtDeY8Y7Xj5a32vAwWH8xEz6HwxQkE5agq1Jcip,jup_trend,7.829e+04,,17754,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
