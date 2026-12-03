@@ -1,15 +1,11 @@
 # Doubler paper bot
 
-Updated 2026-12-03 12:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 13:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $110.36 (+10.4%) = cash $104.92 + open coins $5.44 (started $100.00)
-- Closed trades: 10 | wins 3 | win rate 30% | open 1
-- Profit: +$10.44 | average win +$13.40 | average loss -$4.25
-- How trades ended: stop loss 7, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| QuPad | 12-03 12:55 | $5.52 | -1% | [DEX](https://dexscreener.com/solana/81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump) |
+- Account value: $107.83 (+7.8%) = cash $107.83 + open coins $0.00 (started $100.00)
+- Closed trades: 11 | wins 3 | win rate 27% | open 0
+- Profit: +$7.83 | average win +$13.40 | average loss -$4.05
+- How trades ended: stop loss 8, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
@@ -23,5 +19,6 @@ Updated 2026-12-03 12:55 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 10:15 | Swan | -$2.75 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/FG2Ryr7vAzTbpusCfvDHe3VdcZzxTu8iGrdbCzW6ybpU) |
 | 12-03 10:55 | Quantcum | +$10.48 | take profit (+210%) | [DEX](https://dexscreener.com/solana/9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN) |
 | 12-03 12:30 | HOLD | -$2.93 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump) |
+| 12-03 13:00 | QuPad | -$2.61 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
