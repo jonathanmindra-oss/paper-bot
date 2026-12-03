@@ -416,3 +416,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T16:15:37Z,2026-12-03T16:15:22Z,PQC Panic,9escRbf4VwBK34JTmC2SHvg4xVhF7WqxS2aitSkZpump,soltracker,4.918,42.05,4052,no,,,skip,bonding curve only 42.05%
 2026-12-03T16:15:37Z,2026-12-03T16:15:22Z,QFUD,9pb91N4ogXRWezs4nhq6DzrAj38MXVaVRcjH2SGDpump,soltracker,14.96,41.51,3969,no,,,skip,bonding curve only 41.51%
 2026-12-03T16:15:37Z,2026-12-03T16:15:22Z,Honeytoken,HD2rh3kRLmGRYetxgYjaGqEhrkK21vdoeq1JJ1kJpump,soltracker,4.068,78.62,18231,no,,,skip,no DEX Screener price yet
+2026-12-03T16:20:36Z,2026-12-03T16:20:22Z,KAIRO,2DXemUpGsp6RH3AzsV5EmmqomA5ki5SmikTnT2oBkair,copytop,72.02,,3626,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T16:20:36Z,2026-12-03T16:20:22Z,LMEOW,6YP6zY5rqEivSoceBJNWingGuRHJwECNH88rWTWfLoat,copytop,3.71e+04,,13194,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T16:20:36Z,2026-12-03T16:20:22Z,PQC,6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2,copytop,495.3,,3628,yes,,,skip,already graduated
