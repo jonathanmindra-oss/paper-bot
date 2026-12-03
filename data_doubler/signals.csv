@@ -322,3 +322,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T13:35:34Z,2026-12-03T13:35:20Z,QI,pn5xgc6vJxh45urmMEuHB92sh774CobmWddm9NNpump,copytop,4.624,,191221,yes,,,skip,already graduated
 2026-12-03T13:35:34Z,2026-12-03T13:35:20Z,qOMPUTE,DBctGRhzjhY1SZZ5bqQpDWwnKBR6pptje4Lwn2wypump,copytop,5.724,,1829,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T13:40:34Z,2026-12-03T13:40:22Z,qOMPUTE,5XD2KcjzKbn3RDK53eBsvPop1Pn9bQVrETgPTtyzpump,copytop,5.678,,1807,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T13:45:34Z,2026-12-03T13:45:22Z,qOMPUTE,AHspS5dcgQhLAAY4M89XjBNNu7uVdizf4p4st74epump,copytop,8.1,,1794,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T13:45:34Z,2026-12-03T13:45:22Z,Pear,H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump,copytop,9.266,,19480,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T13:45:34Z,2026-12-03T13:45:22Z,Anza,G5x6jhetGFxb8KiA7hRbBq725KUE4yiSxtddR8E7pump,jup_trend,3.638e+05,,16917,yes,,,skip,already graduated
