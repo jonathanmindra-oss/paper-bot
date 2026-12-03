@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 23:40 UTC. Fake money only.
+Updated 2026-12-03 23:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -15,7 +15,7 @@ Updated 2026-12-03 23:40 UTC. Fake money only.
 | 12-03 15:10 | LMEOW | -$5.55 | stop loss (-55%) |
 | 12-03 21:35 | OPCAT | +$24.45 | take profit (+266%) |
 
-**Alert scorecard** (391 FOMO alerts logged, 2 bought; 152 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (394 FOMO alerts logged, 2 bought; 152 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -57,8 +57,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 152 | -12% | -20% | -34% | -35% | - | - |
-| skip: top traders already selling | 93 | -29% | -29% | -43% | -68% | - | - |
-| skip: market cap $… outside range | 80 | -0% | -1% | +6% | +5% | - | - |
+| skip: top traders already selling | 95 | -29% | -29% | -43% | -68% | - | - |
+| skip: market cap $… outside range | 81 | -0% | -1% | +6% | +5% | - | - |
 | skip: only … top traders still holding | 76 | -49% | -60% | -38% | -60% | - | - |
 | skip: coin is … min old | 69 | -5% | -6% | -16% | -13% | - | - |
 | skip: liquidity only $… | 60 | -19% | -44% | -42% | -49% | - | - |
@@ -71,7 +71,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $47.12 (-5.8%)
+- Buy and hold: $47.15 (-5.7%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md

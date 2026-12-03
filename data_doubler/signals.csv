@@ -734,3 +734,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T23:35:34Z,2026-12-03T23:35:20Z,Leafy,DD3AC2Cmr5rXzJ6ErRHeryx3ASLVMhSBALiUqeKcpump,jup_trend,1.384e+05,,328000,yes,,,skip,already graduated
 2026-12-03T23:40:34Z,2026-12-03T23:40:20Z,OPCAT,5BKAyWEDm2f7cu5dm1dTb8E8gtDyhoatFGYQyiKQFXE,copytop,1.484e+05,,7553,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T23:40:34Z,2026-12-03T23:40:20Z,ZOG,EYeLhc4azq2qXG6YwX2Ape21NNC6vMkSoiP73gfvpump,copytop,103.8,,4535,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,Gemini,9gnoFZMcrBdR9L3SeSUGJmHq8iftfpuneUwogZFpump,soltracker,8.429,62.95,6736,no,,,skip,bonding curve only 62.95%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,JENSEN,7L1dfqCyMUtR4VWBbJ5MyqfPxw1Xzdkpz8Zfcavypump,soltracker,1.113,59.94,6225,no,,,skip,bonding curve only 59.94%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,OPTIMIST,6iQgEApaqkDt2H4eEdHDsxSMTL65KdEnQmC1BGTnpump,soltracker,9.563,57.9,4600,no,,,skip,bonding curve only 57.9%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,FIGHT,F7FVN3gnTf6X2K2ALpY2prETrDnfAxhGat7RzyXDpump,soltracker,25.04,57.67,5883,no,,,skip,bonding curve only 57.67%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,QUBIX,26mQdt7JgvwBErEqQKTgyrziapfEwKqJSQPNpLxgpump,soltracker,23.68,52.45,6503,no,,,skip,bonding curve only 52.45%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,Poop,9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw,soltracker,2.829,51.58,10426,no,,,skip,bonding curve only 51.58%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,Tesla Throne,EfFEpKCNyrV6efU1bUjeC47HxjwtzgfoXkhcJqSRpump,soltracker,29.54,46.76,4499,no,,,skip,bonding curve only 46.76%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,POOPCOIN,9qEYdxW33Pjph3UQMDpnqSabp3Nju7UykXc4EyDhpump,soltracker,5.563,44.94,6616,no,,,skip,bonding curve only 44.94%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,SQLANA,DWnP4trimGmdzCtxqKrajhNXZ3hzEZTVNrqJRkkgpump,soltracker,3.363,41.44,3530,no,,,skip,bonding curve only 41.44%
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,Gemini,qij8UHmPhYHZmJZf3ZEBh9zQqrgaLf6LcLjmLFnpump,soltracker,7.704,85.09,14017,no,1.401e-05,0,BOUGHT,
+2026-12-03T23:45:36Z,2026-12-03T23:45:21Z,hope,7ci5TAxFHDWfJemQWsdFKuZybNddCZMFWLt92kWCpump,soltracker,14.29,73.46,8730,no,8.729e-06,0,skip,"market cap $8,730 outside range"
