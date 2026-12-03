@@ -1,15 +1,11 @@
 # Doubler paper bot
 
-Updated 2026-12-03 15:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 15:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $102.73 (+2.7%) = cash $97.67 + open coins $5.06 (started $100.00)
-- Closed trades: 12 | wins 3 | win rate 25% | open 1
-- Profit: +$2.81 | average win +$13.40 | average loss -$4.16
-- How trades ended: stop loss 9, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| INO | 12-03 15:45 | $5.14 | -1% | [DEX](https://dexscreener.com/solana/9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump) |
+- Account value: $100.18 (+0.2%) = cash $100.18 + open coins $0.00 (started $100.00)
+- Closed trades: 13 | wins 3 | win rate 23% | open 0
+- Profit: +$0.18 | average win +$13.40 | average loss -$4.00
+- How trades ended: stop loss 10, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
@@ -25,5 +21,6 @@ Updated 2026-12-03 15:45 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 12:30 | HOLD | -$2.93 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump) |
 | 12-03 13:00 | QuPad | -$2.61 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump) |
 | 12-03 14:10 | qOMPUTE | -$5.02 | stop loss (-93%) | [DEX](https://dexscreener.com/solana/AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump) |
+| 12-03 15:50 | INO | -$2.63 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
