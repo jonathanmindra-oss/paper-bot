@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-03 17:30 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 17:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $91.44 (-8.6%) = cash $88.36 + open coins $3.08 (started $100.00)
-- Closed trades: 15 | wins 3 | win rate 20% | open 1
-- Profit: -$6.86 | average win +$13.40 | average loss -$3.92
-- How trades ended: stop loss 12, take profit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| BITCOPE | 12-03 17:15 | $4.78 | -35% | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
+- Account value: $91.16 (-8.8%) = cash $91.16 + open coins $0.00 (started $100.00)
+- Closed trades: 16 | wins 3 | win rate 19% | open 0
+- Profit: -$8.84 | average win +$13.40 | average loss -$3.77
+- How trades ended: stop loss 13, take profit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-03 06:25 | REKEY | -$4.38 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/dLP3JvfpGZCCcF3vM9UgFeNwCpEj2pqW33usr1ypump) |
 | 12-03 06:30 | SFC | +$24.01 | take profit (+492%) | [DEX](https://dexscreener.com/solana/9BUiVm4tPWcHVPni6Eg9mAZr3yGwA1XHdn2h4xNLpump) |
 | 12-03 06:55 | BUFFETT | -$5.42 | stop loss (-90%) | [DEX](https://dexscreener.com/solana/faTVqTQw2ekxxZhTxU1qzGpfRnyntBfaRNhPCkjpump) |
 | 12-03 08:45 | PQCP | -$3.92 | stop loss (-68%) | [DEX](https://dexscreener.com/solana/8RSCMKTPBBEEF24jfqHUzmMaFtJ4jko357AEJkuspump) |
@@ -27,6 +22,7 @@ Updated 2026-12-03 17:30 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 14:10 | qOMPUTE | -$5.02 | stop loss (-93%) | [DEX](https://dexscreener.com/solana/AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump) |
 | 12-03 15:50 | INO | -$2.63 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump) |
 | 12-03 16:50 | FIGHT | -$4.56 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/587ZvrjtJYVx5gXbGopwqqfv6Gv6F66eAzNisCVdpump) |
+| 12-03 17:35 | BITCOPE | -$1.98 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
 | 12-03 17:20 | PUMP | -$2.48 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/BQyWmBrTw9VVtzg5RxwJQHcqE4aiUjHLePfiUshxpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.

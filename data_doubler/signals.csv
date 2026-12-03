@@ -467,3 +467,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T17:25:31Z,2026-12-03T17:25:17Z,QUANTUM,56ysyK7LmKxwtSEfmitpJEi6vv341UcUXRVGYHkfumPT,jup_trend,5.072,,76242,yes,,,skip,already graduated
 2026-12-03T17:30:39Z,2026-12-03T17:30:25Z,Glow,CgWe8iwQdCjvSTPWRHDQTj8zhcn2WjJTLN9uwYE9pump,copytop,88.3,,2019,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T17:30:39Z,2026-12-03T17:30:25Z,Quant,8a7AQJ2cKcstVecBML6QNXgvkPH6igW1PMU9MdzWpump,jup_trend,4.113,,16813,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T17:35:35Z,2026-12-03T17:35:21Z,HONEY,CSKqNp6WRXKByQXmf7Y3ev4pkAUzE2XYgiB84v2G6wax,copytop,86.45,,3187,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T17:35:35Z,2026-12-03T17:35:21Z,QTC,CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW,jup_trend,13.71,,44933,yes,,,skip,already graduated
+2026-12-03T17:35:35Z,2026-12-03T17:35:21Z,Pepe,B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B,jup_trend,1.328e+06,,505472,yes,,,skip,already graduated
