@@ -260,3 +260,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T12:00:41Z,2026-12-03T12:00:32Z,Q*bert,BZMpCBZF9xzQFHwdYjhhqE6xnXeoqAQbrokuViorpump,copytop,4.407,,3663,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T12:00:41Z,2026-12-03T12:00:32Z,goldcoin,Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump,jup_trend,1.239e+04,,6274,yes,,,skip,already graduated
 2026-12-03T12:05:35Z,2026-12-03T12:05:23Z,MUSKCLAW,EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump,jup_trend,721,,89691,yes,,,skip,already graduated
+2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,commodity,Cdm7kKtC3qEzFSUG3trAVRCP5B4FyPwHb3WPmQb8jwLK,copytop,4.775,,2064,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,DEPLAY,4MPGEXpxmi51CC1y57uP6rJ3SKUPvtca8m3tzLgQcBLV,jup_trend,7.527e+05,,38440,yes,,,skip,already graduated
+2026-12-03T12:10:37Z,2026-12-03T12:10:22Z,Dunesday,DYHLASz36ZcWs6M5kuDp1EGk6wzEjhe5SUmCP87zpump,jup_trend,1.173e+05,,35889,yes,,,skip,already graduated
