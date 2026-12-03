@@ -1,6 +1,6 @@
 # Coin tracker
 
-Updated 2026-12-03 04:50 UTC. Tracking only: no trades, real or paper.
+Updated 2026-12-03 04:55 UTC. Tracking only: no trades, real or paper.
 
 - Coins logged: 3368 (each once, at first sight)
 - Scam filter: 2371 pass, 997 fail
@@ -14,7 +14,7 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | copytop | 480 | 467 | -2% | -28% | 422 | -44% | -57% | 302 | -46% | -68% | 32% of 471 | +88% |
-| jup_trend | 1617 | 1615 | -8% | -0% | 1565 | -11% | -2% | 1394 | -12% | -2% | 8% of 1615 | +58257% |
+| jup_trend | 1617 | 1615 | -8% | -0% | 1565 | -11% | -2% | 1394 | -12% | -2% | 9% of 1615 | +58257% |
 | soltracker | 1376 | 1356 | -10% | -50% | 1258 | -14% | -59% | 918 | -38% | -62% | 12% of 1356 | +135% |
 
 ### By on_fomo
@@ -42,4 +42,4 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | no | 1751 | 1718 | -9% | -46% | 1582 | -19% | -58% | 1148 | -38% | -62% | 17% of 1722 | +123% |
-| yes | 1617 | 1615 | -8% | -0% | 1565 | -11% | -2% | 1394 | -12% | -2% | 8% of 1615 | +58257% |
+| yes | 1617 | 1615 | -8% | -0% | 1565 | -11% | -2% | 1394 | -12% | -2% | 9% of 1615 | +58257% |
