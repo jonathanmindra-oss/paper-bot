@@ -1,16 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-03 09:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 09:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $110.14 (+10.1%) = cash $99.27 + open coins $10.87 (started $100.00)
+- Account value: $114.48 (+14.5%) = cash $99.27 + open coins $15.21 (started $100.00)
 - Closed trades: 4 | wins 1 | win rate 25% | open 2
 - Profit: +$10.29 | average win +$24.01 | average loss -$4.57
 - How trades ended: stop loss 3, take profit 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| MrBeast | 12-03 09:10 | $5.51 | -1% | [DEX](https://dexscreener.com/solana/oGW53GRbjcfJvhKVaDGEiygTTLbAwu57xwKKaJ2pump) |
-| SOLQ | 12-03 09:10 | $5.51 | -1% | [DEX](https://dexscreener.com/solana/kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ) |
+| MrBeast | 12-03 09:10 | $5.51 | +47% | [DEX](https://dexscreener.com/solana/oGW53GRbjcfJvhKVaDGEiygTTLbAwu57xwKKaJ2pump) |
+| SOLQ | 12-03 09:10 | $5.51 | +30% | [DEX](https://dexscreener.com/solana/kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
