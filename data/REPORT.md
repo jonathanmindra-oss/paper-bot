@@ -1,17 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 08:50 UTC. Fake money only.
+Updated 2026-12-03 08:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
 - Account value: $100.00 (+0.0%) = cash $100.00 + open coins $0.00 (started $100.00)
 - Closed trades: 0 | wins 0 | open 0
 
-**Alert scorecard** (91 FOMO alerts logged, 0 bought; 51 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (92 FOMO alerts logged, 0 bought; 55 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 76 | -18% | -22% | 25% | - | -18% |
+| 1 hour | 79 | -17% | -22% | 27% | - | -17% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -19,9 +19,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 42 | -32% | -30% | 12% |
+| 1 hour | Trending | 45 | -30% | -29% | 16% |
 | 1 hour | Not trending | 34 | +1% | -4% | 41% |
-| 1 hour | Graduated | 73 | -14% | -21% | 26% |
+| 1 hour | Graduated | 76 | -13% | -20% | 28% |
 | 1 hour | Still bonding | 3 | -100% | -100% | 0% |
 | 6 hours | Trending | 0 | - | - | - |
 | 6 hours | Not trending | 0 | - | - | - |
@@ -36,8 +36,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 15 | -5% | -46% | 27% |
-| 1 hour | Not copycat | 61 | -21% | -20% | 25% |
+| 1 hour | Copycat | 16 | -1% | -44% | 31% |
+| 1 hour | Not copycat | 63 | -21% | -20% | 25% |
 | 6 hours | Copycat | 0 | - | - | - |
 | 6 hours | Not copycat | 0 | - | - | - |
 | 24 hours | Copycat | 0 | - | - | - |
@@ -47,19 +47,19 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 51 | -39% | -39% | - | - | - | - |
+| skip: under … FOMO traders | 55 | -38% | -39% | - | - | - | - |
 | skip: liquidity only $… | 24 | -30% | -41% | - | - | - | - |
 | skip: top traders already selling | 21 | -32% | -55% | - | - | - | - |
-| skip: market cap $… outside range | 15 | -1% | -3% | - | - | - | - |
+| skip: market cap $… outside range | 16 | +1% | -2% | - | - | - | - |
 | skip: only … top traders still holding | 15 | +5% | -5% | - | - | - | - |
-| skip: coin is … min old | 14 | -10% | -17% | - | - | - | - |
+| skip: coin is … min old | 14 | -9% | -17% | - | - | - | - |
 | skip: no DEX Screener price yet | 2 | - | - | - | - | - | - |
 
 ## Coinbase trend rules
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $47.07 (-5.9%)
+- Buy and hold: $47.04 (-5.9%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
