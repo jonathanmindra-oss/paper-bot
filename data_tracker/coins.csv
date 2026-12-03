@@ -3610,3 +3610,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-03T10:40:53Z,soltracker,QBIT,Qubit,DHgcmzo5faLKPZpL6kbB1X1LdhbC61ijKHGuKT1pump,4.529,4040,2949,37,20.44,1.052,0.7175,0,4,off,off,0,110,79,8603,110,79,8603,yes,no,yes,no,no,46.22,0,0,,4.0397338e-06,pass,ok
 2026-12-03T10:40:53Z,soltracker,PqSC,Post Quantum Shitcoin,E33CcazZu42JNZYzewACDngfVu48bWWGikgTBdZ5n5is,18.03,6812,4868,38,18.2,0,0,0,3,off,off,0,13,22,2149,172,138,15259,yes,no,yes,no,no,45.01,0,0,,6.8115313e-06,pass,ok
 2026-12-03T10:40:53Z,soltracker,ChokedCat,Choked Cat,BMduDX9qtdUcdu4HxUqf923jfWWNac8LBuzEuYwCpump,293.5,3796,2811,25,23.58,0,0,0,6,off,off,0,11,9,1043,17,13,1306,yes,no,yes,no,no,41.94,0,0,,3.7960159e-06,pass,ok
+2026-12-03T11:00:30Z,copytop,GI,Gold Inu,32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz,14.52,14523,7417,152,22.64,,,,,off,off,0,175,118,10673,791,521,44408,yes,no,no,no,no,,1,200,,1.4522613e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
