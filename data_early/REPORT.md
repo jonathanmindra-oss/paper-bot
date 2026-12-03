@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-03 12:35 UTC. Fake money only.
+Updated 2026-12-03 12:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -16,12 +16,12 @@ Updated 2026-12-03 12:35 UTC. Fake money only.
 | 12-03 11:45 | QAL | +$11.52 | take profit (+203%) |
 | 12-03 11:50 | PRUNCE | -$3.16 | stop loss (-53%) |
 
-**Alert scorecard** (260 FOMO alerts logged, 3 bought; 82 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (262 FOMO alerts logged, 3 bought; 83 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 215 | -20% | -20% | 29% | -65% | -20% |
-| 6 hours | 74 | +4% | -3% | 47% | - | +4% |
+| 1 hour | 219 | -20% | -20% | 29% | -18% | -20% |
+| 6 hours | 78 | +6% | -5% | 46% | - | +6% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -30,12 +30,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 107 | -22% | -22% | 23% |
-| 1 hour | Not trending | 108 | -18% | -15% | 34% |
-| 1 hour | Graduated | 193 | -12% | -15% | 32% |
-| 1 hour | Still bonding | 22 | -92% | -100% | 0% |
-| 6 hours | Trending | 39 | +3% | -1% | 49% |
-| 6 hours | Not trending | 35 | +6% | -5% | 46% |
-| 6 hours | Graduated | 70 | +10% | -0% | 50% |
+| 1 hour | Not trending | 112 | -18% | -15% | 34% |
+| 1 hour | Graduated | 195 | -11% | -15% | 32% |
+| 1 hour | Still bonding | 24 | -93% | -100% | 0% |
+| 6 hours | Trending | 40 | +0% | -4% | 48% |
+| 6 hours | Not trending | 38 | +12% | -5% | 45% |
+| 6 hours | Graduated | 74 | +12% | -1% | 49% |
 | 6 hours | Still bonding | 4 | -100% | -100% | 0% |
 | 24 hours | Trending | 0 | - | - | - |
 | 24 hours | Not trending | 0 | - | - | - |
@@ -46,10 +46,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 78 | -13% | -26% | 33% |
-| 1 hour | Not copycat | 137 | -24% | -19% | 26% |
-| 6 hours | Copycat | 18 | -2% | -24% | 39% |
-| 6 hours | Not copycat | 56 | +7% | -0% | 50% |
+| 1 hour | Copycat | 80 | -14% | -26% | 32% |
+| 1 hour | Not copycat | 139 | -24% | -19% | 27% |
+| 6 hours | Copycat | 20 | +7% | -24% | 40% |
+| 6 hours | Not copycat | 58 | +5% | -1% | 48% |
 | 24 hours | Copycat | 0 | - | - | - |
 | 24 hours | Not copycat | 0 | - | - | - |
 
@@ -57,11 +57,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 82 | -0% | -36% | -50% | -45% | - | - |
-| skip: only … top traders still holding | 64 | -18% | -22% | +30% | -5% | - | - |
-| skip: top traders already selling | 64 | -36% | -57% | -4% | -24% | - | - |
-| skip: coin is … min old | 59 | -5% | -14% | -3% | -1% | - | - |
-| skip: market cap $… outside range | 49 | -3% | -1% | +21% | +21% | - | - |
+| skip: under … FOMO traders | 83 | -0% | -36% | -51% | -51% | - | - |
+| skip: top traders already selling | 65 | -36% | -57% | +3% | -24% | - | - |
+| skip: only … top traders still holding | 64 | -22% | -22% | +30% | -5% | - | - |
+| skip: coin is … min old | 60 | -5% | -14% | -3% | -1% | - | - |
+| skip: market cap $… outside range | 49 | -3% | -2% | +10% | +20% | - | - |
 | skip: liquidity only $… | 14 | -89% | -100% | -81% | -100% | - | - |
 | skip: no DEX Screener price yet | 4 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 3 | -10% | -10% | - | - | - | - |
