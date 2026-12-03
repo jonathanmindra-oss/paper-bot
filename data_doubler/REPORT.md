@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-03 21:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-03 21:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $89.90 (-10.1%) = cash $85.45 + open coins $4.45 (started $100.00)
-- Closed trades: 22 | wins 5 | win rate 23% | open 1
-- Profit: -$10.05 | average win +$10.57 | average loss -$3.70
-- How trades ended: stop loss 16, take profit 5, time limit 1
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| QUBIT | 12-03 21:35 | $4.50 | -0% | [DEX](https://dexscreener.com/solana/DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump) |
+- Account value: $86.54 (-13.5%) = cash $86.54 + open coins $0.00 (started $100.00)
+- Closed trades: 23 | wins 5 | win rate 22% | open 0
+- Profit: -$13.46 | average win +$10.57 | average loss -$3.69
+- How trades ended: stop loss 17, take profit 5, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-03 10:15 | Swan | -$2.75 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/FG2Ryr7vAzTbpusCfvDHe3VdcZzxTu8iGrdbCzW6ybpU) |
 | 12-03 10:55 | Quantcum | +$10.48 | take profit (+210%) | [DEX](https://dexscreener.com/solana/9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN) |
 | 12-03 12:30 | HOLD | -$2.93 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump) |
 | 12-03 13:00 | QuPad | -$2.61 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-03 21:40 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 21:35 | BTC | -$1.27 | time limit (-24%) | [DEX](https://dexscreener.com/solana/6mC42H42ibkiQr6XKn6DzSR9fjyVZod2XmiAT4Hmpump) |
 | 12-03 20:35 | QPAD | -$4.43 | stop loss (-89%) | [DEX](https://dexscreener.com/solana/Dh2mxfsjVbQyqZp4EtytaNpghNnf2rdryBz1r9jXpump) |
 | 12-03 21:15 | ITT | -$3.98 | stop loss (-83%) | [DEX](https://dexscreener.com/solana/HHoRgAYtSgwKhEkZMgdV5tC7nK9MuZKsZrd6XWJgpump) |
+| 12-03 21:45 | QUBIT | -$3.41 | stop loss (-75%) | [DEX](https://dexscreener.com/solana/DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
