@@ -348,3 +348,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T14:00:48Z,2026-12-03T14:00:34Z,qOMPUTE,AYyhjdtoxhFeT4ymxMRTzYYxw5hikqHDKBRaMCPypump,soltracker,2.174,89.88,18634,no,1.863e-05,0,BOUGHT,
 2026-12-03T14:00:48Z,2026-12-03T14:00:34Z,LaBRADOR,6qf4ZFYHaX6dQa8ve8CbdpiJtM1xffGjsQdc1sfjqG1x,soltracker,8.141,78.49,9201,no,9.2e-06,0,skip,"market cap $9,201 outside range"
 2026-12-03T14:00:48Z,2026-12-03T14:00:34Z,qFART,CHGMwBtXb8pGvGeA9tes38wiZLuyg9rGC15f3tZnFrLp,soltracker,10.36,78.18,10215,no,1.021e-05,0,skip,"market cap $10,215 outside range"
+2026-12-03T14:05:35Z,2026-12-03T14:05:21Z,QI,7939mjn4fGSuDKpAyBaQ3213AJVtwFfH1GBqbhvpump,copytop,14.94,,1169,yes,,,skip,already graduated

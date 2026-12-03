@@ -3734,3 +3734,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-03T14:00:34Z,soltracker,qBTC,qBitcoin,CZYrUwgCrT11HNyfroTwQYZNMXtsH4sGRtH2yAKBpump,25.37,4689,3129,35,26.02,0,6.02,0,3,off,off,0,4,8,131.845,181,130,8484,yes,no,yes,no,no,50.71,0,0,,4.6892332e-06,pass,ok
 2026-12-03T14:00:34Z,soltracker,LaBRADOR,LaBRADOR,5hTtHYmbBtu7UyYJ4StMFp8WhoD5x13sUzK95dAJpump,31.07,4295,3003,37,23.42,0,2.776,1.279,8,off,off,0,145,132,12075,769,639,50049,yes,no,yes,no,no,47.14,0,0,,4.2947726e-06,pass,ok
 2026-12-03T14:00:34Z,soltracker,CHADEL,Chadel Durov,6hAKrPLXqkKJfdBpPxrtczNUVC3TQ31uvt316vMypump,57.95,4025,2943,31,22.54,0,0,0,3,off,off,0,53,36,3256,76,47,4743,yes,no,yes,no,no,43.7,0,0,,4.0250642e-06,pass,ok
+2026-12-03T14:05:21Z,copytop,QI,Quantum Intelligence,7939mjn4fGSuDKpAyBaQ3213AJVtwFfH1GBqbhvpump,14.69,1169,21.9799,10,16.21,,,,,off,off,0,0,0,,31,26,117331,yes,no,no,yes,no,,1,781,,1.1737503e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
