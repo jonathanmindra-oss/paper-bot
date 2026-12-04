@@ -1302,3 +1302,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T16:40:36Z,2026-12-04T16:40:21Z,ZAT,7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk,soltracker,13.76,75.08,14496,no,1.449e-05,0,BOUGHT,
 2026-12-04T16:40:36Z,2026-12-04T16:40:21Z,Dogemas,6gjjzmiMHvbP3B6DYyXhedyauoGihAKeaC1ePQYgpump,soltracker,2.308,74.78,9138,no,9.138e-06,0,skip,"market cap $9,138 outside range"
 2026-12-04T16:45:26Z,2026-12-04T16:45:16Z,ZAT,AUQdpDo5piPMxCCiLCL1KH8RxJ8hrYdbxy1V9w5HQXG2,copytop,18.68,,3599,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T16:50:35Z,2026-12-04T16:50:21Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,copytop,,,7220,yes,,,skip,already graduated
+2026-12-04T16:50:35Z,2026-12-04T16:50:21Z,ZAT,8G3JcGViKCk3UYpP5ToWuNJ1Emoyb7CnkQU276r4wLTC,copytop,23.33,,6137,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T16:50:35Z,2026-12-04T16:50:21Z,SHORTME,JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump,copytop,192.6,,122194,yes,,,skip,already graduated
