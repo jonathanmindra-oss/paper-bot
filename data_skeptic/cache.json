@@ -2,42 +2,6 @@
  "coins": {},
  "devs": {},
  "watch": {
-  "6TueJQtvtLEzr8uTFx7exx2YexuuwQKqvzoh1vF3NYet|2.339e-05|2026-12-04T12:30:20Z": {
-   "t": "2026-12-04T12:30:20Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T12:05:21Z",
-    "launch_pool": "pumpfun:447K5VXBxNpHFkVmcqer5QWxRkAkvYvt6x7iNSty3AKS",
-    "launch_price": "2.50182e-06",
-    "price_2m": "1.10763e-05",
-    "one_candle_share": "0.410"
-   }
-  },
-  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump|0.0002888|2026-12-04T12:40:14Z": {
-   "t": "2026-12-04T12:40:14Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T12:30:50Z",
-    "launch_pool": "pumpswap:8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-    "launch_price": "4.36537e-05",
-    "price_2m": "0.000162982",
-    "one_candle_share": "0.487"
-   }
-  },
-  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump|0.0002888|2026-12-04T12:40:18Z": {
-   "t": "2026-12-04T12:40:18Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T12:30:50Z",
-    "launch_pool": "pumpswap:8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-    "launch_price": "4.36537e-05",
-    "price_2m": "0.000162982",
-    "one_candle_share": "0.487"
-   }
-  },
   "4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump|2.529e-05|2026-12-04T13:35:15Z": {
    "t": "2026-12-04T13:35:15Z",
    "hits": [],
@@ -272,6 +236,23 @@
     "launch_price": "2.2256e-06",
     "price_2m": "1.1753e-05",
     "one_candle_share": "0.867"
+   }
+  },
+  "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump|2.265e-05|2026-12-04T19:55:36Z": {
+   "t": "2026-12-04T19:55:36Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 115% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-04T19:53:30Z",
+    "launch_pool": "pumpfun:BRU4K4VBhMkmFTcknXdz9GP9qnorhBrLq8LgY9Kgd7fs",
+    "launch_price": "5.72518e-06",
+    "price_2m": "2.51355e-05",
+    "one_candle_share": "1.147"
    }
   }
  }
