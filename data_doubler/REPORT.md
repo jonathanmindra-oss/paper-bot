@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-04 15:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 15:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $59.54 (-40.5%) = cash $57.45 + open coins $2.09 (started $100.00)
-- Closed trades: 40 | wins 8 | win rate 20% | open 1
-- Profit: -$39.53 | average win +$8.35 | average loss -$3.32
-- How trades ended: stop loss 31, take profit 8, time limit 1
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Mametchi | 12-04 15:00 | $3.02 | -31% | [DEX](https://dexscreener.com/solana/EFb9rWkxzVf27V71gphpkVEWFJG3CrCz3HHAXsra5bbe) |
+- Account value: $59.22 (-40.8%) = cash $59.22 + open coins $0.00 (started $100.00)
+- Closed trades: 41 | wins 8 | win rate 20% | open 0
+- Profit: -$40.78 | average win +$8.35 | average loss -$3.26
+- How trades ended: stop loss 32, take profit 8, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
 | 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
 | 12-03 22:50 | MIC | -$1.92 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/GVRo7wBio5RFmWF98G6s23pvSn7KvmRLUbJE4ToLpump) |
 | 12-04 00:00 | Gemini | +$4.85 | take profit (+143%) | [DEX](https://dexscreener.com/solana/qij8UHmPhYHZmJZf3ZEBh9zQqrgaLf6LcLjmLFnpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-04 15:15 UTC. Fake money only. Buys coins the tracker just logge
 | 12-04 04:45 | SI | -$2.59 | stop loss (-77%) | [DEX](https://dexscreener.com/solana/CQe1cFzu5PbqkQDyuFomoLQL2MjqaeJhwb4gFPzqie71) |
 | 12-04 12:40 | Doomo | -$1.40 | stop loss (-42%) | [DEX](https://dexscreener.com/solana/6TueJQtvtLEzr8uTFx7exx2YexuuwQKqvzoh1vF3NYet) |
 | 12-04 14:00 | SAFU | -$2.59 | stop loss (-82%) | [DEX](https://dexscreener.com/solana/2hq8Qu6KkPn3iXjBjiLBDfEnm5nbtLDtLEtfHnnnGFma) |
+| 12-04 15:20 | Mametchi | -$1.25 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/EFb9rWkxzVf27V71gphpkVEWFJG3CrCz3HHAXsra5bbe) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
