@@ -751,3 +751,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T23:55:33Z,2026-12-03T23:55:19Z,LOL,53Xy4g1RJnGR6saaJRDNoo1rYTGZ3W5U321EDdSa5BGD,jup_trend,8.524e+05,,62684,yes,,,skip,already graduated
 2026-12-04T00:05:33Z,2026-12-04T00:05:20Z,Tuktakpotato,D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump,jup_trend,15.27,,39142,yes,,,skip,already graduated
 2026-12-04T00:05:33Z,2026-12-04T00:05:20Z,genny,28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump,jup_trend,7.214,,19630,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T00:10:35Z,2026-12-04T00:10:20Z,QCOIN,4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump,copytop,123.9,,18248,yes,,,skip,already graduated
+2026-12-04T00:10:35Z,2026-12-04T00:10:20Z,pokex,CM3o3JYwVQ3gPAMjGnGWBkkPZjbd652MGhfMkbaRpump,copytop,2.779e+05,,9738,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T00:10:35Z,2026-12-04T00:10:20Z,OSIRIS,2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump,jup_trend,2.839e+05,,65684,yes,,,skip,already graduated
