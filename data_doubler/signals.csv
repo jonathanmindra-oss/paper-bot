@@ -1522,3 +1522,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T22:45:34Z,2026-12-04T22:45:19Z,Hero,EpzYpVXRoY7kiicohMb8uoVSGQrq91Ggnmxy6ZYXpump,soltracker,13.04,73.62,7320,no,7.32e-06,0,skip,"market cap $7,320 outside range"
 2026-12-04T22:50:35Z,2026-12-04T22:50:21Z,SATOSHI,9SaCCyUjvFAMo3RoxHJv94p1QV895iyAtZHYo4eyETCH,copytop,7.335e+04,,7355,yes,,,skip,already graduated
 2026-12-04T22:50:35Z,2026-12-04T22:50:21Z,TRUNK,9mV4WUukVsva5wYcYW4veo34CNDiF44sh3Ji65JNdvh5,jup_trend,1.424e+06,,917507,yes,,,skip,already graduated
+2026-12-04T22:55:32Z,2026-12-04T22:55:19Z,USDC,64fkyky2PeyGHBKkwDdT8EgcDe6Xtfj11YxbnUxopump,jup_trend,2.842e+05,,7032,yes,,,skip,already graduated
+2026-12-04T22:55:32Z,2026-12-04T22:55:19Z,PITCOIN,G1iBvjhZ9wpGUZdQcvhRSqjow3x6xetsnmEBBMm1pump,jup_trend,1.645e+05,,14526,yes,,,skip,already graduated
+2026-12-04T22:55:32Z,2026-12-04T22:55:19Z,NEEGY,6oGuFDbEeaSzTcvrmmd2MqfNYwHKXFoN7regcR22pump,jup_trend,2.066e+05,,15393,yes,,,skip,already graduated
+2026-12-04T22:55:32Z,2026-12-04T22:55:19Z,SV151,SV151D5pjygAKA8aJJcKzm4wFnRX5G92Fye94jQJk7g,jup_trend,2.641e+05,,188141,yes,,,skip,already graduated
+2026-12-04T22:55:32Z,2026-12-04T22:55:19Z,MAMESUKE,SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK,jup_trend,4.676e+04,,37575,yes,,,skip,already graduated
