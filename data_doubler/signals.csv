@@ -1432,3 +1432,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T20:10:34Z,2026-12-04T20:10:20Z,PINO,7b36cKRYFZsMp3vLByVwfVQxW2ndcYth5rhPnyypump,jup_trend,1.301e+06,,332021,yes,,,skip,already graduated
 2026-12-04T20:15:36Z,2026-12-04T20:15:22Z,Warren,AYRZEmGgDH9xzu9uHyVX8qi5zSzTYmpaBkQnZ97spump,copytop,69.6,,29146,yes,,,skip,already graduated
 2026-12-04T20:25:29Z,2026-12-04T20:25:17Z,ZERO,6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump,jup_trend,24.83,,15355,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,CHAD,Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump,soltracker,19.99,96.06,27141,yes,,,skip,already graduated
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,luticoin,9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump,soltracker,255.8,84.32,10259,no,,,skip,coin is 256 min old
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,Bill Gates,ZBbdzK4hRKvxeXCSUVC9EJ95di4k9J7JaEZ1U1gpump,soltracker,59.36,72.45,7908,no,,,skip,coin is 59 min old
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,fear,8hScubnvWJmrFWRKyVnzozz6VqZDEVzPKjHZEYDvkvtd,soltracker,6.271,69.89,3627,no,,,skip,bonding curve only 69.89%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,KERNEL,BsfUXVZDG8TbyZ4264q7h6HnfLR1QPYqSuBhKHjvpump,soltracker,16.17,69.83,6720,no,,,skip,bonding curve only 69.83%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,rope,6M6QepS8jzwHbYHA1CG3RXeNkjoJQBdzmS6BGLXVpump,soltracker,1.488,63.39,6456,no,,,skip,bonding curve only 63.39%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,LENT,8r3FDeVYT8jqxd4FeAoGwgGGrJ8aLYVih4cjrGaHpump,soltracker,22.76,59.61,5372,no,,,skip,bonding curve only 59.61%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,ELSA,2Zb89fsHZwvJT6pw5hYdHAp4XFXF1NGwwDoHapBDpump,soltracker,23.69,57.15,5152,no,,,skip,bonding curve only 57.15%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,hysa,3o3fvP6rJ5SnrmKZLFCQERhZgVFUh22G8DjpkiFLXgns,soltracker,1.938,42.14,6758,no,,,skip,bonding curve only 42.14%
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,DIRECTOR,Do6N8m8ssowyAvXs2tkGKkJ8vaNC8H5oRkMdr9shpump,jup_trend,5.489e+05,,20902,yes,,,skip,already graduated
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,M32,6hKtz8FV7cAQMrbjcBZeTQAcrYep3WCM83164JpJpump,jup_trend,3.352e+05,,66815,yes,,,skip,already graduated
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,OMNI,7mmXL6Et4SbpDs2iXoZQ3oPEeXeAiyETxh1QjDNi5qnV,jup_trend,1.553e+06,,46541,yes,,,skip,already graduated
+2026-12-04T20:31:10Z,2026-12-04T20:30:54Z,Unemployed,Ei4z1vLLJQUS32J9zA8XW92siB3VZ8oGDmu385MfKwGf,soltracker,15.72,90.1,15252,no,1.525e-05,0,BOUGHT,
