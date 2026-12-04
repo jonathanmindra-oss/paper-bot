@@ -1125,3 +1125,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T11:45:28Z,2026-12-04T11:45:20Z,DOGIME,FSDc18uWU6woA1Skht6tFKkgjPyygrh7DZKn7akcpump,soltracker,903.6,44.49,3964,no,,,skip,bonding curve only 44.49%
 2026-12-04T11:45:28Z,2026-12-04T11:45:20Z,CLICKING,4DYpQAiKQA872y9xuSGFLSguho8XZn9mQBmVcRQZpump,jup_trend,3.25e+05,,22930,yes,,,skip,already graduated
 2026-12-04T11:45:28Z,2026-12-04T11:45:20Z,Suzy,A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump,soltracker,7.366,75.82,8584,no,8.584e-06,0,skip,"market cap $8,584 outside range"
+2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,Warren,7GB2J21bcE3K4U7ajMLRZA8UGZcNXDdDyRihEvXZpump,copytop,36.56,,1879,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,Warren,AL2yxySnFF4LdDcFNQHZbN3CAekB9PAQ9TCBHBoCpump,copytop,42.41,,1879,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,COTUS,Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump,jup_trend,18.3,,54958,yes,,,skip,already graduated
