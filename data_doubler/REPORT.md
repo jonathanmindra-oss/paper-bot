@@ -1,15 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-04 18:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 18:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $62.48 (-37.5%) = cash $59.40 + open coins $3.08 (started $100.00)
+- Account value: $62.89 (-37.1%) = cash $59.40 + open coins $3.49 (started $100.00)
 - Closed trades: 45 | wins 10 | win rate 22% | open 1
 - Profit: -$37.47 | average win +$7.44 | average loss -$3.20
 - How trades ended: stop loss 34, take profit 10, time limit 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| HANUKKOIN | 12-04 18:20 | $3.13 | -1% | [DEX](https://dexscreener.com/solana/5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump) |
+| HANUKKOIN | 12-04 18:20 | $3.13 | +12% | [DEX](https://dexscreener.com/solana/5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|

@@ -1366,3 +1366,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,HANUKKOIN,5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump,soltracker,4.928,81.51,20786,no,2.078e-05,0,BOUGHT,
 2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,QI,3UTEDeWmbkDEMN7SJ2MqutsB2f48FcnWHQrz5Apbpump,soltracker,1.311,78.19,10257,no,1.025e-05,0,skip,"market cap $10,257 outside range"
 2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,PROMISED,AS1P2C9Zx7wDoZFww3JGN8VCZDtKkzaSBq6n1FuUpump,soltracker,1.745,76.43,3451,no,3.45e-06,0,skip,"market cap $3,451 outside range"
+2026-12-04T18:25:31Z,2026-12-04T18:25:19Z,Hobbes,6n7Janary9fqzxKaJVrhL9TG2F61VbAtwUMu1YZscaQS,jup_trend,1.407e+06,,71530,yes,,,skip,already graduated
