@@ -4376,3 +4376,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-04T07:15:21Z,soltracker,Qrog,Qrog,GaBUAnAeGzbwqZ4JFWXLBUbtbXRnS5ohyhUGsFcBpump,8.492,3808,2902,118,17.15,0,1.717,2.274,3,off,off,0,407,374,16731,844,655,36646,yes,no,yes,no,no,49.22,0,0,,3.808039e-06,pass,ok
 2026-12-04T07:15:21Z,soltracker,jewish,jew + fish,3VMwn3RakNCft5YQm2VeTAoucL59hCXVf1uZz5yVpump,41.23,3996,2948,62,21.6,0,0,0,3,off,off,0,18,18,1346,867,629,41266,yes,no,yes,no,no,42.28,0,0,,3.9960481e-06,pass,ok
 2026-12-04T07:15:21Z,soltracker,P-2,P-256,3vExGQ11rpuv3Q6u24BoUCFNnXhNdMirAh4oPmbUpump,1.308,7422,5082,54,23.03,0,4.638,4.638,3,off,off,0,160,85,11387,160,85,11387,yes,no,yes,no,no,42.17,0,0,,7.4218931e-06,pass,ok
+2026-12-04T07:20:19Z,copytop,ONE,One coin to rule them all,CtFDS9bK5rFmJc2TVxJ7Mesd9Nrfw9p3cHwfaNGEpump,171.5,3147,3219,8,5.023,,,,,off,off,0,0,0,,0,0,0,yes,no,no,no,no,,1,241,,3.1476469e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
