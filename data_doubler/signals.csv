@@ -857,3 +857,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T02:55:34Z,2026-12-04T02:55:18Z,MOOCHASU,GCUwEB48miaUYUwbQQh4MMT3YdACXE7XjNoZJMdBpump,soltracker,4.92,43.04,3450,no,,,skip,bonding curve only 43.04%
 2026-12-04T02:55:34Z,2026-12-04T02:55:18Z,BOB,3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump,soltracker,7.889,78.09,19072,no,1.907e-05,0,BOUGHT,
 2026-12-04T02:55:34Z,2026-12-04T02:55:18Z,VIRUS,CJ67QC8GSoWYq9yNG7tw3F9ERGmBPV2cqFubKiVtVRUS,jup_trend+soltracker,12.72,75.87,11400,no,1.139e-05,0,skip,"market cap $11,400 outside range"
+2026-12-04T03:10:38Z,2026-12-04T03:10:24Z,PQC,361PK7nBJZrA57faddN4RyyoSMVU3joE23s7C3oe1tSY,copytop,142.6,,1961,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T03:10:38Z,2026-12-04T03:10:24Z,MOOSUZY,GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump,jup_trend,15.01,,85802,yes,,,skip,already graduated
+2026-12-04T03:10:38Z,2026-12-04T03:10:24Z,ASTEROID,4UeLCRqARmfb6e6KQijtiktqqXUxbfk6jZng7DhuBAGS,jup_trend,6.903e+05,,246817,yes,,,skip,already graduated
