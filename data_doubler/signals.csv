@@ -806,3 +806,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T01:25:34Z,2026-12-04T01:25:19Z,ARMY,ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh,copytop,3.187e+04,,49075,yes,,,skip,already graduated
 2026-12-04T01:30:38Z,2026-12-04T01:30:23Z,0%,2jWuaSsDgetiz5KET9bXG1qm4Abv2cG5CixTiLZ8pump,copytop,128.9,,3277,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T01:30:38Z,2026-12-04T01:30:23Z,grunt,HbHmBcAG6mkME5Ec57JRZsmnrvM33xsnfA3xHvVRpump,copytop,130.6,,2092,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T01:35:33Z,2026-12-04T01:35:19Z,FIGHT,Fgt84pbtLod74CLunYkDuLcfnaw9czgf84mA3NrCpump,copytop,127.1,,1285,yes,,,skip,already graduated
+2026-12-04T01:35:33Z,2026-12-04T01:35:19Z,L&C,FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump,jup_trend,4.972,,55651,yes,,,skip,already graduated
+2026-12-04T01:35:33Z,2026-12-04T01:35:19Z,VIDA,qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump,jup_trend,2478,,836802681,yes,,,skip,already graduated
+2026-12-04T01:35:33Z,2026-12-04T01:35:19Z,GRINCH,F2JLbzaA8tavGNpJSYGinXth3JEB8xrPXDwJ78sTpump,jup_trend,1.06e+06,,52164,yes,,,skip,already graduated
+2026-12-04T01:35:33Z,2026-12-04T01:35:19Z,scamsem,41WpXn15fxQXEGhiKnkqHcoJn14tNXXgmymLKE57pump,jup_trend,3.891e+04,,8501,yes,,,skip,already graduated
