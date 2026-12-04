@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-04 18:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 18:30 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $62.89 (-37.1%) = cash $59.40 + open coins $3.49 (started $100.00)
-- Closed trades: 45 | wins 10 | win rate 22% | open 1
-- Profit: -$37.47 | average win +$7.44 | average loss -$3.20
-- How trades ended: stop loss 34, take profit 10, time limit 1
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| HANUKKOIN | 12-04 18:20 | $3.13 | +12% | [DEX](https://dexscreener.com/solana/5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump) |
+- Account value: $69.74 (-30.3%) = cash $69.74 + open coins $0.00 (started $100.00)
+- Closed trades: 46 | wins 11 | win rate 24% | open 0
+- Profit: -$30.26 | average win +$7.42 | average loss -$3.20
+- How trades ended: stop loss 34, take profit 11, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-04 01:25 | OPCAT | -$2.64 | stop loss (-70%) | [DEX](https://dexscreener.com/solana/61GFqbGXMu2s8wBtVR9afjsjhEneL3fuYRKKGrt4qbit) |
 | 12-04 01:25 | FIGHT | -$3.61 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/CK3SAoMdA4D8i4hugmMD9fA61xRP4YPS5j6B79nCpump) |
 | 12-04 01:25 | Jordgubb | -$3.15 | stop loss (-79%) | [DEX](https://dexscreener.com/solana/GSR5BeKUUZZfqsefoQSUmvTq5R4sPHGecBqLRvuSpump) |
 | 12-04 02:00 | Nomoji | -$2.55 | stop loss (-73%) | [DEX](https://dexscreener.com/solana/3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-04 18:25 UTC. Fake money only. Buys coins the tracker just logge
 | 12-04 16:50 | Bear | -$2.68 | stop loss (-86%) | [DEX](https://dexscreener.com/solana/6f7TWjtMPS4J422Hk9VvdTRJdFHhGy1cov447VfLpump) |
 | 12-04 16:50 | ZAT | -$1.64 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/36yqdgEVdxBAK6mPEyamtw4KjMGYsLpWNkTYSo5Bpump) |
 | 12-04 16:50 | ZAT | +$4.59 | take profit (+152%) | [DEX](https://dexscreener.com/solana/7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk) |
+| 12-04 18:30 | HANUKKOIN | +$7.21 | take profit (+238%) | [DEX](https://dexscreener.com/solana/5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
