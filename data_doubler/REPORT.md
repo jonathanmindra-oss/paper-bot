@@ -1,16 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-04 00:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 00:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $74.82 (-25.2%) = cash $67.44 + open coins $7.38 (started $100.00)
+- Account value: $74.67 (-25.3%) = cash $67.44 + open coins $7.23 (started $100.00)
 - Closed trades: 29 | wins 6 | win rate 21% | open 2
 - Profit: -$25.06 | average win +$9.62 | average loss -$3.60
 - How trades ended: stop loss 22, take profit 6, time limit 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| IBEX | 12-04 00:45 | $3.75 | -1% | [DEX](https://dexscreener.com/solana/6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu) |
-| OPCAT | 12-04 00:45 | $3.75 | -1% | [DEX](https://dexscreener.com/solana/61GFqbGXMu2s8wBtVR9afjsjhEneL3fuYRKKGrt4qbit) |
+| IBEX | 12-04 00:45 | $3.75 | +3% | [DEX](https://dexscreener.com/solana/6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu) |
+| OPCAT | 12-04 00:45 | $3.75 | -9% | [DEX](https://dexscreener.com/solana/61GFqbGXMu2s8wBtVR9afjsjhEneL3fuYRKKGrt4qbit) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
