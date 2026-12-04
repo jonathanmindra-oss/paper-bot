@@ -4790,3 +4790,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-04T19:20:25Z,soltracker,KOLKART,KOLKART,7NPFpt9BwrPNMNXw9X7r3n7kNhQxFjeeHkjTcfWDpump,18.56,4060,2860,38,17.82,0,0,0,3,off,off,0,0,0,,105,112,16135,yes,no,yes,no,no,45.96,0,0,,4.0597578e-06,pass,ok
 2026-12-04T19:20:25Z,soltracker,WAGIE,Wagie,FtUCxEshwtn6HnFa3BseZn6fxWonMUvJyUJVPRrDvtcZ,49.51,1873,1435,20,28.78,0,2.962,0,8,off,off,0,0,0,,8,5,459.865,no,no,yes,no,no,43.17,0,0,,1.8732579e-06,pass,ok
 2026-12-04T19:20:25Z,soltracker,MGCLNK,MGCLNK,EJDx2pwYApvuBDnFnL7RoSf66WtH93QCvLNETiN2pump,23.88,3719,2751,41,21.4,0.2773,0,0,3,off,off,0,24,17,1436,214,184,11197,yes,no,yes,no,no,40.72,0,0,,3.7194438e-06,pass,ok
+2026-12-04T19:30:34Z,jup_trend,Rabbi,Rabbi,7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf,2.949,18682,7972,207,19.9,,,,,off,off,0,747,491,38738,747,491,38738,yes,no,no,no,yes,,0,0,,1.868167e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
