@@ -1537,3 +1537,32 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Tardigrade,HNcEJVC53vaXFHMavvfzvYyLaJZbYsPHjamyG2ZUTfKF,copytop,105.8,,2548,yes,,,skip,already graduated
 2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Swan,8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump,jup_trend,9.515,,16558,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Kieth,Ffs23XgzXViCtB4Hhb9K1tHMi42RDbaaN8xVvP7YCggm,jup_trend,1.253e+06,,16702,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,BITCAT,8WCp1tuMZDSywUNraVEi3E1RgFGKfQQPiuhQqccjETCH,copytop,7.396e+04,,6611,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,MrBeast,EfbtDw2YgavLoXRqCKjF8Z5Hj5kGxg3Vb79bBTgDpump,soltracker,719.6,97.18,19571,no,,,skip,coin is 720 min old
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,fomo,Dgkyst3MWYVRpBLbraYakcUAebbgEevFZVh9r618pump,soltracker,120.5,96.61,19506,no,,,skip,coin is 120 min old
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,mykola,962nu9ezfq1Yza5bfBE8cAkuJCigv8XoukbaNpemvkP6,soltracker,14.55,67.06,5744,no,,,skip,bonding curve only 67.06%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,BNKPD,BaNkFdmc8ACJoQ7UsnsUSxGMAwQKYU7G94TSgei52PAd,soltracker,15.78,61.28,4879,no,,,skip,bonding curve only 61.28%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,QDAY,3nyrFzCcNRWUuiDmdb5rDYpiGuh3CSpGQaTxKXGopump,soltracker,9.296,59.81,3081,no,,,skip,bonding curve only 59.81%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,KMS,3VSm5XaPabtdNxypqgXBExtUEDFWNbpq3CCGGx8hpump,soltracker,7.03,57.46,5420,no,,,skip,bonding curve only 57.46%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,PLEASE,2FPrZhESBxGjsM5JwHVfAe44NsStJiPFcyUBeBy9pump,soltracker,106.1,53.09,8003,no,,,skip,bonding curve only 53.09%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,DODO,GrsEB258mpn8vC8vgR1u5fFBPNVtkP336DXGdbivpump,soltracker,22.67,48.34,7117,no,,,skip,bonding curve only 48.34%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,FRTA,HT25xKDVVEah6sXocFeXXZyPBaM81mZ15ZTXKNW7pump,soltracker,20.75,48.09,3689,no,,,skip,bonding curve only 48.09%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,APPLEFORK,4zwd8KkcKk5hx6isjKB6nLNJNqsxWdNQzvZBUDeHpump,soltracker,771.8,46.9,3600,no,,,skip,bonding curve only 46.9%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,FINAL,CzGV3n2q9dNHwXhyi4rR7LntHmcEqjVMoh7wJEGpump,soltracker,8.03,44.66,3443,no,,,skip,bonding curve only 44.66%
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,Ouroboros,2yeyNC83oe3kht8Jnsd4xsrL64X35RYFKgZQakEdpump,jup_trend,3.783e+05,,27095,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,SGL,5c4HyD2rSShqnTsf5z3SaoD2H3GE452u2CUuYjviBAGS,jup_trend,4.388e+05,,78932,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,Wasabi,DSZeB6pCzZsM43gTz7jakiYeCafinsNMKcpeB1FApump,jup_trend,3.345e+05,,84712,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,RUGGED,GT8WxWKEgxzZiKL89Uu288vb8jnescwpNSrvyHzcpump,jup_trend,2.151e+04,,3627,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,delusional,6KmwvVo8gDUVAnoAftMuyUTojfx6xtgm2xkHp2ixpump,jup_trend,4.259e+05,,52026,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,FLYWHEEL,4qPZrToEBxq3vKkN41PaG8Re8kLVbLDNsjCn7quDpump,jup_trend,1.196e+04,,139653,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,FARTLESS,FyrBf5xKg5EwKZ9pHvSpJeLLuCWBicTpm3VvZcsibonk,jup_trend,7.038e+05,,16176,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,CHI,FXdwYhavxUufiDfEA3kPyVzJSYoQ16euB1EdPfBakXX5,jup_trend,3.386e+05,,1264174,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,ISC,J9BcrQfX4p9D1bvLzRNCbMDv8f44a9LFdeqNE4Yk2WMD,jup_trend,1.311e+06,,2400266,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,LUMI,HvitmAeh6TkToQonoiNwqWcrZsYdYiaSZHP7yMmspump,jup_trend,5.03e+04,,4410,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,ROAM,RoamA1USA8xjvpTJZ6RvvxyDRzNh6GCA1zVGKSiMVkn,jup_trend,9.336e+05,,10053727,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,USDUT,3vz82EWYv8xnc7Cm7qSgERcpMeqw92PcX8PBz88npump,jup_trend,6.689e+05,,22435,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,TUNA,TUNAfXDZEdQizTMTh3uEvNvYqJmqFHZbEJt8joP4cyx,jup_trend,7.188e+05,,8191,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,GOTM,AAqZ6CECabwnYLm3FDqPrVQotXLPGQ3BJSfecYmXeJU5,jup_trend,1.401e+06,,284153,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,DUST,DUSTawucrTsGU8hcqRdHDCbuYhCPADMLM2VcCb8VnFnQ,jup_trend,2.114e+06,,87946,yes,,,skip,already graduated
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,never,EWjeyzicCPo48DWpbmUD6wWGAcHQdVSCn7yz9sowpump,soltracker,3.198,77.61,8051,no,8.051e-06,0,skip,"market cap $8,051 outside range"
+2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,USDC,Ed5BErFK7dHAubeRpG3BbvC8w2gz2fZzeFfNKnpEbG5a,soltracker,11.9,73.5,16254,no,1.625e-05,0,skip,skeptic: no data (token info: daily API budget of 35 calls used; trades: daily API budget of 35 calls used); few holders: 38 holders (under 50) [block]
