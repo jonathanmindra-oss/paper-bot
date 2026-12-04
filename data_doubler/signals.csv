@@ -936,3 +936,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T05:20:36Z,2026-12-04T05:20:22Z,NORA,ei5DwkdJy6ewCW4tgxmiRfoJjU3CyXJdEtL23uHpump,copytop,1.946e+04,,14416,yes,,,skip,already graduated
 2026-12-04T05:20:36Z,2026-12-04T05:20:22Z,QI,9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump,copytop,167,,2177239,yes,,,skip,already graduated
 2026-12-04T05:20:36Z,2026-12-04T05:20:22Z,GTAVI,GmGugrhs84pNw5Y5uEhMSWTudT8qZV9W577q1sghpump,copytop,166.1,,1308,yes,,,skip,already graduated
+2026-12-04T05:25:35Z,2026-12-04T05:25:20Z,Warren,GRdbaSY19G2iD8c32H1UXmrFdS6DF7NdjtQ26qtMpump,copytop,162,,1246,yes,,,skip,already graduated
+2026-12-04T05:25:35Z,2026-12-04T05:25:20Z,FIGHT,DcMefSTbw7GATodreCQfXnL9XUvXud9dQQ66KhMNpump,copytop,164.1,,1272,yes,,,skip,already graduated
+2026-12-04T05:25:35Z,2026-12-04T05:25:20Z,Warren,12oby5hg6Tmr4PbXGBVja26q6HTYwxFGuLf52xoxpump,copytop,164.9,,1929,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
