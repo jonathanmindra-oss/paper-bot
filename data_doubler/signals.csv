@@ -846,3 +846,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Minecoin,2vmtsMLKZRLxFL8gho2fmc5MDygQ98KcbjiQ33F3pump,soltracker,2.022,41.84,3369,no,,,skip,bonding curve only 41.84%
 2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Villager,99T54Ro8sA2npqm86P4YNMuChvNg4M3GoyMnTCbSErTj,soltracker,2.939,78.96,9049,no,,,skip,no DEX Screener price yet
 2026-12-04T02:30:37Z,2026-12-04T02:30:24Z,CATBAT,mo7mapMrCsyci5w1td1wgrKPtNeCfjfkKi96DknWi5N,jup_trend,1.098e+06,,35188,yes,,,skip,already graduated
+2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,Holdyear,8SmRYVX47RxBQFuMMFXAntHkJjcocRFRbQY2sTLjpump,copytop,141.7,,1938,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,OMEGALUL,3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump,copytop,159,,14515,yes,,,skip,already graduated
+2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,SYNAPZ,HfJvxwLQeHeiDz8e91RWSwMm3R1pLh1vyjLoSr5gpump,jup_trend,5.676e+05,,259759,yes,,,skip,already graduated
