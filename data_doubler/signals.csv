@@ -1095,3 +1095,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T10:50:34Z,2026-12-04T10:50:24Z,MUSK,HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump,jup_trend,15.01,,67171,yes,,,skip,already graduated
 2026-12-04T10:55:31Z,2026-12-04T10:55:19Z,Jumper,8VuX44xmXrugHPBUWtuzx3kNxsC5L8qX9nwKhhohpump,copytop,8.393e+04,,5860,yes,,,skip,already graduated
 2026-12-04T11:00:43Z,2026-12-04T11:00:31Z,CATGPT,CNohWHNTurS7PpB55czspwUJfpk9yy92uf1wXdweEGg9,copytop,9.116e+04,,12844,yes,,,skip,already graduated
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Warren,3dZHD1c4Z1d3v3Cqz2Fs3FRDZnNn3qmCyAWsDwPfpump,copytop,52.2,,1872,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Warren,7iHkNtBGCn6Hqk2y8xmqUaK1aLNSPBbfDUqCLcZEpump,copytop,57.05,,1869,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Pillgeon,4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump,soltracker,815.4,92.24,21850,no,,,skip,coin is 815 min old
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,DOGEMAS,2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump,soltracker,137,63.87,4283,no,,,skip,bonding curve only 63.87%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,PQD,4kCCMfhfLCPW37wwMCBXi3s9BDofst2Rga8eXsD6QXBt,soltracker,1390,62.64,10163,no,,,skip,bonding curve only 62.64%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Bois,Ce5n5WpwaA6iVwd1vJdEE2i4jxLthCEbg6zhycPk8Gop,soltracker,6.134,62.24,6939,no,,,skip,bonding curve only 62.24%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,jewdog,5G5CJmKLYQJkgYf231C591W8dzvzquToEm8kSxj5pump,soltracker,0.9007,61.51,9442,no,,,skip,bonding curve only 61.51%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,jewish,7G5mby8o4TeziWyFD6mv2Fdz3kgsfgWTgsTXNj5zpump,soltracker,88.33,60.27,8427,no,,,skip,bonding curve only 60.27%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,SNIFFER,9HHgTMh9PtqwWZZWH4g4rtgjdpbWQ45hbWJkVb65pump,soltracker,5.7,54.8,2086,no,,,skip,bonding curve only 54.8%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,LATESTA,B8Sd8hVkZRTdvLBPtsv3W35choZDU1P39tARMh1spump,soltracker,117.2,44.2,4095,no,,,skip,bonding curve only 44.2%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Oni,8UG9W6aqRxuQ73SVpqE1eqsVQ7VopWAMkZZRXN78pump,soltracker,17.23,42.29,3924,no,,,skip,bonding curve only 42.29%
+2026-12-04T11:10:33Z,2026-12-04T11:10:21Z,Doge,6BAgF6cuwWVJpZTcWhTBHSZgAhMU1hhfyQjCuPhH13a9,soltracker,3.761,81.27,9020,no,9.019e-06,0,skip,"market cap $9,020 outside range"
