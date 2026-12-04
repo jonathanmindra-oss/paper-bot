@@ -1566,3 +1566,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,DUST,DUSTawucrTsGU8hcqRdHDCbuYhCPADMLM2VcCb8VnFnQ,jup_trend,2.114e+06,,87946,yes,,,skip,already graduated
 2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,never,EWjeyzicCPo48DWpbmUD6wWGAcHQdVSCn7yz9sowpump,soltracker,3.198,77.61,8051,no,8.051e-06,0,skip,"market cap $8,051 outside range"
 2026-12-04T23:15:36Z,2026-12-04T23:15:21Z,USDC,Ed5BErFK7dHAubeRpG3BbvC8w2gz2fZzeFfNKnpEbG5a,soltracker,11.9,73.5,16254,no,1.625e-05,0,skip,skeptic: no data (token info: daily API budget of 35 calls used; trades: daily API budget of 35 calls used); few holders: 38 holders (under 50) [block]
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,GGUSD,GGUSDyBUPFg5RrgWwqEqhXoha85iYGs6cL57SyK4G2Y7,jup_trend,7.5e+05,,49361,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,QDAY,4WsG38fPZzh9KwjrkXEAGEYCxtLPBEEaq99rVDjDpump,jup_trend,1.022e+06,,34820,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,SOLAMA,AVLhahDcDQ4m4vHM4ug63oh7xc8Jtk49Dm5hoe9Sazqr,jup_trend,1.538e+06,,394348,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,BASC,DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT,jup_trend,1.485e+06,,60643,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,stkr,3DFnwGLJUfxc4eMxDgQwW6oWaeKBrJ1iwA26YjTfpump,jup_trend,9.864e+05,,530546,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,OOBE,EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe,jup_trend,4.9e+05,,135422,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,HorseMeat,2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq,jup_trend,1.545e+06,,59841,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,HIRE,98AG3zJUawbvDnpgbDhmxpMKva43vtgPLLPSXqo1pump,jup_trend,7.69e+04,,5891,yes,,,skip,already graduated
+2026-12-04T23:20:32Z,2026-12-04T23:20:20Z,ALPHA,2sCUCJdVkmyXp4dT8sFaA9LKgSMK4yDPi9zLHiwXpump,jup_trend,9.784e+05,,96219,yes,,,skip,already graduated
