@@ -903,3 +903,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T04:30:39Z,2026-12-04T04:30:25Z,Fireball,HTZJwXBd13cHTeRYPzB9PVddfmRHSJhKkkLY2d95pump,copytop,9792,,10790,yes,,,skip,already graduated
 2026-12-04T04:30:39Z,2026-12-04T04:30:25Z,STARMIND,2hsmC7864Ve1giwLygu7bJjZU1R4JZKX9kCxWmD9yP6o,copytop,8.154e+04,,8080,yes,,,skip,already graduated
 2026-12-04T04:30:39Z,2026-12-04T04:30:25Z,UHI,5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K,jup_trend,6.604e+04,,22081,yes,,,skip,already graduated
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,FIGHT,3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump,soltracker,25.54,94.68,21053,no,,,skip,coin is 26 min old
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,MERIDIAN,9rCwx3igkmPk1WaZenitthbKKy6YisvUeYsFktxBpump,soltracker,11.97,68.44,6076,no,,,skip,bonding curve only 68.44%
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,GM,6HeGW8kwbyQrx7VPsDLZCkS5cZrBrdGLsNv8ZVsapump,soltracker,4.305,62.25,6453,no,,,skip,bonding curve only 62.25%
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,VAULT,F6ZGfeCj3SLWjwqWwwnBYyuDffaNQ7GVN4FvCMpqpump,soltracker,21.7,58.99,5944,no,,,skip,bonding curve only 58.99%
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,UHI,FGkCj28xhabWTYg9QyzACvs4NsN6LUyesP6EwiHepump,jup_trend,6.647e+04,,17157,yes,,,skip,already graduated
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,SI,CQe1cFzu5PbqkQDyuFomoLQL2MjqaeJhwb4gFPzqie71,soltracker,2.867,80.22,18410,no,1.841e-05,0,BOUGHT,
+2026-12-04T04:35:33Z,2026-12-04T04:35:18Z,Haru,3mBp6xfpGS3Qrmnh31de435p3H9bMjXmor13kjk1pump,soltracker,9.917,78.36,9766,no,9.765e-06,0,skip,"market cap $9,766 outside range"
