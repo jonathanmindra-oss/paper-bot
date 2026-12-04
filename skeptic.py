@@ -23,6 +23,31 @@ logged as decision=would_block and the buy is still allowed, so the bots do not
 write a skeptic skip. In block mode a rule hit actually blocks the buy. Switch
 the constant (or the SKEPTIC_MODE env var) to "block" after the watch period.
 
+Free rules (DEX Screener / GeckoTerminal / tracker coins.csv only, no Solana Tracker):
+  one_candle      Over ONE_CANDLE_MIN_SHARE of the rise from the launch price to the
+                  price at the check happened in the first ONE_CANDLE_WINDOW_S seconds
+                  after launch (1-minute GeckoTerminal candles, see watch_chart_rules()).
+  few_holders     Under FEW_HOLDERS_MIN holders, or top 10 holders over
+                  TOP10_MAX_PCT % (tracker-logged data_tracker/coins.csv, rows logged
+                  before the check).
+  dev_holds       The dev wallet holds over DEV_HOLDS_MAX_PCT % of supply (tracker
+                  coins.csv dev_pct, rows logged before the check).
+  copycat_launch  At least COPYCAT_MIN_OTHERS OTHER mints with the same symbol or the
+                  same name (case-insensitive, trimmed) were launched in the
+                  COPYCAT_WINDOW_H hours before the check. The current coin does not
+                  count. See copycat_others().
+They also run when the Solana Tracker daily cap is used up.
+
+How a hit is treated:
+  BLOCK_NOW = {"few_holders", "dev_holds"}: for bot "doubler" a hit actually BLOCKS
+    the buy (decision=block), whatever SKEPTIC_MODE is. For main/quick these two
+    stay watch-only (decision=would_block, buy allowed).
+  one_candle, copycat_launch and the Solana Tracker rules (bundlers, botted,
+    uniform, dev_rugs) follow SKEPTIC_MODE: watch logs would_block and allows the
+    buy, block blocks it.
+  decisions: allow, allow-no-data, would_block (flagged but bought), block (not
+    bought). would_block-no-data / block-no-data only if FAIL_OPEN is False.
+
 Data: Solana Tracker Data API (SOLANATRACKER_KEY, free plan 2,500 requests/month,
 3/sec, shared with tracker.py). 3 calls per check (4 if the token response has no
 bundler summary), at most MAX_CALLS_PER_DAY a day, cached in data_skeptic/cache.json.
@@ -86,6 +111,26 @@ CACHE_BLOCK_H = 6                # reuse a block for the same coin for 6 hours
 CACHE_ALLOW_MIN = 10             # reuse an allow for 10 minutes (e.g. main and quick in one run)
 CACHE_DEV_H = 6                  # reuse a dev's history for 6 hours
 
+# --- Free rules (one_candle, few_holders, dev_holds, copycat_launch) ----------
+# BLOCK_NOW: these rules actually block, but ONLY for the doubler, whatever
+# SKEPTIC_MODE is. For main/quick they stay watch-only (log would_block).
+BLOCK_NOW = frozenset({"few_holders", "dev_holds"})
+BLOCK_NOW_BOTS = frozenset({"doubler"})
+# one_candle and copycat_launch follow SKEPTIC_MODE like the Solana Tracker rules.
+FREE_RULES = frozenset({"one_candle", "few_holders", "dev_holds", "copycat_launch"})
+
+ONE_CANDLE_WINDOW_S = 120         # "first 2 minutes" after launch
+ONE_CANDLE_MIN_SHARE = 0.60      # hit if over 60% of the rise happened in that window
+FEW_HOLDERS_MIN = 50             # hit if under 50 holders ...
+TOP10_MAX_PCT = 40.0             # ... or top 10 hold over 40%
+DEV_HOLDS_MAX_PCT = 15.0         # hit if the dev wallet holds over 15% of supply
+COPYCAT_WINDOW_H = 2.0           # "in the last 2 hours"
+COPYCAT_MIN_OTHERS = 2           # hit if 2+ OTHER mints with the same symbol or name
+WATCH_HTTP_TIMEOUT_S = 3         # per free request (DEX Screener / GeckoTerminal)
+WATCH_BUDGET_S = 6               # stop starting new free lookups after this many seconds
+WATCH_CACHE_MIN = 10             # reuse chart lookups for the same coin + check time within 10 min
+GT_API = "https://api.geckoterminal.com/api/v2"
+
 WIN_THRESHOLD = 0.03             # "would have won" at 1h/6h, and the +3% print for hit_stop40_first
 STOP40 = 0.40                    # same as the bots' stop loss: -40%
 PATH_HOURS = 6.0                 # sample current price every run until this many hours after the check
@@ -99,6 +144,7 @@ CACHE = DATA / "cache.json"
 ST_API = "https://data.solanatracker.io"
 DEX_API = os.environ.get("DEX_API", "https://api.dexscreener.com")
 USER_AGENT = "paperbot-skeptic/1.0 (paper trading; read-only data)"
+TRACKER_COINS = Path(os.environ.get("SKEPTIC_TRACKER_COINS") or ROOT / "data_tracker" / "coins.csv")
 
 CHECK_FIELDS = [
     "time_utc", "bot", "mint", "symbol", "price", "mcap", "decision", "rules", "reasons",
@@ -108,6 +154,10 @@ CHECK_FIELDS = [
     "max_price_6h", "max_chg_6h", "max_price_utc",
     "min_price_6h", "min_chg_6h", "min_price_utc",
     "win_utc", "stop40_utc", "hit_stop40_first", "path_done", "mode",
+    # Free rules (added at the end so older files keep their column order)
+    "watch_rules", "block_rules", "watch_notes", "launch_utc", "launch_pool", "launch_price",
+    "price_2m", "one_candle_share", "holders", "top10_pct", "dev_pct", "holders_source",
+    "copycat_symbol_others", "copycat_name_others", "tracker_filter", "tracker_filter_reason",
 ]
 
 
@@ -193,11 +243,42 @@ def write_csv(path, rows, fields):
     tmp.replace(path)
 
 
+def checks_fields():
+    """Column list for checks.csv: the file's own header (if any) plus any CHECK_FIELDS
+    it lacks, appended at the end. Old rows keep their columns; new columns are blank
+    for them, so readers by column name (reviewer.py, csv.DictReader) keep working."""
+    header = []
+    if CHECKS.exists():
+        try:
+            with open(CHECKS, newline="", encoding="utf-8") as f:
+                header = next(csv.reader(f), [])
+        except Exception:
+            header = []
+    header = [h for h in header if h]
+    return header + [c for c in CHECK_FIELDS if c not in header] if header else list(CHECK_FIELDS)
+
+
+def ensure_checks_header():
+    """If checks.csv exists with an older header, rewrite it once with the new columns
+    added at the end (same rows). Returns the column list to use."""
+    fields = checks_fields()
+    if CHECKS.exists():
+        try:
+            with open(CHECKS, newline="", encoding="utf-8") as f:
+                header = next(csv.reader(f), [])
+            if header and header != fields:
+                write_csv(CHECKS, read_csv(CHECKS), fields)
+        except Exception:
+            pass
+    return fields
+
+
 def append_check(row):
     DATA.mkdir(parents=True, exist_ok=True)
+    fields = ensure_checks_header()
     new = not CHECKS.exists()
     with open(CHECKS, "a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CHECK_FIELDS, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         if new:
             w.writeheader()
         w.writerow(row)
@@ -410,6 +491,399 @@ def apply_mode(decision, allowed):
 
 
 # --------------------------------------------------------------------------
+# Free rules: one_candle, few_holders, dev_holds, copycat_launch
+# --------------------------------------------------------------------------
+#
+# See the docstring and BLOCK_NOW above for how a hit is treated.
+#
+# Data sources (all free, no key, no Solana Tracker calls):
+#   pools    DEX Screener /token-pairs/v1/solana/{mint} (pairs where the coin is the
+#            base token) + GeckoTerminal /networks/solana/tokens/{mint}/pools
+#            (only pools whose base_token is the coin). The launch pool is the
+#            earliest-created of these. Pools where the coin is the QUOTE token are
+#            other coins' curves and are ignored.
+#   candles  GeckoTerminal /networks/solana/pools/{pool}/ohlcv/minute?aggregate=1
+#            &currency=usd&token={mint}&before_timestamp={check time}. 1-minute
+#            candles. GeckoTerminal omits minutes with no trades.
+#   tracker  data_tracker/coins.csv (already logged by tracker.py; read only):
+#            holders, top10_pct, dev_pct, symbol, name, age_min, filter.
+#
+# Approximations (1-minute resolution):
+#   launch time   = launch pool's created time.
+#   launch price  = open of the first candle of the launch pool.
+#   price at +2m  = close of the last candle that STARTED before launch + 2 min, so
+#                   it can include up to ~1 minute after the 2-minute mark. If the
+#                   check is itself within 2 minutes of launch, price at +2m = the
+#                   price at the check (everything so far is inside the window).
+#   current price = the bot's price at the check (context), else the last candle close.
+#   one_candle_share = (price_2m - launch) / (current - launch). No flag if the coin
+#                   is not above its launch price at the check.
+
+
+def _watch_get(url, deadline, params=None):
+    left = deadline - time.monotonic()
+    if left < 0.5:
+        raise NoData("out of time for free lookups")
+    return http_json(url, params, timeout=min(WATCH_HTTP_TIMEOUT_S, left))
+
+
+def _pool_time(v):
+    if isinstance(v, (int, float)):
+        return datetime.fromtimestamp(v / 1000, timezone.utc)
+    return parse_time(v)
+
+
+def watch_pools(mint, deadline):
+    """Pools where `mint` is the base token: [(created, pool, dex)], oldest first.
+    Also returns notes about failed lookups."""
+    found, notes = {}, []
+    try:
+        pairs = _watch_get(f"{DEX_API}/token-pairs/v1/solana/{quote(mint)}", deadline)
+        if isinstance(pairs, dict):
+            pairs = pairs.get("pairs") or []
+        for p in pairs or []:
+            if ((p or {}).get("baseToken") or {}).get("address") != mint:
+                continue
+            t = _pool_time(p.get("pairCreatedAt"))
+            if t and p.get("pairAddress"):
+                liq = num((p.get("liquidity") or {}).get("usd")) or 0.0
+                found[p["pairAddress"]] = (t, p["pairAddress"], p.get("dexId") or "", liq)
+    except Exception as e:
+        notes.append(f"dex pairs: {e if isinstance(e, NoData) else type(e).__name__}")
+    try:
+        d = _watch_get(f"{GT_API}/networks/solana/tokens/{quote(mint)}/pools", deadline)
+        for p in (d or {}).get("data") or []:
+            a = p.get("attributes") or {}
+            base = (((p.get("relationships") or {}).get("base_token") or {}).get("data") or {}).get("id") or ""
+            if base.removeprefix("solana_") != mint:
+                continue
+            t = _pool_time(a.get("pool_created_at"))
+            dex = (((p.get("relationships") or {}).get("dex") or {}).get("data") or {}).get("id") or ""
+            if t and a.get("address") and a["address"] not in found:
+                found[a["address"]] = (t, a["address"], dex, num(a.get("reserve_in_usd")) or 0.0)
+    except Exception as e:
+        notes.append(f"gecko pools: {e if isinstance(e, NoData) else type(e).__name__}")
+    return sorted(found.values()), notes
+
+
+def watch_candles(pool, mint, at, deadline):
+    """1-minute USD candles for `mint` in `pool`, up to `at`. [(start_epoch, o, h, l, c)]."""
+    d = _watch_get(f"{GT_API}/networks/solana/pools/{quote(pool)}/ohlcv/minute", deadline,
+                   {"aggregate": 1, "limit": 1000, "currency": "usd", "token": mint,
+                    "before_timestamp": int(at.timestamp()) + 60})
+    out = []
+    for c in (((d or {}).get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []:
+        try:
+            ts, o, h, l, cl = int(c[0]), float(c[1]), float(c[2]), float(c[3]), float(c[4])
+        except (TypeError, ValueError, IndexError):
+            continue
+        if ts <= at.timestamp() and o > 0 and cl > 0:
+            out.append((ts, o, h, l, cl))
+    return sorted(out)
+
+
+def one_candle_share(candles, launch, now, current):
+    """(share, launch_price, price_2m). See approximations above."""
+    if not candles or not current:
+        return None, None, None
+    launch_px = candles[0][1]
+    t2 = launch.timestamp() + ONE_CANDLE_WINDOW_S
+    if now.timestamp() < t2:
+        p2 = current
+    else:
+        before = [c for c in candles if c[0] < t2]
+        p2 = before[-1][4] if before else None
+    if p2 is None or current <= launch_px:
+        return None, launch_px, p2
+    return (p2 - launch_px) / (current - launch_px), launch_px, p2
+
+
+def watch_chart_rules(mint, now, current, mcap, deadline):
+    """one_candle from free candles. Returns (hits, notes, fields). Never raises."""
+    hits, notes, f = [], [], {}
+    pools, pnotes = watch_pools(mint, deadline)
+    notes += pnotes
+    pools = [p for p in pools if p[0] <= now + timedelta(minutes=1)]
+    if not pools:
+        notes.append("one_candle: no pool found")
+        return hits, notes, f
+    # one_candle: launch pool = earliest pool. One GeckoTerminal OHLCV request.
+    launch, launch_pool, launch_dex = pools[0][:3]
+    try:
+        lc = watch_candles(launch_pool, mint, now, deadline)
+    except Exception as e:
+        lc = []
+        notes.append(f"candles {launch_pool[:6]}: {e if isinstance(e, NoData) else type(e).__name__}")
+    share, launch_px, p2 = one_candle_share(lc, launch, now, current)
+    f.update(launch_utc=iso(launch), launch_pool=f"{launch_dex}:{launch_pool}")
+    if launch_px:
+        f["launch_price"] = f"{launch_px:.6g}"
+    if p2:
+        f["price_2m"] = f"{p2:.6g}"
+    if share is None:
+        if not lc:
+            notes.append("one_candle: no candles on the launch pool")
+        else:
+            notes.append("one_candle: not above launch price, not judged")
+    else:
+        f["one_candle_share"] = f"{share:.3f}"
+        if share > ONE_CANDLE_MIN_SHARE:
+            hits.append(("one_candle", f"one-candle launch: {share:.0%} of the rise from launch "
+                                       f"happened in the first {ONE_CANDLE_WINDOW_S // 60} min "
+                                       f"(over {ONE_CANDLE_MIN_SHARE:.0%})"))
+
+    return hits, notes, f
+
+
+def _norm(text):
+    return (text or "").strip().lower()
+
+
+def tracker_rows_before(mint, now):
+    """Tracker coins.csv rows for `mint` logged at or before `now` (oldest first)."""
+    out = []
+    try:
+        for r in read_csv(TRACKER_COINS):
+            if r.get("mint") != mint:
+                continue
+            t = parse_time(r.get("time_utc"))
+            # Only rows logged before the check: nothing newer than what the bot could see.
+            if t is None or t > now:
+                continue
+            out.append((t, r))
+    except Exception:
+        return []
+    return [r for _, r in sorted(out, key=lambda x: x[0])]
+
+
+def tracker_row_before(mint, now):
+    rows = tracker_rows_before(mint, now)
+    return rows[-1] if rows else None
+
+
+def holder_dev_data_available(mint, now=None):
+    """True if the tracker logged a coins.csv row for `mint` (at or before `now`) that
+    has holders or dev_pct. Used by the doubler to wait for holder data. Never raises;
+    an unreadable file counts as 'no data'."""
+    try:
+        now = now or utcnow()
+        for r in tracker_rows_before(mint, now):
+            if num(r.get("holders")) is not None or num(r.get("dev_pct")) is not None:
+                return True
+    except Exception:
+        pass
+    return False
+
+
+def tracker_filter_for(mint, now=None):
+    """(filter, filter_reason) from the tracker's latest coins.csv row at or before now."""
+    try:
+        r = tracker_row_before(mint, now or utcnow())
+        if r:
+            return (r.get("filter") or "").strip(), (r.get("filter_reason") or "").strip()
+    except Exception:
+        pass
+    return "", ""
+
+
+def _launch_time(r):
+    """Estimated launch = tracker first-seen time minus the logged age_min."""
+    t = parse_time(r.get("time_utc"))
+    age = num(r.get("age_min"))
+    if t is None:
+        return None
+    return t - timedelta(minutes=age) if age is not None and age >= 0 else t
+
+
+def copycat_others(mint, now, symbol="", name=""):
+    """Copycat launches. Returns (symbol_others, name_others, union) = sets of OTHER mints.
+
+    Definition (current coin NOT counted):
+      an OTHER mint counts if
+        - the tracker logged it (its coins.csv row time_utc) at or before the check, and
+        - its estimated launch time (row time_utc - age_min) is within the
+          COPYCAT_WINDOW_H hours before the check, and
+        - its symbol equals this coin's symbol, or its name equals this coin's name
+          (case-insensitive, trimmed; blank names/symbols never match).
+      copycat_launch hits if |union| >= COPYCAT_MIN_OTHERS (2).
+    """
+    sym_o, name_o = set(), set()
+    sym, nm = _norm(symbol), _norm(name)
+    if not sym and not nm:
+        return sym_o, name_o, set()
+    start = now - timedelta(hours=COPYCAT_WINDOW_H)
+    try:
+        rows = read_csv(TRACKER_COINS)
+    except Exception:
+        return sym_o, name_o, set()
+    for o in rows:
+        om = o.get("mint")
+        if not om or om == mint:
+            continue
+        seen = parse_time(o.get("time_utc"))
+        if seen is None or seen > now:
+            continue
+        lt = _launch_time(o)
+        if lt is None or lt < start or lt > now:
+            continue
+        if sym and _norm(o.get("symbol")) == sym:
+            sym_o.add(om)
+        if nm and _norm(o.get("name")) == nm:
+            name_o.add(om)
+    return sym_o, name_o, sym_o | name_o
+
+
+def tracker_rules(mint, now, symbol=""):
+    """few_holders, dev_holds, copycat_launch + tracker filter, from coins.csv only.
+    Returns (hits, notes, fields, has_holder_dev_data)."""
+    hits, notes, f = [], [], {}
+    row = tracker_row_before(mint, now)
+    has_data = False
+    if row is None:
+        notes.append("few_holders/dev_holds: no tracker row before the check")
+    else:
+        age_min = (now - parse_time(row["time_utc"])).total_seconds() / 60
+        f["holders_source"] = f"tracker:{row.get('sources') or '?'} {age_min:.1f}m before check"
+        holders, top10, dev = num(row.get("holders")), num(row.get("top10_pct")), num(row.get("dev_pct"))
+        has_data = holders is not None or dev is not None
+        if holders is not None:
+            f["holders"] = f"{holders:.0f}"
+        if top10 is not None:
+            f["top10_pct"] = f"{top10:.4g}"
+        if dev is not None:
+            f["dev_pct"] = f"{dev:.4g}"
+        f["tracker_filter"] = (row.get("filter") or "").strip()
+        f["tracker_filter_reason"] = (row.get("filter_reason") or "").strip()
+
+        # few_holders
+        if holders is None and top10 is None:
+            notes.append("few_holders: no tracker holder data")
+        else:
+            why = []
+            if holders is not None and holders < FEW_HOLDERS_MIN:
+                why.append(f"{holders:.0f} holders (under {FEW_HOLDERS_MIN})")
+            if top10 is not None and top10 > TOP10_MAX_PCT:
+                why.append(f"top 10 hold {top10:.1f}% (over {TOP10_MAX_PCT:g}%)")
+            if why:
+                hits.append(("few_holders", "few holders: " + ", ".join(why)))
+            elif holders is None or top10 is None:
+                notes.append("few_holders: " + ("holders" if holders is None else "top10") + " not logged")
+        # dev_holds
+        if dev is None:
+            notes.append("dev_holds: dev % not logged")
+        elif dev > DEV_HOLDS_MAX_PCT:
+            hits.append(("dev_holds", f"dev holds {dev:.1f}% of supply (over {DEV_HOLDS_MAX_PCT:g}%)"))
+
+    # copycat_launch: this coin's symbol/name from its tracker row, else the bot's symbol
+    csym = (row.get("symbol") if row else "") or symbol
+    cname = (row.get("name") if row else "") or ""
+    if _norm(csym) or _norm(cname):
+        s_o, n_o, u = copycat_others(mint, now, csym, cname)
+        f["copycat_symbol_others"] = str(len(s_o))
+        f["copycat_name_others"] = str(len(n_o))
+        if len(u) >= COPYCAT_MIN_OTHERS:
+            hits.append(("copycat_launch", f"copycat launch: {len(u)} other coins with the same "
+                                           f"symbol/name launched in the last {COPYCAT_WINDOW_H:g}h "
+                                           f"({COPYCAT_MIN_OTHERS}+)"))
+    else:
+        notes.append("copycat_launch: symbol/name unknown")
+    return hits, notes, f, has_data
+
+
+def _chart_cache_get(cache, key, now):
+    """Reuse chart fields for the same coin and check time (e.g. backtests) within
+    WATCH_CACHE_MIN minutes. Live checks a few minutes apart are computed again."""
+    ent = ((cache or {}).get("watch") or {}).get(key)
+    if not ent:
+        return None
+    t = parse_time(ent.get("t"))
+    if t is None or abs((now - t).total_seconds()) > WATCH_CACHE_MIN * 60:
+        return None
+    return ent
+
+
+def _chart_cache_put(cache, key, now, hits, notes, fields):
+    w = cache.setdefault("watch", {})
+    w[key] = {"t": iso(now), "hits": hits, "notes": notes, "fields": fields}
+    cutoff = now - timedelta(hours=CACHE_BLOCK_H + 1)
+    cache["watch"] = {k: v for k, v in w.items() if (parse_time(v.get("t")) or now) > cutoff}
+
+
+def run_free_rules(mint, now, context):
+    """All free rules (one_candle, few_holders, dev_holds, copycat_launch).
+    Returns (hits [(rule, text)], notes, fields). Never raises."""
+    hits, notes, fields = [], [], {}
+    try:
+        h, n, f, _ = tracker_rules(mint, now, context.get("symbol") or "")   # local file, no network
+        hits += h; notes += n; fields.update(f)
+    except Exception as e:
+        notes.append(f"tracker rules: error {type(e).__name__}")
+    cache = read_json(CACHE, {})
+    key = f"{mint}|{fmt(num(context.get('price')), '.10g')}|{iso(now)}"
+    ent = _chart_cache_get(cache, key, now)
+    if ent:
+        hits += [tuple(x) for x in ent.get("hits") or []]
+        notes += list(ent.get("notes") or [])
+        fields.update(ent.get("fields") or {})
+    else:
+        try:
+            deadline = time.monotonic() + WATCH_BUDGET_S
+            h, n, f = watch_chart_rules(mint, now, num(context.get("price")),
+                                        num(context.get("mcap")), deadline)
+        except Exception as e:
+            h, n, f = [], [f"chart rules: error {type(e).__name__}"], {}
+        hits += h; notes += n; fields.update(f)
+        try:
+            _chart_cache_put(cache, key, now, h, n, f)
+            write_json(CACHE, cache)
+        except Exception:
+            pass
+    hits = [(r, t) for r, t in hits if r in FREE_RULES]   # drops removed rules from old caches
+    return hits, notes, fields
+
+
+def blocks_now(rule, bot):
+    """True if a hit of `rule` must actually block this bot's buy right now.
+    BLOCK_NOW rules block only the doubler, whatever SKEPTIC_MODE is."""
+    return rule in BLOCK_NOW and (bot or "") in BLOCK_NOW_BOTS
+
+
+def merge_free_rules(row, decision, allowed, reasons, rules, hits, notes, fields, mode):
+    """Merge free-rule hits into the Solana Tracker result.
+
+    - A hit that blocks (BLOCK_NOW on the doubler, or a mode-following rule while
+      SKEPTIC_MODE=block) sets decision=block and allowed=False.
+    - Any other hit only turns allow / allow-no-data into would_block; allowed is
+      unchanged.
+    - block_rules / watch_rules columns list which rules did which.
+    """
+    bot = row.get("bot") or ""
+    row.update({k: v for k, v in fields.items()})
+    blocking, watching = [], []
+    for r, t in hits:
+        if blocks_now(r, bot) or (r not in BLOCK_NOW and mode == "block"):
+            blocking.append((r, t))
+        else:
+            watching.append((r, t))
+    row["block_rules"] = ";".join(r for r, _ in blocking)
+    row["watch_rules"] = ";".join(r for r, _ in watching)
+    row["watch_notes"] = "; ".join(notes)
+    if hits:
+        rule_list = [x for x in (rules or "").split(";") if x]
+        for r, _ in hits:
+            if r not in rule_list:
+                rule_list.append(r)
+        rules = ";".join(rule_list)
+        reasons = list(reasons) + [f"{t} [block]" for _, t in blocking]
+        reasons = reasons + [f"{t} [watch-only]" for _, t in watching]
+    if blocking:
+        decision, allowed = "block", False
+    elif watching and decision in ("allow", "allow-no-data"):
+        decision = "would_block"
+    return decision, allowed, reasons, rules
+
+
+# --------------------------------------------------------------------------
 # check()
 # --------------------------------------------------------------------------
 
@@ -506,11 +980,26 @@ def check(bot_name, mint, context=None):
 
 def _finish(row, decision, allowed, reasons, rules, mode, cached="no"):
     decision, allowed, mode = apply_mode(decision, allowed)
+    row["mode"] = mode
+    row["cached"] = cached
+    # Solana Tracker rules' own result (after SKEPTIC_MODE), before the free rules are
+    # merged in. The cache stores only this, so a free-rule hit (e.g. a BLOCK_NOW block
+    # for the doubler) is never replayed from the cache for another bot.
+    row["_st_decision"] = decision
+    row["_st_allowed"] = allowed
+    row["_st_rules"] = rules
+    row["_st_reasons"] = list(reasons)
+    try:
+        now = parse_time(row.get("time_utc")) or utcnow()
+        hits, wnotes, wfields = run_free_rules(row.get("mint"), now, {
+            "price": row.get("price"), "mcap": row.get("mcap"), "symbol": row.get("symbol")})
+        decision, allowed, reasons, rules = merge_free_rules(
+            row, decision, allowed, reasons, rules, hits, wnotes, wfields, mode)
+    except Exception as e:     # free-rule lookups must never break a bot run
+        row["watch_notes"] = f"free rules error {type(e).__name__}"
     row["decision"] = decision
     row["reasons"] = "; ".join(reasons)
     row["rules"] = rules
-    row["mode"] = mode
-    row["cached"] = cached
     append_check(row)
     return allowed, reasons, row
 
@@ -581,15 +1070,21 @@ def _check(bot_name, mint, context):
     # Cache clean answers only (a no-data answer should be retried next time).
     # Store the rule result (flagged), not the mode-specific decision, so a later
     # switch from watch to block still uses the same evidence.
-    if row["decision"] in ("block", "would_block", "allow"):
+    st_decision = row.get("_st_decision", row["decision"])
+    if st_decision in ("block", "would_block", "allow"):
         keep = {k: row[k] for k in ("bundler_pct", "buys", "unique_buyers", "unique_ratio", "buy_cv",
                                     "same_size_share", "dev_wallet", "dev_coins", "dev_rugs",
                                     "sniper_pct", "insider_pct")}
-        flagged = row["decision"] in ("block", "would_block")
-        coins[mint] = dict(keep, t=iso(now), flagged=flagged, rules=row["rules"], reasons=reasons)
+        flagged = st_decision in ("block", "would_block")
+        coins[mint] = dict(keep, t=iso(now), flagged=flagged, rules=row.get("_st_rules", ""),
+                           reasons=row.get("_st_reasons", reasons))
     cutoff = now - timedelta(hours=max(CACHE_BLOCK_H, CACHE_DEV_H) + 1)
     cache["coins"] = {k: v for k, v in coins.items() if (parse_time(v.get("t")) or now) > cutoff}
     cache["devs"] = {k: v for k, v in devs.items() if (parse_time(v.get("t")) or now) > cutoff}
+    # Keep the watch-rule chart cache that _finish may have written since `cache` was read.
+    disk_watch = read_json(CACHE, {}).get("watch")
+    if disk_watch:
+        cache["watch"] = disk_watch
     try:
         write_json(CACHE, cache)
     except Exception:
@@ -754,7 +1249,7 @@ def update_outcomes(now=None):
                 filled += 1
             if age is not None and age >= PATH_HOURS:
                 close_path(r)
-    write_csv(CHECKS, rows, CHECK_FIELDS)
+    write_csv(CHECKS, rows, checks_fields())
     log(f"outcomes: filled {filled} price samples for {len(snap)} snapshots / {len(path)} path checks")
     return filled
 

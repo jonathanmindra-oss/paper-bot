@@ -87,6 +87,8 @@ TRADE_FIELDS = [
     "mcap_at_log", "mcap_at_buy", "entry_price", "usd_in", "fee_in", "tokens",
     "liquidity", "status", "last_price", "last_price_utc", "best_gain", "low_liq_utc",
     "exit_reason", "closed_utc", "exit_price", "usd_out", "fee_out", "pnl", "hours_held",
+    # Tracker's pass/fail for the coin when the doubler bought it (added at the end)
+    "tracker_filter", "tracker_filter_reason",
 ]
 SIGNAL_FIELDS = [
     "time_utc", "first_seen_utc", "symbol", "mint", "sources", "age_min",
@@ -564,6 +566,44 @@ def decide_buy(row, quote, now, holding, n_open, bankroll, cash):
     return None, age
 
 
+def trade_fields():
+    """TRADE_FIELDS, with any extra columns already in trades.csv kept at the end."""
+    header = []
+    if TRADES.exists():
+        try:
+            with open(TRADES, newline="", encoding="utf-8") as f:
+                header = next(csv.reader(f), [])
+        except Exception:
+            header = []
+    return TRADE_FIELDS + [h for h in header if h and h not in TRADE_FIELDS]
+
+
+def tracker_rows_by_mint():
+    """{mint: tracker coins.csv row} (read only). Empty if unreadable."""
+    try:
+        return {r["mint"]: r for r in read_csv(TRACKER_COINS) if r.get("mint")}
+    except Exception:
+        return {}
+
+
+def holder_data_available(mint, row):
+    """Is there tracker holder/dev data for this coin (holders or dev_pct logged)?
+
+    The doubler only ever sees coins from the tracker's coins.csv, and the tracker
+    runs before the doubler in the workflow, so `row` itself is normally that row.
+    Falls back to skeptic's lookup (rows logged before now). Unreadable -> no data,
+    so the doubler waits (fail closed, as asked) instead of buying blind.
+    """
+    if row is not None and (fnum_or_none(row.get("holders")) is not None
+                            or fnum_or_none(row.get("dev_pct")) is not None):
+        return True
+    try:
+        import skeptic
+        return bool(skeptic.holder_dev_data_available(mint))
+    except Exception:
+        return False
+
+
 def run():
     now = utcnow()
     DATA.mkdir(parents=True, exist_ok=True)
@@ -574,6 +614,17 @@ def run():
 
     fresh, bootstrapped = new_tracker_coins(state, now)
     seen = set(state.get("seen") or [])
+
+    # Coins skipped last run(s) with "waiting for holder data": they are behind the
+    # cursor, so add them back here until they get data or an existing rule skips them.
+    waiting = [m for m in (state.get("waiting_holder_data") or []) if m and m not in seen]
+    if waiting and not bootstrapped:
+        have = {r.get("mint") for r in fresh}
+        trows = tracker_rows_by_mint()
+        for m in waiting:
+            if m not in have and m in trows:
+                fresh.append(trows[m])
+    still_waiting = []
 
     # Pre-filter obvious skips before spending DEX lookups, but still mark them seen.
     to_quote = []
@@ -649,8 +700,18 @@ def run():
         except Exception as e:
             log(f"buy check skipped for {mint} ({e})")
             # Don't mark seen: a later run can retry this coin.
+            if mint in waiting and mint not in still_waiting:
+                still_waiting.append(mint)   # keep a waiting coin queued
             continue
         sym = (q or {}).get("symbol") or row.get("symbol") or (mint or "")[:6]
+        if reason is None and not holder_data_available(mint, row):
+            # Fail closed for the doubler (asked for): no tracker holder/dev data yet ->
+            # skip this run, don't mark seen, retry next run. Existing rules above still
+            # apply first, so a coin that is too old etc. is skipped normally.
+            log_signal(row, "skip", "waiting for holder data", age, q)
+            if mint not in still_waiting:
+                still_waiting.append(mint)
+            continue
         if reason is None:
             reason = skeptic_gate(mint, sym, q)   # all buy rules passed; skeptic gets the last word
         if reason is None:
@@ -667,7 +728,9 @@ def run():
                 tokens=f"{(usd - fee) / entry:.6f}", liquidity=f"{q['liq']:.0f}",
                 status="open", last_price=f"{q['price']:.10g}", last_price_utc=iso(now),
                 best_gain="0", low_liq_utc="", exit_reason="", closed_utc="",
-                exit_price="", usd_out="", fee_out="", pnl="", hours_held=""))
+                exit_price="", usd_out="", fee_out="", pnl="", hours_held="",
+                tracker_filter=(row.get("filter") or "").strip(),
+                tracker_filter_reason=(row.get("filter_reason") or "").strip()))
             holding.add(mint)
             cash -= usd
             n_bought += 1
@@ -685,8 +748,9 @@ def run():
         prev = parse_time(state.get("cursor"))
         state["cursor"] = iso(max([prev] + times if prev else times))
     state["seen"] = sorted(seen)
+    state["waiting_holder_data"] = [m for m in still_waiting if m not in seen]
 
-    write_csv(TRADES, trades, TRADE_FIELDS)
+    write_csv(TRADES, trades, trade_fields())
     write_csv(SIGNALS, signals, SIGNAL_FIELDS)
     save_state(state)
     build_report(trades, now)

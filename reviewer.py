@@ -160,7 +160,12 @@ def top_skips(signals, kind, since):
 
 RULE_NAMES = {"bundlers": "bundlers over 5%", "botted": "botted buying",
               "uniform": "uniform buy sizes", "dev_rugs": "dev rugged before",
-              "no_data": "no data (fail closed)"}
+              "no_data": "no data (fail closed)",
+              "one_candle": "one-candle launch",
+              "copycat_launch": "copycat launch",
+              # BLOCK_NOW rules: block the doubler, watch-only for main/quick
+              "few_holders": "few holders",
+              "dev_holds": "dev holds over 15%"}
 
 
 FLAGGED = ("block", "would_block")
@@ -200,6 +205,34 @@ def path_tally(rows):
     if pending:
         text += f" ({pending} pending)"
     return text
+
+
+def doubler_tracker_filter_lines(trades):
+    """How doubler buys the tracker marked pass / fail did (count, wins, P&L).
+
+    Uses the tracker_filter column logged on the trade; older trades without it fall
+    back to the tracker's coins.csv row for the same mint (one row per mint).
+    """
+    logged = {(r.get("mint") or ""): r for r in read_csv("data_tracker/coins.csv")}
+    groups = {"pass": [], "fail": [], "unknown": []}
+    for t in trades:
+        f = (t.get("tracker_filter") or "").strip().lower()
+        if not f:
+            f = ((logged.get(t.get("mint")) or {}).get("filter") or "").strip().lower()
+        groups[f if f in ("pass", "fail") else "unknown"].append(t)
+    out = []
+    for key in ("pass", "fail", "unknown"):
+        g = groups[key]
+        if not g and key == "unknown":
+            continue
+        done = [t for t in g if t.get("status") == "closed"]
+        wins = sum(num(t.get("pnl"), 0.0) > 0 for t in done)
+        pnl = sum(num(t.get("pnl"), 0.0) for t in done)
+        n_open = len(g) - len(done)
+        label = {"pass": "tracker pass", "fail": "tracker fail", "unknown": "tracker filter unknown"}[key]
+        out.append(f"    {label}: {len(g)} buys, {wins}/{len(done)} wins, P&L {'+' if pnl >= 0 else '-'}${abs(pnl):.2f}"
+                   + (f", {n_open} open" if n_open else ""))
+    return ["  Doubler buys by tracker filter (all time):"] + out if out else []
 
 
 def spot_line():
@@ -252,6 +285,8 @@ def build_message(now):
                     lines.append(f"  6h path: {path_tally(blocked)}")
             else:
                 lines.append("  Skeptic 24h: no buys reached it")
+            if bot == "doubler":
+                lines.extend(doubler_tracker_filter_lines(read_csv(trades_csv)))
         except Exception as e:
             lines.append(f"{name}: couldn't read its data ({type(e).__name__})")
         lines.append("")
