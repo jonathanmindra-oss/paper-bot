@@ -1580,3 +1580,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T23:25:32Z,2026-12-04T23:25:18Z,Jesus,5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump,jup_trend,13.38,,47777,yes,,,skip,already graduated
 2026-12-04T23:25:32Z,2026-12-04T23:25:18Z,Investor,J9eBkCb4UtquAMQqB6duwBmR99fFSMoTnDcaMB9Wpump,jup_trend,1.335e+04,,22391,yes,,,skip,already graduated
 2026-12-04T23:25:32Z,2026-12-04T23:25:18Z,Halle,Fa6ECeWqumfDfu62ZFgibv15nifegAn898NaMZoMpump,jup_trend,9.118e+05,,122634,yes,,,skip,already graduated
+2026-12-04T23:30:37Z,2026-12-04T23:30:25Z,peg,BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV,jup_trend,4.583,,62757,yes,,,skip,already graduated
+2026-12-04T23:30:37Z,2026-12-04T23:30:25Z,HANTA,2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y,jup_trend,1.213e+06,,25416,yes,,,skip,already graduated
+2026-12-04T23:30:37Z,2026-12-04T23:30:25Z,AI,7tAnusL3srXjzEriVL86a23KgwDZKXJTZ2ezEUubonk,jup_trend,7.305e+05,,49579,yes,,,skip,already graduated
