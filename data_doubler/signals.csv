@@ -804,3 +804,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,FIGHT,CK3SAoMdA4D8i4hugmMD9fA61xRP4YPS5j6B79nCpump,soltracker,0.9722,94.07,21404,no,2.14e-05,0,BOUGHT,
 2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Jordgubb,GSR5BeKUUZZfqsefoQSUmvTq5R4sPHGecBqLRvuSpump,soltracker,9.372,85.65,14489,no,1.448e-05,0,BOUGHT,
 2026-12-04T01:25:34Z,2026-12-04T01:25:19Z,ARMY,ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh,copytop,3.187e+04,,49075,yes,,,skip,already graduated
+2026-12-04T01:30:38Z,2026-12-04T01:30:23Z,0%,2jWuaSsDgetiz5KET9bXG1qm4Abv2cG5CixTiLZ8pump,copytop,128.9,,3277,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T01:30:38Z,2026-12-04T01:30:23Z,grunt,HbHmBcAG6mkME5Ec57JRZsmnrvM33xsnfA3xHvVRpump,copytop,130.6,,2092,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
