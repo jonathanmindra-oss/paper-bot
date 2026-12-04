@@ -863,3 +863,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T03:20:34Z,2026-12-04T03:20:20Z,PQD,8TWsGeo6Yo5b2ZATYLSg5UzKoBbKch7P4BuMdTCQpump,copytop,148.2,,3074,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T03:20:34Z,2026-12-04T03:20:20Z,MOOSUZY,3GmgdcHuF6ExNFrR7Z89W8GrXkzBssT8VyPRsw37pump,jup_trend,18.36,,18528,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T03:20:34Z,2026-12-04T03:20:20Z,Martians,7nLukVng5teXze14rum9v57juXLjUp7JJnCveko1pump,jup_trend,1.783e+05,,37425,yes,,,skip,already graduated
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,Sheep,hdqqMoWUnCpwnG7BbtC3nykWiZV53qqTfq9NC2wpump,soltracker,39.39,79.51,5587,no,,,skip,coin is 39 min old
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,psyopcat,2ufm79A72hieTP4w5jt8v5xkTEzBVmH23JvR8NoXpump,soltracker,8.691,71.34,8246,no,,,skip,bonding curve only 71.34%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,SUZY,28rSYDaAiPZbEqMzoNnJRiU2TgtMVMAk1diGrDmJpump,soltracker,56.49,62.6,6676,no,,,skip,bonding curve only 62.6%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,ENTITLINDA,4fYQwof4g3MzeUfpat7EVSUGKkgCZJVFNeVgHaabzgYr,soltracker,4.157,62,6196,no,,,skip,bonding curve only 62%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,PILLAGE,Dvyjz7vFR21KKPYbp8jh9hhKgEsdc1xtrRtqupTEpump,soltracker,17.14,61.23,6462,no,,,skip,bonding curve only 61.23%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,SUZY,57eCkoXDekAsHFkVrKQFSJkqXFQXrb5KoLCcBui8x9v2,soltracker,29.54,57,5720,no,,,skip,bonding curve only 57%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,SUZY,2btGv7uMutrAxDfaJ3aoc7wieEUCV6bHmHNvr7Tcpump,soltracker,31.39,53.72,4699,no,,,skip,bonding curve only 53.72%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,MOOCHASHU,HH17XwkwXdHxp8SGEd7tcZkpGviFYh7Zcnaj6VEYpump,soltracker,36.99,50.14,4383,no,,,skip,bonding curve only 50.14%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,Dirt,DL1rdYVPDn2xwK5RmV18yti9gigzzYtHxMjHGxhqpump,soltracker,20.14,45.11,2612,no,,,skip,bonding curve only 45.11%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,Apple,GCZ2nKLVLJcK4aqTS18EcpY6XAcpXWuDm8U8zsGupump,soltracker,4.407,44.34,4135,no,,,skip,bonding curve only 44.34%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,0Block,3c8V4Ct12TwpU1NRKpWk3tmjgPPJX9DYBMNFw3EE2ETQ,soltracker,2.424,43.38,4593,no,,,skip,bonding curve only 43.38%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,AFC,AoBjDu6rcLkUmCD82b2hURSaAozd7vyk3A859r1Rpump,soltracker,3.174,42.63,4631,no,,,skip,bonding curve only 42.63%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,MOOSUZY,5irmAwzqHjH31MDfpfAxjrrLrGFN3yfXARw29bq8pump,soltracker,2.424,42.02,3945,no,,,skip,bonding curve only 42.02%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,SUZY,2HHiwfKXHJVaeaU4LWhZs4uwjnySevkjeAsToi91pump,soltracker,32.38,41.57,3990,no,,,skip,bonding curve only 41.57%
+2026-12-04T03:25:38Z,2026-12-04T03:25:24Z,NIB,6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump,soltracker,19.21,77.07,10522,no,1.052e-05,0,skip,"market cap $10,522 outside range"
