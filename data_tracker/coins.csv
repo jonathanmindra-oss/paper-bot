@@ -4712,3 +4712,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-04T17:10:21Z,soltracker,Jesus,So Did Jesus,GBKfQ2tuEAHBvr7YTEkBbm8VaBp4k6tMLyWRKWZ7SH75,663,4019,2875,21,26.78,0,0,0,6,off,off,0,1,2,64.3865,31,22,2421,yes,no,yes,no,no,44.62,0,0,,4.018919e-06,pass,ok
 2026-12-04T17:10:21Z,soltracker,Trump Arch,Trump Arch Blocked,8x77Qc35eB2C3oGRsEDovUMK1ePyJ5jhZnnQCDF2pump,17.75,3957,2862,50,10.91,0.4222,0.1739,0,3,off,off,0,0,0,,72,59,4129,yes,no,no,no,no,43.97,0,0,,3.9573185e-06,pass,ok
 2026-12-04T17:10:21Z,soltracker,SNOWBALLS,Snow Balls,Ub4tViL44enNrBgVTTASrxGrHG8Zg8dErDAnodHpump,59.2,3909,2845,25,27.07,0,0,0,6,off,off,0,5,0,153.997,80,53,4063,yes,yes,yes,no,no,43.62,0,0,,3.9089392e-06,pass,ok
+2026-12-04T17:15:27Z,copytop,JESUS,So Did Jesus,7d5NdLLqW84pLf7MMRwYfvktWu5f8WfucKew6QmWpump,20.42,1948,2013,14,4.424,,,,,off,off,0,11,12,1113,682,513,39228,yes,no,no,no,no,,1,218,,1.9478067e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
