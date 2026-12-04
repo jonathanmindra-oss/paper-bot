@@ -914,3 +914,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T04:45:32Z,2026-12-04T04:45:20Z,MALDJAK,HN4xEHCbRF3SVbcxYH8R7A823VrojJgy5V2P4xW7pump,jup_trend,346.8,,66212,yes,,,skip,already graduated
 2026-12-04T04:50:37Z,2026-12-04T04:50:22Z,Lattice,AQrQ26p6VVfvg9AN6vZchDvnGqoJsPxHr33cf4nWpump,copytop,177.8,,1920,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T04:50:37Z,2026-12-04T04:50:22Z,HELIVEIL,BLgen6U2h22V5DLzgRmD4SGods2RgNBfzFcvThR8CPKL,copytop,216.6,,2090,yes,,,skip,already graduated
+2026-12-04T04:55:33Z,2026-12-04T04:55:19Z,L&C,Gd2JE1YdAKXqRmX3P5YgTc3am7AV7rZhrwcUyFzkpump,copytop,1.606e+04,,1910,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T04:55:33Z,2026-12-04T04:55:19Z,SI,39ksfcaviz897qhb5YZLGn2nVZKdxs5R7iw8ibMcowWc,jup_trend,21.39,,43808,yes,,,skip,already graduated
+2026-12-04T04:55:33Z,2026-12-04T04:55:19Z,VAEL,Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump,jup_trend,50.42,,39800,yes,,,skip,already graduated
