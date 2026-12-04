@@ -1405,3 +1405,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T19:20:39Z,2026-12-04T19:20:25Z,YOGO,AegvtdWcADEL4KAUkes6yjMUGBmJw85U58iKygyupump,soltracker,19.56,79.21,10015,no,1.001e-05,0,skip,"market cap $10,015 outside range"
 2026-12-04T19:20:39Z,2026-12-04T19:20:25Z,Santahat,Cs82u5ps8sZDkU6Z7iCABi1ckajQ27WnipChsF9Lpump,soltracker,4.993,72.31,8059,no,8.059e-06,0,skip,"market cap $8,059 outside range"
 2026-12-04T19:30:46Z,2026-12-04T19:30:34Z,Rabbi,7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf,jup_trend,3.164,,18682,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T19:35:32Z,2026-12-04T19:35:18Z,ニガチュ,8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg,copytop,63.78,,2164,yes,,,skip,already graduated
+2026-12-04T19:35:32Z,2026-12-04T19:35:18Z,Rabbi,CFhpCqU8cwctjgnx4BQypyS58V9drZ67mSZNDgkMSqQr,jup_trend,7.046,,41606,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T19:35:32Z,2026-12-04T19:35:18Z,PRESIDENT,3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump,jup_trend,5.755e+04,,67482,yes,,,skip,already graduated
+2026-12-04T19:35:32Z,2026-12-04T19:35:18Z,GIFTMAS,FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump,jup_trend,1072,,104995,yes,,,skip,already graduated
