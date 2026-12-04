@@ -1128,3 +1128,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,Warren,7GB2J21bcE3K4U7ajMLRZA8UGZcNXDdDyRihEvXZpump,copytop,36.56,,1879,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,Warren,AL2yxySnFF4LdDcFNQHZbN3CAekB9PAQ9TCBHBoCpump,copytop,42.41,,1879,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T11:50:39Z,2026-12-04T11:50:27Z,COTUS,Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump,jup_trend,18.3,,54958,yes,,,skip,already graduated
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,JAM,2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump,copytop,1489,,1867,yes,,,skip,already graduated
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,fomo,FUj11q7piPFT7vnc9VmSrFujnce1nSstCYiUgiiSpump,soltracker,22.89,96.26,1897,no,,,skip,coin is 23 min old
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,PQC,9fVjhSQ66D4sgpQkdZzp2zezeNc48hzmujeE9v8AHVCV,soltracker,3.761,66.34,9157,no,,,skip,bonding curve only 66.34%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,PQC,BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu,soltracker,4.744,65.85,17788,no,,,skip,bonding curve only 65.85%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,Decembear,HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump,soltracker,1.844,65.32,7739,no,,,skip,bonding curve only 65.32%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,MRV,ABJYNt8go9XPxhT2f3PbtoPYWNiYDrAducckirgEpump,soltracker,1.911,57.97,1859,no,,,skip,bonding curve only 57.97%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,ZCC,A19ELNALEQwfvB9d5DoCrDC6YqKtU26j1sFAcnWgpump,soltracker,380.4,53.71,3114,no,,,skip,bonding curve only 53.71%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,DOOMO,EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump,soltracker,857.1,53.34,5769,no,,,skip,bonding curve only 53.34%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,ILY,G5V5sUVz7wupYbK4oajaUrvzesDuono4aJ2WXgmxpump,soltracker,17.09,48.72,3376,no,,,skip,bonding curve only 48.72%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,Quantum,4yscJ754KVTATpXxNZ1yd9oSqSkV2eCUCFU8UpyWzJcE,soltracker,2.061,43.91,4665,no,,,skip,bonding curve only 43.91%
+2026-12-04T12:15:37Z,2026-12-04T12:15:25Z,Doomo,6TueJQtvtLEzr8uTFx7exx2YexuuwQKqvzoh1vF3NYet,copytop+soltracker,10.27,95.84,22088,no,2.208e-05,0,BOUGHT,
