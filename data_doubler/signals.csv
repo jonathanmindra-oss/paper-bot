@@ -1045,3 +1045,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T09:15:37Z,2026-12-04T09:15:27Z,DIO,BiDB55p4G3n1fGhwKFpxsokBMqgctL4qnZpDH1bVQxMD,jup_trend,2.113e+06,,208046,yes,,,skip,already graduated
 2026-12-04T09:20:34Z,2026-12-04T09:20:21Z,JESUS,HFXf7wD5FBn8y4rqtDzhM6GH8RiFg2LaAbGEm9CbBAGS,copytop,179.1,,6268,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T09:30:35Z,2026-12-04T09:30:23Z,QSEAL,ikfP4Ji35s9aib3N5DhUHdF2p22f6mgJm8N647Dpump,copytop,128.2,,1878,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,GMGREM,7b3Livrv2pJPXG6WoKqYAGcqhpRALfneX1U1HhBpump,soltracker,24.23,96.33,22551,no,,,skip,coin is 24 min old
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,Buffett,vqEQrUbBzpHsWkFv2uQeK91XpgFzqEQkYXonoT4pump,soltracker,40.01,79.6,11035,no,,,skip,coin is 40 min old
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,LIWO,ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf,soltracker,10.76,69.45,7896,no,,,skip,bonding curve only 69.45%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,Blindbench,4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump,soltracker,4.53,68.48,7809,no,,,skip,bonding curve only 68.48%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,CI,9fY95ryuCu75EwDWBA8HCtELJtNsf1CZXi2iWuneAx2E,soltracker,21.83,62.6,9806,no,,,skip,bonding curve only 62.6%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,SUZY,DvfAhY62vxGewCQepUfEMnmkXsehM1cJVWDzntpCpump,soltracker,225,57.82,5800,no,,,skip,bonding curve only 57.82%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,SEALED,5535SmdVfW6PwtsMkU4EQ1KvVPb3huqC2qSxmYSnpump,soltracker,18.74,52.4,4971,no,,,skip,bonding curve only 52.4%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,TIE,EmHr4U2Z8YpC5C1HESMnqqBV1HSRp5kUu2sEwoPwpump,soltracker,13.86,49.62,4567,no,,,skip,bonding curve only 49.62%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,ASSCOIN,72g87fuTHTPXwS2hirboM1MBLUA2jZSyEu3p2PQSpump,soltracker,2.947,44.09,6168,no,,,skip,bonding curve only 44.09%
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,Kurumi,Ew8KqgSitYucieR5KnSAL2SUFspcwA8AgSuZ5xWspump,jup_trend,4.891e+05,,67005,yes,,,skip,already graduated
+2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,ASSCOIN,9CZjKBe54hhHFttWwKZZgmVnavX49YaYcNXSvb7Lpump,soltracker,3.43,73.2,13341,no,,,skip,no DEX Screener price yet
