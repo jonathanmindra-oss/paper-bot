@@ -815,3 +815,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T01:40:34Z,2026-12-04T01:40:20Z,RNLD,6VoGmoGsCP7eraJoXiQ6n3fTeJW4g6tap7cNRBEsXbD1,jup_trend,6.943e+05,,35816,yes,,,skip,already graduated
 2026-12-04T01:45:33Z,2026-12-04T01:45:19Z,HEDGE,5DBRRpR6AMc1ucyiTGu6draFooSLXR6HHRyvVbS2BkQm,copytop,128,,1496,yes,,,skip,already graduated
 2026-12-04T01:45:33Z,2026-12-04T01:45:19Z,OPTIMUS,C4JdaVLMAn2UEwkyxBRSKnLEukA9JqkikWaD5RazpD8T,copytop,1566,,18228,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,PQAI27,DKdE5WZvyqjdwmJQn5k1CchKCPHsagjvMqQsYayAthns,soltracker,4.6,60.84,6228,no,,,skip,bonding curve only 60.84%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,MINECRAFT2,en6Px7mcH2CYUESXeGKZVJcxwzUVQLpdz3n7ift7o4a,soltracker,41.17,59.13,6839,no,,,skip,bonding curve only 59.13%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,PQAI27,3jZ4WJLCfSq6yk8M6MAstABMRQcTKM5knZzj9aTHmfRi,soltracker,7.383,50.13,4582,no,,,skip,bonding curve only 50.13%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,Bunda,HJoTr5woa5nymd8TLmNTv9wBsJsrWMwh5qrinmUrpump,soltracker,86.52,47.57,4591,no,,,skip,bonding curve only 47.57%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,iPad,GdLUusWG1s1Jggt7FDNG5Gc8K8npPTT8sW8MU7B8pump,soltracker,6.083,46.36,3275,no,,,skip,bonding curve only 46.36%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,YAKUB,6ccG2zKLggoRjZHk3T8zK4vsn1SFLGpgoG1QjjbUpump,soltracker,3.167,44.78,2025,no,,,skip,bonding curve only 44.78%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,SLINGNERF,9w7dbWW16LLrLwQUFpDo6Qiqc8nzxPj4NGKZzsGKpump,soltracker,1098,42.79,4081,no,,,skip,bonding curve only 42.79%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,QUART,5EC3ZpuuG2Rs3zTdvo3xrZFg33rgYawKQ8iN2FCWpump,soltracker,11.37,41.21,3979,no,,,skip,bonding curve only 41.21%
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,LEVERS,DZjBpT8ddQom9GJXBqWNzcJQGw4ZE9RNVryzWcy5pump,jup_trend,3.973e+05,,22584,yes,,,skip,already graduated
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,X,9XeizW4yMfUqfGmqF3niSL9zkWwGJQ8EY9EQopWQmM7S,jup_trend,4.361e+05,,19935,yes,,,skip,already graduated
+2026-12-04T01:50:37Z,2026-12-04T01:50:21Z,Nomoji,3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump,soltracker,8.352,89.64,16982,no,1.698e-05,0,BOUGHT,

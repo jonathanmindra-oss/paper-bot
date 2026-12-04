@@ -88,6 +88,23 @@
    "reasons": [
     "bundlers hold 6.4% of supply (over 5%)"
    ]
+  },
+  "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump": {
+   "bundler_pct": "0.194",
+   "buys": "113",
+   "unique_buyers": "96",
+   "unique_ratio": "0.85",
+   "buy_cv": "1.86",
+   "same_size_share": "0.0531",
+   "dev_wallet": "BXnDAbMc6d5qCBEtHXZ5oQzc1KPS2qRo7AVVZQa9QDwD",
+   "dev_coins": "0",
+   "dev_rugs": "0",
+   "sniper_pct": "1.24",
+   "insider_pct": "0",
+   "t": "2026-12-04T01:50:37Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -103,6 +120,11 @@
   },
   "HyeNdkjTcdKRqFMuPHJC67G9WLP7UiqA1i6GJug24rAu": {
    "t": "2026-12-04T01:20:36Z",
+   "coins": 0,
+   "rugs": 0
+  },
+  "BXnDAbMc6d5qCBEtHXZ5oQzc1KPS2qRo7AVVZQa9QDwD": {
+   "t": "2026-12-04T01:50:37Z",
    "coins": 0,
    "rugs": 0
   }
