@@ -1370,3 +1370,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T18:35:34Z,2026-12-04T18:35:19Z,JOEW,HLdbrpfabujELdBaASdDzUzMwHNDo1Yso4hiwve6mhpd,copytop,32.45,,2931,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T18:45:39Z,2026-12-04T18:45:27Z,Merchant,3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump,jup_trend,6.576,,53140,yes,,,skip,already graduated
 2026-12-04T18:45:39Z,2026-12-04T18:45:27Z,Jesus,55cdEQXwmDwzon5K8GYb6AAtiX4pDUXcYrUBG9p3pump,jup_trend,11.13,,14138,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Tesla,2BznYaCWD4gzkUoTNXUijVWuPUmUfuvKuCzMATaFpump,soltracker,445.1,96.63,21617,no,,,skip,coin is 445 min old
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,CALLCAT,6EZyVtPXedhSz8Wv6Uadd6sV7UboEAF3qv4ByWRE2kA9,soltracker,31.74,68.62,15012,no,,,skip,bonding curve only 68.62%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Falcon,BzsP87HNg1wpU2kZkagqDKnxNwMaoBV2HGkLePX3rnZy,soltracker,18.03,66.82,6844,no,,,skip,bonding curve only 66.82%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Terrainia,G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn,soltracker,12.08,66.77,7198,no,,,skip,bonding curve only 66.77%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Falcon,fKA42c1KWwMBBrQ4Ujcf2E7ahPR4cnfYs4SLc1chrJL,soltracker,16.16,58.5,5463,no,,,skip,bonding curve only 58.5%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Warren,HHJSUZ99onhf1XPHbuBFJhfSdSiKCDznwJsVwX8qpump,soltracker,0.9299,56.2,1763,no,,,skip,bonding curve only 56.2%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,WIN,J2H1vkuuubRL2BsyWPUUhkBAYYxNdkVvijkDrrrJpump,soltracker,9.78,54.19,5806,no,,,skip,bonding curve only 54.19%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Wall,ExNwGffbJkYGbB7NnDPQC69wrGstbnF3k9i4FtgGpump,soltracker,42.76,51.4,7634,no,,,skip,bonding curve only 51.4%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,MIRACLE,4EmTwzxvLdUZsp7VJfSeXx2g487cfPYJzcivyuhopump,soltracker,4.13,48.03,4490,no,,,skip,bonding curve only 48.03%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,WELFY,dZbFq8PoGdAjzgtsVxYsvQpkuRPR8LLzYdxsertpump,soltracker,30.89,47.87,4193,no,,,skip,bonding curve only 47.87%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,JEWISH,TpbKnhMp58Hn6MXi1LEYjtPkkWaivPFTyhheK23pump,soltracker,3.83,41.71,6278,no,,,skip,bonding curve only 41.71%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,Percy,9sAfoTYpYmkhVdmu9r2rbyzKPDKyqkoCbiiug4PUpump,soltracker,5.63,40.53,3617,no,,,skip,bonding curve only 40.53%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,GOY,2Ent6kKwdFixgEuTVJ7UFUz3Q4hjXb9YJw33TdSBerWQ,soltracker,1.08,40.02,5663,no,,,skip,bonding curve only 40.02%
+2026-12-04T18:50:35Z,2026-12-04T18:50:20Z,GOY,6dVE7YwygVRXcAP8TdqqHBAm3NN8nRU6Ej3PoSqxrnRi,soltracker,4.213,74.4,13793,no,1.379e-05,0,BOUGHT,
