@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-04 11:10 UTC. Fake money only.
+Updated 2026-12-04 11:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -15,7 +15,7 @@ Updated 2026-12-04 11:10 UTC. Fake money only.
 | 12-03 15:10 | LMEOW | -$5.55 | stop loss (-55%) |
 | 12-03 21:35 | OPCAT | +$24.45 | take profit (+266%) |
 
-**Alert scorecard** (558 FOMO alerts logged, 2 bought; 261 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (559 FOMO alerts logged, 2 bought; 261 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: only … top traders still holding | 116 | -52% | -71% | -52% | -70% | +16% | -48% |
 | skip: market cap $… outside range | 111 | -0% | -1% | +7% | +5% | -5% | -6% |
 | skip: coin is … min old | 86 | -4% | -7% | -15% | -11% | +54% | +7% |
-| skip: liquidity only $… | 83 | +7% | -40% | -52% | -58% | -56% | -64% |
+| skip: liquidity only $… | 84 | +7% | -40% | -52% | -58% | -56% | -64% |
 | skip: top traders only bought $… | 15 | +0% | +1% | +3% | +3% | +18% | +18% |
 | skip: no DEX Screener price yet | 3 | - | - | - | - | - | - |
 | skip: bought it recently | 2 | -18% | -18% | -45% | -45% | - | - |
@@ -72,7 +72,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $45.58 (-8.8%)
+- Buy and hold: $45.74 (-8.5%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
