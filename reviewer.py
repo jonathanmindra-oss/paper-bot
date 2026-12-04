@@ -207,6 +207,27 @@ def path_tally(rows):
     return text
 
 
+def skipped_tracker_fail_lines(checks):
+    """How doubler coins skipped for 'tracker fail' would have done (shadow rows in
+    checks.csv, decision=skip_tracker_fail, filled by the Skeptic outcomes step)."""
+    rows = [r for r in checks if r.get("decision") == "skip_tracker_fail"]
+    if not rows:
+        return []
+    n = len(rows)
+    plus3 = sum(num(r.get("max_chg_6h"), -1) >= 0.03 for r in rows)
+    plus3_first = sum(r.get("hit_stop40_first") == "no" for r in rows)
+    stop_first = sum(r.get("hit_stop40_first") == "yes" for r in rows)
+    pending = n - plus3_first - stop_first
+    doubled = sum((num(r.get("max_chg_6h")) or -1) >= 1.0 for r in rows)
+    out = [f"  Doubler skipped (tracker fail), shadow-tracked (all time): {n}",
+           f"    reached +3% within 6h: {plus3}",
+           f"    +3% first or never -40%: {plus3_first} / -40% first: {stop_first}"
+           + (f" / pending: {pending}" if pending else ""),
+           f"    reached +100% (doubler take profit) within 6h: {doubled}"]
+    out.append(f"    snapshots: {tally(rows)}")
+    return out
+
+
 def doubler_tracker_filter_lines(trades):
     """How doubler buys the tracker marked pass / fail did (count, wins, P&L).
 
@@ -287,6 +308,7 @@ def build_message(now):
                 lines.append("  Skeptic 24h: no buys reached it")
             if bot == "doubler":
                 lines.extend(doubler_tracker_filter_lines(read_csv(trades_csv)))
+                lines.extend(skipped_tracker_fail_lines(checks))
         except Exception as e:
             lines.append(f"{name}: couldn't read its data ({type(e).__name__})")
         lines.append("")

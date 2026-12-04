@@ -586,6 +586,19 @@ def tracker_rows_by_mint():
         return {}
 
 
+def shadow_tracker_fail(mint, symbol, q, tfilter, freason):
+    """Log a tracker-fail skip to data_skeptic/checks.csv (decision=skip_tracker_fail) so
+    the Skeptic outcomes step tracks what the coin did. Free tracker data only: no
+    Solana Tracker calls. Never raises and never affects the skip."""
+    try:
+        import skeptic
+        skeptic.shadow_tracker_fail("doubler", mint, {
+            "symbol": symbol, "price": (q or {}).get("price"), "mcap": (q or {}).get("mcap"),
+            "tracker_filter": tfilter, "tracker_filter_reason": freason})
+    except Exception as e:
+        log(f"shadow log unavailable ({type(e).__name__})")
+
+
 def holder_data_available(mint, row):
     """Is there tracker holder/dev data for this coin (holders or dev_pct logged)?
 
@@ -713,7 +726,20 @@ def run():
                 still_waiting.append(mint)
             continue
         if reason is None:
-            reason = skeptic_gate(mint, sym, q)   # all buy rules passed; skeptic gets the last word
+            # Doubler buys only coins the tracker marked "pass".
+            tfilter = (row.get("filter") or "").strip().lower()
+            if not tfilter:
+                # No tracker pass/fail yet: same wait-for-data behaviour as missing holder data.
+                log_signal(row, "skip", "waiting for tracker pass/fail", age, q)
+                if mint not in still_waiting:
+                    still_waiting.append(mint)
+                continue
+            if tfilter != "pass":
+                freason = (row.get("filter_reason") or "").strip()
+                reason = f"tracker {tfilter}" + (f": {freason}" if freason else "")
+                shadow_tracker_fail(mint, sym, q, tfilter, freason)
+            else:
+                reason = skeptic_gate(mint, sym, q)   # all buy rules passed; skeptic gets the last word
         if reason is None:
             usd = buy_amount(bankroll, cash)
             fee = fee_on(usd)

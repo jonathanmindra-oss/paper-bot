@@ -809,15 +809,20 @@ def _chart_cache_put(cache, key, now, hits, notes, fields):
     cache["watch"] = {k: v for k, v in w.items() if (parse_time(v.get("t")) or now) > cutoff}
 
 
-def run_free_rules(mint, now, context):
+def run_free_rules(mint, now, context, chart=True):
     """All free rules (one_candle, few_holders, dev_holds, copycat_launch).
-    Returns (hits [(rule, text)], notes, fields). Never raises."""
+    Returns (hits [(rule, text)], notes, fields). Never raises.
+    chart=False skips the DEX Screener / GeckoTerminal candle lookups (shadow rows)."""
     hits, notes, fields = [], [], {}
     try:
         h, n, f, _ = tracker_rules(mint, now, context.get("symbol") or "")   # local file, no network
         hits += h; notes += n; fields.update(f)
     except Exception as e:
         notes.append(f"tracker rules: error {type(e).__name__}")
+    if not chart:
+        notes.append("one_candle: not checked for shadow rows")
+        hits = [(r, t) for r, t in hits if r in FREE_RULES]
+        return hits, notes, fields
     cache = read_json(CACHE, {})
     key = f"{mint}|{fmt(num(context.get('price')), '.10g')}|{iso(now)}"
     ent = _chart_cache_get(cache, key, now)
@@ -1099,6 +1104,45 @@ def _check(bot_name, mint, context):
     else:
         log(f"{bot_name} {symbol}: {row['decision']} ({st.calls} API calls) {row['reasons']}".rstrip())
     return allowed, reasons, row
+
+
+SHADOW_TRACKER_FAIL = "skip_tracker_fail"   # decision for doubler coins skipped because the tracker said fail
+
+
+def shadow_tracker_fail(bot_name, mint, context=None):
+    """Shadow log a coin the doubler skipped for 'tracker fail' (never buys, never blocks).
+
+    Writes one checks.csv row with decision=skip_tracker_fail so the existing
+    Skeptic outcomes step fills price_1h / price_6h, max/min and hit_stop40_first.
+    Uses only the free tracker-data rules (few_holders, dev_holds, copycat_launch):
+    no Solana Tracker calls and no DEX Screener / GeckoTerminal calls. Never raises.
+    """
+    context = context or {}
+    try:
+        now = utcnow()
+        row = dict(time_utc=iso(now), bot=bot_name, mint=mint or "",
+                   symbol=str(context.get("symbol") or (mint or "")[:6]),
+                   price=fmt(num(context.get("price")), ".10g"), mcap=fmt(num(context.get("mcap")), ".0f"),
+                   api_calls="0", cached="no", mode=current_mode(), decision=SHADOW_TRACKER_FAIL)
+        tf = str(context.get("tracker_filter") or "fail").strip()
+        tfr = str(context.get("tracker_filter_reason") or "").strip()
+        try:
+            hits, notes, fields = run_free_rules(mint, now, {"symbol": row["symbol"]}, chart=False)
+        except Exception as e:
+            hits, notes, fields = [], [f"free rules error {type(e).__name__}"], {}
+        row.update({k: v for k, v in fields.items()})
+        row["tracker_filter"] = tf
+        if tfr:
+            row["tracker_filter_reason"] = tfr
+        row["rules"] = ";".join(r for r, _ in hits)
+        row["watch_rules"] = row["rules"]
+        row["reasons"] = "; ".join([f"tracker fail{': ' + tfr if tfr else ''} (shadow, not bought)"]
+                                   + [t for _, t in hits] + notes)
+        append_check(row)
+        return row
+    except Exception as e:
+        log(f"shadow log skipped for {bot_name} {mint}: {type(e).__name__}")
+        return None
 
 
 # --------------------------------------------------------------------------
