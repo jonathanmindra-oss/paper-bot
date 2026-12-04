@@ -1327,3 +1327,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T17:10:35Z,2026-12-04T17:10:21Z,SOLANADUCK,6Bz859pZ3vtW3BrzKn6WSRTWfK8UNMY1yD8vC4kGmBPp,soltracker,1.595,74.63,10600,no,1.06e-05,0,skip,"market cap $10,600 outside range"
 2026-12-04T17:10:35Z,2026-12-04T17:10:21Z,ZAP,DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump,soltracker,6.345,73.77,9275,no,9.275e-06,0,skip,"market cap $9,275 outside range"
 2026-12-04T17:15:41Z,2026-12-04T17:15:27Z,JESUS,7d5NdLLqW84pLf7MMRwYfvktWu5f8WfucKew6QmWpump,copytop,20.66,,1948,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T17:20:36Z,2026-12-04T17:20:24Z,Falcon,AX4f9s78XzaRPjVm6VoTrnMYQ5zUgAz99p7yj4kXWhzQ,jup_trend,10.19,,59385,yes,,,skip,already graduated
+2026-12-04T17:20:36Z,2026-12-04T17:20:24Z,KWEEN,DEf93bSt8dx58gDFCcz4CwbjYZzjwaRBYAciJYLfdCA9,jup_trend,1.432e+06,,76902,yes,,,skip,already graduated
+2026-12-04T17:20:36Z,2026-12-04T17:20:24Z,SELFIE,9WPTUkh8fKuCnepRWoPYLH3aK9gSjPHFDenBq2X1Czdp,jup_trend,1.349e+06,,142768,yes,,,skip,already graduated
