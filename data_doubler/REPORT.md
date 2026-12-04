@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-03 23:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 00:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $71.38 (-28.6%) = cash $66.59 + open coins $4.79 (started $100.00)
-- Closed trades: 28 | wins 5 | win rate 18% | open 1
-- Profit: -$29.91 | average win +$10.57 | average loss -$3.60
-- How trades ended: stop loss 22, take profit 5, time limit 1
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Gemini | 12-03 23:45 | $3.50 | +37% | [DEX](https://dexscreener.com/solana/qij8UHmPhYHZmJZf3ZEBh9zQqrgaLf6LcLjmLFnpump) |
+- Account value: $74.94 (-25.1%) = cash $74.94 + open coins $0.00 (started $100.00)
+- Closed trades: 29 | wins 6 | win rate 21% | open 0
+- Profit: -$25.06 | average win +$9.62 | average loss -$3.60
+- How trades ended: stop loss 22, take profit 6, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-03 16:50 | FIGHT | -$4.56 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/587ZvrjtJYVx5gXbGopwqqfv6Gv6F66eAzNisCVdpump) |
 | 12-03 17:35 | BITCOPE | -$1.98 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump) |
 | 12-03 17:20 | PUMP | -$2.48 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/BQyWmBrTw9VVtzg5RxwJQHcqE4aiUjHLePfiUshxpump) |
 | 12-03 17:55 | Qlab | +$5.20 | take profit (+118%) | [DEX](https://dexscreener.com/solana/HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-03 23:55 UTC. Fake money only. Buys coins the tracker just logge
 | 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/Ei35LAcmVvqmPyRFSyoeep5QGmryio1YpkVZrgFypump) |
 | 12-03 22:35 | ZCOIN | -$3.77 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/9cBqcE83gn6SoNH9sJHHMsg3yAxtW8AgdocwdprKpump) |
 | 12-03 22:50 | MIC | -$1.92 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/GVRo7wBio5RFmWF98G6s23pvSn7KvmRLUbJE4ToLpump) |
+| 12-04 00:00 | Gemini | +$4.85 | take profit (+143%) | [DEX](https://dexscreener.com/solana/qij8UHmPhYHZmJZf3ZEBh9zQqrgaLf6LcLjmLFnpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
