@@ -1502,3 +1502,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T22:10:37Z,2026-12-04T22:10:22Z,App,49nkLrXi8nCZBVKsShDNasEtPe4Vn1mx9Xbr3kTa8pTL,jup_trend,1.658e+05,,12521,yes,,,skip,already graduated
 2026-12-04T22:10:37Z,2026-12-04T22:10:22Z,FIFI,i64R8VHgmqxgvrDtBCvFduoHw3v7oZoeZr8S8bgpump,soltracker,7.979,92.83,17284,no,1.728e-05,0,BOUGHT,
 2026-12-04T22:10:37Z,2026-12-04T22:10:22Z,QUANTUMGUY,4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump,soltracker,10.7,87.59,13328,no,1.332e-05,0,BOUGHT,
+2026-12-04T22:20:36Z,2026-12-04T22:20:21Z,zQCAT,7AsjQUmSfYxJ9frSsRFcRq7M8M8ebzbbZWpJSvYLtDph,copytop,154.6,,5046,yes,,,skip,already graduated
+2026-12-04T22:20:36Z,2026-12-04T22:20:21Z,QI,B2t337HPPfWpDAPkuCqBtJbdXbPYpCyiyysGn7Aapump,copytop,82.29,,1173,yes,,,skip,already graduated
