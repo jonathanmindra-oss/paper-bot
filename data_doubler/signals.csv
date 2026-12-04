@@ -1188,3 +1188,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T14:30:37Z,2026-12-04T14:30:29Z,INK,Daei3CtJDYxXt9LsnSTkeX29yqNPkkWcxQv1oYBbpump,soltracker,1322,40.08,3689,no,,,skip,bonding curve only 40.08%
 2026-12-04T14:30:37Z,2026-12-04T14:30:29Z,TikTok US,8i9x2TXrstVumF2xaqYQ5meTZAGazMbrW5fgGAgpump,soltracker,9.167,91.27,17352,no,1.735e-05,0,skip,tracker fail: top10 63%
 2026-12-04T14:40:31Z,2026-12-04T14:40:21Z,SCHH,SCHHJ3jRdSjeFEVAaLrnYdx3Brphn92Ys7z1qkiCtPX,jup_trend,1.462e+05,,43608,yes,,,skip,already graduated
+2026-12-04T14:45:37Z,2026-12-04T14:45:25Z,Swan,2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump,copytop+jup_trend,10.87,,15196,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T14:45:37Z,2026-12-04T14:45:25Z,SOLVE,GwyWFsDKW9a2ref1EWqdUS7B37Toii433zrAh9Dipump,copytop,1.97e+05,,11109,yes,,,skip,already graduated
+2026-12-04T14:45:37Z,2026-12-04T14:45:25Z,GM,4aL5GLRuzsnJjJWNdXK7TPTVpGhP6PyV4ZhyQiyxpump,jup_trend,1.267e+06,,144238,yes,,,skip,already graduated
