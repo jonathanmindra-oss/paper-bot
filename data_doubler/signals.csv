@@ -1027,3 +1027,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T08:25:28Z,2026-12-04T08:25:20Z,BLOCH,E89wEvBSvTYVg6RAbt7HbeQ9BtMasJXJMKokKCZ7pump,soltracker,42.29,45.78,3634,no,,,skip,bonding curve only 45.78%
 2026-12-04T08:35:31Z,2026-12-04T08:35:21Z,Pois,CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump,jup_trend,3787,,39223,yes,,,skip,already graduated
 2026-12-04T08:40:31Z,2026-12-04T08:40:19Z,FIGHT,AH3MHK2wujq9Q3xHcTYMvoQyQpaxin8qLNSJTQo6pump,copytop,154.1,,1886,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T08:45:29Z,2026-12-04T08:45:17Z,FIGHT,H7Xgo6TZjX8nnE3smRecidZ6aCJmpMrDR1ykVDeLpump,copytop,146.2,,1245,yes,,,skip,already graduated
