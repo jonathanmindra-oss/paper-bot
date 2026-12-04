@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-04 06:00 UTC. Fake money only.
+Updated 2026-12-04 06:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $104.54 (+4.5%) = cash $97.01 + open coins $7.53 (started $100.00)
+- Account value: $105.41 (+5.4%) = cash $97.01 + open coins $8.40 (started $100.00)
 - Closed trades: 22 | wins 7 | open 1
 - Profit: +$3.20 | average win +$8.35 | average loss -$3.68
 - Profit without the single best trade: -$9.44
@@ -12,7 +12,7 @@ Updated 2026-12-04 06:00 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| Jesus | 12-04 05:55 | $6.19 | +22% |
+| Jesus | 12-04 05:55 | $6.19 | +36% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,13 +27,13 @@ Updated 2026-12-04 06:00 UTC. Fake money only.
 | 12-04 04:45 | VAEL | -$3.10 | stop loss (-50%) |
 | 12-04 05:45 | BUFFETT | +$6.91 | take profit (+124%) |
 
-**Alert scorecard** (1057 FOMO alerts logged, 23 bought; 307 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1060 FOMO alerts logged, 23 bought; 307 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 938 | -20% | -25% | 27% | -17% | -20% |
 | 6 hours | 732 | -39% | -48% | 23% | -65% | -38% |
-| 24 hours | 47 | -29% | -40% | 13% | - | -29% |
+| 24 hours | 48 | -30% | -40% | 12% | - | -30% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -49,9 +49,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 420 | -40% | -49% | 24% |
 | 6 hours | Graduated | 615 | -31% | -37% | 26% |
 | 6 hours | Still bonding | 117 | -81% | -100% | 7% |
-| 24 hours | Trending | 27 | -23% | -40% | 15% |
+| 24 hours | Trending | 28 | -25% | -40% | 14% |
 | 24 hours | Not trending | 20 | -37% | -35% | 10% |
-| 24 hours | Graduated | 45 | -26% | -36% | 13% |
+| 24 hours | Graduated | 46 | -27% | -38% | 13% |
 | 24 hours | Still bonding | 2 | -100% | -100% | 0% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -63,7 +63,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 330 | -38% | -49% | 19% |
 | 6 hours | Not copycat | 402 | -39% | -46% | 26% |
 | 24 hours | Copycat | 11 | -61% | -60% | 0% |
-| 24 hours | Not copycat | 36 | -19% | -34% | 17% |
+| 24 hours | Not copycat | 37 | -21% | -35% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
@@ -71,8 +71,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 307 | -23% | -40% | +8094% | -72% | -32% | -71% |
 | skip: only … top traders still holding | 298 | -28% | -64% | -54% | -76% | -1% | -25% |
-| skip: top traders already selling | 295 | -24% | -38% | -52% | -68% | -53% | -46% |
-| skip: coin is … min old | 194 | -10% | -14% | -21% | -27% | -28% | -36% |
+| skip: top traders already selling | 297 | -24% | -38% | -52% | -68% | -54% | -51% |
+| skip: coin is … min old | 195 | -10% | -14% | -21% | -27% | -28% | -36% |
 | skip: market cap $… outside range | 128 | -5% | -1% | +1% | +3% | -9% | +2% |
 | skip: liquidity only $… | 47 | -69% | -100% | -78% | -100% | -100% | -100% |
 | skip: top traders only bought $… | 31 | -2% | +1% | -5% | +7% | - | - |
