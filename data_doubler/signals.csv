@@ -789,3 +789,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T01:01:00Z,2026-12-04T01:00:45Z,ROCKET,5A9pcib25g5pK5Eh7wwHKQpPbWnHoHJcGz9yRJXTpump,jup_trend,2.839e+05,,49604,yes,,,skip,already graduated
 2026-12-04T01:10:33Z,2026-12-04T01:10:19Z,NUANCE,34z9u3uE23FrUgMAw4fXDDeGnj5E4ULGHmCajS8CYwUD,copytop,7050,,10004,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T01:10:33Z,2026-12-04T01:10:19Z,Jordglob,AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump,jup_trend,19.5,,181579,yes,,,skip,already graduated
+2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,qOMPUTE,ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump,copytop,127.4,,902416,yes,,,skip,already graduated
+2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,MAGICCAT,CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump,copytop,127.1,,1296,yes,,,skip,already graduated
+2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,JORDGLOB,2JCbYgd3GiEqXvBKsRFQyRgWtsBZL6v7ckBmLqCepump,jup_trend,930.7,,17091,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
