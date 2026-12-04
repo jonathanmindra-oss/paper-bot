@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-04 04:35 UTC. Fake money only.
+Updated 2026-12-04 04:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $100.06 (+0.1%) = cash $89.73 + open coins $10.33 (started $100.00)
+- Account value: $98.78 (-1.2%) = cash $89.73 + open coins $9.05 (started $100.00)
 - Closed trades: 19 | wins 6 | open 2
 - Profit: +$1.97 | average win +$8.59 | average loss -$3.81
 - Profit without the single best trade: -$10.67
@@ -12,8 +12,8 @@ Updated 2026-12-04 04:35 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| BOB | 12-04 04:10 | $6.12 | +8% |
-| VAEL | 12-04 04:30 | $6.12 | -38% |
+| BOB | 12-04 04:10 | $6.12 | -19% |
+| VAEL | 12-04 04:30 | $6.12 | -33% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Updated 2026-12-04 04:35 UTC. Fake money only.
 | 12-04 03:35 | MOOSUZY | +$6.04 | take profit (+106%) |
 | 12-04 03:55 | Totem | -$2.69 | stop loss (-42%) |
 
-**Alert scorecard** (998 FOMO alerts logged, 21 bought; 277 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (998 FOMO alerts logged, 21 bought; 279 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: top traders already selling | 282 | -22% | -35% | -53% | -72% | - | - |
 | skip: only … top traders still holding | 279 | -23% | -55% | -53% | -76% | - | - |
-| skip: under … FOMO traders | 277 | -20% | -38% | +9032% | -72% | - | - |
+| skip: under … FOMO traders | 279 | -20% | -38% | +9032% | -72% | - | - |
 | skip: coin is … min old | 187 | -8% | -12% | -19% | -22% | - | - |
 | skip: market cap $… outside range | 125 | -5% | -1% | +1% | +4% | - | - |
 | skip: liquidity only $… | 45 | -67% | -100% | -76% | -95% | - | - |
