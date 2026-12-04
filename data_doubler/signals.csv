@@ -749,3 +749,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-03T23:55:33Z,2026-12-03T23:55:19Z,Tuktakpotato,85QSGtF7vwqVngaoaBTN8a4Qw9VVabPEnPemjvH3pump,jup_trend,8.829e+04,,18780,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-03T23:55:33Z,2026-12-03T23:55:19Z,KALSHI,PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua,jup_trend,4.551e+05,,816772,yes,,,skip,already graduated
 2026-12-03T23:55:33Z,2026-12-03T23:55:19Z,LOL,53Xy4g1RJnGR6saaJRDNoo1rYTGZ3W5U321EDdSa5BGD,jup_trend,8.524e+05,,62684,yes,,,skip,already graduated
+2026-12-04T00:05:33Z,2026-12-04T00:05:20Z,Tuktakpotato,D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump,jup_trend,15.27,,39142,yes,,,skip,already graduated
+2026-12-04T00:05:33Z,2026-12-04T00:05:20Z,genny,28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump,jup_trend,7.214,,19630,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
