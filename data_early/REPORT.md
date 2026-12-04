@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-04 10:30 UTC. Fake money only.
+Updated 2026-12-04 10:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $111.25 (+11.2%) = cash $103.23 + open coins $8.02 (started $100.00)
+- Account value: $109.96 (+10.0%) = cash $103.23 + open coins $6.73 (started $100.00)
 - Closed trades: 23 | wins 8 | open 1
 - Profit: +$9.82 | average win +$8.13 | average loss -$3.68
 - Profit without the single best trade: -$2.82
@@ -12,7 +12,7 @@ Updated 2026-12-04 10:30 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| Speter | 12-04 09:25 | $6.59 | +22% |
+| Speter | 12-04 09:25 | $6.59 | +3% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Updated 2026-12-04 10:30 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 1060 | -19% | -26% | 27% | +13% | -20% |
+| 1 hour | 1061 | -19% | -26% | 27% | +13% | -20% |
 | 6 hours | 918 | -40% | -51% | 22% | -70% | -39% |
 | 24 hours | 184 | -36% | -45% | 16% | -95% | -35% |
 
@@ -42,8 +42,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 443 | -15% | -21% | 25% |
-| 1 hour | Not trending | 617 | -22% | -32% | 28% |
-| 1 hour | Graduated | 879 | -10% | -19% | 29% |
+| 1 hour | Not trending | 618 | -22% | -32% | 28% |
+| 1 hour | Graduated | 880 | -10% | -19% | 29% |
 | 1 hour | Still bonding | 181 | -64% | -100% | 15% |
 | 6 hours | Trending | 395 | -41% | -49% | 20% |
 | 6 hours | Not trending | 523 | -39% | -51% | 24% |
@@ -59,7 +59,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 466 | -7% | -18% | 29% |
-| 1 hour | Not copycat | 594 | -28% | -37% | 25% |
+| 1 hour | Not copycat | 595 | -28% | -37% | 25% |
 | 6 hours | Copycat | 400 | -36% | -49% | 20% |
 | 6 hours | Not copycat | 518 | -42% | -54% | 24% |
 | 24 hours | Copycat | 64 | -54% | -71% | 11% |
