@@ -4363,3 +4363,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-04T06:45:20Z,soltracker,GELT,דמי חנוכה,2AXahbpJSbvRRKWedHEcBYVhwu97n9sTtjkemEjvpump,7.109,4280,3076,26,19.11,0,15.49,0,5,off,off,0,33,22,2354,103,70,6944,yes,no,yes,no,no,42.65,0,0,,4.2799655e-06,pass,ok
 2026-12-04T06:45:20Z,soltracker,SUZY,Moo Chachu,qVgyTogGxiWjm9Nhfd47Fm2rNRhPXrU8PqQ3Mb4pump,5.059,3676,2937,29,19.68,0,5.507,0,3,off,off,0,140,116,8595,140,116,8595,yes,no,yes,no,no,41.8,0,0,,3.6757708e-06,pass,ok
 2026-12-04T06:45:20Z,soltracker,Mary,Virgin Mary,2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump,44.06,11995,9029,128,13.66,2.548,0,1.027,5,off,off,0,6,4,158.553,46,25,2042,no,no,no,no,no,40.46,0,0,,1.1995228e-05,pass,ok
+2026-12-04T06:50:21Z,copytop,X,X Holdings,3czEaTzBv6J1HWHMrBBwKYLrQpGX5huZj1tiJk5opump,92785,7326,5464,29,24.71,,,,,off,off,0,0,0,,3,3,297.946,yes,no,yes,no,no,,1,250,,7.3255459e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
