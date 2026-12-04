@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-04 11:25 UTC. Fake money only.
+Updated 2026-12-04 11:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -20,8 +20,8 @@ Updated 2026-12-04 11:25 UTC. Fake money only.
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 543 | -17% | -15% | 30% | +79% | -18% |
-| 6 hours | 475 | -32% | -36% | 28% | -0% | -33% |
-| 24 hours | 117 | -14% | -27% | 26% | - | -14% |
+| 6 hours | 478 | -33% | -36% | 28% | -0% | -33% |
+| 24 hours | 118 | -14% | -27% | 25% | - | -14% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -34,12 +34,12 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Graduated | 466 | -10% | -11% | 32% |
 | 1 hour | Still bonding | 77 | -62% | -100% | 22% |
 | 6 hours | Trending | 209 | -33% | -36% | 25% |
-| 6 hours | Not trending | 266 | -32% | -36% | 30% |
-| 6 hours | Graduated | 399 | -24% | -24% | 32% |
+| 6 hours | Not trending | 269 | -33% | -37% | 30% |
+| 6 hours | Graduated | 402 | -25% | -24% | 32% |
 | 6 hours | Still bonding | 76 | -75% | -100% | 9% |
 | 24 hours | Trending | 66 | -9% | -27% | 20% |
-| 24 hours | Not trending | 51 | -21% | -17% | 33% |
-| 24 hours | Graduated | 112 | -10% | -25% | 27% |
+| 24 hours | Not trending | 52 | -21% | -22% | 33% |
+| 24 hours | Graduated | 113 | -10% | -26% | 27% |
 | 24 hours | Still bonding | 5 | -100% | -100% | 0% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -49,21 +49,21 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Copycat | 178 | -8% | -9% | 35% |
 | 1 hour | Not copycat | 365 | -22% | -23% | 28% |
 | 6 hours | Copycat | 164 | -24% | -22% | 29% |
-| 6 hours | Not copycat | 311 | -37% | -44% | 27% |
-| 24 hours | Copycat | 23 | -51% | -72% | 9% |
+| 6 hours | Not copycat | 314 | -37% | -44% | 27% |
+| 24 hours | Copycat | 24 | -50% | -66% | 8% |
 | 24 hours | Not copycat | 94 | -5% | -17% | 30% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 261 | -12% | -18% | -40% | -45% | -47% | -60% |
+| skip: under … FOMO traders | 261 | -12% | -18% | -41% | -45% | -48% | -61% |
 | skip: top traders already selling | 139 | -30% | -28% | -53% | -70% | -57% | -63% |
 | skip: only … top traders still holding | 116 | -52% | -71% | -52% | -70% | +9% | -51% |
-| skip: market cap $… outside range | 112 | -0% | -1% | +7% | +5% | -6% | -7% |
+| skip: market cap $… outside range | 112 | -0% | -1% | +7% | +5% | -7% | -7% |
 | skip: coin is … min old | 86 | -4% | -7% | -15% | -11% | +50% | +4% |
-| skip: liquidity only $… | 84 | +7% | -40% | -53% | -59% | -56% | -64% |
-| skip: top traders only bought $… | 15 | +0% | +1% | +3% | +3% | +18% | +18% |
+| skip: liquidity only $… | 84 | +7% | -40% | -55% | -59% | -56% | -64% |
+| skip: top traders only bought $… | 15 | +0% | +1% | +3% | +4% | +18% | +18% |
 | skip: no DEX Screener price yet | 3 | - | - | - | - | - | - |
 | skip: bought it recently | 2 | -18% | -18% | -45% | -45% | - | - |
 | skip: already holding it | 1 | -38% | -38% | -88% | -88% | - | - |
@@ -72,7 +72,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $45.73 (-8.5%)
+- Buy and hold: $45.53 (-8.9%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
