@@ -1462,3 +1462,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T21:05:36Z,2026-12-04T21:05:20Z,Schrödinger,A3KxbTUwR7RvXavEc164BqfBHqS6QhPB6gVjwWU7pump,soltracker,8.834,91.59,15173,no,1.517e-05,0,BOUGHT,
 2026-12-04T21:05:36Z,2026-12-04T21:05:20Z,Qvault,BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump,soltracker,1.7,81.39,17700,no,1.77e-05,0,skip,tracker fail: top10 30%
 2026-12-04T21:05:36Z,2026-12-04T21:05:20Z,fudtember,9qe6NqjJ92gBEa8ZWKrwRJoqy8H7QhhBFqBCWUqhnMHE,soltracker,6,77.79,11210,no,1.12e-05,0,skip,"market cap $11,210 outside range"
+2026-12-04T21:10:30Z,2026-12-04T21:10:18Z,BRUH,PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump,jup_trend,3.988e+04,,2556825,yes,,,skip,already graduated
