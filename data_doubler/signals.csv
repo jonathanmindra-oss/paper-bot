@@ -1534,3 +1534,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T23:05:33Z,2026-12-04T23:05:19Z,QUANTUM,QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M,jup_trend,223.5,,73175,yes,,,skip,already graduated
 2026-12-04T23:05:33Z,2026-12-04T23:05:19Z,PAJAMAS,FvER7SsvY5GqAMawf7Qfb5MnUUmDdbPNPg4nCa4zHoLw,jup_trend,1.439e+06,,85382,yes,,,skip,already graduated
 2026-12-04T23:05:33Z,2026-12-04T23:05:19Z,MEOW,7Lbe787dJ4bxpPiEWLb9R9VnQsMiET6Gbacxedm3pump,jup_trend,4.177e+05,,29324,yes,,,skip,already graduated
+2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Tardigrade,HNcEJVC53vaXFHMavvfzvYyLaJZbYsPHjamyG2ZUTfKF,copytop,105.8,,2548,yes,,,skip,already graduated
+2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Swan,8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump,jup_trend,9.515,,16558,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T23:10:36Z,2026-12-04T23:10:22Z,Kieth,Ffs23XgzXViCtB4Hhb9K1tHMi42RDbaaN8xVvP7YCggm,jup_trend,1.253e+06,,16702,yes,,,skip,already graduated
