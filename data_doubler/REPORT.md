@@ -1,15 +1,17 @@
 # Doubler paper bot
 
-Updated 2026-12-04 01:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-04 01:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $78.35 (-21.7%) = cash $75.44 + open coins $2.91 (started $100.00)
-- Closed trades: 30 | wins 7 | win rate 23% | open 1
+- Account value: $78.24 (-21.8%) = cash $67.52 + open coins $10.72 (started $100.00)
+- Closed trades: 30 | wins 7 | win rate 23% | open 3
 - Profit: -$20.81 | average win +$8.85 | average loss -$3.60
 - How trades ended: stop loss 22, take profit 7, time limit 1
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
 | OPCAT | 12-04 00:45 | $3.75 | -22% | [DEX](https://dexscreener.com/solana/61GFqbGXMu2s8wBtVR9afjsjhEneL3fuYRKKGrt4qbit) |
+| FIGHT | 12-04 01:20 | $3.96 | -1% | [DEX](https://dexscreener.com/solana/CK3SAoMdA4D8i4hugmMD9fA61xRP4YPS5j6B79nCpump) |
+| Jordgubb | 12-04 01:20 | $3.96 | -1% | [DEX](https://dexscreener.com/solana/GSR5BeKUUZZfqsefoQSUmvTq5R4sPHGecBqLRvuSpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|

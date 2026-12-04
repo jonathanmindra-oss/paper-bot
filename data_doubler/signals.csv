@@ -792,3 +792,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,qOMPUTE,ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump,copytop,127.4,,902416,yes,,,skip,already graduated
 2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,MAGICCAT,CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump,copytop,127.1,,1296,yes,,,skip,already graduated
 2026-12-04T01:15:35Z,2026-12-04T01:15:21Z,JORDGLOB,2JCbYgd3GiEqXvBKsRFQyRgWtsBZL6v7ckBmLqCepump,jup_trend,930.7,,17091,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Jordglob,FHHbDJEuAtqwN6Qx4ZAyo6VDKe1KmJ4pPbvaN86Vpump,jup_trend+soltracker,29.68,97.29,24030,no,,,skip,coin is 30 min old
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,MopCat,DzguCU52fBzewDQJ83Vv8BnqEwi4L7463cYm2zdopump,soltracker,1169,69.18,7934,no,,,skip,bonding curve only 69.18%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Jordgubb,5kkvpVefPva5Mv99xpbxvMpuzqZ2HouDx1GBjPdxpump,soltracker,10.85,66.99,7736,no,,,skip,bonding curve only 66.99%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Rudolph,HuqiJ28XsGcfec9LSv1hWFEiz1Ea2epFjPhQDfNJpump,soltracker,9.012,64.41,7402,no,,,skip,bonding curve only 64.41%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,LAC,B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH,soltracker,3.695,60.62,7960,no,,,skip,bonding curve only 60.62%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,birds,EB5QnatQcKsxDwPat3mKarWDc7v5C7vZdMrNE6dJE7C3,soltracker,99.98,58.48,9092,no,,,skip,bonding curve only 58.48%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Hillip,7NsUq9aJ33EVihTJEg72crTmvmDxKrsgaDVfwTkZpump,soltracker,529.6,58.4,5999,no,,,skip,bonding curve only 58.4%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Jordglob,CJxbcbZSC9VJeAgu3SWw6MrFBvyocqybLZ6sf8arpump,soltracker,8.412,45.57,6623,no,,,skip,bonding curve only 45.57%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,L&C,J2ccJWrFygFikBJH4v1v1FpA74N4N4gANwHjKusjpump,soltracker,8.628,44.39,4280,no,,,skip,bonding curve only 44.39%
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,FIGHT,CK3SAoMdA4D8i4hugmMD9fA61xRP4YPS5j6B79nCpump,soltracker,0.9722,94.07,21404,no,2.14e-05,0,BOUGHT,
+2026-12-04T01:20:36Z,2026-12-04T01:20:21Z,Jordgubb,GSR5BeKUUZZfqsefoQSUmvTq5R4sPHGecBqLRvuSpump,soltracker,9.372,85.65,14489,no,1.448e-05,0,BOUGHT,
