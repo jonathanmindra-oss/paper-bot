@@ -2,42 +2,6 @@
  "coins": {},
  "devs": {},
  "watch": {
-  "A6E6mZsjUaSMRfcwrvRAwVoyMB8oqo9qm2BUDmEA5P4W|2.206e-05|2026-12-04T14:30:24Z": {
-   "t": "2026-12-04T14:30:24Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-01T22:13:22Z",
-    "launch_pool": "stonkfun:6brYGGM9QRmmEsabgCeHCygMbD3GTLhPktUehpR31X1w",
-    "launch_price": "2.42171e-06",
-    "price_2m": "2.95535e-06",
-    "one_candle_share": "0.027"
-   }
-  },
-  "DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump|2.693e-05|2026-12-04T14:30:25Z": {
-   "t": "2026-12-04T14:30:25Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T00:36:31Z",
-    "launch_pool": "pumpfun:6P9urTTVHXGQ7w7s33wmV6FR67wxfYndwnMHtFw5P4fk",
-    "launch_price": "2.7458e-06",
-    "price_2m": "2.02479e-06",
-    "one_candle_share": "-0.030"
-   }
-  },
-  "HFXf7wD5FBn8y4rqtDzhM6GH8RiFg2LaAbGEm9CbBAGS|2.612e-05|2026-12-04T14:30:26Z": {
-   "t": "2026-12-04T14:30:26Z",
-   "hits": [],
-   "notes": [
-    "candles 8YGjk5: HTTPError",
-    "one_candle: no candles on the launch pool"
-   ],
-   "fields": {
-    "launch_utc": "2026-12-04T06:21:27Z",
-    "launch_pool": "bags:8YGjk5QAeVoPbABv2J4UejwY1Hnd6XXTjQvHk1P2xvc1"
-   }
-  },
   "EFb9rWkxzVf27V71gphpkVEWFJG3CrCz3HHAXsra5bbe|1.894e-05|2026-12-04T15:00:39Z": {
    "t": "2026-12-04T15:00:39Z",
    "hits": [],
@@ -265,6 +229,30 @@
     "launch_price": "1.80471e-06",
     "price_2m": "2.80083e-06",
     "one_candle_share": "0.018"
+   }
+  },
+  "7iy7U61EYgaQz8RYTnCHJnPq275tFRXTJJPj5t6R3Cd9|0.0001398|2026-12-04T21:35:18Z": {
+   "t": "2026-12-04T21:35:18Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-04T21:23:04Z",
+    "launch_pool": "stonkfun:5rcpUDypdvjLMGtxQwgyNVQ8FygzGU3Bzi8t4wtXezPF",
+    "launch_price": "4.7411e-06",
+    "price_2m": "2.67603e-05",
+    "one_candle_share": "0.163"
+   }
+  },
+  "7iy7U61EYgaQz8RYTnCHJnPq275tFRXTJJPj5t6R3Cd9|0.0001398|2026-12-04T21:35:23Z": {
+   "t": "2026-12-04T21:35:23Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-04T21:23:04Z",
+    "launch_pool": "stonkfun:5rcpUDypdvjLMGtxQwgyNVQ8FygzGU3Bzi8t4wtXezPF",
+    "launch_price": "4.7411e-06",
+    "price_2m": "2.67603e-05",
+    "one_candle_share": "0.163"
    }
   }
  }
