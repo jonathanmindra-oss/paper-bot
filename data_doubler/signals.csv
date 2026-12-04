@@ -835,3 +835,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T02:10:38Z,2026-12-04T02:10:24Z,Lucia,2FcsqRrhvgSfYxJWh32xW873vyqBZ9jmMyXqYSPgNtuZ,jup_trend,1.044e+06,,24128,yes,,,skip,already graduated
 2026-12-04T02:15:36Z,2026-12-04T02:15:21Z,JENSEN,BRFiu7ispZ9nABwpg3szPX1rTfqSgLLRgZfm5aCMpump,copytop,135.7,,1320,yes,,,skip,already graduated
 2026-12-04T02:15:36Z,2026-12-04T02:15:21Z,URANUS,BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups,jup_trend,7.472e+05,,180817,yes,,,skip,already graduated
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Gemini,9DVi62xvjWNT4Yi9wVx7J34ApghcuJGydezaPREpump,soltracker,189.1,92.27,19154,no,,,skip,coin is 189 min old
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,MOOCHASU,DMkZu3avAR7Pbxp1Mu9SXZXs7ibxfMJuK1c58buHpump,soltracker,513.7,84.6,16306,no,,,skip,coin is 514 min old
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Jarvis,4kRD57veMmGtVSawmLnUYhfQVPVUHxPSwdtyF37Rpump,soltracker,24.24,78.28,11508,no,,,skip,coin is 24 min old
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Darla,H5LupRorZdNd2BfArtSb3K2SwQjXG1sfFeuQ8nwNpump,soltracker,23.77,65.37,7144,no,,,skip,bonding curve only 65.37%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Steve,91Af5cXJ6nGa9tvqfrm1Ne3oKGFBvVARhs6JQzzApump,soltracker,57.54,61.82,27743,no,,,skip,bonding curve only 61.82%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,CI,3t34C9mgw7gyQQ92J2YJzzvQZpYNb7eDGrXSqAvQpump,soltracker,11.95,59.01,6226,no,,,skip,bonding curve only 59.01%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,MAXXAURAPEPE,Hs6nAuGFjzZKRuaN922LotgEkBv9aPEuGpbM6a6Jpump,soltracker,15.82,54.47,5365,no,,,skip,bonding curve only 54.47%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Lift,DFRUBbj15KuMsjEoxRaKS13ZZ5sc4XeQoXSmpFKfoGPj,soltracker,6.222,47.78,2072,no,,,skip,bonding curve only 47.78%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Minecoin,2vmtsMLKZRLxFL8gho2fmc5MDygQ98KcbjiQ33F3pump,soltracker,2.022,41.84,3369,no,,,skip,bonding curve only 41.84%
+2026-12-04T02:25:33Z,2026-12-04T02:25:18Z,Villager,99T54Ro8sA2npqm86P4YNMuChvNg4M3GoyMnTCbSErTj,soltracker,2.939,78.96,9049,no,,,skip,no DEX Screener price yet
