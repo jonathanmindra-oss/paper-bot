@@ -849,3 +849,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,Holdyear,8SmRYVX47RxBQFuMMFXAntHkJjcocRFRbQY2sTLjpump,copytop,141.7,,1938,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,OMEGALUL,3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump,copytop,159,,14515,yes,,,skip,already graduated
 2026-12-04T02:40:36Z,2026-12-04T02:40:21Z,SYNAPZ,HfJvxwLQeHeiDz8e91RWSwMm3R1pLh1vyjLoSr5gpump,jup_trend,5.676e+05,,259759,yes,,,skip,already graduated
+2026-12-04T02:45:33Z,2026-12-04T02:45:20Z,ZCOIN,AgKvbGaNyF92F4r6qYHjuhzrNjkQmCjy3x8BVhYApump,jup_trend,26.21,,289967,yes,,,skip,already graduated
+2026-12-04T02:45:33Z,2026-12-04T02:45:20Z,MATTLE,DEJqUhPTarcaNqhT7c6fktUszcJWN6skqyWSxXchpJNm,jup_trend,5.673e+05,,120340,yes,,,skip,already graduated
+2026-12-04T02:45:33Z,2026-12-04T02:45:20Z,Momota,CrJPSvj625TnPdWS42aG5ybMcHeFvnNqq5AExVespump,jup_trend,3.424e+05,,15106,yes,,,skip,already graduated
