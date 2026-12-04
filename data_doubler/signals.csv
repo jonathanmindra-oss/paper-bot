@@ -1351,3 +1351,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T18:10:38Z,2026-12-04T18:10:24Z,Bobina,GcQMYpqw65sFSVAJn1Wr17k41UhQg5LfJvuYpZTCuooC,copytop,28.75,,1546,yes,,,skip,already graduated
 2026-12-04T18:15:35Z,2026-12-04T18:15:20Z,BTC,bcr7BPPJAXXSigAE5cEKuoL4wk4avUoWNvEkV3YCcEe,copytop,27.6,,2186,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-04T18:15:35Z,2026-12-04T18:15:20Z,xing,5JcdnWEwuHh1v3SAARq8zH9tEwDQGpaHzBrZ81m4pump,jup_trend,1.089e+06,,86635,yes,,,skip,already graduated
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,gBTC,6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC,soltracker,27.21,78.51,10080,no,,,skip,coin is 27 min old
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,KC,6t16UKDJysf6gU1f1TUU4Teia8yPdQ8uRXzfocuypump,soltracker,74.46,73.43,2878,no,,,skip,coin is 74 min old
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,MOHAMMAD,7tsr4BQNMkLZpYPjjyyMyJ2r4PHqEigjcJVRPP9Zpump,soltracker,16.69,70.77,6070,no,,,skip,bonding curve only 70.77%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,GELT,HGw74zyU4hnm7T3RQYiw533QWbMNjcMJqnbLSHr1pump,soltracker,10.74,66.5,7496,no,,,skip,bonding curve only 66.5%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,CALLOOOR,BYNoYEjprdxwSfFrpZB4Ei3pbFSk3AY9W9Exbwvpump,soltracker,7.446,62.7,7991,no,,,skip,bonding curve only 62.7%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,WAGIES,BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC,soltracker,15.14,61.45,5754,no,,,skip,bonding curve only 61.45%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,QI,bZM9Yi66xBUzNnnoACekn6NfFttBbZTFVEUZ8pipump,soltracker,33.22,56.37,2387,no,,,skip,bonding curve only 56.37%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,ICG,Gx5pseus49D1J29f7pahFHKu7vFqiJVtFsiFKPr6pump,jup_trend,8.496,,31841,yes,,,skip,already graduated
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,KISS,uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump,jup_trend,18.36,,24823,yes,,,skip,already graduated
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,ANSEM,9qZfA8rQgLXRXThMU8MDUoQHykZeN6iQjrqrCtdHpump,jup_trend,1.47e+04,,8720,yes,,,skip,already graduated
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,HANUKKOIN,Ai8KuTH4YKitrxPghzr31sEjiCdekCwtkvUmNEBRpump,soltracker,7.311,96.93,35259,no,3.525e-05,0,skip,tracker fail: top10 32%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,PVE,13tEymT82w4AmQZVjVUFeiLmT67yu7Z1LHgW2FDspump,soltracker,8.145,82.84,19664,no,1.966e-05,0,skip,tracker fail: top10 32%
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,HANUKKOIN,5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump,soltracker,4.928,81.51,20786,no,2.078e-05,0,BOUGHT,
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,QI,3UTEDeWmbkDEMN7SJ2MqutsB2f48FcnWHQrz5Apbpump,soltracker,1.311,78.19,10257,no,1.025e-05,0,skip,"market cap $10,257 outside range"
+2026-12-04T18:20:34Z,2026-12-04T18:20:20Z,PROMISED,AS1P2C9Zx7wDoZFww3JGN8VCZDtKkzaSBq6n1FuUpump,soltracker,1.745,76.43,3451,no,3.45e-06,0,skip,"market cap $3,451 outside range"
