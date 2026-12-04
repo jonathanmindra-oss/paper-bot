@@ -1056,3 +1056,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,ASSCOIN,72g87fuTHTPXwS2hirboM1MBLUA2jZSyEu3p2PQSpump,soltracker,2.947,44.09,6168,no,,,skip,bonding curve only 44.09%
 2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,Kurumi,Ew8KqgSitYucieR5KnSAL2SUFspcwA8AgSuZ5xWspump,jup_trend,4.891e+05,,67005,yes,,,skip,already graduated
 2026-12-04T09:35:30Z,2026-12-04T09:35:17Z,ASSCOIN,9CZjKBe54hhHFttWwKZZgmVnavX49YaYcNXSvb7Lpump,soltracker,3.43,73.2,13341,no,,,skip,no DEX Screener price yet
+2026-12-04T10:00:27Z,2026-12-04T10:00:22Z,HEART,C7BZdjVD5Kv6Dm4VtLCeMz5Yr4xQWJJHB3GjBgXCpump,jup_trend,7.837,,20621,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
