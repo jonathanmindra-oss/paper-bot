@@ -1746,3 +1746,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T05:10:32Z,2026-12-05T05:10:20Z,SAFEMOON,E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump,jup_trend,24.3,,69128,yes,,,skip,already graduated
 2026-12-05T05:30:32Z,2026-12-05T05:30:22Z,SHITCOIN,H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit,jup_trend,25.42,,29902,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T05:30:32Z,2026-12-05T05:30:22Z,BELIEVE,8RLtZZXKZ9E7RsGnC5XAbcvSm7Ms91EJh1hFx5b9jwqW,jup_trend,6.865,,15856,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T05:35:30Z,2026-12-05T05:35:18Z,CRIME,8HAsPQZg8qdcK7MXJ4obcDB24xNfMZCQV8u9EqPkpump,soltracker,5.946,59.15,7456,no,,,skip,bonding curve only 59.15%
+2026-12-05T05:35:30Z,2026-12-05T05:35:18Z,VALUABLE,5L7rvG4myHoRvETSHb12Grj5wxi2EGf36VKZ6Dkepump,soltracker,12.68,49.76,6100,no,,,skip,bonding curve only 49.76%
+2026-12-05T05:35:30Z,2026-12-05T05:35:18Z,Duvepad,NF6JKQUeNBXpgBExg6qreMitA3eiPzhtPt1LzFGLEAo,soltracker,5.217,77.49,9159,no,9.159e-06,0,skip,"market cap $9,159 outside range"
