@@ -1904,3 +1904,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,Percolator,8PzFWyLpCVEmbZmVJcaRTU5r69XKJx1rd7YGpWvnpump,jup_trend,5.92e+05,,74978,yes,,,skip,already graduated
 2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,Frongus,2BJDwUdMbnJhRRfhacFDjrDNhxUWdzE9H6LEND89pump,jup_trend,5.582e+04,,7567,yes,,,skip,already graduated
 2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,LUKE,Ez7eEs53hQiXgCGmcbhdX5i1jgg2gC3F6MoeosuVpump,jup_trend,6.91e+04,,12656,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,P11,9izqEshXxmGS4oQWMoXEqU1wQ7wiVKrsaLVLhS4gpump,soltracker,7.406,70.41,2434,no,,,skip,bonding curve only 70.41%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,BOBO,7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump,soltracker,29.14,66.65,5887,no,,,skip,bonding curve only 66.65%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Braincancer,GczAtTqtUb77mLsbrD8zbQT1SRwuVeWKErJCQUDFcCn6,soltracker,15.68,64.97,5635,no,,,skip,bonding curve only 64.97%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Diamond,EDuh7TJA9EMZczTCK1hgZjrJgPzBYUtxEpcUA7bVpump,soltracker,33.28,64.32,6579,no,,,skip,bonding curve only 64.32%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Boom,BHCR7LKyUZ4FwoprfdkpeMpwm1tuQsUguEMt2WTFpump,soltracker,2.14,61.37,5339,no,,,skip,bonding curve only 61.37%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Frozone,9JFDQ7MTSQNVaBy9FFhvYnMarNckUx7vfZiLYt1Tpump,soltracker,217.8,48.62,1774,no,,,skip,bonding curve only 48.62%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,NEVER,Gx1qwVjiZrf5JGW6Qk3tEoBZ5MetjQEEskCcign7Uo4U,soltracker,21.99,47.9,3150,no,,,skip,bonding curve only 47.9%
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,TOR,Bb7yeJNz1CBsXetysWwHjkk9ospkNExiVTVVKXXWAgDd,jup_trend,3.614e+05,,1378867,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Billy,J7Dx5yPbPD5e5BmrSvJyi4n4XRUR2kWqWYaxaSWdpump,jup_trend,5.407e+05,,14148,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,WORLDCUP,33eum82LaAhtv5YkUq1BdwEviSErH5CnFxqVNLT5pump,jup_trend,2.991e+05,,36029,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,DNC,42HsffEQoHqWoeiffksYayC75fQDxaoUdMBzmeXdpump,jup_trend,8.606e+05,,147407,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,BLOCK,NFTUkR4u7wKxy9QLaX2TGvd9oZSWoMo4jqSJqdMb7Nk,jup_trend,1.312e+06,,191472,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,PRCL,4LLbsb5ReP3yEtYzmXewyGjcir5uXtKFURtaEUVC2AHs,jup_trend,1.388e+06,,4108903,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Real,8Aq4fWMgPqJbF3w8w8PnLDRVUAFe4mzsCvPKxAArbonk,jup_trend,6.318e+05,,3541529,yes,,,skip,already graduated
+2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Satoshi,FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,soltracker,12.61,79.99,8638,no,8.637e-06,0,skip,"market cap $8,638 outside range"
