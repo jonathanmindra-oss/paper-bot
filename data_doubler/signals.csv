@@ -2247,3 +2247,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T23:45:33Z,2026-12-05T23:45:20Z,TERAFAB,AH54jPjQb54kp9dzje7ENiJ1mUpu4zzqcim7vNU3pump,soltracker,23.47,49.58,7309,no,,,skip,bonding curve only 49.58%
 2026-12-05T23:45:33Z,2026-12-05T23:45:20Z,HILLIP,LGDjdKXQynW5qssiYhyS8iavHTjAXi9qcKZD4Yppump,soltracker,7.544,87.65,10474,no,1.047e-05,0,skip,"market cap $10,474 outside range"
 2026-12-05T23:45:33Z,2026-12-05T23:45:20Z,QXC,8U7yamtpxrm3g8Gd5bsbFDWR9pr3ucJkz44URqqYVnpH,soltracker,7.51,76.08,14282,no,1.428e-05,0,BOUGHT,
+2026-12-05T23:50:30Z,2026-12-05T23:50:18Z,POOSTANK,6p5wPmprdM2gATReh9j5JvxJs8U1PcyWD3neuLvr8sGq,jup_trend,3.167e+04,,48269,yes,,,skip,already graduated
