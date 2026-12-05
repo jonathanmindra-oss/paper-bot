@@ -1,24 +1,5 @@
 {
  "coins": {
-  "2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS": {
-   "bundler_pct": "5.59",
-   "buys": "",
-   "unique_buyers": "",
-   "unique_ratio": "",
-   "buy_cv": "",
-   "same_size_share": "",
-   "dev_wallet": "",
-   "dev_coins": "",
-   "dev_rugs": "",
-   "sniper_pct": "0",
-   "insider_pct": "0",
-   "t": "2026-12-05T00:10:19Z",
-   "flagged": true,
-   "rules": "bundlers",
-   "reasons": [
-    "bundlers hold 5.6% of supply (over 5%)"
-   ]
-  },
   "8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397": {
    "bundler_pct": "5.04",
    "buys": "",
@@ -226,6 +207,23 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "8q4KAo8R4PRXXaUWekSGbZWoybLjTnnKyNCNr69zpump": {
+   "bundler_pct": "2.75",
+   "buys": "141",
+   "unique_buyers": "97",
+   "unique_ratio": "0.688",
+   "buy_cv": "2.07",
+   "same_size_share": "0.0426",
+   "dev_wallet": "8AcZBvDXSwayFvAy8sb5ZD3PwqVHbnwNb2F3Fp2pdQmt",
+   "dev_coins": "99",
+   "dev_rugs": "0",
+   "sniper_pct": "2.65",
+   "insider_pct": "0",
+   "t": "2026-12-05T07:15:32Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -273,74 +271,14 @@
    "t": "2026-12-05T05:05:32Z",
    "coins": 95,
    "rugs": 0
+  },
+  "8AcZBvDXSwayFvAy8sb5ZD3PwqVHbnwNb2F3Fp2pdQmt": {
+   "t": "2026-12-05T07:15:32Z",
+   "coins": 99,
+   "rugs": 0
   }
  },
  "watch": {
-  "i64R8VHgmqxgvrDtBCvFduoHw3v7oZoeZr8S8bgpump|1.728e-05|2026-12-04T22:10:38Z": {
-   "t": "2026-12-04T22:10:38Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T22:02:39Z",
-    "launch_pool": "pumpfun:31Linh7xWNFqTe3yjzNUotgdbknE1zNXKdaMvCrZXfHr",
-    "launch_price": "1.80872e-06",
-    "price_2m": "8.10798e-06",
-    "one_candle_share": "0.407"
-   }
-  },
-  "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump|1.332e-05|2026-12-04T22:10:39Z": {
-   "t": "2026-12-04T22:10:39Z",
-   "hits": [
-    [
-     "one_candle",
-     "one-candle launch: 115% of the rise from launch happened in the first 2 min (over 60%)"
-    ]
-   ],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T21:59:56Z",
-    "launch_pool": "pumpfun:3FVtUAKKhx1bq3mJ73Z4AN1NMSsQtC3Jeb87XdbrfXBR",
-    "launch_price": "1.90432e-06",
-    "price_2m": "1.5084e-05",
-    "one_candle_share": "1.155"
-   }
-  },
-  "Ed5BErFK7dHAubeRpG3BbvC8w2gz2fZzeFfNKnpEbG5a|1.625e-05|2026-12-04T23:15:37Z": {
-   "t": "2026-12-04T23:15:37Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T23:03:43Z",
-    "launch_pool": "pumpfun:2nwMmapargGzzCbrZYpnreCRN3HxqfS3m4dmaEx57C6E",
-    "launch_price": "4.82367e-06",
-    "price_2m": "7.54984e-06",
-    "one_candle_share": "0.239"
-   }
-  },
-  "ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ|1.421e-05|2026-12-04T23:45:38Z": {
-   "t": "2026-12-04T23:45:38Z",
-   "hits": [],
-   "notes": [
-    "candles 5JAWnt: HTTPError",
-    "one_candle: no candles on the launch pool"
-   ],
-   "fields": {
-    "launch_utc": "2026-12-04T23:26:33Z",
-    "launch_pool": "pumpfun:5JAWnt2CVL5Q2i38rd5eJPqwyCx5cv23s8f8UpVpR81i"
-   }
-  },
-  "2RKTimE6Jz1j7JmpiKorpVKipEr2VPXGWUszJVkt8PdS|2.453e-05|2026-12-05T00:10:19Z": {
-   "t": "2026-12-05T00:10:19Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-04T23:59:38Z",
-    "launch_pool": "pumpfun:AaE3TXEgowQAKKnG3CWeDK9sBT1Z2f9XdxTEZsb7xt4D",
-    "launch_price": "1.92636e-06",
-    "price_2m": "1.05155e-05",
-    "one_candle_share": "0.380"
-   }
-  },
   "8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397|1.552e-05|2026-12-05T00:15:39Z": {
    "t": "2026-12-05T00:15:39Z",
    "hits": [
@@ -510,6 +448,18 @@
     "launch_price": "2.62472e-06",
     "price_2m": "6.6404e-06",
     "one_candle_share": "0.331"
+   }
+  },
+  "8q4KAo8R4PRXXaUWekSGbZWoybLjTnnKyNCNr69zpump|1.328e-05|2026-12-05T07:15:32Z": {
+   "t": "2026-12-05T07:15:32Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-05T07:10:23Z",
+    "launch_pool": "pumpfun:A4SKnrGSZbreYg5dsP5fhLQFtnScPHrgFwwYhqAJqKyb",
+    "launch_price": "2.29859e-06",
+    "price_2m": "8.31568e-06",
+    "one_candle_share": "0.548"
    }
   }
  }

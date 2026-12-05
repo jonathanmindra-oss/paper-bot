@@ -1781,3 +1781,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T06:55:20Z,2026-12-05T06:55:15Z,HOPE,9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump,jup_trend,9.107,,36461,yes,,,skip,already graduated
 2026-12-05T07:10:31Z,2026-12-05T07:10:21Z,P=3N15,BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump,jup_trend,10.45,,67777,yes,,,skip,already graduated
 2026-12-05T07:10:31Z,2026-12-05T07:10:21Z,D33P,HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH,jup_trend,3.92,,33263,yes,,,skip,already graduated
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,P=U55Y,AZRcmZQB49fez6pHs8NifCSp9eZKKzcpXg427o49ocTs,soltracker,15.39,48.87,4030,no,,,skip,bonding curve only 48.87%
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,PANIC,AysiTx3TeYyDTWRCeKfDN4hD3FHXYarUYpCUPhHcpump,soltracker,562.6,43.44,3293,no,,,skip,bonding curve only 43.44%
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,PlanB,HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump,soltracker,17.34,40.59,5805,no,,,skip,bonding curve only 40.59%
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,Planck,F8Y8dsK1RF72PK45v4i6343tPPAnX2LXkdeqa3Ripump,soltracker,3.66,88.9,14094,no,1.409e-05,0,skip,tracker fail: top10 57%; dev 43%
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,S3X,8q4KAo8R4PRXXaUWekSGbZWoybLjTnnKyNCNr69zpump,soltracker,5.16,84.04,13282,no,1.328e-05,0,BOUGHT,
+2026-12-05T07:15:32Z,2026-12-05T07:15:19Z,P=U55Y,BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump,soltracker,14.13,75.37,10663,no,1.066e-05,0,skip,"market cap $10,663 outside range"
