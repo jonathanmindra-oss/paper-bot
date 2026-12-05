@@ -1900,3 +1900,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,Satoshi,No1g7nzNYVhHFT5bAHephg6Q5er8GnN9swnX8pZpump,soltracker,173.1,42.83,3139,no,,,skip,bonding curve only 42.83%
 2026-12-05T12:35:27Z,2026-12-05T12:35:17Z,casino,7aSRFYVupn5cS5ebNSnNf9PoJY94RbXje3hV6uzppump,jup_trend,7.753e+04,,10328,yes,,,skip,already graduated
 2026-12-05T12:35:27Z,2026-12-05T12:35:17Z,SPSN,Sg4k4iFaEeqhv5866cQmsFTMhRx8sVCPAq2j8Xcpump,jup_trend,5.752e+05,,15922,yes,,,skip,already graduated
+2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,988,HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump,jup_trend,13.27,,22729,yes,,,skip,already graduated
+2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,Percolator,8PzFWyLpCVEmbZmVJcaRTU5r69XKJx1rd7YGpWvnpump,jup_trend,5.92e+05,,74978,yes,,,skip,already graduated
+2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,Frongus,2BJDwUdMbnJhRRfhacFDjrDNhxUWdzE9H6LEND89pump,jup_trend,5.582e+04,,7567,yes,,,skip,already graduated
+2026-12-05T12:45:29Z,2026-12-05T12:45:19Z,LUKE,Ez7eEs53hQiXgCGmcbhdX5i1jgg2gC3F6MoeosuVpump,jup_trend,6.91e+04,,12656,yes,,,skip,already graduated
