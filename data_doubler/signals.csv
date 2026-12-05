@@ -1919,3 +1919,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,PRCL,4LLbsb5ReP3yEtYzmXewyGjcir5uXtKFURtaEUVC2AHs,jup_trend,1.388e+06,,4108903,yes,,,skip,already graduated
 2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Real,8Aq4fWMgPqJbF3w8w8PnLDRVUAFe4mzsCvPKxAArbonk,jup_trend,6.318e+05,,3541529,yes,,,skip,already graduated
 2026-12-05T13:00:31Z,2026-12-05T13:00:23Z,Satoshi,FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,soltracker,12.61,79.99,8638,no,8.637e-06,0,skip,"market cap $8,638 outside range"
+2026-12-05T13:15:30Z,2026-12-05T13:15:19Z,BFC,677MRqGngq6qY3ZgXR4C8dvQw4PGQ9BPNgERG2jUhhmm,jup_trend,2.314,,11731,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T13:15:30Z,2026-12-05T13:15:19Z,DRUGS,3937Rsye62a53Y5o3UVG6gDPk8whAnKq1sxCV3Xu8YLP,jup_trend,1.202e+05,,36959,yes,,,skip,already graduated
+2026-12-05T13:15:30Z,2026-12-05T13:15:19Z,STONKB,H4Fx7kqZcxbyNnF7qKBZsiJ1VGeTTSQMWjCXFp9maugQ,jup_trend,1.161e+05,,122087,yes,,,skip,already graduated
