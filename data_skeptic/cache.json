@@ -95,6 +95,18 @@
     "launch_pool": "pumpfun:CU1hxyj68o8SRHabkQxU6D6nyKfqvtNpF541j2goXwbE",
     "launch_price": "1.1494e-05"
    }
+  },
+  "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump|2.619e-05|2026-12-05T19:10:34Z": {
+   "t": "2026-12-05T19:10:34Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-05T19:05:00Z",
+    "launch_pool": "pumpfun:5L5f4neZTSf2eFjJztDde5V46Z5WjZPquMMGX427bNV3",
+    "launch_price": "3.09093e-06",
+    "price_2m": "1.13915e-05",
+    "one_candle_share": "0.359"
+   }
   }
  }
 }

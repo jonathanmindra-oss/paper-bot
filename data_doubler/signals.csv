@@ -2102,3 +2102,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T19:00:41Z,2026-12-05T19:00:28Z,PHISH,3rLbP63g74ugwqpwqTpwsELmRkQR9wnR2fv5mhtGHNZi,jup_trend,1.015e+05,,21484,yes,,,skip,already graduated
 2026-12-05T19:05:39Z,2026-12-05T19:05:27Z,P=3N15,7uf5d4AUPe1uPmWKBW6iuud4wwQH66A8stb2h28bpump,copytop,5.398,,1571,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T19:05:39Z,2026-12-05T19:05:27Z,POLYBEAR,CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump,jup_trend,64.87,,18086,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,MrBeast,38Vf2qSmxgBy61f7SmZFiwgduWnP5xH6godLF2kdpump,soltracker,25.38,96.77,19640,no,,,skip,coin is 25 min old
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,STABLES,F1yzFkh1CGorphN6vMdSt9p95gnViNxTyi1hXuYjpump,soltracker,8.877,65.61,11709,no,,,skip,bonding curve only 65.61%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,HUANGJAK,Bfyt7RUFrf6Sx58CY4xPTY5R3MiEPJfS46CpSu4Zpump,soltracker,30.36,61.61,5975,no,,,skip,bonding curve only 61.61%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,TURTLES,831YbhYXTWL8veHVeFqzcaQzKMviVEuHrfXACwjNETCH,soltracker,54.69,60.99,9018,no,,,skip,bonding curve only 60.99%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,LLAMA,4MzrSy54mhdio6JdRbxRGYdPuGwoM9UmEAsMJ1MHpump,soltracker,3.244,51.68,1922,no,,,skip,bonding curve only 51.68%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,SOYCUCK,7KXvSndmfVL7N5M1SQbWL8UAQQqUzsH2pw5eBdbZnsoy,soltracker,14.56,50.02,4000,no,,,skip,bonding curve only 50.02%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,Nidal,AKBL1hSK7JraMai1BkdWJARhkqNW1oMNdMhmmdMNpump,soltracker,3.594,49.49,1809,no,,,skip,bonding curve only 49.49%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,OLIGOMERS,2kNiEBsVqyFfXCpWta5rBKVBv3M6JC2ZkbxB5srypump,soltracker,40.53,44.83,3534,no,,,skip,bonding curve only 44.83%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,BAKE,bakeEco1FyqoFXrZctnQ7exgfDb5aP34KDpRcKyZWGp,soltracker,6.244,42.49,3271,no,,,skip,bonding curve only 42.49%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,哈基米,28W5kppcHvkfiimMTSUdutCMJCUM6PcBfodiPKDHpump,soltracker,2.611,41.92,3995,no,,,skip,bonding curve only 41.92%
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,SATC,yvu3zqZCLFpbxj29LU4HSUUNaQtJcksfFW3raNt1UvC,soltracker,5.248,81.28,10466,no,1.046e-05,0,skip,"market cap $10,466 outside range"
+2026-12-05T19:10:33Z,2026-12-05T19:10:20Z,BOTTOM,J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump,soltracker,5.565,81.05,26199,no,2.619e-05,0,BOUGHT,
