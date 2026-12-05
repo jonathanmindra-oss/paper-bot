@@ -1751,3 +1751,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T05:35:30Z,2026-12-05T05:35:18Z,Duvepad,NF6JKQUeNBXpgBExg6qreMitA3eiPzhtPt1LzFGLEAo,soltracker,5.217,77.49,9159,no,9.159e-06,0,skip,"market cap $9,159 outside range"
 2026-12-05T05:40:29Z,2026-12-05T05:40:19Z,BTC,D8YbkA5jRbbRfAxMa2PUaCHKWoQugZ8yNqAbrGtbpump,jup_trend,1.42,,15370,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T05:45:31Z,2026-12-05T05:45:19Z,Warren,65w5xLMbhRn6wiTXt1y79fvStePmYdw8XMv9UA4opump,copytop,164,,1044,yes,,,skip,already graduated
+2026-12-05T05:55:29Z,2026-12-05T05:55:18Z,KINDELIA,4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2,jup_trend,4.968,,102223,yes,,,skip,already graduated
