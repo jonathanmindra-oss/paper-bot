@@ -2053,3 +2053,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T17:50:28Z,2026-12-05T17:50:16Z,PQC,4rEGGtBGWK4c8o3tuUde9XLyHkQUwhDGLN6VBDofo6JS,copytop,10.88,,12483,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T17:50:28Z,2026-12-05T17:50:16Z,Jesus,GMpf9LqhJBrd7bhttKfLYvFEgWas3kPpViSuqYhcpump,copytop,10.53,,1595,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T17:55:35Z,2026-12-05T17:55:23Z,Jesus,Gk3RZX9AfUMjxVBB8Cgh4W94rjPQKmSYN25zAv12pump,copytop,8.612,,1601,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:00:39Z,2026-12-05T18:00:27Z,BONSOIR,EircFfwRA243EbiMuTTtSaUGmJKXVrnrSHadTho2pump,copytop,6.148,,3649,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:00:39Z,2026-12-05T18:00:27Z,Clav,AMrnxux9o79JsXgq3fYayweCznWucJ7q16Bk7wFzpump,copytop,28.97,,11864,yes,,,skip,already graduated
+2026-12-05T18:00:39Z,2026-12-05T18:00:27Z,Jesus,4rD2gSybVKCdKayxjo2DWvDzVjtidw5CFSnbnSi9pump,copytop,8.382,,25565,yes,,,skip,already graduated
+2026-12-05T18:00:39Z,2026-12-05T18:00:27Z,Jesus,AGhA3sUMLXm5ioBDSLSEXQyWJvxmrKRgnVreNixVpump,copytop,11.65,,1592,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:00:39Z,2026-12-05T18:00:27Z,maxi,3RA2PRP9D8QRPyTfmLaTLKsCK5s1gdJkieScV4fbpump,jup_trend,7.282,,20794,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
