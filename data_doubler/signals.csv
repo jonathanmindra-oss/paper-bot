@@ -1601,3 +1601,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T00:05:34Z,2026-12-05T00:05:20Z,QI,HSxYYPh3gdRFSRbb8eHT2SSuF8VTgkKEtvaHkCWZpump,copytop,103.2,,1082,yes,,,skip,already graduated
 2026-12-05T00:10:35Z,2026-12-05T00:10:22Z,fiat,F2YUjMNKfNmcritTvhiEoPjqV5G467JZ3ng6DnR8pump,jup_trend,17.9,,38776,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T00:10:35Z,2026-12-05T00:10:22Z,POVERTY,F33fVK9jodubWy2FRGY3H8ENUuXxaF9nYyczrLyypump,jup_trend,9.27,,14040,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,QTP,2Cm3QeDHwsFWz8mH6G2ZWzTcgSU5BhyX4ZBqTNzzpump,copytop,102.4,,1710,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,BTC,6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump,soltracker,29.88,71.51,11856,no,,,skip,bonding curve only 71.51%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,DOGE,BsRRM1TLK8Xm6enhTR6FxrBjBFj1uJmeBL342nX6pump,soltracker,2.992,64.87,5522,no,,,skip,bonding curve only 64.87%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,12/4,6PuWgNbx4zXMSTLgzati5KQ6LyJK86dWa8bDMrEXpump,soltracker,25.95,64.52,7159,no,,,skip,bonding curve only 64.52%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,Speter,2tkhPwcgEfk3YHH7u3k6i28UNgmEN8Nbas88xuXMpump,soltracker,18.1,58.46,7083,no,,,skip,bonding curve only 58.46%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,qSOL,CrLs2hNRRv6Zb8LCK2tcMhiuVdv8VPQMGkrYPMjeqsoL,soltracker,3.742,53.21,4349,no,,,skip,bonding curve only 53.21%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,TKTKTK,9sRR8j8kSDhmxZVxohWRbssj1E4prfXJtjVbAw66pump,soltracker,22.66,52.27,4621,no,,,skip,bonding curve only 52.27%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,BTC2,FDZSit5vvE6zCsQM4G6ZmqkfzQR95icaJty3Pdispump,soltracker,4.742,48.19,2285,no,,,skip,bonding curve only 48.19%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,HRAIN,GYhk1Dr9VhemZsySwyFy1NzHxRgA4hpx4tX9LRiupump,soltracker,8.609,41.92,6715,no,,,skip,bonding curve only 41.92%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,ANANTA,CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump,soltracker,50.41,40.83,3302,no,,,skip,bonding curve only 40.83%
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,WORTHLESS,8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397,soltracker,10.56,77.68,15526,no,1.552e-05,0,BOUGHT,
+2026-12-05T00:15:39Z,2026-12-05T00:15:25Z,P-ocalypse,5ER9TmV42FbWZtZBJMo5bx3QKFhPfXiR6n2c4Menpump,soltracker,2.413,76.12,7579,no,7.578e-06,0,skip,"market cap $7,579 outside range"
