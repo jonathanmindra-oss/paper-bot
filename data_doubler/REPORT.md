@@ -1,20 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-05 20:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-05 20:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $43.33 (-56.7%) = cash $38.42 + open coins $4.91 (started $100.00)
-- Closed trades: 66 | wins 13 | win rate 20% | open 2
-- Profit: -$57.30 | average win +$6.63 | average loss -$2.71
-- How trades ended: stop loss 51, take profit 12, time limit 3
+- Account value: $41.60 (-58.4%) = cash $39.55 + open coins $2.05 (started $100.00)
+- Closed trades: 67 | wins 13 | win rate 19% | open 1
+- Profit: -$58.31 | average win +$6.63 | average loss -$2.68
+- How trades ended: stop loss 52, take profit 12, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| QPAD | 12-05 20:15 | $2.14 | +32% | [DEX](https://dexscreener.com/solana/dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump) |
-| Migrated | 12-05 20:50 | $2.14 | -1% | [DEX](https://dexscreener.com/solana/NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump) |
+| Migrated | 12-05 20:50 | $2.14 | -3% | [DEX](https://dexscreener.com/solana/NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-04 22:15 | FIFI | -$2.32 | stop loss (-70%) | [DEX](https://dexscreener.com/solana/i64R8VHgmqxgvrDtBCvFduoHw3v7oZoeZr8S8bgpump) |
 | 12-04 23:15 | QUANTUMGUY | +$0.06 | time limit (+4%) | [DEX](https://dexscreener.com/solana/4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump) |
 | 12-05 00:05 | APE | -$1.41 | stop loss (-44%) | [DEX](https://dexscreener.com/solana/ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ) |
 | 12-05 01:00 | WORTHLESS | -$1.60 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397) |
@@ -29,5 +27,6 @@ Updated 2026-12-05 20:50 UTC. Fake money only. Buys coins the tracker just logge
 | 12-05 17:40 | QP=NIS | -$2.10 | stop loss (-89%) | [DEX](https://dexscreener.com/solana/2SaWGFqgcmKiVvKZw6dUiTDvpU4mQuz2fCYVhM5Apump) |
 | 12-05 19:05 | QXM | -$1.11 | stop loss (-48%) | [DEX](https://dexscreener.com/solana/48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump) |
 | 12-05 19:25 | BOTTOM | -$1.38 | stop loss (-62%) | [DEX](https://dexscreener.com/solana/J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump) |
+| 12-05 20:55 | QPAD | -$1.01 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
