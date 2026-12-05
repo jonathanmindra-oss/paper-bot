@@ -1940,3 +1940,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T13:55:31Z,2026-12-05T13:55:18Z,SURVIVE,ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump,jup_trend,20.22,,11562,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T14:00:28Z,2026-12-05T14:00:22Z,HOLD,CqqQjQB7pM6ccxQLkkQoamMD7ogRF4NXnVGurqRjtTb1,jup_trend,1.717,,8148,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T14:05:31Z,2026-12-05T14:05:18Z,test,4Hcm1TfA1MvVhCQHvJCcKL7ymUhJZAV7P439H5ZHnKRh,copytop,1.402e+06,,86817,yes,,,skip,already graduated
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,Fluffball,4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX,soltracker,17.68,71.29,9695,no,,,skip,bonding curve only 71.29%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,Samsung,AsGYATJx9QzCWYYGLay6W2wDJi4syuyJG1bSHiRCpump,soltracker,3.644,68.57,9046,no,,,skip,bonding curve only 68.57%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,PumpFork,6tP7dhryMmms1QgLthm1YTZbGUCJGqR8NeRStVgZpump,soltracker,4.327,66.6,7110,no,,,skip,bonding curve only 66.6%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,PERPX,w64VyHtLPhPs3RzCgRjbEGy1BmNfukTsxenxvq3pump,soltracker,4.744,57.23,4814,no,,,skip,bonding curve only 57.23%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,Jeuas,AXPpPRawGs1M1sjaWD2F3fUNr8xRaqPvjGgyH9SZpump,soltracker,553.9,53.5,4191,no,,,skip,bonding curve only 53.5%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,BITCOIN,9rM1iYVymLsUC9CVjjhjySwttSx2nrVm5ZQF4Ttypump,soltracker,8.944,53.39,4168,no,,,skip,bonding curve only 53.39%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,Beary,JDHby3MWWLzncwFteUQDkL72iuFKVZ5adaVqF9Q3pump,soltracker,3.21,45.4,4118,no,,,skip,bonding curve only 45.4%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,Pesca,BJjKX6XcpwTtoM2nvmrCBwsZ26yfQ6jZppbnNDVbpump,soltracker,10.19,40.47,2757,no,,,skip,bonding curve only 40.47%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,noBEAR,HGLQ8Jm2rHcY8H7CdDDdhCN1C2CsG1Z48QWJxjHApump,soltracker,34.7,40.4,3820,no,,,skip,bonding curve only 40.4%
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,QTC,9g3ER1nNok8t7nMqyLSxGLHwk8c4fZosV5HDuaAxpump,soltracker,3.05,75.78,8593,no,8.592e-06,0,skip,"market cap $8,593 outside range"
+2026-12-05T14:10:31Z,2026-12-05T14:10:19Z,CEPE,DuXRZNR7Pg1gSFsJwtXiHLKESEn7uwgrvxrVHZz7pump,soltracker,4.7,75.52,7585,no,7.584e-06,0,skip,"market cap $7,585 outside range"

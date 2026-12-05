@@ -2873,7 +2873,7 @@ ev_34ad62732d3fcbdb,2026-12-05T12:52:27Z,2026-12-05T12:55:16Z,FREEZE,qBzAE3ncMLt
 ev_5baa029a24429f39,2026-12-05T12:55:10Z,2026-12-05T13:00:20Z,Tom,7fRsmS6PhxnPuEAmM98FLu1T6XSSKhopLETiCyCSn74x,,3,2,1781,463,74175,7.241e-05,17745,72415,skip: under 1 FOMO traders,5.553e-05,,,yes,yes,3324,yes
 ev_2b8c89503fcae7c5,2026-12-05T12:56:54Z,2026-12-05T13:00:20Z,988,HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump,,2,2,4067,3221,49289,5.922e-05,14365,59227,skip: under 1 FOMO traders,9.022e-05,,,yes,yes,12,no
 ev_da5e2feba28386c3,2026-12-05T13:02:02Z,2026-12-05T13:05:15Z,Q,DBVskaf4roGibL9pyQWjWA2AwkTSQh5i1LN9fxEcunew,Astaa Naomixx,2,0,499,356,5386,5.03e-06,0,5030,skip: only 0 top traders still holding,,,,no,no,,no
-ev_73bf340a74b3064b,2026-12-05T13:06:47Z,2026-12-05T13:10:15Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,Jpbadagg,2,2,830,97,12897,1.322e-05,0,13223,skip: liquidity only $0,,,,no,yes,,no
+ev_73bf340a74b3064b,2026-12-05T13:06:47Z,2026-12-05T13:10:15Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,Jpbadagg,2,2,830,97,12897,1.322e-05,0,13223,skip: liquidity only $0,7.194e-05,,,no,yes,,no
 ev_679e134cb31716b3,2026-12-05T13:10:14Z,2026-12-05T13:15:16Z,bro,AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz,OvertradeMcGee,3,3,1186,0,101824,0.0001046,28201,104691,skip: coin is 655 min old,,,,yes,yes,650,yes
 ev_01d5c45b29e7e9a2,2026-12-05T13:11:17Z,2026-12-05T13:15:16Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,Jpbadagg,2,2,870,97,11639,1.32e-05,0,13205,skip: liquidity only $0,,,,no,yes,,no
 ev_35db311efd1111ba,2026-12-05T13:12:17Z,2026-12-05T13:15:16Z,FC,3KELztDr1uuS5ixkoiD3nxgDvc2LHrZ1CrjdEFEvpump,zanon,2,2,218,56,1909,1.642e-06,0,1642,skip: top traders only bought $218,,,,no,no,,no
@@ -2913,3 +2913,6 @@ ev_58a1fa2231a67cec,2026-12-05T13:57:41Z,2026-12-05T14:00:19Z,mihao,4CxjZyMNoF1p
 ev_e22da324bfd88956,2026-12-05T14:02:03Z,2026-12-05T14:05:15Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,Jpbadagg,5,1,7001,8350,61416,6.302e-05,15167,63022,skip: only 1 top traders still holding,,,,yes,yes,31,no
 ev_ba3e34e65ec77a7a,2026-12-05T14:02:48Z,2026-12-05T14:05:15Z,BRO,7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH,TheCount_ _veigarcrypto_xd,2,2,881,0,80889,8.052e-05,22800,80383,skip: coin is 701 min old,,,,no,yes,698,yes
 ev_6a38c2786a887f49,2026-12-05T14:04:14Z,2026-12-05T14:05:15Z,MINER,Cp91nDoYRJErseDWnnDrGFyqsDMyKDnBDa5VvnrLpump,vascodicaprio SPYDA,2,2,1216,46,10410,1.458e-05,0,14581,skip: liquidity only $0,,,,no,no,,no
+ev_1b49512265da86f0,2026-12-05T14:04:48Z,2026-12-05T14:10:16Z,QI,8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ,TendersAlt BigBoyEater21,2,2,502,0,526885,0.0005545,76914,528280,skip: coin is 82642 min old,,,,yes,yes,82637,no
+ev_05dd164638ff147d,2026-12-05T14:07:15Z,2026-12-05T14:10:16Z,988,HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump,,3,2,7267,5893,69599,5.607e-05,14609,56077,skip: under 1 FOMO traders,,,,yes,yes,82,no
+ev_c53edebd74c17e56,2026-12-05T14:08:21Z,2026-12-05T14:10:16Z,BTCTO,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,,5,0,6636,8058,68318,7.194e-05,16192,71943,skip: under 1 FOMO traders,,,,yes,yes,37,no
