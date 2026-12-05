@@ -2677,3 +2677,6 @@ ev_ba371cc61d6b07b2,2026-12-05T08:04:40Z,2026-12-05T08:10:23Z,Erebor,89afgwnnpmq
 ev_d01f32bd4ddbffe2,2026-12-05T08:04:51Z,2026-12-05T08:10:23Z,P=U55Y,BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump,zoryvek,11,2,12478,9044,9405,9.724e-06,5384,9706,skip: top traders already selling,,,,no,yes,48,no
 ev_b178ede6b6389254,2026-12-05T08:06:35Z,2026-12-05T08:10:23Z,BURN,Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7,mickeymantled,4,0,3935,1198,27443,2.649e-05,10197,26475,skip: only 0 top traders still holding,,,,no,yes,11,no
 ev_db9f34f053ccd9a1,2026-12-05T08:05:57Z,2026-12-05T08:10:23Z,RENT,Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump,,4,0,3002,3145,21774,2.011e-05,8037,20112,skip: under 1 FOMO traders,,,,no,yes,-2,no
+ev_baf3c7f7aa3343f9,2026-12-05T08:12:21Z,2026-12-05T08:15:16Z,PlanB,HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump,steaktacos,2,0,1382,829,18375,1.92e-05,0,19208,skip: only 0 top traders still holding,,,,yes,no,,no
+ev_8ac48bf6abb452e8,2026-12-05T08:09:04Z,2026-12-05T08:15:16Z,D33P,HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH,,3,1,5144,3489,42117,4.174e-05,16505,41748,skip: under 1 FOMO traders,,,,no,yes,62,no
+ev_9545e2fb350afae6,2026-12-05T08:13:35Z,2026-12-05T08:15:16Z,BURN,Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7,,4,0,4879,1435,39051,3.789e-05,12235,37878,skip: under 1 FOMO traders,,,,no,yes,18,no
