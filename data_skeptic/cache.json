@@ -184,6 +184,18 @@
     "price_2m": "1.91333e-05",
     "one_candle_share": "0.277"
    }
+  },
+  "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump|6.69e-05|2026-12-05T22:45:16Z": {
+   "t": "2026-12-05T22:45:16Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-05T18:00:48Z",
+    "launch_pool": "pumpfun:5f2dM2Xw3dxmDkLx3YmeHLceeZunckNcme2aFcxFFDh4",
+    "launch_price": "4.022e-06",
+    "price_2m": "4.03654e-06",
+    "one_candle_share": "0.000"
+   }
   }
  }
 }
