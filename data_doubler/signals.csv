@@ -1622,3 +1622,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T00:45:32Z,2026-12-05T00:45:18Z,Tom,8pnBGFYQM1DeVtRvcm6X24FAgqhWQBBxduyKVdkYpump,jup_trend,34.22,,44764,yes,,,skip,already graduated
 2026-12-05T00:45:32Z,2026-12-05T00:45:18Z,P=NIS,8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump,jup_trend,13.59,,58916,yes,,,skip,already graduated
 2026-12-05T00:45:32Z,2026-12-05T00:45:18Z,P,DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump,jup_trend,4.32,,36783,yes,,,skip,already graduated
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,KSB,HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump,soltracker,24.25,88.14,14297,no,,,skip,coin is 24 min old
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,12/4,8F3VHQXaA4KHneKsaPPxVXK6StXycatitQibVAYbpump,soltracker,95.67,71.97,7251,no,,,skip,bonding curve only 71.97%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,P,DK84uj9xcssGRyqHcGNXpe6c61y6ppTcc2c7NdLKskKR,jup_trend+soltracker,9.747,65.76,16181,no,,,skip,bonding curve only 65.76%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,BOB,27C1c4LWopPpf15DY1WPTNHQUFT8ZzQrtfjUEoqJ1kBL,soltracker,24.42,60.77,9179,no,,,skip,bonding curve only 60.77%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,QI,Cp9oGfivUrbpJEzXuMfn5JPmN4ewQ4AC5LPkLkyPpump,soltracker,6.497,60.52,5508,no,,,skip,bonding curve only 60.52%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,MRV,GhG6MVoLMJe3M6S25mbf9GxP3sxkxktD5r33SbtSpump,soltracker,23.85,60.27,5123,no,,,skip,bonding curve only 60.27%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,FIGHT,FzPmK5Ro8HTK86sJZBctgw32DW4kEWdvihQsDERFpump,soltracker,31.87,58.97,4953,no,,,skip,bonding curve only 58.97%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,BIKINISEM,9szQh9NfgcymjV573sio24MJeXWsdAZHbvhrBMCfpump,soltracker,10.97,54.67,7043,no,,,skip,bonding curve only 54.67%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,Tom,2MAv6DNYLx2zjpEzKY58XxQRxvuixYF8ZVaAZk3MQUr3,soltracker,116.1,47.29,3834,no,,,skip,bonding curve only 47.29%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,Nothing,En9X7b7q9YJbhvyQc2ggKMj5Vht7B7TqvsKFKcaG1aQb,soltracker,4.713,46.97,3321,no,,,skip,bonding curve only 46.97%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,Haven1,AJLQfPmr11rfuaqAHMTjaRt5wDL5yCp7ZCi7k2B8pump,soltracker,21.67,45.52,6698,no,,,skip,bonding curve only 45.52%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,Sgary,FHuEGmJDqooEMMrDDQyJVd1njaPjf9JpRxfawgErpump,soltracker,5.863,41.76,3064,no,,,skip,bonding curve only 41.76%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,P≠BQP,4tPdnkrhDagSsnMXNNqVLupKjHZvrnoBX1ai3k1dpump,soltracker,269.2,41.22,3288,no,,,skip,bonding curve only 41.22%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,BLOOD,4WatvGBoGaprQPhqqjvVk6KvSQ4PE2kJJVE8keakpump,soltracker,68.78,40.68,3135,no,,,skip,bonding curve only 40.68%
+2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,SOL2.0,AMrDd9wPXcpUcV5pFJyvm8f2JnqmammD5EgkChrdpump,soltracker,5.1,90.4,14451,no,1.445e-05,0,skip,tracker fail: top10 52%; snipers 49%
