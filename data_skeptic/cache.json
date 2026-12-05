@@ -136,6 +136,35 @@
     "price_2m": "2.28827e-05",
     "one_candle_share": "0.787"
    }
+  },
+  "Cei9CCFoX9rjZQotDwDs359HLGoqkwoyNhm6LtbFdQre|3.163e-05|2026-12-05T20:15:18Z": {
+   "t": "2026-12-05T20:15:18Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-05T20:02:36Z",
+    "launch_pool": "stonkfun:Q9zAbmi5cVf1sb5VtoQgxP3WuxvFBZGwE5Yo6b7mHEW",
+    "launch_price": "1.80519e-06",
+    "price_2m": "3.40782e-06",
+    "one_candle_share": "0.054"
+   }
+  },
+  "dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump|1.332e-05|2026-12-05T20:15:34Z": {
+   "t": "2026-12-05T20:15:34Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 902% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-05T20:10:00Z",
+    "launch_pool": "pumpfun:GQsy9VryBMfmxAEEdzLURyUrtvWzH1diFVLnkS4U1s33",
+    "launch_price": "1.31268e-05",
+    "price_2m": "1.48702e-05",
+    "one_candle_share": "9.023"
+   }
   }
  }
 }

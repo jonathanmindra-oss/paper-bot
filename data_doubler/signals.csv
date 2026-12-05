@@ -2143,3 +2143,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T19:55:29Z,2026-12-05T19:55:17Z,QKoala,GKXXkiXFRBFmD3jnfz3DgNiccLAm2QMx6D8EquSypump,jup_trend,4.679,,32631,yes,,,skip,already graduated
 2026-12-05T20:10:34Z,2026-12-05T20:10:19Z,Realcoin,Cei9CCFoX9rjZQotDwDs359HLGoqkwoyNhm6LtbFdQre,copytop,7.987,,24198,yes,,,skip,already graduated
 2026-12-05T20:10:34Z,2026-12-05T20:10:19Z,samwise,7r4s2oUbFAdtmPBpfGCJpNQNfooJpDQmK4ecVvywpump,copytop,18.74,,4522,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T20:15:34Z,2026-12-05T20:15:21Z,Realcoin,GMkABfKz8hBoGL8Xp7eGXqChXBBpwDK4uecVdNAAXW9f,copytop,14.51,,13429,yes,,,skip,already graduated
+2026-12-05T20:15:34Z,2026-12-05T20:15:21Z,Wallet,C3YN6kkwz56CuVaV251ejF2vtSjBcqivLmRpYDjwpump,soltracker,669.1,53.1,4276,no,,,skip,bonding curve only 53.1%
+2026-12-05T20:15:34Z,2026-12-05T20:15:21Z,NYAPE,AThWxh1AxhJ4arxxNHzXYiDkiyNMRLG7EYspaGgjpump,soltracker,663.3,48.58,3838,no,,,skip,bonding curve only 48.58%
+2026-12-05T20:15:34Z,2026-12-05T20:15:21Z,DIC,Sb4MhKGNXJFJEwBzFjD5rY211Bykt8sz77cu5GKUxTJ,copytop+soltracker,6.337,78.55,11935,no,1.193e-05,0,skip,"market cap $11,935 outside range"
+2026-12-05T20:15:34Z,2026-12-05T20:15:21Z,QPAD,dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump,soltracker,5.57,89.79,13324,no,1.332e-05,0,BOUGHT,
