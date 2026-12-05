@@ -1689,3 +1689,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T02:45:36Z,2026-12-05T02:45:24Z,PQSB,2668KYZnQVN8aPjCscNPc95xmbxBvZNmD7K9iXKfxshk,jup_trend,262.9,,41584,yes,,,skip,already graduated
 2026-12-05T02:55:31Z,2026-12-05T02:55:16Z,8=D,AgYqCXAExuMHriPjFwr4AG3jkD2b5cWXp5MyGWs8pump,copytop,102.8,,1826,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T02:55:31Z,2026-12-05T02:55:16Z,BRO,8pcU9pyvKq5GHvAkDJoKbjdMyEyNCGabRBZVuCe5ETCH,jup_trend,16.63,,12728,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,FIGHT,76JmBvZ9WAtzkwm6rdj8bDwyWJ8Jy1kya66rTxLJpump,soltracker,26.18,87.84,12678,no,,,skip,coin is 26 min old
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,sis,7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump,soltracker,25.56,83.42,13524,no,,,skip,coin is 26 min old
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,SOLmas,8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump,soltracker,12.56,67.79,5740,no,,,skip,bonding curve only 67.79%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,QPANIC,3BPpByCGTuemnmS5ht7z3bXbSWUKMeuigfj4g3Gdpump,soltracker,15.66,61.11,5180,no,,,skip,bonding curve only 61.11%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,OTHERSIDE,3yRrFpUjevxCrBYQTJBTDxfeHvtRxiwbDJNxGcJypump,soltracker,147.8,58,4741,no,,,skip,bonding curve only 58%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,BTQ,CFvKRH35RigzuV9r5qDpEWR9iptEZh85y1RkBy6Ypump,soltracker,90.43,54.48,4374,no,,,skip,bonding curve only 54.48%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,bro,8BUE9WBdCA8WKhqptzQmiDLGmYnm3RJ2Xk8gR1Nusc8K,soltracker,32.54,51.42,4948,no,,,skip,bonding curve only 51.42%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,BELIEVE,2BAezAVHLJheFYaYF47NNNXMTnbjgpX8FnR8Tn3Lpump,soltracker,5.277,48.68,1830,no,,,skip,bonding curve only 48.68%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,QJUP,QJUPYbT3ijvZovCFhJnE8ZwwaytGhRv54heGhiPA94A,soltracker,644.9,44.15,5804,no,,,skip,bonding curve only 44.15%
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,safecoin,CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r,jup_trend,34.71,,31854,yes,,,skip,already graduated
+2026-12-05T03:00:38Z,2026-12-05T03:00:28Z,QWOG,28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump,jup_trend+soltracker,8.198,81.55,17421,no,1.742e-05,0,BOUGHT,
