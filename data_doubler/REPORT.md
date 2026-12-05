@@ -1,20 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-05 04:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-05 04:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $56.43 (-43.6%) = cash $50.86 + open coins $5.57 (started $100.00)
-- Closed trades: 57 | wins 13 | win rate 23% | open 2
-- Profit: -$43.48 | average win +$6.63 | average loss -$2.95
-- How trades ended: stop loss 43, take profit 12, time limit 2
+- Account value: $54.43 (-45.6%) = cash $51.71 + open coins $2.72 (started $100.00)
+- Closed trades: 58 | wins 13 | win rate 22% | open 1
+- Profit: -$45.46 | average win +$6.63 | average loss -$2.92
+- How trades ended: stop loss 44, take profit 12, time limit 2
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| Timmy | 12-05 04:35 | $2.83 | -1% | [DEX](https://dexscreener.com/solana/2c1PQtMWGLgJEAUVXncbtvUyrdHSqLrKfQDxywmopump) |
-| QRCoin | 12-05 04:35 | $2.83 | -1% | [DEX](https://dexscreener.com/solana/E2opxE2Ja6C3W8J8std9MAa7y3pwYLf3iqR8xBjupump) |
+| QRCoin | 12-05 04:35 | $2.83 | -3% | [DEX](https://dexscreener.com/solana/E2opxE2Ja6C3W8J8std9MAa7y3pwYLf3iqR8xBjupump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-04 16:50 | Bear | -$2.68 | stop loss (-86%) | [DEX](https://dexscreener.com/solana/6f7TWjtMPS4J422Hk9VvdTRJdFHhGy1cov447VfLpump) |
 | 12-04 16:50 | ZAT | -$1.64 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/36yqdgEVdxBAK6mPEyamtw4KjMGYsLpWNkTYSo5Bpump) |
 | 12-04 16:50 | ZAT | +$4.59 | take profit (+152%) | [DEX](https://dexscreener.com/solana/7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk) |
 | 12-04 18:30 | HANUKKOIN | +$7.21 | take profit (+238%) | [DEX](https://dexscreener.com/solana/5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump) |
@@ -29,5 +27,6 @@ Updated 2026-12-05 04:35 UTC. Fake money only. Buys coins the tracker just logge
 | 12-05 01:00 | WORTHLESS | -$1.60 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/8im7Ac5XxQYcPsaBYWLZLs1Qhrt9w9Zt9gpPbqdYG397) |
 | 12-05 02:30 | N=GGER | -$2.01 | stop loss (-66%) | [DEX](https://dexscreener.com/solana/E1whiHAVkH5KeNsZ6SgNoFCpCjaM9YoEkMo2Wm2Upump) |
 | 12-05 03:10 | QWOG | -$1.75 | stop loss (-59%) | [DEX](https://dexscreener.com/solana/28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump) |
+| 12-05 04:40 | Timmy | -$1.98 | stop loss (-69%) | [DEX](https://dexscreener.com/solana/2c1PQtMWGLgJEAUVXncbtvUyrdHSqLrKfQDxywmopump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
