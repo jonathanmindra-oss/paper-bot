@@ -2010,3 +2010,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T16:05:31Z,2026-12-05T16:05:19Z,JOB,J7nXsBmjs1dmkX2vJQoeVtArdWPm3T5svR6wGKmrpump,copytop,3.824,,13011,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T16:15:32Z,2026-12-05T16:15:19Z,Jesus,9sbQzfG91yAUU3zcGvRQykYfhc9CDH13dagLdWQJpump,copytop,2.587,,11647,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T16:15:32Z,2026-12-05T16:15:19Z,NULL,8EeDdvCRmFAzVD4takkBrNNwkeUTUQh4MscRK5Fzpump,jup_trend,5.293e+05,,52017,yes,,,skip,already graduated
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,ok,6XzYXfzTjjzkcSz7oHaXgEQsyUXq6p61KpMKMfLqpump,soltracker,7.228,58.51,4554,no,,,skip,bonding curve only 58.51%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,wait,ffjt13CsriseP1Qzqm2dhvpVHcGqungY2hU4WsNNSRR,soltracker,27.6,49.1,3682,no,,,skip,bonding curve only 49.1%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,Jeff,2dhjUGGKyGsLC8ScCMkrfafQ9oN6EaQLuEbuodwgpump,soltracker,5.511,45.26,8532,no,,,skip,bonding curve only 45.26%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,FRIES,5PgRpHNQPETLDp4ZywcJzJYjJhn1H9hBt8sBazMWZ7pa,soltracker,23.96,44.39,6926,no,,,skip,bonding curve only 44.39%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,FSB,3vXY9tXE5cRgEu6apF5Wib4sXZGe2WEttTfNBx9gf4Ko,soltracker,3.711,41.89,3344,no,,,skip,bonding curve only 41.89%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,WINKEA,EAoAy89pqvA2nHbwbFjBRzLsfGWUaL9bH7SgvteApump,soltracker,248.5,40.46,3073,no,,,skip,bonding curve only 40.46%
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,$Crumbs,BQDMYwgnWr9UBcUCvLX67yXriTVe1bkPEiTQ1TzKpump,jup_trend,9.488e+05,,37431,yes,,,skip,already graduated
+2026-12-05T16:25:37Z,2026-12-05T16:25:24Z,DOE,iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe,soltracker,5.084,90.2,12525,no,1.252e-05,0,skip,tracker fail: snipers 22%
