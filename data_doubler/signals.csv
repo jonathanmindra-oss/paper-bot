@@ -1887,3 +1887,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T11:55:30Z,2026-12-05T11:55:17Z,SAMO,7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU,jup_trend,2.114e+06,,1259266,yes,,,skip,already graduated
 2026-12-05T11:55:30Z,2026-12-05T11:55:17Z,CHONKY,2MwjFE1zbXyNKw6VjzGWa3BhPtFcs8htuX2xwRAtbonk,jup_trend,6.275e+05,,112143,yes,,,skip,already graduated
 2026-12-05T12:05:32Z,2026-12-05T12:05:19Z,Joe,HZDndhCny7DUVVBMnBFbtRabDbF6tvFyrt6DtWM12uu2,copytop,7.97,,3336,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,QMONEY,JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump,soltracker,42.58,97.41,19159,no,,,skip,coin is 43 min old
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,Satoshi,DbQ2j1wcQsuS1tF2mzNti2SLoime8inAqyn887VRpump,soltracker,202.4,62.33,3964,no,,,skip,bonding curve only 62.33%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,BARRON,Cz7CcAnr2ZZQUX7DyCfQdafsuxNXdEnBdNft36u7pump,soltracker,18.66,61.32,5206,no,,,skip,bonding curve only 61.32%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,Rockstar,842wykhrYEWxGaw5cjSMFvzciHtfsYF3qrZi3gwDpump,soltracker,16.75,60.88,5222,no,,,skip,bonding curve only 60.88%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,Coca-Cola,41UDq7Q8niaFentgEM5yHzJ9YZBVaAGuZkT4dAnBpump,soltracker,17.18,59.82,5011,no,,,skip,bonding curve only 59.82%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,GTA 7 VII,8JaPY15sCx52iRYjY5kLZJ9yGvpwJiKHfcvs9x8Hpump,soltracker,17.76,58.78,4893,no,,,skip,bonding curve only 58.78%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,SIRIUS,9rMXtvZJAaVvLVcoGFNqi4QRnctKjM9ZPo5KcCUGpump,soltracker,5.509,55,9096,no,,,skip,bonding curve only 55%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,BQPCoin,xqtFzq1h29WZzWUEs6MzGf8udFCdD9wQSk2HYkhpump,soltracker,9.326,50.57,4140,no,,,skip,bonding curve only 50.57%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,SIP-360,9di5BGHddqS6wFYkaUGbWRWhQEH155MHefefq1x2DnMi,soltracker,1.309,49.96,4380,no,,,skip,bonding curve only 49.96%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,QCOAL,5ZtxG3dwHLp1MET8dy8pnCs9a9GUqDr6pdJxaBjopump,soltracker,22.61,43.24,3307,no,,,skip,bonding curve only 43.24%
+2026-12-05T12:25:38Z,2026-12-05T12:25:26Z,Satoshi,No1g7nzNYVhHFT5bAHephg6Q5er8GnN9swnX8pZpump,soltracker,173.1,42.83,3139,no,,,skip,bonding curve only 42.83%
