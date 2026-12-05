@@ -1972,3 +1972,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T15:10:32Z,2026-12-05T15:10:20Z,CHOOSE,DcW2MuD9E71q2kWhdPjwThYwbGSerKFPHu9YmBKTpump,copytop,9.873e+05,,16806,yes,,,skip,already graduated
 2026-12-05T15:10:32Z,2026-12-05T15:10:20Z,Buddy,A7zgSMsvZsg7tzWdckmZaPf2Y3RhDPs4hzQoR76z5qDm,jup_trend,12.06,,13909,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T15:10:32Z,2026-12-05T15:10:20Z,House,DitHyRMQiSDhn5cnKMJV2CDDt6sVct96YrECiM49pump,jup_trend,8.941e+05,,289774,yes,,,skip,already graduated
+2026-12-05T15:15:29Z,2026-12-05T15:15:17Z,BADGER,EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN,copytop,14.08,,15135,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T15:15:29Z,2026-12-05T15:15:17Z,EI,E7EgZwxwqAQ37mTSYeigLyxzifR4ciSXz9kaU5oQN4ZG,jup_trend,44.28,,20590,yes,,,skip,already graduated
+2026-12-05T15:15:29Z,2026-12-05T15:15:17Z,MNGO,MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac,jup_trend,2.115e+06,,29006024,yes,,,skip,already graduated
