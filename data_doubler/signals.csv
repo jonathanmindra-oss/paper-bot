@@ -1639,3 +1639,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T00:50:35Z,2026-12-05T00:50:19Z,SOL2.0,AMrDd9wPXcpUcV5pFJyvm8f2JnqmammD5EgkChrdpump,soltracker,5.1,90.4,14451,no,1.445e-05,0,skip,tracker fail: top10 52%; snipers 49%
 2026-12-05T00:55:32Z,2026-12-05T00:55:17Z,Q-Day,G7Kdz7cLpd7L78QAo417udMXWNNUarnRRPbUjLtKvf7t,copytop,120.2,,2453,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T00:55:32Z,2026-12-05T00:55:17Z,BigTrout,EKwF2HD6X4rHHr4322EJeK9QBGkqhpHZQSanSUmWkecG,jup_trend,4.365e+05,,12601,yes,,,skip,already graduated
+2026-12-05T01:05:29Z,2026-12-05T01:05:17Z,CASHCAT,22deNCri9bBae1GWZxdaDxipMWdwAUQ2ddvxdSmgpump,jup_trend,2.297e+05,,19336,yes,,,skip,already graduated
