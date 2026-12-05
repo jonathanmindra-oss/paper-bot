@@ -1842,3 +1842,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T09:55:33Z,2026-12-05T09:55:20Z,Warren,3B1bfLaL6poUWdukEXE5L9qhBTCjemFPGzdFCobKpump,copytop,108.5,,1615,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T10:00:39Z,2026-12-05T10:00:26Z,Warren,27u7HjLbQghhUeXzEHEo8bAoRSyJV5T4mAVKx1Ftpump,copytop,100.7,,119044,yes,,,skip,already graduated
 2026-12-05T10:10:32Z,2026-12-05T10:10:22Z,Goku,6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo,jup_trend,1.109e+06,,420281,yes,,,skip,already graduated
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,Bliss,7igcvexfKXxnqN4hCAxYEbyygL5USoaB5B4AraFopump,soltracker,18.02,71.56,11660,no,,,skip,bonding curve only 71.56%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,HILLS,CRmn7h3T9yMrTVYkTBoBoeoT1E8GfFAs4NH82JXB8cn5,soltracker,9,70,8017,no,,,skip,bonding curve only 70%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,SCI-FI,Gya66Hr1GAMfyctjEH7wGzZX7h3on6xdpHPGM9kzYKzK,soltracker,2.266,55.32,7947,no,,,skip,bonding curve only 55.32%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,SCI-FI,HRaHYpGxh1jKVRmvQTjtTntFp8FA6dVVMgJkrk5tf9U2,soltracker,1.5,44.23,8117,no,,,skip,bonding curve only 44.23%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,QEEP,AHWPmoXvs4ez8rriQw7WQaZtEUdzm8CNp7tqc5d2pump,soltracker,60.13,40.92,5265,no,,,skip,bonding curve only 40.92%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,Bliss,CKTBm94FCSyjMradFFxKnDGj7wtc7mDcNd388q3Epump,soltracker,14.55,40.12,3280,no,,,skip,bonding curve only 40.12%
+2026-12-05T10:20:33Z,2026-12-05T10:20:21Z,PumpFork,4XCY7PKkg1jXYE4wNSjw3QRmAnWbnnRX5KoiGYbkpump,soltracker,5.426,82.91,9445,no,9.444e-06,0,skip,"market cap $9,445 outside range"
