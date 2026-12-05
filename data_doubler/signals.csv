@@ -1991,3 +1991,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T15:20:34Z,2026-12-05T15:20:21Z,GREED,BGbkARpLnFm7othrsZ5J1QE1q26XDJuMEDe7eC296Cft,soltracker,10.74,82.54,10099,no,,,skip,no DEX Screener price yet
 2026-12-05T15:20:34Z,2026-12-05T15:20:21Z,Stable,Bz7vSKexnfnou3S8YhQy2rTtHatW2th9YsHoLXNEpump,soltracker,2.376,81.32,11191,no,1.119e-05,0,skip,"market cap $11,191 outside range"
 2026-12-05T15:20:34Z,2026-12-05T15:20:21Z,Hedge,3SsPY8PbtLEHQ8YiabCk34479wwe9zU3MbxESwZ7pump,soltracker,11.59,76.62,8321,no,8.32e-06,0,skip,"market cap $8,321 outside range"
+2026-12-05T15:35:29Z,2026-12-05T15:35:17Z,ORANGE,HTt6SmgmVz9ow9mp6isRghSSQMACh49r1H9JU4tizxLt,copytop,5.136,,24643,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T15:35:29Z,2026-12-05T15:35:17Z,LAURA,FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump,copytop,4.167e+04,,11687,yes,,,skip,already graduated
+2026-12-05T15:35:29Z,2026-12-05T15:35:17Z,Laura,Cg9zDsrNUzkm7cUgrXyv5TaKpbH5dpnr4E7pFAZYpump,copytop,6.645e+04,,9955,yes,,,skip,already graduated
+2026-12-05T15:35:29Z,2026-12-05T15:35:17Z,BabyDoge,7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann,jup_trend,1.094e+06,,59302044,yes,,,skip,already graduated
