@@ -2171,3 +2171,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T21:15:33Z,2026-12-05T21:15:19Z,p(zoo),CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE,copytop,17.16,,11656,yes,,,skip,already graduated
 2026-12-05T21:15:33Z,2026-12-05T21:15:19Z,P,5Vpu2HTMzK5PUfzYcFocxdjSRFLWhkUz3GHz5NREpump,jup_trend,7.621,,36408,yes,,,skip,already graduated
 2026-12-05T21:20:30Z,2026-12-05T21:20:18Z,ORACLE7,DU7Lhe2QtcRBJdor7KbpjfUDmLyA2kdhR49Li3czpump,copytop,1.463e+05,,22892,yes,,,skip,already graduated
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,P,DWd4Vjv98LzQztM9sjt5NwMiHQvqwdAPEDn1npBRpump,soltracker,2.461,68.03,6777,no,,,skip,bonding curve only 68.03%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,testicle,6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump,soltracker,5.828,66.88,10918,no,,,skip,bonding curve only 66.88%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,TALG,dAZby9zgHFMUe3tdyeg7EU86a5S8xVxf8vKmfcjpump,soltracker,12.38,60.58,4679,no,,,skip,bonding curve only 60.58%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,MEAT,434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump,soltracker,31.05,54.15,4542,no,,,skip,bonding curve only 54.15%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,CUTEHOODCAT,2xZwrm454Z2TkN81dkHJVppcV4XZFQ58cqogFKh7pump,soltracker,36.36,52.06,4023,no,,,skip,bonding curve only 52.06%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,EET,DhvWXT9mFXtoHdhGWi84ukfFDFH4N5cgB6AiBfwUpump,soltracker,9.844,51.66,3339,no,,,skip,bonding curve only 51.66%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,P,2JdtKuCgmUb3d7AjvyEgXXp5KEiNmbL9NJaYLtmA4onZ,soltracker,11.81,43.98,4030,no,,,skip,bonding curve only 43.98%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,PQR,7nJVHnNYe26X8BE6UFfTBz1A57NUQFLF5k9KYXFfpump,soltracker,137.4,43.79,3488,no,,,skip,bonding curve only 43.79%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,A=PE,GLjqzvKAa9TQSyEy7McGh9P2qHqBtSD5bd3WTBYtc92z,soltracker,1.561,41.59,2128,no,,,skip,bonding curve only 41.59%
+2026-12-05T21:25:35Z,2026-12-05T21:25:22Z,Banana,A22GKNVsZ5x6GRbznXc9VmHJCQC8CzYWySCeC3nMpump,soltracker,1.594,41.35,3476,no,,,skip,bonding curve only 41.35%
