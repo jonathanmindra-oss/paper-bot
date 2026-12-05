@@ -2073,3 +2073,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T18:10:33Z,2026-12-05T18:10:20Z,POLYBEAR,4LWpS4ojjNSpQMCw5egCmJon4hL98Ph3VZXTeHHSD9Fh,soltracker,13.27,75.16,14531,no,,,skip,no DEX Screener price yet
 2026-12-05T18:20:32Z,2026-12-05T18:20:20Z,JESTER,6WdHhpRY7vL8SQ69bd89tAj3sk8jsjBrCLDUTZSNpump,copytop,5.098e+05,,7058,yes,,,skip,already graduated
 2026-12-05T18:20:32Z,2026-12-05T18:20:20Z,P=3N15,AUzxpRFGYHZxZgDd1uBAE5CZP9hgNPDuTRxYCpespump,copytop,2.206,,1619,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:25:29Z,2026-12-05T18:25:17Z,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,copytop,15.92,,27603,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:25:29Z,2026-12-05T18:25:17Z,P=3N15,5nNA4LEJkny2hFdFrTsBwKS2dTx8Squph6rqh78gpump,copytop,3.471,,1766,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
