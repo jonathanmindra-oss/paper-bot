@@ -1716,3 +1716,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T03:35:32Z,2026-12-05T03:35:17Z,VOLTAGEMS,AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump,soltracker,2.607,88.03,13222,no,1.322e-05,0,skip,tracker fail: top10 51%; snipers 32%
 2026-12-05T03:35:32Z,2026-12-05T03:35:17Z,Topless,AWJ4QXmk7yXJrU2erBq2orLbD3dPUJeXQC7RkQoNpump,soltracker,1.924,83.45,10820,no,1.082e-05,0,skip,"market cap $10,820 outside range"
 2026-12-05T03:55:28Z,2026-12-05T03:55:17Z,QCOIN,CkzyBUQ59Zw6kZFZCcqdkvooTgqkw3V9sdZ3EGDQpump,jup_trend,15.95,,24946,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,HHH,8jXCr8SR6ye4qTo6DE8hZkqZWqNdN2NgtGmCVNPcpump,soltracker,12.16,71.29,6997,no,,,skip,bonding curve only 71.29%
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,CRAPTO,3c56SeeV74mGNop5cisGQPUzSazdRmFiSML7goiKpump,soltracker,6.243,69.29,10998,no,,,skip,bonding curve only 69.29%
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,aBTC,8xMeE9bMWUTNasv9J7vD8rNb2kZ1tZgDgvdcBLwVpump,soltracker,9.626,64.26,9311,no,,,skip,bonding curve only 64.26%
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,callout,7tniSTzDWn1dYsWJVvv1NDV5s18MQkW82QBPkYQSpump,soltracker,6.509,63.79,9811,no,,,skip,bonding curve only 63.79%
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,FIGHT,3ByR55mrG8s9f3GuwKNvQry1LqMX7sYCuHfSwPkLpump,soltracker,21.94,58.11,4857,no,,,skip,bonding curve only 58.11%
+2026-12-05T04:05:33Z,2026-12-05T04:05:18Z,CRAPTO,8tyUcz6Y4aaxJUfJ5FewBQQswP9RaAiYKzTcY8Phpump,soltracker,9.109,49.13,6311,no,,,skip,bonding curve only 49.13%
