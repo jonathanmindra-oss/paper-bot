@@ -2218,3 +2218,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T22:50:31Z,2026-12-05T22:50:18Z,Otto,EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump,jup_trend,9.031,,56265,yes,,,skip,already graduated
 2026-12-05T22:50:31Z,2026-12-05T22:50:18Z,S,3rQK45d1ojXR7vtvCmeNjKKVycnVWqaVcP3zk1G39RJR,jup_trend,9.74e+05,,55701,yes,,,skip,already graduated
 2026-12-05T22:55:21Z,2026-12-05T22:55:16Z,elchef,3VkUe5T9uAuU6EqmEMqQcuTRqEcqU86NAfwbFZKxpump,jup_trend,6.643e+05,,20443,yes,,,skip,already graduated
+2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,DODO,5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump,jup_trend,7.474,,18522,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,ANSEM,6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump,jup_trend,2.521e+05,,11345,yes,,,skip,already graduated
+2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,Other,6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump,jup_trend,4.596e+04,,9989,yes,,,skip,already graduated
