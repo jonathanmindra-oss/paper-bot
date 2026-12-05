@@ -1,11 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-05 04:30 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-05 04:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $56.52 (-43.5%) = cash $56.52 + open coins $0.00 (started $100.00)
-- Closed trades: 57 | wins 13 | win rate 23% | open 0
+- Account value: $56.43 (-43.6%) = cash $50.86 + open coins $5.57 (started $100.00)
+- Closed trades: 57 | wins 13 | win rate 23% | open 2
 - Profit: -$43.48 | average win +$6.63 | average loss -$2.95
 - How trades ended: stop loss 43, take profit 12, time limit 2
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| Timmy | 12-05 04:35 | $2.83 | -1% | [DEX](https://dexscreener.com/solana/2c1PQtMWGLgJEAUVXncbtvUyrdHSqLrKfQDxywmopump) |
+| QRCoin | 12-05 04:35 | $2.83 | -1% | [DEX](https://dexscreener.com/solana/E2opxE2Ja6C3W8J8std9MAa7y3pwYLf3iqR8xBjupump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
