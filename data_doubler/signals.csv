@@ -1819,3 +1819,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T09:20:32Z,2026-12-05T09:20:19Z,FI,272cX3MQXJWGJFJR7qyMqDFWmMGhVwxB2jhL27iFpump,soltracker,39.35,47.47,5170,no,,,skip,bonding curve only 47.47%
 2026-12-05T09:20:32Z,2026-12-05T09:20:19Z,VDR,5a6LTLwdMJBY2JDLjw8B1w4JwFRdZszGF9W56ZzrriS1,jup_trend,1.004e+06,,1504110,yes,,,skip,already graduated
 2026-12-05T09:20:32Z,2026-12-05T09:20:19Z,1,ebJAXFSYaf3PCAreN4ijbBgUBUNdDRyDstuUgd1pump,soltracker,18.32,83.36,10794,no,1.079e-05,0,skip,"market cap $10,794 outside range"
+2026-12-05T09:25:29Z,2026-12-05T09:25:17Z,Warren,EeS72Lz1gLKF7c2f1aKpXwtrbE2A36vfgRpd23PLpump,copytop,122.1,,1630,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T09:25:29Z,2026-12-05T09:25:17Z,Warren,9ma496ToBeeVzvAhzL8uFLde2W7YXe6AhnnGU3vnpump,copytop,124.5,,1634,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T09:25:29Z,2026-12-05T09:25:17Z,LOL,34q2KmCvapecJgR6ZrtbCTrzZVtkt3a5mHEA3TuEsWYb,jup_trend,3.764e+05,,34929,yes,,,skip,already graduated
+2026-12-05T09:25:29Z,2026-12-05T09:25:17Z,$WAFFLES,8doS8nzmgVZEaACxALkbK5fZtw4UuoRp4Yt8NEaXfDMb,jup_trend,1.397e+06,,280156,yes,,,skip,already graduated
