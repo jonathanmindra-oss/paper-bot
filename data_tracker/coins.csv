@@ -5196,3 +5196,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-05T08:50:17Z,soltracker,FREEZE,Freeze,qBzAE3ncMLtdZDB57G4716fdgY65hB2PYXdqMS2pump,3.416,9425,5041,85,23.15,0,9.335,0.0629,3,off,off,0,17,4,213.784,17,4,213.784,yes,no,yes,no,no,67.45,0,0,,9.4250207e-06,pass,ok
 2026-12-05T08:50:17Z,soltracker,YES,Yes Freeze,CKHztr7C1F3ovEK5cmiLMYG6Dm7dYnJM262jThaMpump,137.2,7719,4834,92,23.43,0,0,0,6,off,off,0,103,52,4839,755,383,37619,yes,no,yes,no,no,50.19,0,0,,7.7193145e-06,pass,ok
 2026-12-05T08:50:17Z,soltracker,ANONCAT,Anonymous Cat,yRFz1fxFzxbB6kZoi88YL9jR5FrjKYVLUeF7CYMWHmc,47.52,3720,2635,35,23.68,1.369,0,0,4,off,off,0,15,1,382.462,351,260,14951,yes,no,yes,no,no,42.04,0,0,,3.720497e-06,pass,ok
+2026-12-05T09:05:16Z,jup_trend,XMONEY,XMONEY,5csfa95Xf8ebiCwP9joQ7mtC8KwFvnnejnYx5FbYpump,1040320,42240,10852,3519,28.78,,,,,off,off,0,2,1,1093,2,1,1093,yes,yes,yes,yes,yes,,0,0,,4.2281897e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
