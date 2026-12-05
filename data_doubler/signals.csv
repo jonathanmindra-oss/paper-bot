@@ -2075,3 +2075,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T18:20:32Z,2026-12-05T18:20:20Z,P=3N15,AUzxpRFGYHZxZgDd1uBAE5CZP9hgNPDuTRxYCpespump,copytop,2.206,,1619,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T18:25:29Z,2026-12-05T18:25:17Z,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,copytop,15.92,,27603,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T18:25:29Z,2026-12-05T18:25:17Z,P=3N15,5nNA4LEJkny2hFdFrTsBwKS2dTx8Squph6rqh78gpump,copytop,3.471,,1766,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:30:35Z,2026-12-05T18:30:23Z,P=3N15,Eqm4y349YJvvs4tKg764P882UPTQ8nqkinorneRcpump,copytop,2.591,,10880,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:30:35Z,2026-12-05T18:30:23Z,P=3N15,EWz1jK99MTsPuQj8eEUsxzSHiHDaaPqvHjq1DeU5pump,copytop,4.591,,1658,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T18:30:35Z,2026-12-05T18:30:23Z,QAURA,DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump,jup_trend,950,,2119679,yes,,,skip,already graduated
+2026-12-05T18:30:35Z,2026-12-05T18:30:23Z,PRIMIS,2DfBjrPFZjDTiCY6pxchS6aSdUdEpkm7PdqpovHjBAGS,jup_trend,4.652e+05,,23673,yes,,,skip,already graduated
