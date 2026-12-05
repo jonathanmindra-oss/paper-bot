@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-05 05:25 UTC. Fake money only.
+Updated 2026-12-05 05:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-05 05:25 UTC. Fake money only.
 | 12-05 03:55 | DOOMO | -$2.73 | stop loss (-59%) |
 | 12-05 03:30 | i=nu | -$2.06 | stop loss (-44%) |
 
-**Alert scorecard** (1975 FOMO alerts logged, 46 bought; 567 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1978 FOMO alerts logged, 46 bought; 569 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,11 +65,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: only … top traders still holding | 591 | -43% | -71% | -60% | -83% | -22% | -82% |
-| skip: under … FOMO traders | 567 | -19% | -33% | +3477% | -67% | -62% | -85% |
+| skip: only … top traders still holding | 593 | -43% | -71% | -60% | -83% | -22% | -82% |
+| skip: under … FOMO traders | 569 | -19% | -33% | +3477% | -67% | -62% | -85% |
 | skip: top traders already selling | 528 | -21% | -36% | -49% | -68% | -69% | -86% |
 | skip: coin is … min old | 333 | -4% | -8% | -20% | -30% | -16% | -57% |
-| skip: market cap $… outside range | 253 | -5% | -2% | -3% | -3% | -15% | -10% |
+| skip: market cap $… outside range | 254 | -5% | -2% | -3% | -3% | -15% | -10% |
 | skip: liquidity only $… | 89 | +135% | -100% | -83% | -100% | -72% | -95% |
 | skip: top traders only bought $… | 68 | -13% | -4% | -13% | -5% | -25% | -27% |
 | skip: no DEX Screener price yet | 35 | - | - | - | - | - | - |
