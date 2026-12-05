@@ -2221,3 +2221,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,DODO,5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump,jup_trend,7.474,,18522,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,ANSEM,6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump,jup_trend,2.521e+05,,11345,yes,,,skip,already graduated
 2026-12-05T23:00:36Z,2026-12-05T23:00:26Z,Other,6i3oFRo48Xbnu7B9YH5DgypHRvsr47GagoJhSvs4pump,jup_trend,4.596e+04,,9989,yes,,,skip,already graduated
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,MEMECOIN,3wsLhRLFoCZc4vxuMHS74A7P3cYaQUkdjRCAmBUcpump,soltracker,33.04,72.21,7902,no,,,skip,coin is 33 min old
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,qGrow,96JZDw7cS8mZNX7DFsRHSH5bqJTGdWYhyLfnPB51pump,soltracker,2.232,69.55,4492,no,,,skip,bonding curve only 69.55%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,Nova,4p6rksAyJ56wfvMifMTLgDugKhtx5SFAcNsN8WYipa99,soltracker,3.049,64.6,10987,no,,,skip,bonding curve only 64.6%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,milky,94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump,soltracker,9.799,61.96,5748,no,,,skip,bonding curve only 61.96%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,WagieCoin,EGWUezVL9r38dmBJM1tpGcP17UWssEkLCHHFaXywpump,soltracker,17.05,57.23,807.16,no,,,skip,bonding curve only 57.23%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,BOGLINS,6g8Qo7TBjxCyy4tzpPkdMuKo6NbdQWHQ5uwqMqNipump,soltracker,241.9,46.64,3618,no,,,skip,bonding curve only 46.64%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,TRANSFER,5MkuavzA71VMY2T94zC69web7qC7JWQTaX17GPqnpump,soltracker,28.42,46.15,3847,no,,,skip,bonding curve only 46.15%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,Worker,59AbXuDPePK9sdWDeDDE4UNLskhBriM2Kjd2rL1spump,soltracker,32.3,45.54,1913,no,,,skip,bonding curve only 45.54%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,TORTOISE,3cgRC2MNpNyJpXoERwDYAHfKrCfqt425guFtHwmzpump,soltracker,19.67,41.28,3558,no,,,skip,bonding curve only 41.28%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,Eidos,GMNykuVQrtYAWvYXYsnsDTA8AT8oPANjyxveR8PXpump,soltracker,72.82,40.77,3569,no,,,skip,bonding curve only 40.77%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,soba,25p2BoNp6qrJH5As6ek6H7Ei495oSkyZd3tGb97sqFmH,jup_trend,1.349e+06,,70663,yes,,,skip,already graduated
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,FIGHT,E8XYTGWb15zSvTZRDeG6HdnwousRXQGFyoJgq1p7pump,copytop+soltracker,16.78,94.29,17096,no,1.709e-05,0,skip,tracker fail: top10 44%; dev 11%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,SOL2.0,2e6VtnbmrHCYYjqrfB4qXMqLSY3zfqTg8nC1Qf1opump,soltracker,17.46,96.32,18893,no,1.889e-05,0,skip,tracker fail: top10 63%
+2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,SpaceX,GXt4pxBYoPWBktew9RKUCojc3U4bLqBaYnqJPQfppump,soltracker,11.71,72.7,7334,no,7.333e-06,0,skip,"market cap $7,334 outside range"
