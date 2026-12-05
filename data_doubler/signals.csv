@@ -2236,3 +2236,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,SOL2.0,2e6VtnbmrHCYYjqrfB4qXMqLSY3zfqTg8nC1Qf1opump,soltracker,17.46,96.32,18893,no,1.889e-05,0,skip,tracker fail: top10 63%
 2026-12-05T23:10:33Z,2026-12-05T23:10:20Z,SpaceX,GXt4pxBYoPWBktew9RKUCojc3U4bLqBaYnqJPQfppump,soltracker,11.71,72.7,7334,no,7.333e-06,0,skip,"market cap $7,334 outside range"
 2026-12-05T23:20:32Z,2026-12-05T23:20:20Z,MLG,7XJiwLDrjzxDYdZipnJXzpr1iDTmK55XixSFAa7JgNEL,jup_trend,1.381e+06,,288181,yes,,,skip,already graduated
+2026-12-05T23:25:31Z,2026-12-05T23:25:17Z,H081,EgqxxR7zowzaLEm24oep5qqBieLVAWYX78LhgeqAJAo,copytop,5.196e+04,,27352,yes,,,skip,already graduated
