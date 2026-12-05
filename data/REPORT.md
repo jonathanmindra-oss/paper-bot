@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-05 20:55 UTC. Fake money only.
+Updated 2026-12-05 21:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -20,7 +20,7 @@ Updated 2026-12-05 20:55 UTC. Fake money only.
 | 12-05 02:40 | 56A4As1E | -$6.64 | stop loss (-64%) |
 | 12-05 19:05 | pode | -$3.95 | stop loss (-40%) |
 
-**Alert scorecard** (1183 FOMO alerts logged, 7 bought; 513 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1184 FOMO alerts logged, 7 bought; 514 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,9 +62,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 513 | -10% | -15% | -29% | -34% | -46% | -74% |
+| skip: under … FOMO traders | 514 | -10% | -15% | -29% | -34% | -46% | -74% |
 | skip: top traders already selling | 277 | -26% | -30% | -47% | -58% | -57% | -74% |
-| skip: coin is … min old | 233 | -1% | -6% | -1% | -8% | +10% | -42% |
+| skip: coin is … min old | 234 | -1% | -6% | -1% | -8% | +10% | -42% |
 | skip: only … top traders still holding | 218 | -43% | -49% | -53% | -69% | -52% | -86% |
 | skip: liquidity only $… | 201 | -18% | -41% | -48% | -59% | -21% | -78% |
 | skip: market cap $… outside range | 186 | -1% | -1% | -1% | -3% | -17% | -13% |
@@ -78,7 +78,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $38.46 (-23.1%)
+- Buy and hold: $38.48 (-23.0%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
