@@ -2123,3 +2123,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T19:30:40Z,2026-12-05T19:30:27Z,MINT,TM5DgPjqyqEmacGyk6irLTMtQosPdqCxdtNsxjAmint,copytop,5.968,,20019,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T19:35:34Z,2026-12-05T19:35:19Z,DIC,FzUoPZVN2mSCzy4NrUTr4GUGcDtrNH5Yj3gKFB6apump,copytop,10.69,,4451,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T19:35:34Z,2026-12-05T19:35:19Z,THICC,8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC,jup_trend,18.02,,29056,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,Bear,DyJ7UovCWFMuqSds3FbYPM5auVvjeQR8QopjhDZXpump,copytop,2.416,,6406,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,PYUSD,2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo,copytop,1.312e+06,,727975376,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,ObeseDog,AK6vLEkw1x9RHfwCpTXBeofzDX2QoLXfdcTh4SLDaggF,copytop,4.1,,25826,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,Trev,5hQKjbioaXFkEjdPEWQNQphDonxbAeYfsh8VKG4Hy96C,copytop,5.55,,3199,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,Cluv,DWKjYYTNLYpyw3JkZ9MvbXQ7MgYs8WwQm6Y2qVySpump,jup_trend,11.15,,14427,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,Accelerando,HiNkp9CdKqTgPtB6WnnrrUAu9YwQqnrvT6Ceuxoypump,jup_trend,4.448e+05,,9748,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,FAUCET,EZYmWw5ZhNAAsm3RVrPUQJZkJu6W31YZFjV5LvW4pump,jup_trend,6.854e+04,,25136,yes,,,skip,already graduated
+2026-12-05T19:40:32Z,2026-12-05T19:40:19Z,ENTROPY,eZBKg3P5nBxnDtC3AAWbM33iDp2p1HNtizyS5jupump,jup_trend,4.704e+05,,15715,yes,,,skip,already graduated
