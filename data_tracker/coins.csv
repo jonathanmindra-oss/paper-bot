@@ -5038,3 +5038,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-05T01:20:24Z,soltracker,p=nis,p=nis,7f4cD9rcHfe4N5aTMJFDtdQw6TKBfM3gUFVfDfxpump,43.03,3356,2469,50,23.29,0,0,3.468,4,off,off,0,128,156,9778,762,482,38592,yes,no,yes,no,no,59.33,0,0,,3.3562041e-06,pass,ok
 2026-12-05T01:20:24Z,soltracker,P-ocalypse,P-ocalypse,4KZCeY9eJ115c1eyra46UjrhqHMEdwbNGbNNnRy1fNxK,68.92,2953,2365,20,25.98,0,0,3.283,3,off,off,0,149,90,7497,155,92,7968,yes,no,no,no,no,55.25,0,0,,2.9532978e-06,pass,ok
 2026-12-05T01:20:24Z,soltracker,CHIP,CHIP,2kJbE85bpcPxMXo2APbM2gYb1YzXi7FutzUJAS1bpump,12.4,6453,4552,31,23.25,0,0,0,3,off,off,0,33,36,3660,114,109,10409,yes,no,yes,no,no,46.04,0,0,,6.4526209e-06,pass,ok
+2026-12-05T01:25:22Z,copytop,FEAR,BUY THE FEAR,5Kx5MwrKshZakU9Vx7QoK5B8JGnxR8QeFgUHtr59pump,122.9,1672,1739,27,3.099,,,,,off,off,0,0,1,7.25051,1,4,25.3518,yes,no,no,no,no,,1,287,,1.6722076e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
