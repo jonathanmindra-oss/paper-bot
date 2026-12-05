@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-05 15:20 UTC. Fake money only.
+Updated 2026-12-05 15:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-05 15:20 UTC. Fake money only.
 | 12-05 09:50 | FREEZE | -$2.49 | stop loss (-56%) |
 | 12-05 11:05 | Freeze | -$2.01 | stop loss (-46%) |
 
-**Alert scorecard** (2260 FOMO alerts logged, 49 bought; 699 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2261 FOMO alerts logged, 49 bought; 699 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 2099 | -12% | -26% | 26% | +70% | -14% |
 | 6 hours | 1948 | -35% | -50% | 20% | -18% | -35% |
-| 24 hours | 1228 | -37% | -72% | 13% | +39% | -39% |
+| 24 hours | 1236 | -37% | -72% | 13% | +39% | -39% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,10 +45,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 1181 | -34% | -55% | 22% |
 | 6 hours | Graduated | 1579 | -29% | -38% | 23% |
 | 6 hours | Still bonding | 369 | -60% | -100% | 7% |
-| 24 hours | Trending | 510 | -23% | -69% | 14% |
-| 24 hours | Not trending | 718 | -46% | -76% | 12% |
-| 24 hours | Graduated | 1000 | -26% | -62% | 15% |
-| 24 hours | Still bonding | 228 | -82% | -100% | 6% |
+| 24 hours | Trending | 516 | -23% | -69% | 14% |
+| 24 hours | Not trending | 720 | -46% | -76% | 12% |
+| 24 hours | Graduated | 1005 | -26% | -62% | 15% |
+| 24 hours | Still bonding | 231 | -82% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
@@ -58,19 +58,19 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not copycat | 1139 | -12% | -40% | 23% |
 | 6 hours | Copycat | 884 | -30% | -37% | 24% |
 | 6 hours | Not copycat | 1064 | -39% | -64% | 18% |
-| 24 hours | Copycat | 551 | -24% | -68% | 11% |
-| 24 hours | Not copycat | 677 | -47% | -78% | 15% |
+| 24 hours | Copycat | 554 | -24% | -68% | 11% |
+| 24 hours | Not copycat | 682 | -47% | -78% | 15% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: only … top traders still holding | 705 | -39% | -65% | -57% | -80% | -37% | -87% |
+| skip: only … top traders still holding | 706 | -39% | -65% | -57% | -80% | -37% | -87% |
 | skip: under … FOMO traders | 699 | -15% | -30% | +2750% | -64% | -62% | -85% |
 | skip: top traders already selling | 564 | -23% | -38% | -46% | -62% | -66% | -87% |
-| skip: coin is … min old | 410 | -4% | -7% | -12% | -21% | -10% | -54% |
-| skip: market cap $… outside range | 270 | -5% | -2% | -4% | -4% | -22% | -15% |
-| skip: liquidity only $… | 107 | +102% | -100% | -17% | -100% | -73% | -95% |
+| skip: coin is … min old | 410 | -4% | -7% | -12% | -21% | -9% | -54% |
+| skip: market cap $… outside range | 270 | -5% | -2% | -4% | -4% | -23% | -15% |
+| skip: liquidity only $… | 107 | +102% | -100% | -17% | -100% | -71% | -95% |
 | skip: top traders only bought $… | 78 | -18% | -4% | -14% | -8% | -33% | -32% |
 | skip: no DEX Screener price yet | 41 | - | - | - | - | - | - |
 | skip: already holding it | 22 | +53% | -39% | -39% | -84% | +63% | -95% |
