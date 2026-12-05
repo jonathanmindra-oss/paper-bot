@@ -2008,3 +2008,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T16:00:38Z,2026-12-05T16:00:28Z,DREAM,FCHoGT2WULVh2Pcn1934xtqv1UYEGtNGJxgGENZ9pump,jup_trend,6.436e+05,,26578,yes,,,skip,already graduated
 2026-12-05T16:05:31Z,2026-12-05T16:05:19Z,JOB,Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY,copytop,4.14,,20617,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T16:05:31Z,2026-12-05T16:05:19Z,JOB,J7nXsBmjs1dmkX2vJQoeVtArdWPm3T5svR6wGKmrpump,copytop,3.824,,13011,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T16:15:32Z,2026-12-05T16:15:19Z,Jesus,9sbQzfG91yAUU3zcGvRQykYfhc9CDH13dagLdWQJpump,copytop,2.587,,11647,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-05T16:15:32Z,2026-12-05T16:15:19Z,NULL,8EeDdvCRmFAzVD4takkBrNNwkeUTUQh4MscRK5Fzpump,jup_trend,5.293e+05,,52017,yes,,,skip,already graduated

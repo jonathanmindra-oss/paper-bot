@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-05 16:10 UTC. Fake money only.
+Updated 2026-12-05 16:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -19,7 +19,7 @@ Updated 2026-12-05 16:10 UTC. Fake money only.
 | 12-04 21:45 | qCAT | -$4.80 | stop loss (-42%) |
 | 12-05 02:40 | 56A4As1E | -$6.64 | stop loss (-64%) |
 
-**Alert scorecard** (1074 FOMO alerts logged, 6 bought; 494 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1077 FOMO alerts logged, 6 bought; 494 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -62,9 +62,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 494 | -10% | -15% | -29% | -34% | -44% | -74% |
-| skip: top traders already selling | 257 | -26% | -29% | -47% | -57% | -63% | -76% |
-| skip: only … top traders still holding | 201 | -43% | -48% | -53% | -69% | -51% | -87% |
-| skip: coin is … min old | 200 | +0% | -6% | -0% | -8% | +14% | -45% |
+| skip: top traders already selling | 258 | -26% | -29% | -47% | -57% | -63% | -76% |
+| skip: only … top traders still holding | 202 | -43% | -48% | -53% | -69% | -51% | -87% |
+| skip: coin is … min old | 201 | +0% | -6% | -0% | -8% | +14% | -45% |
 | skip: market cap $… outside range | 185 | -1% | -1% | -1% | -3% | -18% | -14% |
 | skip: liquidity only $… | 171 | -12% | -37% | -48% | -60% | -19% | -82% |
 | skip: top traders only bought $… | 33 | -2% | -2% | -7% | -7% | -28% | -28% |
@@ -77,7 +77,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $37.30 (-25.4%)
+- Buy and hold: $37.53 (-24.9%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
