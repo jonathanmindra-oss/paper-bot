@@ -2034,3 +2034,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-05T17:00:35Z,2026-12-05T17:00:27Z,SOMETHING,Cvar9u2WPGsrsunM29DiUDqmu5PUzoi7kAwX2QX5pump,soltracker,12.97,72.84,5355,no,5.354e-06,0,skip,"market cap $5,355 outside range"
 2026-12-05T17:05:40Z,2026-12-05T17:05:28Z,Bobo,NZ1E7QX7H4Ky6wKgC2iDGKPyYL5SeeDQQXTHZZqSTNK,copytop,41,,8924,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-05T17:10:30Z,2026-12-05T17:10:19Z,Blep,5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump,jup_trend,27.52,,35334,yes,,,skip,already graduated
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,sherk,VLhRrSBvBD2nXkNyZT3eFfNnpKDB5nTW4u5kPyYpump,copytop+soltracker,24.09,70.99,6214,no,,,skip,bonding curve only 70.99%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,QRL,Br498LKnxwyehyhTb21Mb2ZefLgUg53RhPiw52rXLyHk,soltracker,31.97,95.53,18294,no,,,skip,coin is 32 min old
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,Talos,d94UijJBcbB98Qp7XL3fBcNuxW2rhtbXzVYUTKrpump,soltracker,35.14,90.36,20103,no,,,skip,coin is 35 min old
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,LAURA,9xqpaQ6CrapDx5gRTgriWahyGLLwRhGQaHo9s4GTqBW2,soltracker,12.46,71.82,5929,no,,,skip,bonding curve only 71.82%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,WORKY,6E9Heaxs9HKBCBaG79hwbGbbMCprQiZmsN6yVynwpump,soltracker,51.27,59.52,10301,no,,,skip,bonding curve only 59.52%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,LAURA,BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH,soltracker,29.47,57.62,7700,no,,,skip,bonding curve only 57.62%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,psyop,Be19TNeJ7smTvMRMQztR176TjhHfKbr4awnjqUMWpump,soltracker,10.52,45.99,3317,no,,,skip,bonding curve only 45.99%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,Bingo,43bE6xj7mW88JyWt3djmYJNzQwWmWpohi91zXuSf912A,soltracker,16.32,45.06,3199,no,,,skip,bonding curve only 45.06%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,John,EkxEbMTfuWbvgrMad9iTNUxiQSFYBLHH8cxXiNnypump,soltracker,2.921,40.33,2750,no,,,skip,bonding curve only 40.33%
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,QP=NIS,2SaWGFqgcmKiVvKZw6dUiTDvpU4mQuz2fCYVhM5Apump,jup_trend+soltracker,8.977,87.81,14959,no,1.495e-05,0,BOUGHT,
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,John,SWhBckDasdKrDUEJtSL54nTpq5DGjAgVaHKvPTWpump,soltracker,17.09,81.71,10081,no,1.008e-05,0,skip,"market cap $10,081 outside range"
+2026-12-05T17:35:30Z,2026-12-05T17:35:17Z,P=syop,3uqyKkEVEMYj99EyF7ggZKYGTfAWSkedxtb6MRkpRuwv,soltracker,6.193,73.39,7266,no,7.266e-06,0,skip,"market cap $7,266 outside range"
