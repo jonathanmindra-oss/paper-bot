@@ -1,20 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-06 19:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-06 19:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $34.25 (-65.8%) = cash $30.33 + open coins $3.92 (started $100.00)
-- Closed trades: 82 | wins 16 | win rate 20% | open 2
-- Profit: -$65.67 | average win +$5.87 | average loss -$2.42
-- How trades ended: stop loss 64, take profit 15, time limit 3
+- Account value: $33.34 (-66.7%) = cash $30.51 + open coins $2.83 (started $100.00)
+- Closed trades: 83 | wins 16 | win rate 19% | open 1
+- Profit: -$67.49 | average win +$5.87 | average loss -$2.41
+- How trades ended: stop loss 65, take profit 15, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| marble | 12-06 19:40 | $2.00 | -27% | [DEX](https://dexscreener.com/solana/6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump) |
-| GAYTES | 12-06 19:40 | $2.00 | +24% | [DEX](https://dexscreener.com/solana/5Xpr5skwZWb49hV1apwPtGzTVWn3YL7sb1Gbrnkspump) |
+| GAYTES | 12-06 19:40 | $2.00 | +42% | [DEX](https://dexscreener.com/solana/5Xpr5skwZWb49hV1apwPtGzTVWn3YL7sb1Gbrnkspump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-05 21:05 | Migrated | -$1.58 | stop loss (-73%) | [DEX](https://dexscreener.com/solana/NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump) |
 | 12-06 00:00 | QXC | -$1.41 | stop loss (-69%) | [DEX](https://dexscreener.com/solana/8U7yamtpxrm3g8Gd5bsbFDWR9pr3ucJkz44URqqYVnpH) |
 | 12-06 00:25 | TI | -$1.11 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/uzfkvXyLecs6wDzqfQymN1knpuAhHtM4E2fYbenAmhN) |
 | 12-06 00:55 | guy | +$2.98 | take profit (+154%) | [DEX](https://dexscreener.com/solana/gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump) |
@@ -29,5 +27,6 @@ Updated 2026-12-06 19:45 UTC. Fake money only. Buys coins the tracker just logge
 | 12-06 17:05 | ELEPHANT | +$2.11 | take profit (+110%) | [DEX](https://dexscreener.com/solana/GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump) |
 | 12-06 17:35 | STARMAN | -$1.05 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK) |
 | 12-06 18:30 | 4CHAN | -$1.64 | stop loss (-82%) | [DEX](https://dexscreener.com/solana/AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan) |
+| 12-06 19:50 | marble | -$1.82 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
