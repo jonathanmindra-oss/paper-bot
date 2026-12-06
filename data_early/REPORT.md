@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-06 14:55 UTC. Fake money only.
+Updated 2026-12-06 15:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-06 14:55 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 2684 | -16% | -30% | 25% | +47% | -18% |
 | 6 hours | 2617 | -37% | -54% | 19% | -30% | -38% |
-| 24 hours | 2110 | -38% | -71% | 13% | +32% | -40% |
+| 24 hours | 2111 | -38% | -71% | 13% | +32% | -40% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,10 +45,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 1626 | -39% | -60% | 20% |
 | 6 hours | Graduated | 2099 | -30% | -39% | 22% |
 | 6 hours | Still bonding | 518 | -67% | -100% | 6% |
-| 24 hours | Trending | 821 | -32% | -66% | 13% |
+| 24 hours | Trending | 822 | -32% | -66% | 13% |
 | 24 hours | Not trending | 1289 | -42% | -75% | 13% |
 | 24 hours | Graduated | 1694 | -31% | -59% | 15% |
-| 24 hours | Still bonding | 416 | -66% | -100% | 6% |
+| 24 hours | Still bonding | 417 | -66% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
@@ -58,7 +58,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not copycat | 1570 | -19% | -44% | 22% |
 | 6 hours | Copycat | 1095 | -30% | -36% | 23% |
 | 6 hours | Not copycat | 1522 | -43% | -68% | 16% |
-| 24 hours | Copycat | 961 | -34% | -64% | 11% |
+| 24 hours | Copycat | 962 | -34% | -64% | 11% |
 | 24 hours | Not copycat | 1149 | -41% | -78% | 15% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
