@@ -2299,3 +2299,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T01:25:28Z,2026-12-06T01:25:16Z,Chihuahua,BqecN9dEiuf5RTYPWsuPHmSYgCYaw7WXVm3M1J2Spump,soltracker,42.52,49.02,15943,no,,,skip,bonding curve only 49.02%
 2026-12-06T01:25:28Z,2026-12-06T01:25:16Z,MONDAY,8rqyhsmBYdzoi1fKvYuPsLgATBW7xBx5pgXVDeHLpump,soltracker,8.948,84.13,11934,no,1.193e-05,0,skip,"market cap $11,934 outside range"
 2026-12-06T01:30:31Z,2026-12-06T01:30:21Z,WET,WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U,jup_trend,5.276e+05,,6457502,yes,,,skip,already graduated
+2026-12-06T01:40:26Z,2026-12-06T01:40:18Z,PCAT,7V5dr1nDHosp8G6Q28P5YAhV24t31SRJABrZMvYknSQP,copytop,7.544,,24789,yes,,,skip,already graduated
