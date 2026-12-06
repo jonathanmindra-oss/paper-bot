@@ -2361,3 +2361,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T03:25:30Z,2026-12-06T03:25:18Z,Testicular,D3CZDKWfCVAV3wyfF5rKQwGKwgDMYwWJo29Kdkh5Qv4j,soltracker,7.003,75.62,10074,no,1.007e-05,0,skip,"market cap $10,074 outside range"
 2026-12-06T03:50:34Z,2026-12-06T03:50:22Z,Jesus,CKyhU6nuXzUci1VNZtyzUorXk2qiwp8XdaiVQxeApump,copytop,3.692,,1666,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T03:50:34Z,2026-12-06T03:50:22Z,FIGHT,7P5dNXt6xTu2qdydHc3LVXBSn8vLf8yXqaT7Rd8vpump,copytop,5.159,,27299,yes,,,skip,already graduated
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,inbox,5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC,copytop,32.28,,21719,yes,,,skip,already graduated
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,AngryBirds,CPeVzG7sYHhq9YK2fNycntoR2BrH1MKHhJng5tGfpump,copytop,1.783e+04,,11296,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,Jesus,JBKxBSid9JmL3sBKvrVSth7vaByWfnHn5s67iGzmpump,copytop,3.95,,1668,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,Tesla,dC6wkM9Ct31h5y9hpYLBNhjJ1ZkcK2JAQYv8JuLpump,soltracker,69.1,97.18,20834,no,,,skip,coin is 69 min old
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,CAT,8jhhZGhLmPqZ19Jjf47HGgs8kRCyPmFRBcYGdNGMpump,soltracker,3.5,62.8,8702,no,,,skip,bonding curve only 62.8%
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,CAP,2nvLJY97QUnCnXXNXyYP8oJX6eqfiTbZ2N9vbFnzpump,soltracker,6.35,58.53,6387,no,,,skip,bonding curve only 58.53%
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,fatigue,GYKX4Yg3WNkePjQtd3rMixrJ5uCknVt1Xn4myJp6pump,soltracker,2.65,42.45,3471,no,,,skip,bonding curve only 42.45%
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,call,G8Jp9yeY35yvepSsoY8WtgSiHCmETmWX9GuwvC9Xpump,jup_trend,13.33,,37670,yes,,,skip,already graduated
+2026-12-06T03:55:31Z,2026-12-06T03:55:18Z,Assem,AzsiFNsZniJXuB1v6mxYCY9dDVUXm5EC57iDCbV6pump,jup_trend,7.904e+05,,17910,yes,,,skip,already graduated
