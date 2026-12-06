@@ -2826,3 +2826,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T22:20:40Z,2026-12-06T22:20:28Z,Cockroach,GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT,jup_trend,11.68,,29996,yes,,,skip,already graduated
 2026-12-06T22:20:40Z,2026-12-06T22:20:28Z,OG,JAJXiLSk4Qwp6kABU8UeRyketf9mWSkxGzixu2AKpump,soltracker,10.09,85.34,19560,no,1.956e-05,0,skip,tracker fail: top10 32%
 2026-12-06T22:20:40Z,2026-12-06T22:20:28Z,QOVERT,QUANTbYNgqoRwpsmv9HrnQCUUMegSSqBPtyWMBL1RRf,soltracker,16.23,79.33,13570,no,,,skip,no DEX Screener price yet
+2026-12-06T22:25:29Z,2026-12-06T22:25:19Z,LilPump,22jW74YvF17cLm1KmAVMHsQUNXSmmq3S5ssMNnAnpump,jup_trend,5.48,,18471,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T22:25:29Z,2026-12-06T22:25:19Z,Lil Pump,4res4HMnwv6wCuMr4PbL6Gjgd9aEFe9wkrmtVGJ5fYyi,jup_trend,5.88,,8690,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
