@@ -3871,3 +3871,7 @@ ev_6910b383b25bb079,2026-12-06T16:25:35Z,2026-12-06T16:30:22Z,mihao,4CxjZyMNoF1p
 ev_737d2ffc847c8992,2026-12-06T16:26:32Z,2026-12-06T16:30:22Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko,4,2,3403,2792,0,,,,skip: top traders already selling,,,,no,yes,10,no
 ev_4a39ad636bb685f2,2026-12-06T16:26:40Z,2026-12-06T16:30:22Z,Nasdanq,5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump,0dds,6,1,2761,1673,0,2.236e-05,0,22366,skip: only 1 top traders still holding,,,,no,no,,no
 ev_58d7dd031bca0778,2026-12-06T16:27:31Z,2026-12-06T16:30:22Z,SI,DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP,sky_link SilkyAcuteStork,3,3,760,0,16869708,0.01686,507066,16869708,"skip: market cap $16,869,708 outside range",,,,yes,yes,109483,yes
+ev_317dc474ad995428,2026-12-06T16:30:13Z,2026-12-06T16:35:13Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko,4,2,3523,2830,0,,,,skip: top traders already selling,,,,no,yes,14,no
+ev_b7fda4927778e22b,2026-12-06T16:31:22Z,2026-12-06T16:35:13Z,Nasdanq,5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump,0dds,7,2,3992,2121,12883,1.091e-05,0,10915,skip: top traders already selling,,,,no,no,,no
+ev_71b8b7550c95be7f,2026-12-06T16:32:38Z,2026-12-06T16:35:13Z,GNOCCHI,7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump,heat,5,0,15229,12375,33648,3.426e-05,11825,34264,skip: only 0 top traders still holding,,,,no,yes,59,no
+ev_18ad330b3354be63,2026-12-06T16:29:19Z,2026-12-06T16:35:13Z,Orion,J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q,,4,2,3146,986,33577,3.146e-05,11479,31461,skip: under 1 FOMO traders,,,,no,yes,145,no
