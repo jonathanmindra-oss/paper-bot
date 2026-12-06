@@ -2788,3 +2788,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T21:10:31Z,2026-12-06T21:10:20Z,Ebola,5vicJEyYTDBqMsKe74vWQeDVMe5cmeA3vr1AT8RXb9t1,jup_trend,2.96e+05,,20399,yes,,,skip,already graduated
 2026-12-06T21:15:34Z,2026-12-06T21:15:21Z,Zanara,535m8hVbL2K2LLu1UScU8pza6qbrWtRkTq8jysVepump,copytop,57.38,,1755,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T21:15:34Z,2026-12-06T21:15:21Z,microsoft,9zB7kx8DP3cK5puSYEQkzqovFi7JUpm2FzxkD6tbpump,jup_trend,16.67,,15515,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,Asymptote,3CYN54AvQr7ZUPUsUk4xMVgM9ufvZ2MDG3EHh4MGpump,copytop,7.501e+05,,2798,yes,,,skip,already graduated
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,MARKET,A9AwQtRfDZg5yyCeb87fbxk52HJt6B4q7mjnj1ieMket,copytop,8.788e+04,,8638,yes,,,skip,already graduated
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,ACR,JAsZtR53GVv5Sj7Ek7mn7cXRi9UqDnyvvi1W6gmWCLJX,soltracker,38.79,90.97,28400,yes,,,skip,already graduated
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,DOOM,FCzmHR4xLBF2mduKgs4H4DfCZB49BhSoBuWU3rYeLFM6,soltracker,37.42,81.58,10712,no,,,skip,coin is 37 min old
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,Xwrapped,2yYvgZ11XdPeGh19ePknFqC9jC65978Z1LVqcF7hpump,soltracker,8.635,58.93,8149,no,,,skip,bonding curve only 58.93%
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,CHIMP,7k4m1tMiLd2mKirnVzibLT9m9qsQYnbndN3oGSeJWMRW,soltracker,22.65,46.31,4211,no,,,skip,bonding curve only 46.31%
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,q,EhTZMV74NXcvmQq9LpK8PZHrg7mC6sZj6AzJAJj6pump,soltracker,3.869,43.58,1801,no,,,skip,bonding curve only 43.58%
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,ちー,qjzBPKXYcn81sKxfcybvDCrTKdy3yyExdSyPNbb1ECy,soltracker,12.84,41.73,3809,no,,,skip,bonding curve only 41.73%
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,Ansem,5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump,soltracker,96.29,41.5,3132,no,,,skip,bonding curve only 41.5%
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,SLOP,6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump,jup_trend+soltracker,5.377,93.09,17521,no,1.752e-05,0,BOUGHT,
+2026-12-06T21:20:31Z,2026-12-06T21:20:19Z,LATTICE,DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump,jup_trend+soltracker,19.04,88.72,15948,no,1.594e-05,0,BOUGHT,

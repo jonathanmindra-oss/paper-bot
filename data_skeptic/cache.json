@@ -1,43 +1,7 @@
 {
- "coins": {
-  "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q": {
-   "bundler_pct": "2.34",
-   "buys": "114",
-   "unique_buyers": "87",
-   "unique_ratio": "0.763",
-   "buy_cv": "2.23",
-   "same_size_share": "0.0789",
-   "dev_wallet": "4HXb7ivgvjbHC3TBesmmD9LovH8tmTv9DZsq12GMvEpU",
-   "dev_coins": "97",
-   "dev_rugs": "0",
-   "sniper_pct": "0.0785",
-   "insider_pct": "0",
-   "t": "2026-12-06T14:05:16Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  }
- },
- "devs": {
-  "4HXb7ivgvjbHC3TBesmmD9LovH8tmTv9DZsq12GMvEpU": {
-   "t": "2026-12-06T14:05:16Z",
-   "coins": 97,
-   "rugs": 0
-  }
- },
+ "coins": {},
+ "devs": {},
  "watch": {
-  "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q|2.43e-05|2026-12-06T14:05:16Z": {
-   "t": "2026-12-06T14:05:16Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-06T13:53:44Z",
-    "launch_pool": "pumpfun:4J4ug6JpHm3mY2jQ4zBJoiTyrUAZz1ughBrUyz4Z8t8D",
-    "launch_price": "2.32006e-06",
-    "price_2m": "1.48637e-05",
-    "one_candle_share": "0.571"
-   }
-  },
   "8BwKwQZimEUuHqtk1EUvmFpNMPMwch9yo8oA8cRWpump|2.012e-05|2026-12-06T15:20:33Z": {
    "t": "2026-12-06T15:20:33Z",
    "hits": [],
@@ -203,6 +167,35 @@
     "launch_price": "2.50013e-06",
     "price_2m": "2.39669e-06",
     "one_candle_share": "-0.009"
+   }
+  },
+  "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump|1.752e-05|2026-12-06T21:20:31Z": {
+   "t": "2026-12-06T21:20:31Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-06T21:15:09Z",
+    "launch_pool": "pumpfun:6dtoxNcSkiP7mXJnwsHRMtwRUDijqrBRZL1S3SsQEUpk",
+    "launch_price": "1.36231e-05",
+    "price_2m": "1.46642e-05",
+    "one_candle_share": "0.267"
+   }
+  },
+  "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump|1.594e-05|2026-12-06T21:20:32Z": {
+   "t": "2026-12-06T21:20:32Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 92% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-06T21:01:29Z",
+    "launch_pool": "pumpfun:9ktYKJMWJW7MJZpqt9ZWU6TYytG6PqSRsctBUcUwPGjC",
+    "launch_price": "2.31374e-06",
+    "price_2m": "1.49158e-05",
+    "one_candle_share": "0.925"
    }
   }
  }
