@@ -2253,3 +2253,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T00:00:39Z,2026-12-06T00:00:26Z,SPCAT,C7BBFC3jDRVqd6CHK2bSujzZKxhwB16xhqFKU2Erz6zC,copytop,4606,,28731,yes,,,skip,already graduated
 2026-12-06T00:05:31Z,2026-12-06T00:05:19Z,Nan,BzdeoJEf4Hx5bHBjxRBWkogAE9fLmC51siXkdR4ipump,copytop,27,,4270,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T00:05:31Z,2026-12-06T00:05:19Z,TOLY,2ppiPiFSXJy9zFbV62QSDr5zpRKAws4yzdbun5n5pump,jup_trend,11.3,,29578,yes,,,skip,already graduated
+2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,MSTR,67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump,copytop,103.8,,20698,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,FIGHT,AKutHhkSn7MP8suAWNC7JDAQU1mcLbr6XB6axriXpump,copytop,4.57,,1673,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,QLOUD,2aNL2q7oCGfjXm9fyZFoiGAcvatUYTEG4xiH2fZjFR8V,copytop,131.7,,6245,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
