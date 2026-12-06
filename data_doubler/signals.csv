@@ -2526,3 +2526,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T11:20:30Z,2026-12-06T11:20:19Z,Wilbur,Bj6yoCzmZ1wSK9hR2wFNPfKp6QoG1TU74AgbfgQSpump,copytop,2.975e+04,,12670,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T11:20:30Z,2026-12-06T11:20:19Z,Higher,9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump,copytop,5.001,,11911,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T11:20:30Z,2026-12-06T11:20:19Z,WILBUR,EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB,copytop+jup_trend,10.65,,17766,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T11:25:31Z,2026-12-06T11:25:18Z,Warren,5PLQ2LUyiDZUx9gJL4fHh8a3opYpgJhVeYeDqP9Wpump,copytop,1.326,,12269,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T11:25:31Z,2026-12-06T11:25:18Z,Wilbur,3JjR5dBYA8xwUEyEnHV3m3aNvRFcsMztyowQmsRtpump,copytop,4.746e+04,,12112,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T11:25:31Z,2026-12-06T11:25:18Z,MRV,HhR2rHNPseHhKMaw6XTjZVqurvVHiW8jwuzMkwd8pump,soltracker,11.38,59.4,1678,no,,,skip,bonding curve only 59.4%
+2026-12-06T11:25:31Z,2026-12-06T11:25:18Z,TripleP,6gF1uwW4pNB3uM5XyLgVPnFjue3J7hCCVsjCTH7fHb3g,soltracker,9.376,40.51,5853,no,,,skip,bonding curve only 40.51%
+2026-12-06T11:25:31Z,2026-12-06T11:25:18Z,Fish,6dg2eVeRwNFZa9m7so3bBYDWUopqGGSTP71e5HboGXGd,soltracker,4.694,79.44,8863,no,8.863e-06,0,skip,"market cap $8,863 outside range"
