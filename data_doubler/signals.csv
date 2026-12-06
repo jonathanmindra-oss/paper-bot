@@ -2256,3 +2256,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,MSTR,67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump,copytop,103.8,,20698,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,FIGHT,AKutHhkSn7MP8suAWNC7JDAQU1mcLbr6XB6axriXpump,copytop,4.57,,1673,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T00:10:31Z,2026-12-06T00:10:19Z,QLOUD,2aNL2q7oCGfjXm9fyZFoiGAcvatUYTEG4xiH2fZjFR8V,copytop,131.7,,6245,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,FIGHT,91WNHjUFSuuf3wxgC7mSKp4EM7ZDLStbQA1MciBDpump,copytop,6.114,,1599,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,COMET,6gyQV4GBGsYLk7yfBFxDXALZNFsyyCCy7MMEFKTdiVLp,copytop,4146,,7033,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,QSLIP,sixip6K8qSj5Lmi5PWLUpG2GfKBiVDe7nj9npchpump,soltracker,3.38,66.85,5872,no,,,skip,bonding curve only 66.85%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,CALLING,4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump,soltracker,2.247,66.02,16868,no,,,skip,bonding curve only 66.02%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,bobby,8ERK51D5QQV8zsUSsmLB7KuHwV8Q6Ahptw3SiHx6pump,soltracker,4.314,56.87,4073,no,,,skip,bonding curve only 56.87%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,COIN,Fn7X7NZoVnj7H5MnSQFNWMefbW544DJkYmhxvupEYAMq,soltracker,3.88,56.07,4618,no,,,skip,bonding curve only 56.07%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,MERT,24Auei7aabDcNPLKsWaohVk9ScanKNs62Z4Fo96fTjLn,soltracker,16.42,52.14,4199,no,,,skip,bonding curve only 52.14%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,FIGHT,42S8R9qn3Yj82nNCdBbe8yWEQ58PU6W6hSEDqH5Cpump,soltracker,3.513,93.17,16871,no,1.687e-05,0,skip,tracker fail: top10 36%; dev 11%
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,TI,uzfkvXyLecs6wDzqfQymN1knpuAhHtM4E2fYbenAmhN,soltracker,7.713,91.45,12664,no,1.266e-05,0,BOUGHT,
+2026-12-06T00:15:35Z,2026-12-06T00:15:21Z,MERT,8gj28EDgwn29pPbeqXfvVbSLkf1NT73vKmgBj3zipump,soltracker,11.83,75.45,2513,no,,,skip,no DEX Screener price yet
