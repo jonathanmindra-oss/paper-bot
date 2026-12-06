@@ -119,6 +119,30 @@
     "price_2m": "1.11164e-05",
     "one_candle_share": "0.472"
    }
+  },
+  "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair|7.929e-05|2026-12-06T15:45:15Z": {
+   "t": "2026-12-06T15:45:15Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-06T15:29:48Z",
+    "launch_pool": "raydium-launchlab:31pNH62GjujZDW1u71tcAqU3cB6PPrA5sB5DyDiHVQWT",
+    "launch_price": "1.764e-05",
+    "price_2m": "1.77431e-05",
+    "one_candle_share": "0.002"
+   }
+  },
+  "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair|7.929e-05|2026-12-06T15:45:20Z": {
+   "t": "2026-12-06T15:45:20Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-06T15:29:48Z",
+    "launch_pool": "raydium-launchlab:31pNH62GjujZDW1u71tcAqU3cB6PPrA5sB5DyDiHVQWT",
+    "launch_price": "1.764e-05",
+    "price_2m": "1.77431e-05",
+    "one_candle_share": "0.002"
+   }
   }
  }
 }
