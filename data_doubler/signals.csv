@@ -2877,3 +2877,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,Method,CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump,soltracker,20.78,46.59,3986,no,,,skip,bonding curve only 46.59%
 2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,PQC-Panic,2djMEvTLZtTkUCspdYd8L7xiAYpPNVigCCMRNnKZpump,soltracker,7.416,96.49,20771,no,2.077e-05,0,skip,tracker fail: top10 67%
 2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,TESLA,FrmCh9KnqNqSx66sQY2m6s9BzMGfQxJ34WDotPvpuLBX,soltracker,3.816,81.84,4391,no,4.391e-06,0,skip,"market cap $4,391 outside range"
+2026-12-06T23:45:31Z,2026-12-06T23:45:20Z,PIXELBOTS,6qqMbk8CRoUNnuoVPQNGgKjPTT4Xm8DYrxRCvV6dpump,jup_trend,8.052,,42541,yes,,,skip,already graduated
