@@ -2774,3 +2774,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T20:15:36Z,2026-12-06T20:15:22Z,Satoshi,4VpLNrpJNihRzVzYvt36xA2sCeYrbsJGmxG775Xepump,soltracker,5.784,98.16,23054,no,2.305e-05,0,skip,tracker fail: top10 69%
 2026-12-06T20:20:34Z,2026-12-06T20:20:22Z,UNKNOWN,6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4,copytop,38.23,,41003,yes,,,skip,already graduated
 2026-12-06T20:25:32Z,2026-12-06T20:25:23Z,Thesis,3HstBdc5CBCj2pwMnGxmZ7qFJz4VGuZ8MNX8aRkgpump,jup_trend,6.965,,14261,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T20:40:33Z,2026-12-06T20:40:23Z,TEDDY,8KJEWtuq1c1699nAup7WatZfgodS3YFnadBq46FDpump,jup_trend,3.956e+05,,49003,yes,,,skip,already graduated
