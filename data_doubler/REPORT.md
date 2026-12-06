@@ -1,11 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-06 19:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-06 19:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $34.33 (-65.7%) = cash $34.33 + open coins $0.00 (started $100.00)
-- Closed trades: 82 | wins 16 | win rate 20% | open 0
+- Account value: $34.27 (-65.7%) = cash $30.33 + open coins $3.94 (started $100.00)
+- Closed trades: 82 | wins 16 | win rate 20% | open 2
 - Profit: -$65.67 | average win +$5.87 | average loss -$2.42
 - How trades ended: stop loss 64, take profit 15, time limit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| marble | 12-06 19:40 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump) |
+| GAYTES | 12-06 19:40 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/5Xpr5skwZWb49hV1apwPtGzTVWn3YL7sb1Gbrnkspump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
