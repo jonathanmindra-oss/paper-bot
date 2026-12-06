@@ -2405,3 +2405,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T05:25:22Z,2026-12-06T05:25:14Z,DONNY,8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump,jup_trend,15.54,,13761,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T05:30:25Z,2026-12-06T05:30:18Z,DINGER,D2cgJCiH8kBNBm1M1uNQTSjk7h3tsJS4jWL3dPGmpsyF,copytop,4.819,,21584,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T05:30:25Z,2026-12-06T05:30:18Z,QCAT,3NHiicKkoc19fP5FacvLKb9cWhCTLksxaMDdCPMVoo6C,copytop,3.769,,33854,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,PORTLESS,9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump,soltracker,43.4,70.47,7268,no,,,skip,bonding curve only 70.47%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,PEEPEE,9qu8142wFhHR7uGZ54Yu1cUv8P5eoV5WLfmYmFDTpump,soltracker,1.773,64.49,5732,no,,,skip,bonding curve only 64.49%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,decembear,BEARd4mwQQq2xGs1d6VhV9nsyzN6nAJ1UuwdCNr9FTWW,soltracker,16.18,64.31,5589,no,,,skip,bonding curve only 64.31%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,QI,6waRR5MaPaKqV1UGXg8NSAvAftFYsn59fzUju1CWpump,soltracker,13.65,60.17,5342,no,,,skip,bonding curve only 60.17%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,QI,39qdJpBHKBByQJHCrGcrjT16bWCjYZ81kv8XJoBLpump,soltracker,28.33,60.02,5294,no,,,skip,bonding curve only 60.02%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,POGE,CpvkuaP78xTifj42vqdJJBC5xE8szTWHCe1mPkucpump,soltracker,35.27,49.75,7030,no,,,skip,bonding curve only 49.75%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,Donny,3bQJxnNdrXUcs7xERduN1PPbHrLW1i5bh4UE75R6pump,soltracker,3.656,44.22,3493,no,,,skip,bonding curve only 44.22%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,POGE,7cty4m9DFvVndNEXiXMpRuudz6BBqaXRSPbeSbEcpump,soltracker,6.54,43.97,6396,no,,,skip,bonding curve only 43.97%
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,FIGHT,6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump,soltracker,4.078,94.76,18353,no,1.835e-05,0,skip,tracker fail: top10 56%; dev 11%; risk 10/10
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,YARL,FugDKLYUsfNbXnrh8VyWsZXbrfivWh9xMyLwETHApump,soltracker,5.361,82.96,10177,no,1.017e-05,0,skip,"market cap $10,177 outside range"
+2026-12-06T05:35:21Z,2026-12-06T05:35:13Z,peat,peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk,soltracker,18.68,74.27,7387,no,7.387e-06,0,skip,"market cap $7,387 outside range"
