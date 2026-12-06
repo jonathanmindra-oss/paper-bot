@@ -2662,3 +2662,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T16:30:38Z,2026-12-06T16:30:26Z,FUTARDIO,Cbjr1Nvcay3QWDriyRKtokJ7V4PMknesGxeK8z7Zmeta,jup_trend,4.002e+05,,117436,yes,,,skip,already graduated
 2026-12-06T16:35:29Z,2026-12-06T16:35:16Z,ACR,Rb4z6uXUn8a3c7iV772Ytrcj7NvnQQobR4YfsVxpump,copytop,563.4,,621770368,yes,,,skip,already graduated
 2026-12-06T16:45:23Z,2026-12-06T16:45:18Z,Nasduck,HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump,jup_trend,7.352,,36172,yes,,,skip,already graduated
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,Trader,98ndqBUmn3nmcx5LHzBPgszzuuzUtfjd9aMKh8RXTXTw,copytop+soltracker,15.82,46.47,9655,no,,,skip,bonding curve only 46.47%
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,LILBOO,UTBLWADtnewbbhsnQN22biQ5WHFK7mzXWPTspPgpump,soltracker,26.07,88.75,14812,no,,,skip,coin is 26 min old
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,Q,J5AztgcMPgre2M8BGhbyq8m4e41D3b4uhc8Gxpa3pump,soltracker,8.417,67.76,6964,no,,,skip,bonding curve only 67.76%
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,Cum,6diCL6C9Uz4cABkbn5x9U7R1Ndcz8VHYnkLgFDYUpump,soltracker,25.34,64.18,10899,no,,,skip,bonding curve only 64.18%
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,DILITHIUM,3WyryXu3ChnSJJqdLn2d6MJpc1zXk5Mjkven7jPNpump,soltracker,2.3,49.07,4302,no,,,skip,bonding curve only 49.07%
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,ELEPHANT,GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump,copytop+soltracker,9.082,74.1,14916,no,1.491e-05,0,BOUGHT,
+2026-12-06T16:55:31Z,2026-12-06T16:55:19Z,QTC,9mZnHBeYtjaCwD3PfW8Gsbk3SLcCqj3RM8SQMG18pump,soltracker,17.52,74,8487,no,8.486e-06,0,skip,"market cap $8,487 outside range"
