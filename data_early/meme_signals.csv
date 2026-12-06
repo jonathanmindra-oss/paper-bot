@@ -3813,8 +3813,8 @@ ev_0514e7d21afb5bc0,2026-12-06T15:08:33Z,2026-12-06T15:10:18Z,Clavicular,GAWeYM4
 ev_1375a6cbd5a7926e,2026-12-06T15:11:49Z,2026-12-06T15:15:17Z,QPM,HDDR2ZdupMkij7KJpqkQEsJ5qqqPpZH6VcSGjRz4gQqM,fuhyu don1zzz,4,2,4294,2666,10597,1.082e-05,0,10824,skip: top traders already selling,,,,no,no,,no
 ev_9e4b338e3b07d822,2026-12-06T15:12:49Z,2026-12-06T15:15:17Z,Clavicular,GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump,0xDoctorHouse,4,3,4509,2181,62944,9.688e-05,24864,96794,skip: already up 54% since the alert,0.0001169,,,yes,yes,8,no
 ev_10910ea790414756,2026-12-06T15:12:56Z,2026-12-06T15:15:17Z,Orion,J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q,,4,4,9359,4288,107401,9.568e-05,20358,95682,skip: under 1 FOMO traders,4.178e-05,,,yes,yes,69,no
-ev_84be1e21116d7fe9,2026-12-06T15:14:01Z,2026-12-06T15:20:18Z,Clavicular,GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump,,5,3,9632,3431,110512,0.000112,27466,111925,skip: under 1 FOMO traders,,,,yes,yes,9,no
-ev_c0b9f6e7d1059fbc,2026-12-06T15:18:36Z,2026-12-06T15:20:18Z,Orion,J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q,,4,4,9027,2870,82484,8.357e-05,19149,83578,skip: under 1 FOMO traders,,,,yes,yes,75,no
+ev_84be1e21116d7fe9,2026-12-06T15:14:01Z,2026-12-06T15:20:18Z,Clavicular,GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump,,5,3,9632,3431,110512,0.000112,27466,111925,skip: under 1 FOMO traders,8.196e-05,,,yes,yes,9,no
+ev_c0b9f6e7d1059fbc,2026-12-06T15:18:36Z,2026-12-06T15:20:18Z,Orion,J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q,,4,4,9027,2870,82484,8.357e-05,19149,83578,skip: under 1 FOMO traders,3.71e-05,,,yes,yes,75,no
 ev_d479cfa580786e89,2026-12-06T15:20:54Z,2026-12-06T15:25:15Z,QPM,HDDR2ZdupMkij7KJpqkQEsJ5qqqPpZH6VcSGjRz4gQqM,fuhyu don1zzz,4,2,4314,2837,7052,6.205e-06,0,6206,skip: top traders already selling,,,,no,no,,no
 ev_0563ecebb682befa,2026-12-06T15:21:21Z,2026-12-06T15:25:15Z,STRKMARKET,jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk,tontheneko nova6 unknoww,2,0,1109,727,9193,9.242e-06,0,9242,skip: only 0 top traders still holding,,,,no,no,,no
 ev_5d4ec20f4cd28677,2026-12-06T15:23:43Z,2026-12-06T15:25:15Z,Fisch,5Lc1jGP9kEsUjsNJuM4aWexepP8rgQ1oqceN8dQUgDHQ,0dds,5,3,1716,737,11037,2.068e-05,0,20688,skip: liquidity only $0,,,,no,no,,no
@@ -3862,3 +3862,8 @@ ev_4063856c2a867791,2026-12-06T16:09:24Z,2026-12-06T16:15:18Z,GLOOP,7Kpd5kzp2Xai
 ev_6c47ffc6ded151f1,2026-12-06T16:15:38Z,2026-12-06T16:20:17Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko dr_crypto_calls,3,2,2599,923,0,,,,skip: no DEX Screener price yet,,,,no,yes,-1,no
 ev_25a1a589fe1bc89e,2026-12-06T16:17:13Z,2026-12-06T16:20:17Z,GNOCCHI,7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump,heat,9,1,18387,16491,27617,4.476e-05,13775,44761,skip: only 1 top traders still holding,,,,yes,yes,44,no
 ev_c02b0d0bcc94d654,2026-12-06T16:17:20Z,2026-12-06T16:20:17Z,GOD,AYnkYJFgnoBqdDaCbW1X3heh4r6tAcrvVDrhXyU5pump,C4ESAR,2,2,358,0,0,9.148e-06,0,9149,skip: top traders only bought $358,,,,no,no,,no
+ev_f11970d5e6abea13,2026-12-06T16:23:37Z,2026-12-06T16:25:16Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko,3,2,3266,1311,0,,,,skip: no DEX Screener price yet,,,,no,yes,7,no
+ev_a4712ce60480262d,2026-12-06T16:24:25Z,2026-12-06T16:25:16Z,GNOCCHI,7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump,heat,9,0,18918,17403,31318,4.087e-05,12944,40876,skip: only 0 top traders still holding,,,,yes,yes,51,no
+ev_e7f9798844a51cf4,2026-12-06T16:19:17Z,2026-12-06T16:25:16Z,Orion,J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q,,4,3,3045,994,38633,3.71e-05,12490,37107,skip: under 1 FOMO traders,,,,no,yes,135,no
+ev_63b56217fe7ca9c8,2026-12-06T16:22:57Z,2026-12-06T16:25:16Z,Impeach,F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump,,2,2,637,0,118353,0.0001247,27931,118353,skip: under 1 FOMO traders,,,,no,yes,47225,no
+ev_9b3aeaba17de6c8a,2026-12-06T16:23:58Z,2026-12-06T16:25:16Z,Clavicular,GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump,,5,2,9086,7619,83662,8.196e-05,23045,81886,skip: under 1 FOMO traders,,,,no,yes,79,no
