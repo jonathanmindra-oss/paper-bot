@@ -2866,3 +2866,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T23:15:31Z,2026-12-06T23:15:21Z,GINNAN,8scmjESCwQmMbYsTFQ4VofU2rbQmDUh6nHza3XX2pump,jup_trend,4.571e+05,,11777,yes,,,skip,already graduated
 2026-12-06T23:25:30Z,2026-12-06T23:25:18Z,Grinch,7HcQWVcCMB66HSJ4JWFEZu79eqTvMLhBn2XixY5jnDnk,copytop,67.41,,3532,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T23:25:30Z,2026-12-06T23:25:18Z,HOPE,5E4wqCFttn96pFSnuG6XDnwD2ubyV8VdhrXcUrpvpump,jup_trend,11.68,,13336,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,CNN,2QSLxBDQLaUVj7BninE5WUdwJFQghg2TfSNQUsWc3dYT,soltracker,48.93,95.17,19271,no,,,skip,coin is 49 min old
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,$CRIP,J3NiBAf5iNeynvzaZYV9GU8MG7D9tLE5UTzzhAvDpump,soltracker,49.23,87.78,13823,no,,,skip,coin is 49 min old
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,CALL,DjDsQF4kkGhWMPkgjv2Yi688gfJhMbqKSkxZTa53pump,soltracker,10.71,69.64,9674,no,,,skip,bonding curve only 69.64%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,CRYPTMAS,5KCDcCcg5bBdJA43Cxr9JJwBRUMxq93NhjE12K5apump,soltracker,49.56,64.85,6495,no,,,skip,bonding curve only 64.85%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,quant,53hrjiFD15cvNRwk5ouyMnBXYGFG2eFLn8tgHNnypump,soltracker,31.43,62.2,6505,no,,,skip,bonding curve only 62.2%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,Benjamin,9usDY2Xe1Vb6eQnAtKLuQ5HSpGpE8unLCYrzRerhRz6N,soltracker,6.458,59.06,9470,no,,,skip,bonding curve only 59.06%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,Pillify,DBNsukdC1bHSvEeUBkw8xeu8tRV1LZXDALtAUthXpump,soltracker,144.4,58.32,7705,no,,,skip,bonding curve only 58.32%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,THIEL,EDVsezinMwQmJXm67HdfTrpGNr9d9gKh6nD2rYbcpump,soltracker,72.7,52.19,5287,no,,,skip,bonding curve only 52.19%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,Method,CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump,soltracker,20.78,46.59,3986,no,,,skip,bonding curve only 46.59%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,PQC-Panic,2djMEvTLZtTkUCspdYd8L7xiAYpPNVigCCMRNnKZpump,soltracker,7.416,96.49,20771,no,2.077e-05,0,skip,tracker fail: top10 67%
+2026-12-06T23:30:35Z,2026-12-06T23:30:23Z,TESLA,FrmCh9KnqNqSx66sQY2m6s9BzMGfQxJ34WDotPvpuLBX,soltracker,3.816,81.84,4391,no,4.391e-06,0,skip,"market cap $4,391 outside range"
