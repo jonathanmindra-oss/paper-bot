@@ -2602,3 +2602,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T14:30:38Z,2026-12-06T14:30:26Z,Groyper,AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump,jup_trend,8.16e+05,,94805,yes,,,skip,already graduated
 2026-12-06T14:45:32Z,2026-12-06T14:45:20Z,STRKMARKET,jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk,copytop,28.55,,14012,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T14:45:32Z,2026-12-06T14:45:20Z,Mjolnir,APMpbHa8xtd2Sr7La56bdUvugeTdVZp4MUBVwNCqpump,jup_trend,6.041,,17408,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,DONCAT,XXE3EUxEDqhGcUe62hiSFoBDWMUnUbsUK54bj4wpump,soltracker,5.283,97.51,46240,yes,,,skip,already graduated
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,Pnut,HB3UNuXHn6qjDm8Tvv5tKGwkEBq7p5qn8vDhd1HMpump,soltracker,58.18,71.49,2997,no,,,skip,bonding curve only 71.49%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,BN264,Fdy2Uv11tXrHqH89baxbbAi9wHfeXGVHW8etSYE5pump,soltracker,30.97,66.8,6733,no,,,skip,bonding curve only 66.8%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,GTAVI,EHrcqR2ZQpQ6N5vydTibWS6fwn5CBgyVfEo38sDwpump,soltracker,4.166,60.19,5532,no,,,skip,bonding curve only 60.19%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,フレア号,35ZuYVMLC5Vh3pZuW8dYSek1KGSR5ahNHJq4P8x6nyXX,soltracker,5.266,54.75,2584,no,,,skip,bonding curve only 54.75%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,MOBY,Cmxjmjreozno87AnwdvBgE82txK6cXxZuQn82YLPpump,soltracker,23.9,51.29,2424,no,,,skip,bonding curve only 51.29%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,BBC,9NEZiKtDoJmBahebKtEN2NBDxoLq7UN9UEeUanGapump,soltracker,81.57,42.51,3448,no,,,skip,bonding curve only 42.51%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,Roburt,9r9fgg4psETQKc73H5NPeNydruUNv1DZrWpwPZ7zpump,soltracker,377.3,40.47,3525,no,,,skip,bonding curve only 40.47%
+2026-12-06T14:50:33Z,2026-12-06T14:50:20Z,pCards,7zHW1tH5cRBvi7sawDyA2gwFGnvRhnUE2VRSbmzzpump,soltracker,14.98,40.26,3422,no,,,skip,bonding curve only 40.26%
