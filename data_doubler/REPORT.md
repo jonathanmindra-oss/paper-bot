@@ -1,16 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-06 02:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-06 03:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $40.51 (-59.5%) = cash $36.51 + open coins $4.00 (started $100.00)
+- Account value: $41.72 (-58.3%) = cash $36.51 + open coins $5.21 (started $100.00)
 - Closed trades: 71 | wins 14 | win rate 20% | open 2
 - Profit: -$59.43 | average win +$6.37 | average loss -$2.61
 - How trades ended: stop loss 55, take profit 13, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| PIG-1 | 12-06 02:55 | $2.03 | -1% | [DEX](https://dexscreener.com/solana/F6LjVp5u45HSGo4npmP879ueLgpEVH3fUqnKsQHVpump) |
-| Terminal | 12-06 02:55 | $2.03 | -1% | [DEX](https://dexscreener.com/solana/termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY) |
+| PIG-1 | 12-06 02:55 | $2.03 | +39% | [DEX](https://dexscreener.com/solana/F6LjVp5u45HSGo4npmP879ueLgpEVH3fUqnKsQHVpump) |
+| Terminal | 12-06 02:55 | $2.03 | +20% | [DEX](https://dexscreener.com/solana/termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
