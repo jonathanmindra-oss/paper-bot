@@ -6185,3 +6185,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-06T21:20:19Z,soltracker,q,q,EhTZMV74NXcvmQq9LpK8PZHrg7mC6sZj6AzJAJj6pump,3.659,1801,2728,53,16.83,0,0.3996,0,4,off,off,0,120,76,6905,120,76,6905,no,no,yes,no,no,43.58,0,0,,1.8011452e-06,pass,ok
 2026-12-06T21:20:19Z,soltracker,ちー,Chi,qjzBPKXYcn81sKxfcybvDCrTKdy3yyExdSyPNbb1ECy,12.63,3809,2757,61,23.33,0,1.487,3.538,4,off,off,0,95,114,6594,854,655,40041,yes,no,no,no,no,41.73,0,0,,3.8086879e-06,pass,ok
 2026-12-06T21:20:19Z,soltracker,Ansem,The Black Swinger,5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump,96.08,3132,2155,34,33.29,0,0,0,6,off,off,0,4,0,29.8082,14,5,94.738,no,no,yes,no,no,41.5,0,0,,3.132257e-06,fail,top10 33%
+2026-12-06T21:25:17Z,copytop,ALGOPAD,ALGOPAD,Apxktaj82697daRqnEY9viem66dk4bPoB71N6y53i1jd,85.07,16107,3890,125,26.81,1e-13,,,,off,off,0,32,21,3180,350,193,28810,yes,no,yes,no,no,,1,300,,1.6106696e-05,pass,"ok (unknown: snipers, bundlers, risk)"
