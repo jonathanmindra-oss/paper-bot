@@ -2586,3 +2586,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T14:05:31Z,2026-12-06T14:05:19Z,P=NIS,E4ey4u69hoRZc9P9Ga8o7145Y6xfKyUDiZ6Nr2bbpump,copytop,3.877,,15666,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T14:10:23Z,2026-12-06T14:10:18Z,Orion,5tKa8eRJwZGdjjYV9z3X7yETyARwNF37iw8xqMwFpump,jup_trend,5.172,,32476,yes,,,skip,already graduated
 2026-12-06T14:10:23Z,2026-12-06T14:10:18Z,$1,GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump,jup_trend,1.069e+06,,259729,yes,,,skip,already graduated
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,BNUT,8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump,soltracker,6.428,98.8,20896,yes,,,skip,already graduated
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,MCDOGE,Bo2mS1JG9v5yC82dUGuqzf1bKZDJbvZc9jA68NGTpump,soltracker,38.11,81.47,12269,no,,,skip,coin is 38 min old
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,L=ARP,CNxdiDX4QKn9X5vExTGWAkj8jBKzHWgt1VnauLJ2pump,soltracker,10.69,68.6,10102,no,,,skip,bonding curve only 68.6%
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,CHEESEBALL,28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump,soltracker,9.894,64.1,6891,no,,,skip,bonding curve only 64.1%
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,GLOOP,DQgUXpSMaBRUFYR68HQT2v1dhALrevDerPq8W18Qpump,soltracker,58.23,63.39,5676,no,,,skip,bonding curve only 63.39%
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,Orion,Czsa76rbxmyFVnrUuUikRRkfV9FVcc4FHedbpJrsFvpy,soltracker,5.478,58.51,6087,no,,,skip,bonding curve only 58.51%
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,Orion,MDvW859fgZ1kJejf6iCkUusjZ9VTcgemHnGZbvmCA51,soltracker,457.6,49.95,4328,no,,,skip,bonding curve only 49.95%
+2026-12-06T14:15:34Z,2026-12-06T14:15:21Z,ORN,5qVTAwBC3ANf5juG3FiCaghfsymfFYSVnHGLEoyFpump,soltracker,1394,46.96,3995,no,,,skip,bonding curve only 46.96%
