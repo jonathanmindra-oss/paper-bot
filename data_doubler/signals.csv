@@ -2682,3 +2682,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T17:25:34Z,2026-12-06T17:25:22Z,BITQUANT,D76Msan6MrU8XHeJbh52pjHaKtPGyWyH42wNTo6opump,soltracker,8.274,43.15,5299,no,,,skip,bonding curve only 43.15%
 2026-12-06T17:25:34Z,2026-12-06T17:25:22Z,STARMAN,CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK,soltracker,4.757,77.52,21314,no,2.131e-05,0,BOUGHT,
 2026-12-06T17:25:34Z,2026-12-06T17:25:22Z,QCard,GEvH6EK2hwcBYvPCtf2A3TL4g7nUw777EyanDPJ2pump,soltracker,8.891,73.04,9241,no,9.241e-06,0,skip,"market cap $9,241 outside range"
+2026-12-06T17:35:22Z,2026-12-06T17:35:17Z,Hare,FTJZpjFx8nxoDmvz89woKZrnTFksyK4z1NmyyNZLpump,jup_trend,911.1,,41865,yes,,,skip,already graduated
+2026-12-06T17:35:22Z,2026-12-06T17:35:17Z,SCF,GiG7Hr61RVm4CSUxJmgiCoySFQtdiwxtqf64MsRppump,jup_trend,1.251e+06,,228475,yes,,,skip,already graduated
