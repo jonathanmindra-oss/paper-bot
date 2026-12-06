@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-06 15:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-06 15:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $37.20 (-62.8%) = cash $34.94 + open coins $2.26 (started $100.00)
-- Closed trades: 77 | wins 15 | win rate 19% | open 1
-- Profit: -$63.06 | average win +$6.13 | average loss -$2.50
-- How trades ended: stop loss 60, take profit 14, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Fish | 12-06 15:20 | $2.00 | +14% | [DEX](https://dexscreener.com/solana/8BwKwQZimEUuHqtk1EUvmFpNMPMwch9yo8oA8cRWpump) |
+- Account value: $36.04 (-64.0%) = cash $36.04 + open coins $0.00 (started $100.00)
+- Closed trades: 78 | wins 15 | win rate 19% | open 0
+- Profit: -$63.96 | average win +$6.13 | average loss -$2.47
+- How trades ended: stop loss 61, take profit 14, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-05 15:50 | HEDGE | -$0.82 | time limit (-32%) | [DEX](https://dexscreener.com/solana/7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM) |
 | 12-05 17:40 | QP=NIS | -$2.10 | stop loss (-89%) | [DEX](https://dexscreener.com/solana/2SaWGFqgcmKiVvKZw6dUiTDvpU4mQuz2fCYVhM5Apump) |
 | 12-05 19:05 | QXM | -$1.11 | stop loss (-48%) | [DEX](https://dexscreener.com/solana/48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump) |
 | 12-05 19:25 | BOTTOM | -$1.38 | stop loss (-62%) | [DEX](https://dexscreener.com/solana/J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-06 15:35 UTC. Fake money only. Buys coins the tracker just logge
 | 12-06 07:15 | qGlow | +$2.74 | take profit (+142%) | [DEX](https://dexscreener.com/solana/Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump) |
 | 12-06 09:35 | PICOLAS | -$1.36 | stop loss (-67%) | [DEX](https://dexscreener.com/solana/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj) |
 | 12-06 11:00 | Tweet | -$1.59 | stop loss (-79%) | [DEX](https://dexscreener.com/solana/7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump) |
+| 12-06 15:40 | Fish | -$0.90 | stop loss (-44%) | [DEX](https://dexscreener.com/solana/8BwKwQZimEUuHqtk1EUvmFpNMPMwch9yo8oA8cRWpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
