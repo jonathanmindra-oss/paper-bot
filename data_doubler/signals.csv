@@ -2691,3 +2691,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T17:50:31Z,2026-12-06T17:50:18Z,PQC,DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump,copytop,14.11,,320629,yes,,,skip,already graduated
 2026-12-06T17:55:31Z,2026-12-06T17:55:18Z,SOLARK,AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump,copytop,36.81,,10759,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T17:55:31Z,2026-12-06T17:55:18Z,SCUM,9mqveDudcaw3W11RG5wZfhqNAoPBs5qmNRXJEeRC1UpE,jup_trend,4.612,,18755,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,zerq00//,4G4YB4HWyiDAnd9hbSXYq3o6bGmkoheKmJBrgHcCpump,soltracker,3.774,68.33,6666,no,,,skip,bonding curve only 68.33%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,PawsAI,3SQJ9DKZqGExzKPN9vHM4dtQrhwAePsxt53YR6ompump,soltracker,16.94,64.89,3055,no,,,skip,bonding curve only 64.89%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,TWEET,2sWsi1mDChono7ek5n8YEC5BVU5KYsWtBx5Sm1Mp27mU,soltracker,13.46,60.18,6499,no,,,skip,bonding curve only 60.18%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,MoneyMon,5ST53KJeSWTY3VXNgAEbkbJVgE9o6C3uqVGvh8P3rkQd,soltracker,9.374,57.81,5793,no,,,skip,bonding curve only 57.81%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,QC,8enKvE8SY5dgV2APPQp19fZReuB6iQs83o7hJ5hbVAjY,soltracker,7.258,46.53,5154,no,,,skip,bonding curve only 46.53%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,KJ,E9rQHgk42uYsEzyFjZBKRmBbLToZJ3j5U5Vi6cHcpump,soltracker,2.958,44.18,3778,no,,,skip,bonding curve only 44.18%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,Washington,HAiMj7rjDUEwsjA6syVc73Ln4jDXcwehYveYhcA5pump,soltracker,29.71,42.17,2934,no,,,skip,bonding curve only 42.17%
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,Optus,EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump,jup_trend,3.774,,38770,yes,,,skip,already graduated
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,GOAT,5DWneVX4nvMG1fLEfaXrdkbBZi4iRW8zi4onTpM9pump,jup_trend,3004,,35887,yes,,,skip,already graduated
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,MANIFEST,6cvrZWgEUkr82yKAmxp5cQu7wgYYBPULf16EUBp4pump,jup_trend,1.277e+06,,99120,yes,,,skip,already graduated
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,BONERO,8jkhbnbZJjajwdNxNrfQSqjMUH5wJXY8tDXWgtDJgrF1,jup_trend,1.217e+05,,20386,yes,,,skip,already graduated
+2026-12-06T18:00:41Z,2026-12-06T18:00:28Z,4CHAN,AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan,soltracker,6.885,79.38,14425,no,1.442e-05,0,BOUGHT,
