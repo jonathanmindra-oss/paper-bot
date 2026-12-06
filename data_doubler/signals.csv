@@ -2455,3 +2455,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T07:40:32Z,2026-12-06T07:40:19Z,QXM,7KAhexSbFoo45mDwAFcFm9v3LtgpTgn9Uu5Pvi9a5N96,soltracker,788.7,53.81,7756,no,,,skip,bonding curve only 53.81%
 2026-12-06T07:40:32Z,2026-12-06T07:40:19Z,Shill,43oUzuYCPQUN6jpgDKeuPe6F3YoA27XZN6cgTi8zukLz,soltracker,13.73,45.06,5101,no,,,skip,bonding curve only 45.06%
 2026-12-06T07:40:32Z,2026-12-06T07:40:19Z,Warren,9J3SxwpL4FvGiCWbrRW6uVuTxouuvzFjJ7shZDJdpump,soltracker,2.411,83.65,11461,no,1.146e-05,0,skip,"market cap $11,461 outside range"
+2026-12-06T07:45:33Z,2026-12-06T07:45:21Z,Warren,Bk3c8y11SetvheSjnD5in3UyqNh6Ep6uPb3n9exfpump,copytop,13.05,,1654,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T07:45:33Z,2026-12-06T07:45:21Z,Warren,83hjb1af6T5ZxoPrpNoybQZrKREf74g94ocZMwdEpump,copytop,15.47,,1661,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T07:45:33Z,2026-12-06T07:45:21Z,PQC,BUE6bm5Hu6S3F7cqYjrfXtedwXBHfUJEb6xRwEYnarcp,copytop,786.2,,3946,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
