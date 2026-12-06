@@ -2272,3 +2272,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T00:40:34Z,2026-12-06T00:40:22Z,QI,ERafUAGd1Lj6irNZAKL888NYWRmH6UwUGkyX564Npump,copytop,2.245,,25414,yes,,,skip,already graduated
 2026-12-06T00:45:31Z,2026-12-06T00:45:19Z,nothing,611ALwRkHJYx88QSfSzjQbRoCpyzpfP1Es47yRPuxQWB,copytop,19.57,,12381,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T00:45:31Z,2026-12-06T00:45:19Z,SAUCE,HxWrRLjcojfRjiEpwsMw6NprTktRPwETWC92J3N4jU4A,copytop,1699,,42736,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,CHICKEN,FS91MzkJjhJaEcgbmz9KcLFeNFM73t6g2XKvNxaVpump,jup_trend+soltracker,22.59,89.33,19612,yes,,,skip,already graduated
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,XWRAPPED,7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump,soltracker,16.06,69.7,13220,no,,,skip,bonding curve only 69.7%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,CAT,BqjLffGmjuNXt8M8P1vdFcdfzWh1FPBTchoN6LLYZjpP,soltracker,24.66,49.77,8247,no,,,skip,bonding curve only 49.77%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,smolcat,G6tmDNemzrHq6D1yzjjNFoNeNAt2ETqtSXkvdBnBpump,soltracker,2.376,49.72,5875,no,,,skip,bonding curve only 49.72%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,PEMP,9qeWcgNDSqbMwbHYjkpx5SbXZzkmkKvjK2o5kR66pump,soltracker,3.543,49.56,4762,no,,,skip,bonding curve only 49.56%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,PEMP,Dqz6mayLVB4iEzy8sBLDyn8s2unq5cETabkMMX36pump,soltracker,3.343,47.75,4280,no,,,skip,bonding curve only 47.75%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,nothing,Gtke6H5oVStTgcZCqKmM93ndx5BvDs8FmmNrqey1pump,soltracker,28.39,46.79,6027,no,,,skip,bonding curve only 46.79%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,LiveNimals,A6vZ9EmxBbQgXcZLysTKpBc2zDSNbRebcZ1bcXsmyKgY,soltracker,10.78,42.74,3408,no,,,skip,bonding curve only 42.74%
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,G,dGRu4L7wgfAWznFJTXxik5p3uFtEGkz5k1ew6kapump,soltracker,6.092,80.93,10369,no,1.036e-05,0,skip,"market cap $10,369 outside range"
+2026-12-06T00:50:38Z,2026-12-06T00:50:26Z,guy,gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump,soltracker,6.475,79.94,14538,no,1.453e-05,0,BOUGHT,
