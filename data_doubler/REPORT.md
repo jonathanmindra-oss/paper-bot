@@ -1,15 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-06 18:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-06 18:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $37.17 (-62.8%) = cash $33.97 + open coins $3.20 (started $100.00)
+- Account value: $37.34 (-62.7%) = cash $33.97 + open coins $3.37 (started $100.00)
 - Closed trades: 81 | wins 16 | win rate 20% | open 1
 - Profit: -$64.03 | average win +$5.87 | average loss -$2.43
 - How trades ended: stop loss 63, take profit 15, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| 4CHAN | 12-06 18:00 | $2.00 | +61% | [DEX](https://dexscreener.com/solana/AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan) |
+| 4CHAN | 12-06 18:00 | $2.00 | +69% | [DEX](https://dexscreener.com/solana/AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
