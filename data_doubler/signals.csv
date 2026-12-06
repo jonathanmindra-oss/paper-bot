@@ -2707,3 +2707,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T18:15:23Z,2026-12-06T18:15:18Z,Nigel,8EnmgofrT5zp6uUiNfECkUMBnYA42pMqPj35vVXUpump,jup_trend,3.779e+05,,29102,yes,,,skip,already graduated
 2026-12-06T18:15:23Z,2026-12-06T18:15:18Z,stockcoin,8jVcgXXUReoiFCDzDMEhftCvA7HWqLX6rNmZ6AxLpump,jup_trend,8.781e+05,,22972,yes,,,skip,already graduated
 2026-12-06T18:20:33Z,2026-12-06T18:20:21Z,Jesus,144qSenW34FuzTJinM55i1hBq7XZ18AU2JFveAH8pump,copytop,1.68,,14064,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T18:30:36Z,2026-12-06T18:30:24Z,SB,8Uk9f5WfJndkC9VkFRLDwEpHgD2KD8BcFbqh5zuBpump,copytop,5.739e+04,,11243,yes,,,skip,already graduated
+2026-12-06T18:30:36Z,2026-12-06T18:30:24Z,Jesus,HMJBpHAaDYYm3D9mWYQ31wu4oEm7k3xThd3SfBFzpump,copytop,2.188,,14876,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T18:30:36Z,2026-12-06T18:30:24Z,Jesus,CjEbcERXzombDJceXCptTStGNfbbsYcmrxDpotLvpump,copytop,4.671,,1733,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T18:30:36Z,2026-12-06T18:30:24Z,NOX,Hht3ozgbgvBsoD6h1fgDzfrViWvf5tQuLqJcUptwAq4z,jup_trend,6.934e+04,,22232,yes,,,skip,already graduated
