@@ -3859,3 +3859,6 @@ ev_687b88d67724f79d,2026-12-06T16:07:01Z,2026-12-06T16:10:18Z,Clavicular,GAWeYM4
 ev_2312d234be28c381,2026-12-06T16:07:38Z,2026-12-06T16:10:18Z,MOG,3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX,,9,3,7285,5723,19818,2.054e-05,10186,20524,skip: under 1 FOMO traders,,,,no,yes,3,no
 ev_112686520cdc4f54,2026-12-06T16:07:49Z,2026-12-06T16:10:18Z,SIMBA,4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump,,6,2,3539,2001,0,2.257e-05,8889,22573,skip: under 1 FOMO traders,,,,no,yes,1,no
 ev_4063856c2a867791,2026-12-06T16:09:24Z,2026-12-06T16:15:18Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko dr_crypto_calls,2,1,1460,231,16680,,,,skip: only 1 top traders still holding,,,,no,no,,no
+ev_6c47ffc6ded151f1,2026-12-06T16:15:38Z,2026-12-06T16:20:17Z,GLOOP,7Kpd5kzp2XaiLtCytjRfVcDtFiFC2ymPxzUNTe5gpump,tontheneko dr_crypto_calls,3,2,2599,923,0,,,,skip: no DEX Screener price yet,,,,no,yes,-1,no
+ev_25a1a589fe1bc89e,2026-12-06T16:17:13Z,2026-12-06T16:20:17Z,GNOCCHI,7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump,heat,9,1,18387,16491,27617,4.476e-05,13775,44761,skip: only 1 top traders still holding,,,,yes,yes,44,no
+ev_c02b0d0bcc94d654,2026-12-06T16:17:20Z,2026-12-06T16:20:17Z,GOD,AYnkYJFgnoBqdDaCbW1X3heh4r6tAcrvVDrhXyU5pump,C4ESAR,2,2,358,0,0,9.148e-06,0,9149,skip: top traders only bought $358,,,,no,no,,no
