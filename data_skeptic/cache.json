@@ -131,6 +131,19 @@
     "price_2m": "8.41389e-06",
     "one_candle_share": "0.423"
    }
+  },
+  "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump|2.529e-05|2026-12-06T17:10:23Z": {
+   "t": "2026-12-06T17:10:23Z",
+   "hits": [],
+   "notes": [
+    "gecko pools: HTTPError",
+    "candles En26ky: HTTPError",
+    "one_candle: no candles on the launch pool"
+   ],
+   "fields": {
+    "launch_utc": "2026-12-06T16:46:27Z",
+    "launch_pool": "pumpfun:En26ky1Gr6kiHLj6CJN7ZyimbtFyR2pS78gTzASkvfsS"
+   }
   }
  }
 }
