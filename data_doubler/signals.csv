@@ -2728,3 +2728,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T19:00:38Z,2026-12-06T19:00:27Z,CAT,D6bNWKeGdQbNMYcM5ohjJ98ZqmphCCQfi41J4BVGpump,jup_trend,1.876e+04,,29402,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T19:00:38Z,2026-12-06T19:00:27Z,Clavicular,5snpbzQ8wFXfDjzK7P4SLewmByrz1o1s3eqmVjaGPZG8,jup_trend,3.048,,16146,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T19:00:38Z,2026-12-06T19:00:27Z,it,GcpFis7uDQ5guBSQXRHvTc7rnS7qxgYTNjASz5jkpump,jup_trend,6.698,,13764,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,attentionho,9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump,jup_trend+soltracker,29.07,95.47,20086,no,,,skip,coin is 29 min old
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,BOPE,4nbFyTzmi2r2VY653MgWitjTaP9BV36ZEu6FjUBKpump,soltracker,32.55,81.86,9329,no,,,skip,coin is 33 min old
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,TEMPURA,G6g1AZgJu6xTgTFySS42tWNNCYTkDxVoBiEbW6L6pump,soltracker,231.9,67.85,4373,no,,,skip,bonding curve only 67.85%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,Clavicular,Fh5VuDt3fX4bjkJkx5tL2662vEMdYyYHVQFSLAW62EZB,soltracker,3.805,56.82,4260,no,,,skip,bonding curve only 56.82%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,Washington,FvoZTU6URHrXQXDUFwnp6v1zPEcSFnqRzEqrLJvRpump,soltracker,74.5,54.73,4839,no,,,skip,bonding curve only 54.73%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,CALL,4aSnspJpgXmJRtKdDkGQjjJbWei72foF7wHKC6cWpump,soltracker,19.67,51.07,4446,no,,,skip,bonding curve only 51.07%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,Bizl,FS1yQ5m1D2oxhQfCuwT9Z33hXp7tAFgdsWkSQqvBpump,soltracker,275.2,44.84,3900,no,,,skip,bonding curve only 44.84%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,Clavicular,5cyqixAww7U2LUeYC7pwwbZtdNzxo14bNrTLGJsupump,jup_trend,7.155,,32998,yes,,,skip,already graduated
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,SpaceX,pMiA45VPVLzGvbB48ASroukxjX82uMReEWXY1uUpump,soltracker,6.297,96.44,20923,no,2.092e-05,0,skip,tracker fail: top10 69%; dev 26%; snipers 42%; risk 10/10
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,TikTok US,D65MAqTjPjwPKjGvVmuWxNmhu4zn94Dcd2zgnhiC9ZAu,soltracker,5.714,90.72,16100,no,1.609e-05,0,skip,tracker fail: top10 62%
+2026-12-06T19:05:30Z,2026-12-06T19:05:18Z,maxing,quanhTAQy5WjvyPLheN1ZLaPinwrJ6YGTv1rvNGdgFQ,soltracker,2.63,73.72,10254,no,1.025e-05,0,skip,"market cap $10,254 outside range"
