@@ -2318,3 +2318,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T02:15:31Z,2026-12-06T02:15:19Z,QCG,52dVt4snBJ9xBmPCgjWvWh8ofvWQsjFXS6qz7SGxpump,copytop,2.412,,1777,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T02:15:31Z,2026-12-06T02:15:19Z,SOULJA,BSdj5Bh5QgZut5zmKEbLwATLpiwUpix9U6dNL6pzpump,jup_trend,1.865e+05,,38950,yes,,,skip,already graduated
 2026-12-06T02:20:34Z,2026-12-06T02:20:21Z,TRADER,28ok6PicBgLSE2oJZTP9QqJADCrN5XrRzerreckDpump,copytop,41.46,,16266,yes,,,skip,already graduated
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Drone,DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump,soltracker,20.3,93.54,15064,no,,,skip,coin is 20 min old
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,STRKT,Cy1NGp6KdTXDBUfEnGr4zQVKfBoDikAN3Jc3Cq2Jpump,soltracker,13.96,66.04,16232,no,,,skip,bonding curve only 66.04%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,QI,6qeqRobVw3dwniqe6XdUxvBKKsSeEjqW7xLytEMfpump,soltracker,12.15,59.67,18982,no,,,skip,bonding curve only 59.67%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Haro,5LJwNamSRupmtYWkDFhEr4SxYngDz3qRuQSFVnp3h7yZ,soltracker,311.5,56.16,4784,no,,,skip,bonding curve only 56.16%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Oscar,94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump,soltracker,186.2,54.07,3944,no,,,skip,bonding curve only 54.07%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,ALM,8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu,soltracker,11.86,53.49,4448,no,,,skip,bonding curve only 53.49%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Fear,8QDhPdoQj9pQeWgXEyssrUSQKSjanqvf1HjyofTtpump,soltracker,79.21,46.71,5142,no,,,skip,bonding curve only 46.71%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Haro,GQPeQW8F5vkVjaek8UZkhz5hQqzuifWCjRRfq6Z5dyAk,soltracker,7.779,43.41,5800,no,,,skip,bonding curve only 43.41%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,CHUCHUWIFHAT,6wNcsDnAgco4hox1BqWcNe6Tune8iE2CfaYpHPjWEnnV,soltracker,25.65,41.15,2642,no,,,skip,bonding curve only 41.15%
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,IQ,3uXACfojUrya7VH51jVC1DCHq3uzK4A7g469Q954LABS,jup_trend,6.296e+05,,213060,yes,,,skip,already graduated
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,WYNN,CvXyWJRq3ZxqifMzAuyUomDvJ8PF8NitXx8HxRLGpump,jup_trend,4.598e+05,,32738,yes,,,skip,already graduated
+2026-12-06T02:25:30Z,2026-12-06T02:25:17Z,Rabbit,8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda,soltracker,9.937,92.71,11539,no,1.153e-05,0,skip,"market cap $11,539 outside range"
