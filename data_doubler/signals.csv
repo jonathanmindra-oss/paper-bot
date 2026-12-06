@@ -2858,3 +2858,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T22:55:33Z,2026-12-06T22:55:20Z,IRL,4bXhhyhx3ZfYSbNKDyosckQwmucBAErUNYznW4GihZNw,soltracker,6.125,84.38,21017,no,2.101e-05,0,BOUGHT,
 2026-12-06T22:55:33Z,2026-12-06T22:55:20Z,GoldCoin,85z5eJwHZpUT3xmUDVJQ6XWa1PU7yoZGDH3Va8zLpump,soltracker,5.291,82.07,25851,no,2.585e-05,0,skip,tracker fail: top10 65%; dev 64%; risk 10/10
 2026-12-06T22:55:33Z,2026-12-06T22:55:20Z,INU,9eEJpTVrvAnLrBckh7mnvkFCiRiSjvshPkrQaCajpump,soltracker,3.541,81.2,6773,no,6.772e-06,0,skip,"market cap $6,773 outside range"
+2026-12-06T23:00:38Z,2026-12-06T23:00:28Z,SAT,6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H,jup_trend,12.21,,35702,yes,,,skip,already graduated
+2026-12-06T23:00:38Z,2026-12-06T23:00:28Z,YOYO,BHS8LHW11NKxzxyCtqz9NJbTkh3h94WqeMVYgTY5pump,jup_trend,3.934e+05,,40738,yes,,,skip,already graduated
