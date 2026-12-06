@@ -2785,3 +2785,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T20:50:32Z,2026-12-06T20:50:19Z,AB3,EGa1YBVkZGDseu1kCrAfS7pSHpDegHWcMnssYvajpump,soltracker,37.23,40.4,3523,no,,,skip,bonding curve only 40.4%
 2026-12-06T20:50:32Z,2026-12-06T20:50:19Z,DOOM,ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump,jup_trend,1298,,41496,yes,,,skip,already graduated
 2026-12-06T20:50:32Z,2026-12-06T20:50:19Z,Avengers,8HssmcYDgzz5uXaUeaihnD1f4pnN1BgHEypsfLVNpump,soltracker,1.936,78.64,7898,no,7.898e-06,0,skip,"market cap $7,898 outside range"
+2026-12-06T21:10:31Z,2026-12-06T21:10:20Z,Ebola,5vicJEyYTDBqMsKe74vWQeDVMe5cmeA3vr1AT8RXb9t1,jup_trend,2.96e+05,,20399,yes,,,skip,already graduated
