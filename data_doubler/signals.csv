@@ -2460,3 +2460,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T07:45:33Z,2026-12-06T07:45:21Z,PQC,BUE6bm5Hu6S3F7cqYjrfXtedwXBHfUJEb6xRwEYnarcp,copytop,786.2,,3946,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T08:00:28Z,2026-12-06T08:00:21Z,Warren,7b5ccr4DPLvoua4BnFGdwjtrLvMZ2EgTmFG6EX2rpump,copytop,17.19,,1084,yes,,,skip,already graduated
 2026-12-06T08:05:28Z,2026-12-06T08:05:18Z,wifmas,39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58,jup_trend,18.92,,32221,yes,,,skip,already graduated
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,SI,55XxCsz6dp59Nt4NXdY7nvaDQb1wBA8vnW58cHv4pump,jup_trend+soltracker,26.73,87.28,20389,no,,,skip,coin is 27 min old
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,QRL,CNxf88YzpxRTHQWQbibJ3wcy98XpR5acPai36xHfY4Jh,soltracker,42.53,80.69,10159,no,,,skip,coin is 43 min old
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,KRYPTO,2pGNkuwHx6L6BxcSoPvy2Pp9h9bV9kHe6RbrNdQ9hFRS,soltracker,2.664,60.01,4527,no,,,skip,bonding curve only 60.01%
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,GATES,Huyp455o14vZp7mcjgGfq2LJseMgsQvU5YMmgZwZJU4g,soltracker,26.04,42.11,3451,no,,,skip,bonding curve only 42.11%
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,1,7CkokA3eqB86eq6ueWPYAq6LLKaafGPy3E4B6YDopump,soltracker,19.18,40.11,4815,no,,,skip,bonding curve only 40.11%
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,insane,6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd,copytop+soltracker,6.423,81.01,10257,no,1.025e-05,0,skip,"market cap $10,257 outside range"
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,QuagBob,66eru6xhuoKVvQnmEnxrZ7Vmz1XWbFHk67qq9wW1pump,soltracker,15.57,81.43,10125,no,1.012e-05,0,skip,"market cap $10,125 outside range"
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,GINGERBREAD,8VqJZncwh4vGszRdkLKEhh6DktgydJCvJ6Yj4845pump,soltracker,18.46,78.42,9448,no,9.447e-06,0,skip,"market cap $9,448 outside range"
+2026-12-06T08:10:36Z,2026-12-06T08:10:23Z,wifmas,3aSMwK6X1b4xXjnVn3C7BzxjZfw9a3PZgthdu1uLpump,soltracker,6.623,77.6,9389,no,9.388e-06,0,skip,"market cap $9,389 outside range"
