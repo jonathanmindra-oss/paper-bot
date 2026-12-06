@@ -2487,3 +2487,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T09:05:19Z,2026-12-06T09:05:14Z,Picolas,HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump,jup_trend,13.34,,17311,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T09:10:33Z,2026-12-06T09:10:21Z,GTAVI,ByvHW1CThZ7QNmudHyRAGgD27Edhw1CCFgYgsZiupump,copytop,4.674,,27641,yes,,,skip,already graduated
 2026-12-06T09:15:23Z,2026-12-06T09:15:16Z,BIRD DOG,G231NVKkdFHz1phfBKp7G54W6rPtYpoourScAoAjpump,copytop,117.7,,4265,yes,,,skip,already graduated
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,ber,61rXdixzoEziy8o1QuDiPshKqUVtdmfhgQKeF3MFpump,soltracker,25.7,75.94,10234,no,,,skip,coin is 26 min old
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,Spiral,AQshMGpSFeDR8WYXDcvRRnwWskT6eidUCtQBVtwupump,soltracker,5.717,64.02,6233,no,,,skip,bonding curve only 64.02%
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,LEAF,2XDazXzwE8FPG62r8C9TzA3VH7JEB74naUnH5D3Fpump,soltracker,20.55,53.62,4718,no,,,skip,bonding curve only 53.62%
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,PICOLAS,DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj,soltracker,2.078,97.42,17437,no,1.743e-05,0,BOUGHT,
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,クマ,AmqM9cwowL8sCTgXsw2PC6inej9GMbCZB17jAUWhpump,soltracker,13.67,80.54,5806,no,,,skip,no DEX Screener price yet
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,PICOLAS,E4pzd9F9UgebQ2gxsKngCujyrPUJxPNFMWZHBT3LzkpZ,soltracker,1.395,79.84,6193,no,6.192e-06,0,skip,"market cap $6,193 outside range"
+2026-12-06T09:20:22Z,2026-12-06T09:20:15Z,SENDMAS,8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump,soltracker,7.262,76.34,8647,no,8.646e-06,0,skip,"market cap $8,647 outside range"
