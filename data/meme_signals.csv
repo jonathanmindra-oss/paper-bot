@@ -1790,7 +1790,7 @@ ev_ec77a8ea1df92ccd,2026-12-06T00:31:40Z,2026-12-06T00:35:11Z,MSTR,67fexaAq6t4eL
 ev_f4969c82ec774ef5,2026-12-06T00:30:46Z,2026-12-06T00:35:11Z,P=NIS,8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump,rotateprofits,2,2,431,212,453201,0.0004568,54435,456832,skip: under 2 FOMO traders,0.0005049,,,no,yes,1436,no
 ev_6c4cb1f2d53beb41,2026-12-06T00:32:40Z,2026-12-06T00:35:11Z,CALLING,4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump,,6,5,4492,3895,67466,7.568e-05,21882,75686,skip: under 2 FOMO traders,1.212e-05,,,yes,yes,9,no
 ev_1f730807ff5385ec,2026-12-06T00:35:58Z,2026-12-06T00:40:15Z,SPCAT,C7BBFC3jDRVqd6CHK2bSujzZKxhwB16xhqFKU2Erz6zC,0xsneakky heat xfilesboy,11,7,13968,2758,0,,,,skip: no DEX Screener price yet,,,,no,yes,41,no
-ev_7c8db07b2f87a425,2026-12-06T00:39:02Z,2026-12-06T00:40:15Z,CALLING,4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump,,6,4,5451,5359,104716,0.0001062,25364,106243,skip: under 2 FOMO traders,,,,yes,yes,15,no
+ev_7c8db07b2f87a425,2026-12-06T00:39:02Z,2026-12-06T00:40:15Z,CALLING,4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump,,6,4,5451,5359,104716,0.0001062,25364,106243,skip: under 2 FOMO traders,1.133e-05,,,yes,yes,15,no
 ev_6dd683df3d51fdf1,2026-12-06T00:40:33Z,2026-12-06T00:45:13Z,CALLING,4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump,,6,5,7933,6557,114621,0.000116,27364,116044,skip: under 2 FOMO traders,,,,yes,yes,17,no
 ev_bbb6eb460fb39558,2026-12-06T00:44:56Z,2026-12-06T00:50:20Z,PVE,4KXTczkYBgk6LA9QqgacxyKZynEgXD7x41BhJADxgRiD,Jebbapluv plaque trxnd,4,1,1223,963,6185,6.141e-06,0,6142,skip: only 1 top traders still holding,,,,no,no,,no
 ev_a79c7c4a4bb46b50,2026-12-06T00:45:31Z,2026-12-06T00:50:20Z,HODL,BzWJ6qSpXsrCNoxit3Qd7biKVtwZZ7d9P9p4oKm6TN8V,Jebbapluv trxnd,2,1,212,83,5775,5.774e-06,0,5775,skip: only 1 top traders still holding,,,,no,no,,no
@@ -1806,3 +1806,4 @@ ev_3a2dd2212ef02507,2026-12-06T01:14:38Z,2026-12-06T01:20:14Z,P=NIS,8qaUqpEvLPLL
 ev_4ef26f10b9cdcb36,2026-12-06T01:18:47Z,2026-12-06T01:25:10Z,MSTR,67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump,hokies anyway,3,1,1281,775,13713,1.371e-05,7850,13713,skip: only 1 top traders still holding,,,,no,yes,65,no
 ev_b4d3296464d3a219,2026-12-06T01:22:48Z,2026-12-06T01:25:10Z,SPCAT,C7BBFC3jDRVqd6CHK2bSujzZKxhwB16xhqFKU2Erz6zC,0xsneakky xfilesboy,5,5,11599,2548,0,,,,skip: no DEX Screener price yet,,,,yes,yes,88,no
 ev_59094e891d7503dd,2026-12-06T01:26:20Z,2026-12-06T01:30:16Z,TENDIES,7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5,fuhyu mickeymantled fauni,3,2,5725,2454,368327,0.0003589,38027,358931,skip: coin is 2061 min old,,,,yes,yes,2057,no
+ev_ddab65932a399fba,2026-12-06T01:39:47Z,2026-12-06T01:45:12Z,SI,3B5YMFkvHnMpK1Mo6Q6o4JatNRMtdKrKVGipNuywYGCi,hokies moon1185 Bigwhale007,2,1,2597,1356,0,,,,skip: only 1 top traders still holding,,,,no,no,,no
