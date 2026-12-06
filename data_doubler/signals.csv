@@ -2340,3 +2340,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T02:45:36Z,2026-12-06T02:45:24Z,TEST,Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump,copytop,4.719,,34442,yes,,,skip,already graduated
 2026-12-06T02:45:36Z,2026-12-06T02:45:24Z,smurph,9Uf5CHQ3pdtMqm6JCrAuuyp8tUSyGVRt5RmT8mPDpump,copytop,3.436,,1416,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-06T02:50:30Z,2026-12-06T02:50:20Z,Ark,2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump,jup_trend,6.867,,39726,yes,,,skip,already graduated
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,MRV,CpAcYywJmbSJ6fUP5N2rxnFesLfRssyX4L3tvfRTpump,copytop+soltracker,5.285,93.7,27443,yes,,,skip,already graduated
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,MM,8KGtvsZrDdMJZqo67uaDdzEwRZ6m5EBiF5AgUNMGpump,soltracker,5.668,68.14,6109,no,,,skip,bonding curve only 68.14%
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,$unflush,CdkS6m1LTo7n4YsJbXDihqCvQYDFG4ehvuCeZgPMpump,soltracker,357.3,43.79,3669,no,,,skip,bonding curve only 43.79%
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,Bible,9aoVAAZVXxh8nXWXo6YECaXErbemth126tUm7ebFotti,soltracker,9.901,42.94,2471,no,,,skip,bonding curve only 42.94%
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,BROS,6PwPHKnbNqLSsTs8sXJz3TyTzyUkQgmgfai7LaW3pump,soltracker,9.151,40.89,2533,no,,,skip,bonding curve only 40.89%
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,PIG-1,F6LjVp5u45HSGo4npmP879ueLgpEVH3fUqnKsQHVpump,soltracker,4.706,85.94,27001,no,2.7e-05,0,BOUGHT,
+2026-12-06T02:55:30Z,2026-12-06T02:55:17Z,Terminal,termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY,soltracker,10.04,75.98,13767,no,1.376e-05,0,BOUGHT,
