@@ -2723,3 +2723,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-06T18:40:33Z,2026-12-06T18:40:21Z,abcdef,EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump,copytop+jup_trend,7.045,,40890,yes,,,skip,already graduated
 2026-12-06T18:40:33Z,2026-12-06T18:40:21Z,Jesus,FdKrSwJwwFbJKkv1NWKq8wiDrMhUfhEc2CJ9ThiYpump,copytop,5.611,,28852,yes,,,skip,already graduated
 2026-12-06T18:50:33Z,2026-12-06T18:50:21Z,OFFSET,Axp9JUkADcJmRpkaANaDHQtarSWoRF72e1Nyuqz7bond,copytop,64.53,,9033,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-06T18:55:29Z,2026-12-06T18:55:17Z,P=NIS,Hw5XMwDioGRi9DdqsVUzdeHokx5zona1qLr8MxLupump,copytop,3.345,,30452,yes,,,skip,already graduated
+2026-12-06T18:55:29Z,2026-12-06T18:55:17Z,CAT,2wXbbfVu2d257nupF7UVpJAK1AC5h4MoGGUj3H8mpump,jup_trend,10.77,,32388,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
