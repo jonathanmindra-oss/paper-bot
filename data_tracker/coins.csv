@@ -6406,3 +6406,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-07T04:20:21Z,soltracker,PINKY,Pinky Galaxy,AWo3iu6wXnEDYHv9g4XrTtiLWc7cubsj6wvEeRSopump,16.76,9092,4248,135,22.84,0,7.193,1.815,3,off,off,0,108,72,5645,956,624,40390,yes,no,yes,no,no,79.03,0,0,,9.0980938e-06,pass,ok
 2026-12-07T04:20:21Z,soltracker,adum,adum arun,8vTjL66RbwhPYwr5YxGERcS9gXe6F6ti4nZ6R9kLpump,16.04,8187,4025,152,19.2,0,1.903,1.523,3,off,off,0,380,241,18914,919,604,49707,yes,no,yes,no,no,78.85,0,0,,8.1968491e-06,pass,ok
 2026-12-07T04:20:21Z,soltracker,Vlud,Vlud Tenuv,4XiFhnaQVaXwicLWgxHywvNbYQUW1MaKS6LbE5bVTQQS,3.46,4228,3754,32,13.44,0,0,0,3,off,off,0,169,130,10095,169,130,10095,yes,no,yes,no,no,45.56,0,0,,4.2281388e-06,pass,ok
+2026-12-07T04:25:18Z,copytop,MRV,Minerva,8S4KthP6m4vabLaMRA5zAghevJaFBNXsrZsZHWg1pump,148.4,1722,1844,4,0.2129,,,,,off,off,0,0,0,,0,1,0.623905,yes,no,yes,no,no,,1,1771,,1.7222725e-06,pass,"ok (unknown: dev, snipers, bundlers, risk)"
