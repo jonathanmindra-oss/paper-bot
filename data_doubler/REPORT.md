@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-07 06:05 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-07 06:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $19.32 (-80.7%) = cash $15.86 + open coins $3.46 (started $100.00)
-- Closed trades: 94 | wins 16 | win rate 17% | open 1
-- Profit: -$82.14 | average win +$5.87 | average loss -$2.26
-- How trades ended: stop loss 76, take profit 15, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Zhdun | 12-07 05:55 | $2.00 | +74% | [DEX](https://dexscreener.com/solana/DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump) |
+- Account value: $20.23 (-79.8%) = cash $20.23 + open coins $0.00 (started $100.00)
+- Closed trades: 95 | wins 17 | win rate 18% | open 0
+- Profit: -$79.77 | average win +$5.67 | average loss -$2.26
+- How trades ended: stop loss 76, take profit 16, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-06 17:05 | ELEPHANT | +$2.11 | take profit (+110%) | [DEX](https://dexscreener.com/solana/GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump) |
 | 12-06 17:35 | STARMAN | -$1.05 | stop loss (-52%) | [DEX](https://dexscreener.com/solana/CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK) |
 | 12-06 18:30 | 4CHAN | -$1.64 | stop loss (-82%) | [DEX](https://dexscreener.com/solana/AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan) |
 | 12-06 19:50 | marble | -$1.82 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump) |
@@ -27,6 +22,7 @@ Updated 2026-12-07 06:05 UTC. Fake money only. Buys coins the tracker just logge
 | 12-07 04:05 | KOLFILES | -$1.08 | stop loss (-53%) | [DEX](https://dexscreener.com/solana/8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump) |
 | 12-07 04:00 | QI | -$1.82 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/2zS42SkLq6a9qtcUAsnmWHimud5escYGbaWXktJjzV28) |
 | 12-07 05:30 | survivor | -$1.75 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump) |
+| 12-07 06:10 | Zhdun | +$2.37 | take profit (+123%) | [DEX](https://dexscreener.com/solana/DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump) |
 | 12-07 06:05 | Tato | -$1.46 | stop loss (-72%) | [DEX](https://dexscreener.com/solana/FaQ4ZBGXT3oQmXHTLym53BQAx9hF3sJSKBhV2AsNpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
