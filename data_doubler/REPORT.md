@@ -1,20 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-07 03:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-07 04:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $25.18 (-74.8%) = cash $19.97 + open coins $5.21 (started $100.00)
-- Closed trades: 90 | wins 16 | win rate 18% | open 2
-- Profit: -$76.03 | average win +$5.87 | average loss -$2.30
-- How trades ended: stop loss 72, take profit 15, time limit 3
+- Account value: $22.65 (-77.4%) = cash $20.15 + open coins $2.50 (started $100.00)
+- Closed trades: 91 | wins 16 | win rate 18% | open 1
+- Profit: -$77.85 | average win +$5.87 | average loss -$2.29
+- How trades ended: stop loss 73, take profit 15, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| KOLFILES | 12-07 03:20 | $2.00 | +25% | [DEX](https://dexscreener.com/solana/8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump) |
-| QI | 12-07 03:50 | $2.00 | +37% | [DEX](https://dexscreener.com/solana/2zS42SkLq6a9qtcUAsnmWHimud5escYGbaWXktJjzV28) |
+| KOLFILES | 12-07 03:20 | $2.00 | +26% | [DEX](https://dexscreener.com/solana/8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-06 09:35 | PICOLAS | -$1.36 | stop loss (-67%) | [DEX](https://dexscreener.com/solana/DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj) |
 | 12-06 11:00 | Tweet | -$1.59 | stop loss (-79%) | [DEX](https://dexscreener.com/solana/7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump) |
 | 12-06 15:40 | Fish | -$0.90 | stop loss (-44%) | [DEX](https://dexscreener.com/solana/8BwKwQZimEUuHqtk1EUvmFpNMPMwch9yo8oA8cRWpump) |
 | 12-06 16:40 | SLURPER | -$1.13 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/ACKKM1ZthgjdPQVWw2NWYRWL2292gqrVuVQz1hmTpump) |
@@ -29,5 +27,6 @@ Updated 2026-12-07 03:55 UTC. Fake money only. Buys coins the tracker just logge
 | 12-06 23:05 | IRL | -$1.27 | stop loss (-63%) | [DEX](https://dexscreener.com/solana/4bXhhyhx3ZfYSbNKDyosckQwmucBAErUNYznW4GihZNw) |
 | 12-07 00:45 | quant  | -$1.03 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/A1yQmTwNfJ8mPuxiSY31KKor1gD46iUEgdRtXSxbpump) |
 | 12-07 01:45 | HASHCASH | -$1.20 | stop loss (-59%) | [DEX](https://dexscreener.com/solana/H4KdyHQCsDywywu81QXaoT4gNMkKUfpz1w1SiFS1BKR8) |
+| 12-07 04:00 | QI | -$1.82 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/2zS42SkLq6a9qtcUAsnmWHimud5escYGbaWXktJjzV28) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
