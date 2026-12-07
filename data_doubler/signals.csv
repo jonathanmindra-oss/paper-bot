@@ -2895,3 +2895,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T00:20:33Z,2026-12-07T00:20:23Z,ADC,9pqpppmXhuqGCgszZxhkuiMfmk9f9DSrqdmFbLM4pump,jup_trend,6.564,,15360,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T00:25:33Z,2026-12-07T00:25:21Z,world,62yzpmKJB6XiVtZcQZhUkUXhqwN3UgCbffUi4JM9pump,copytop,2.352e+05,,50617,yes,,,skip,already graduated
 2026-12-07T00:30:32Z,2026-12-07T00:30:22Z,Axolotl,8k7nTP1nSnY4Wi2cjLfUixiJAGfs4SNnoTne4eSbpump,jup_trend,6.816,,17104,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,G0TF,q4366pwrD7BkwBCXskHSDPoS4ydGSeZM5tkg742pump,copytop,689.7,,13683907,yes,,,skip,already graduated
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,Simpsons,FTeikmhD7rszjE6ouaDhHjuwL7m6UZCY5sF6kkhbLVLU,soltracker,22.45,94.86,19091,no,,,skip,coin is 22 min old
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,STOCKING,HBm4YvfW5TLuBTHZjQ7r774BUPKuGdm9YjrbBBBhpump,soltracker,30.53,65.48,8361,no,,,skip,bonding curve only 65.48%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,USD,CAhtWnJ4ADGLEY4wLZhoghUJ5o2otTXLpndkj5Yipump,soltracker,3.082,63.54,12502,no,,,skip,bonding curve only 63.54%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,SAT,8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump,soltracker,46.03,52.11,7131,no,,,skip,bonding curve only 52.11%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,Cuban,84EAkgnR6saN9SVqoiLF95mQbYMqcFyNpk22eFWGpump,soltracker,5.516,51.1,5700,no,,,skip,bonding curve only 51.1%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,USD,AjbCk88D1BGWdjNS3FJQ77t3DaxtWH3tzPRciL9HbYTU,soltracker,2.416,49.8,7651,no,,,skip,bonding curve only 49.8%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,TIM,AYDYRMxWvAB2VcFRTuhKbQy2vFxE3gbccm65K6Smpump,soltracker,127.9,45.55,3779,no,,,skip,bonding curve only 45.55%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,Clavicular,2w3SDycwLRBbBsyisFQa96VNxfkJyXqvog6faiczq5mA,soltracker,16.25,44.08,4367,no,,,skip,bonding curve only 44.08%
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,USDC,atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T,jup_trend,4.432,,78492,yes,,,skip,already graduated
+2026-12-07T00:35:30Z,2026-12-07T00:35:17Z,quant,A1yQmTwNfJ8mPuxiSY31KKor1gD46iUEgdRtXSxbpump,soltracker,6.272,90.9,14424,no,1.442e-05,0,BOUGHT,
