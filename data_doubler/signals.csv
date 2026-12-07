@@ -3106,3 +3106,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T07:00:39Z,2026-12-07T07:00:27Z,Jewdolph,5nmy6UJoxSAggisvofeT4GLBg4EhvaAri7kkH94hpump,soltracker,32.11,40.44,3509,no,,,skip,bonding curve only 40.44%
 2026-12-07T07:00:39Z,2026-12-07T07:00:27Z,FIGHT,9gaLcoMGbGL623mEVvpdqMkRDgKsbGWGxnT8WSWLpump,soltracker,2.724,94.4,19024,no,1.902e-05,0,skip,tracker fail: top10 56%; dev 11%; risk 10/10
 2026-12-07T07:00:39Z,2026-12-07T07:00:27Z,UPMAS,5vJCzJCT3VEooWLtufp7MQ8rMuzRR1KrXTKo4iZtpump,soltracker,4.924,80.02,10559,no,1.055e-05,0,skip,"market cap $10,559 outside range"
+2026-12-07T07:05:24Z,2026-12-07T07:05:17Z,AMC,9PPVoMrYhz8rjMwcgUoUNL9Esgn6VDzCAhceyYYdpump,copytop,169.4,,1717,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T07:05:24Z,2026-12-07T07:05:17Z,MEME,9bHhCmCwgaFk8RZY6tbUSHkdrtH6Pnqmj9ZsFD6kqBEc,copytop,1.349e+05,,8541,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T07:05:24Z,2026-12-07T07:05:17Z,Gubby,EoX6RMm64q48QFwK5mLRBQ3BNeSDQyqyAL1BoyH8pump,jup_trend,2.112e+05,,24594,yes,,,skip,already graduated
