@@ -3136,3 +3136,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,Next,DkRYK3Gv9AfF1AQzqeRKvusodQhkMkv9ErEskHwCpump,copytop,165.8,,1719,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,EKitty,C1EbqAsq6GmV6BwYeUMTesUgsmckutejdk8jYiBVpump,copytop,5772,,3485,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,Next,Bt1wy1gi66UMh4NCyfRm5tuuPaBob7VvKVVBdGUNpump,copytop,167.5,,1718,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Jesus,diShMNEKG6JS1TfeLfKyNYCJTA3y77A31z1gBgDpump,copytop,159.5,,1733,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Shrek,CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump,jup_trend+soltracker,28.74,90.91,15601,no,,,skip,coin is 29 min old
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,MrBeast,24LEgicBp8Zt7SneAQLeXz1nH2QPYfUGmUC6K1mqpump,soltracker,892,90.27,15862,no,,,skip,coin is 892 min old
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,PC,FVEQgvkva5NXQ7fpZQTB2jYeoKaGHir4sDkf11Popump,soltracker,6.787,62.53,6410,no,,,skip,bonding curve only 62.53%
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Pizza,6KoVazsSzz9jEWXfQTGesXQHtqitNFQuPms7Q76Qpump,soltracker,5.637,57.21,5125,no,,,skip,bonding curve only 57.21%
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Jewdolph,2SZu7BhZpr4e8Z9Fh4Tfx1RkvocgkP8mfbKBSecFpump,soltracker,56.4,56.36,4791,no,,,skip,bonding curve only 56.36%
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Popdog,HWkwrc6m5oFK7Kb7xvF4E4bnKv8ktXaHmpSEWAaKkhEj,soltracker,14.97,51.88,4622,no,,,skip,bonding curve only 51.88%
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,bubble,5MQoBDiuyuQnGGSPU7YPLuAstAzhyvKCbwXj9NJSpump,soltracker,281.6,50.33,4425,no,,,skip,bonding curve only 50.33%
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,Popdog,C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump,jup_trend,21.87,,41840,yes,,,skip,already graduated
+2026-12-07T08:40:26Z,2026-12-07T08:40:19Z,MRV,4Yhv34FoavcLc9xf37YBX1oGCkCm9et3KwruCMezpump,soltracker,12.1,93.94,18710,no,1.871e-05,0,skip,tracker fail: top10 54%; dev 11%; risk 10/10
