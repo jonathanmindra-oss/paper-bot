@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 12:40 UTC. Fake money only.
+Updated 2026-12-07 12:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -21,7 +21,7 @@ Updated 2026-12-07 12:40 UTC. Fake money only.
 | 12-05 19:05 | pode | -$3.95 | stop loss (-40%) |
 | 12-06 16:10 | FAIR | -$4.30 | stop loss (-46%) |
 
-**Alert scorecard** (1593 FOMO alerts logged, 8 bought; 751 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (1594 FOMO alerts logged, 8 bought; 752 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -63,9 +63,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 751 | -12% | -15% | -29% | -38% | -48% | -69% |
+| skip: under … FOMO traders | 752 | -12% | -15% | -29% | -38% | -48% | -69% |
 | skip: top traders already selling | 359 | -20% | -31% | -44% | -62% | -52% | -70% |
-| skip: only … top traders still holding | 336 | -37% | -48% | -40% | -69% | -34% | -83% |
+| skip: only … top traders still holding | 337 | -37% | -48% | -40% | -69% | -34% | -83% |
 | skip: coin is … min old | 292 | -4% | -8% | -9% | -19% | -23% | -49% |
 | skip: liquidity only $… | 270 | -13% | -38% | -44% | -62% | -27% | -72% |
 | skip: market cap $… outside range | 226 | -1% | -1% | -2% | -2% | -16% | -13% |
@@ -79,7 +79,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $42.29 (-15.4%)
+- Buy and hold: $42.20 (-15.6%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
