@@ -3192,3 +3192,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T10:40:35Z,2026-12-07T10:40:22Z,POOL,4ZYonK7RhCaQ24YmGDwJpz1g8WbjyrLZQ8AcXf28WYPt,copytop,1.247e+05,,74454,yes,,,skip,already graduated
 2026-12-07T10:45:32Z,2026-12-07T10:45:21Z,FIGUREAI,PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd,jup_trend,1.378e+05,,468228,yes,,,skip,already graduated
 2026-12-07T10:45:32Z,2026-12-07T10:45:21Z,DRIFT,DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7,jup_trend,1.349e+06,,5617623,yes,,,skip,already graduated
+2026-12-07T10:55:31Z,2026-12-07T10:55:18Z,T37,DSKsi4GQpKhmNkVp5L3axoxxPX2b3mZs1Lr8xdVLQewj,copytop+jup_trend,16.85,,15129,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T10:55:31Z,2026-12-07T10:55:18Z,FIGHT,CDSs6LWJzdaSaVaQXVrnTpGcQNTUBMS7W237h9VPpump,copytop,17.18,,1754,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T10:55:31Z,2026-12-07T10:55:18Z,JENSEN,7NgsKKc8Sk7jfmvUyL48G1TmYpJJkaESPgtcPPMEpump,copytop,15.06,,19111,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T10:55:31Z,2026-12-07T10:55:18Z,THUS,5moAEe9WVezdNXGVAq5cQg4V8sdoSyBvC6MXpeY4EAZk,copytop,43.96,,13844,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
