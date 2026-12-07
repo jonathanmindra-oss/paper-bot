@@ -3069,3 +3069,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T05:40:41Z,2026-12-07T05:40:29Z,Singularity,7BU2Z3538CHsoFHQf9kbsFG3Dsc4curmRYTVGJcT1sJF,jup_trend,487,,33192,yes,,,skip,already graduated
 2026-12-07T05:45:30Z,2026-12-07T05:45:17Z,JENSEN,C3o11GjsvinaRaWcB1KePiSr2HTAuc3koBeq2CpWpump,copytop,138.4,,1140,yes,,,skip,already graduated
 2026-12-07T05:45:30Z,2026-12-07T05:45:17Z,JENSEN,6UwCNHUcS2cCxyBmnwhtPsm7HYG3YYyQnQHhjebnpump,copytop,142.6,,1719,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,RECURIX,CsgY61AaPJ7fSY9NtuLtDHHe4tUZgVnM1B8qTquCpump,soltracker,18.83,71.39,7143,no,,,skip,bonding curve only 71.39%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,PARI,3K2jNESazvCyqV6DmnE29X3MinzsgesSMjEZpqJEpump,soltracker,9.762,70.37,6705,no,,,skip,bonding curve only 70.37%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,Archer,BwYQ8GBcSKLSbv8dojezaP8R6rv1wgQzQTqZaCX4pump,soltracker,9.229,68.44,6781,no,,,skip,bonding curve only 68.44%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,one,4JkFbwCcAiLvW7fdQYvSVZW5RAjA6BEoG9tp1eDbpump,soltracker,17.56,67.01,7315,no,,,skip,bonding curve only 67.01%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,Next,9TveKSrHb17xC8mJA8mh6rdoWBdywRGfGeRPFDn5pump,soltracker,2.295,62.1,5850,no,,,skip,bonding curve only 62.1%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,FuckDex,EJN8x96diUNsBkj3x1aCKSjt2WUPrKWhwQ5bK5gwpump,soltracker,22.13,56.81,4023,no,,,skip,bonding curve only 56.81%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,CLAV,GEufRN1joBCESomPddGzRnFXUnJsqYGgTf33ptxUpump,soltracker,9.512,52.14,2145,no,,,skip,bonding curve only 52.14%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,DEER,7fNXeTGMRtisKTncoR4AmWXWcLuPXDNwAMdK6QE9pump,soltracker,41.63,43.66,3961,no,,,skip,bonding curve only 43.66%
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,Zhdun,DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump,jup_trend+soltracker,16.47,95.6,20000,no,2e-05,0,BOUGHT,
+2026-12-07T05:55:24Z,2026-12-07T05:55:17Z,Tato,FaQ4ZBGXT3oQmXHTLym53BQAx9hF3sJSKBhV2AsNpump,soltracker,6.049,84.08,13361,no,1.336e-05,0,BOUGHT,
