@@ -1,11 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-07 14:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-07 14:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $18.04 (-82.0%) = cash $18.04 + open coins $0.00 (started $100.00)
-- Closed trades: 97 | wins 17 | win rate 18% | open 0
+- Account value: $18.01 (-82.0%) = cash $16.04 + open coins $1.97 (started $100.00)
+- Closed trades: 97 | wins 17 | win rate 18% | open 1
 - Profit: -$81.96 | average win +$5.67 | average loss -$2.23
 - How trades ended: stop loss 78, take profit 16, time limit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| Xiaobai | 12-07 14:45 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
