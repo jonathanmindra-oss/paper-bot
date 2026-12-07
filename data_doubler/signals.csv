@@ -2927,3 +2927,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T01:05:32Z,2026-12-07T01:05:19Z,BITCOINER,CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH,jup_trend,3.084,,210595,yes,,,skip,already graduated
 2026-12-07T01:05:32Z,2026-12-07T01:05:19Z,SOLC,CoEAWje88CNqv8Wo5Qhjq9UJeV2QbAn4MFtRDPhkSoLC,soltracker,8.142,80.1,9623,no,9.622e-06,0,skip,"market cap $9,623 outside range"
 2026-12-07T01:05:32Z,2026-12-07T01:05:19Z,SANTA,EP6fR314fTFNiGL7cUWN1zrqtGNBmuyN7R1EUGkcrRQA,soltracker,8.842,74.95,5470,no,5.469e-06,0,skip,"market cap $5,470 outside range"
+2026-12-07T01:15:31Z,2026-12-07T01:15:19Z,Drug,8z7avwNKBG9Sfq4SpQ1DW1phY9eVUWx2HgHuJ64ehmf,copytop,102.7,,1426,yes,,,skip,already graduated
