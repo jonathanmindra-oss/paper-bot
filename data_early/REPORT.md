@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 00:50 UTC. Fake money only.
+Updated 2026-12-07 00:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-07 00:50 UTC. Fake money only.
 | 12-06 23:35 | HUWZbuhu | +$4.37 | take profit (+132%) |
 | 12-07 00:40 | 👍 | -$2.80 | stop loss (-75%) |
 
-**Alert scorecard** (3260 FOMO alerts logged, 73 bought; 1059 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (3267 FOMO alerts logged, 73 bought; 1060 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 2972 | -15% | -30% | 26% | +46% | -17% |
-| 6 hours | 2800 | -37% | -55% | 19% | -32% | -37% |
+| 6 hours | 2802 | -37% | -55% | 19% | -32% | -37% |
 | 24 hours | 2465 | -41% | -73% | 12% | +13% | -43% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,9 +41,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 1816 | -17% | -38% | 25% |
 | 1 hour | Graduated | 2363 | -8% | -18% | 30% |
 | 1 hour | Still bonding | 609 | -41% | -100% | 11% |
-| 6 hours | Trending | 1073 | -32% | -45% | 18% |
-| 6 hours | Not trending | 1727 | -40% | -62% | 19% |
-| 6 hours | Graduated | 2229 | -30% | -40% | 22% |
+| 6 hours | Trending | 1074 | -32% | -46% | 18% |
+| 6 hours | Not trending | 1728 | -40% | -62% | 19% |
+| 6 hours | Graduated | 2231 | -30% | -40% | 22% |
 | 6 hours | Still bonding | 571 | -62% | -100% | 6% |
 | 24 hours | Trending | 931 | -33% | -66% | 13% |
 | 24 hours | Not trending | 1534 | -46% | -79% | 12% |
@@ -56,8 +56,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1191 | -9% | -16% | 31% |
 | 1 hour | Not copycat | 1781 | -19% | -44% | 22% |
-| 6 hours | Copycat | 1121 | -30% | -36% | 23% |
-| 6 hours | Not copycat | 1679 | -41% | -70% | 16% |
+| 6 hours | Copycat | 1122 | -30% | -36% | 23% |
+| 6 hours | Not copycat | 1680 | -41% | -70% | 16% |
 | 24 hours | Copycat | 1060 | -37% | -66% | 11% |
 | 24 hours | Not copycat | 1405 | -45% | -80% | 13% |
 
@@ -65,14 +65,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1059 | -18% | -36% | +1789% | -67% | -63% | -86% |
-| skip: only … top traders still holding | 1034 | -38% | -68% | -54% | -82% | -55% | -88% |
-| skip: top traders already selling | 842 | -20% | -41% | -48% | -68% | -61% | -80% |
+| skip: under … FOMO traders | 1060 | -18% | -36% | +1787% | -67% | -63% | -86% |
+| skip: only … top traders still holding | 1035 | -38% | -68% | -54% | -81% | -55% | -88% |
+| skip: top traders already selling | 846 | -20% | -41% | -48% | -68% | -61% | -80% |
 | skip: coin is … min old | 588 | -5% | -10% | -14% | -24% | -24% | -53% |
-| skip: market cap $… outside range | 331 | -4% | -2% | -7% | -5% | -21% | -16% |
+| skip: market cap $… outside range | 332 | -4% | -2% | -7% | -5% | -21% | -16% |
 | skip: liquidity only $… | 154 | +47% | -100% | -36% | -100% | -19% | -95% |
 | skip: top traders only bought $… | 114 | -16% | -4% | -15% | -9% | -23% | -27% |
-| skip: no DEX Screener price yet | 74 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 75 | - | - | - | - | - | - |
 | skip: already holding it | 28 | +56% | -39% | -47% | -85% | +18% | -94% |
 | skip: bought it recently | 9 | +4% | -44% | -74% | -80% | -87% | -92% |
 | skip: already up …% since the alert | 7 | +29% | -58% | -80% | -81% | -92% | -94% |
