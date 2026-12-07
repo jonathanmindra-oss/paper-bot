@@ -4638,7 +4638,7 @@ ev_5cea27c867024daf,2026-12-07T08:05:29Z,2026-12-07T08:10:18Z,NEXUS,DwfhA3KDRoG9
 ev_938856a7ef76ed0a,2026-12-07T08:07:15Z,2026-12-07T08:10:18Z,PC,Bfc2yopkgQYgwpSSpgVWEBAiyRf8qWLPaxkouwX4pump,,4,0,4264,4952,46844,5.564e-05,18119,55643,skip: under 1 FOMO traders,1.191e-05,,,yes,yes,16,no
 ev_c592d375d77ba00f,2026-12-07T08:11:25Z,2026-12-07T08:15:19Z,PawsAI,5BgyP6pRJScKqoMj1xkgPcasURMZ3bnkQ98Yb69Tpump,bbbrucewaynee,4,0,801,445,8243,5.492e-06,0,5493,skip: only 0 top traders still holding,,,,no,no,,no
 ev_ebfe1142ae6be0b1,2026-12-07T08:14:19Z,2026-12-07T08:15:19Z,PC,Bfc2yopkgQYgwpSSpgVWEBAiyRf8qWLPaxkouwX4pump,,5,1,4812,4703,78736,7.564e-05,21423,75641,skip: under 1 FOMO traders,1.191e-05,,,yes,yes,23,no
-ev_58628c8f0091d285,2026-12-07T08:17:44Z,2026-12-07T08:20:14Z,PC,Bfc2yopkgQYgwpSSpgVWEBAiyRf8qWLPaxkouwX4pump,,2,1,4729,4352,95414,5.746e-05,18669,57466,skip: under 1 FOMO traders,,,,yes,yes,26,no
+ev_58628c8f0091d285,2026-12-07T08:17:44Z,2026-12-07T08:20:14Z,PC,Bfc2yopkgQYgwpSSpgVWEBAiyRf8qWLPaxkouwX4pump,,2,1,4729,4352,95414,5.746e-05,18669,57466,skip: under 1 FOMO traders,1.326e-05,,,yes,yes,26,no
 ev_276ea91d42770f23,2026-12-07T08:19:01Z,2026-12-07T08:25:19Z,UHI,FSSV854k6Hp1syT6zJkZ9N6MS8cFBUJrCNr7G2FPpump,FurioGiuntaReal,5,1,2976,1902,9230,9.134e-06,0,9134,skip: only 1 top traders still holding,,,,no,no,,no
 ev_5b71e61b14d93b98,2026-12-07T08:21:49Z,2026-12-07T08:25:19Z,Popdog,C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump,Hotguy,4,0,603,180,19282,1.758e-05,0,17583,skip: only 0 top traders still holding,,,,no,no,,no
 ev_34d5f927dd6bf1ec,2026-12-07T08:22:48Z,2026-12-07T08:25:19Z,Fluffball,4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX,heat Revenge_Arc,2,1,1145,38,18088,1.906e-05,8427,19061,skip: only 1 top traders still holding,,,,no,yes,2220,no

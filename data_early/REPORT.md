@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 09:15 UTC. Fake money only.
+Updated 2026-12-07 09:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $56.32 (-43.7%) = cash $52.25 + open coins $4.07 (started $100.00)
+- Account value: $55.68 (-44.3%) = cash $52.25 + open coins $3.43 (started $100.00)
 - Closed trades: 75 | wins 18 | open 1
 - Profit: -$44.42 | average win +$6.50 | average loss -$2.83
 - Profit without the single best trade: -$57.06
@@ -12,7 +12,7 @@ Updated 2026-12-07 09:15 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| DOOM | 12-07 08:45 | $3.33 | +23% |
+| DOOM | 12-07 08:45 | $3.33 | +3% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -69,7 +69,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1162 | -19% | -36% | +1544% | -69% | -62% | -86% |
+| skip: under … FOMO traders | 1162 | -20% | -36% | +1544% | -69% | -62% | -86% |
 | skip: only … top traders still holding | 1115 | -38% | -66% | -54% | -80% | -56% | -88% |
 | skip: top traders already selling | 901 | -24% | -44% | -47% | -70% | -60% | -80% |
 | skip: coin is … min old | 629 | -5% | -10% | -15% | -26% | -25% | -53% |
