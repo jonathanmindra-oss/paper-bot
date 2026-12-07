@@ -3258,3 +3258,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T14:45:33Z,2026-12-07T14:45:22Z,CATOSHI,C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump,soltracker,12.57,92.83,17264,no,1.726e-05,0,skip,tracker fail: top10 50%
 2026-12-07T14:45:33Z,2026-12-07T14:45:22Z,Xiaobai,8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF,jup_trend+soltracker,6.424,90.27,15022,no,1.502e-05,0,BOUGHT,
 2026-12-07T14:45:33Z,2026-12-07T14:45:22Z,PawsAI,9XSHiQSmei9Fw7EVkgUhJagnsvPopQkC1JLU4ueNpump,soltracker,13.14,77.78,9411,no,9.411e-06,0,skip,"market cap $9,411 outside range"
+2026-12-07T14:50:32Z,2026-12-07T14:50:22Z,PumpFrog,ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump,jup_trend,758.9,,1999731,yes,,,skip,already graduated
