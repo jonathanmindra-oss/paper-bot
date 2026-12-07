@@ -2929,3 +2929,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T01:05:32Z,2026-12-07T01:05:19Z,SANTA,EP6fR314fTFNiGL7cUWN1zrqtGNBmuyN7R1EUGkcrRQA,soltracker,8.842,74.95,5470,no,5.469e-06,0,skip,"market cap $5,470 outside range"
 2026-12-07T01:15:31Z,2026-12-07T01:15:19Z,Drug,8z7avwNKBG9Sfq4SpQ1DW1phY9eVUWx2HgHuJ64ehmf,copytop,102.7,,1426,yes,,,skip,already graduated
 2026-12-07T01:20:29Z,2026-12-07T01:20:19Z,BITCOINER,TZWW19LeGqoZmUoXL7MaZTAL8RU55zzvAdn3rXwETCH,jup_trend,13.94,,13142,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T01:25:33Z,2026-12-07T01:25:23Z,CATANA,GmbC2HgWpHpq9SHnmEXZNT5e1zgcU9oASDqbAkGTpump,jup_trend,1.125e+06,,46819,yes,,,skip,already graduated
