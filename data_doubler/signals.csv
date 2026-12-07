@@ -3023,3 +3023,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T04:25:33Z,2026-12-07T04:25:18Z,MRV,8S4KthP6m4vabLaMRA5zAghevJaFBNXsrZsZHWg1pump,copytop,148.7,,1722,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T04:30:38Z,2026-12-07T04:30:25Z,BTC,W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH,copytop,6.965e+04,,3194,yes,,,skip,already graduated
 2026-12-07T04:30:38Z,2026-12-07T04:30:25Z,NEO,8fdBKZq7wo9fJbsZEZhq6omCgvKzLt97HY9XaGgqpump,jup_trend,5.824e+05,,16687,yes,,,skip,already graduated
+2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,Jesus,2wEszF5kfm1bSS4Qf889h1m817zp3bXAzZzgTvZupump,copytop,147.4,,1721,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,BITCOINER,BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump,copytop,153.3,,1177,yes,,,skip,already graduated
+2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,hoss,4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump,jup_trend,20.76,,34605,yes,,,skip,already graduated
+2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,wealth,GFRxeCdpomjJaYQEuwPDAPghyBD3H9zqnWY2HJPjpump,jup_trend,1.099e+06,,56789,yes,,,skip,already graduated
+2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,REX,CmQJNJ185pjzQoebPbcqZu1kTykHxJbn4gER1Af7pump,jup_trend,2.391e+05,,50277,yes,,,skip,already graduated
