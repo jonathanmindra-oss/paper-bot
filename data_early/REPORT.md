@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 14:30 UTC. Fake money only.
+Updated 2026-12-07 14:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $52.43 (-47.6%) = cash $48.64 + open coins $3.79 (started $100.00)
+- Account value: $53.31 (-46.7%) = cash $48.64 + open coins $4.67 (started $100.00)
 - Closed trades: 77 | wins 18 | open 1
 - Profit: -$48.12 | average win +$6.50 | average loss -$2.80
 - Profit without the single best trade: -$60.76
@@ -12,7 +12,7 @@ Updated 2026-12-07 14:30 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| HASH | 12-07 14:10 | $3.24 | +17% |
+| HASH | 12-07 14:10 | $3.24 | +45% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-07 14:30 UTC. Fake money only.
 | 12-07 09:55 | DOOM | -$1.55 | stop loss (-46%) |
 | 12-07 14:20 | BASALT | -$2.15 | stop loss (-66%) |
 
-**Alert scorecard** (3618 FOMO alerts logged, 78 bought; 1201 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (3622 FOMO alerts logged, 78 bought; 1201 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1201 | -20% | -35% | +1460% | -69% | -59% | -86% |
-| skip: only … top traders still holding | 1171 | -39% | -68% | -53% | -80% | -48% | -88% |
+| skip: under … FOMO traders | 1201 | -20% | -35% | +1458% | -69% | -59% | -86% |
+| skip: only … top traders still holding | 1174 | -39% | -68% | -53% | -80% | -48% | -88% |
 | skip: top traders already selling | 921 | -23% | -43% | -47% | -70% | -60% | -80% |
-| skip: coin is … min old | 659 | -5% | -10% | -15% | -25% | -26% | -53% |
+| skip: coin is … min old | 660 | -5% | -10% | -15% | -25% | -26% | -53% |
 | skip: market cap $… outside range | 356 | -4% | -2% | -4% | -3% | -21% | -15% |
 | skip: liquidity only $… | 168 | +36% | -100% | -43% | -100% | -24% | -95% |
 | skip: top traders only bought $… | 122 | -16% | -4% | -15% | -8% | -25% | -26% |
