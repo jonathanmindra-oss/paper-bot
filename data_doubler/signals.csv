@@ -3130,3 +3130,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T08:05:23Z,2026-12-07T08:05:16Z,TERELAC,3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump,jup_trend,281.2,,139161,yes,,,skip,already graduated
 2026-12-07T08:05:23Z,2026-12-07T08:05:16Z,Bunkcard,HfDxB8dNHYkxvErseqguTugvsBg4Xuicw3N1S4Qwpump,soltracker,16.2,84.16,20478,no,,,skip,no DEX Screener price yet
 2026-12-07T08:05:23Z,2026-12-07T08:05:16Z,APE,F4bi1wwFRmQfPrDa6UrMQipEXXPDMBvMaf3YCsXCpump,soltracker,4.265,74.67,3393,no,3.392e-06,0,skip,"market cap $3,393 outside range"
+2026-12-07T08:15:35Z,2026-12-07T08:15:22Z,QTC,7uLdfeHRe7bb9JbPJpMmQ6LD8bZiBED6HjWLR63Apump,copytop,166.4,,1721,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
