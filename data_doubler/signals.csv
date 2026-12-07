@@ -2995,3 +2995,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T03:20:32Z,2026-12-07T03:20:19Z,KOLFILES,8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump,soltracker,10.42,87.79,15064,no,1.506e-05,0,BOUGHT,
 2026-12-07T03:20:32Z,2026-12-07T03:20:19Z,FEAR,AiAHAb8Rqt433a5kWZd7EzLbdSRKGfxXKFxskWfdpump,soltracker,18.28,84.09,2069,no,2.068e-06,0,skip,"market cap $2,069 outside range"
 2026-12-07T03:25:30Z,2026-12-07T03:25:18Z,TARO,6MFiqqkS4MUwmkoa8sj5UJcFzJGVxHD1yEpoyRRUdoge,jup_trend,3.703e+05,,32321,yes,,,skip,already graduated
+2026-12-07T03:30:34Z,2026-12-07T03:30:22Z,Jesus,CdtvLrCU1T4Yia8gZffrPvdAFFuF3xhqtQUpXQEjpump,copytop,137.1,,1107,yes,,,skip,already graduated
+2026-12-07T03:30:34Z,2026-12-07T03:30:22Z,BOB,7DWRAaAecR2bhPRUjg7VN6XqoXpRYCRqsq7W6t2Vpump,jup_trend,2.585e+05,,7476,yes,,,skip,already graduated
