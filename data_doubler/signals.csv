@@ -3308,3 +3308,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T16:45:32Z,2026-12-07T16:45:22Z,sat,E7Y83cR2feYs6nC8bDxpRAD2T2Wb3LDkAtMGrCBXpump,jup_trend,7.253,,8789,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T16:50:30Z,2026-12-07T16:50:20Z,SHRINCS,BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T,jup_trend,25.91,,32085,yes,,,skip,already graduated
 2026-12-07T16:50:30Z,2026-12-07T16:50:20Z,XBT,DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk,jup_trend,4.954,,26491,yes,,,skip,already graduated
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,BOBO,6ssUhLGb94pZf8AYbsnkBUFobL7gREkB7572JHXhm2oW,soltracker,26.71,78.95,9447,no,,,skip,coin is 27 min old
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,Clavicular,9YN2nYcFThySWiZdW9BjMf9R1tS6qZ3QchSwQiPhpump,soltracker,4.588,69.68,7034,no,,,skip,bonding curve only 69.68%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,BACKPAY,556AxSrC9uSZYw8NXXsoftXdVtVbxf5DfaVc2FTHpump,soltracker,4.788,66.25,6372,no,,,skip,bonding curve only 66.25%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,TRELLIS,6NYm9CNnsDpxncZuX9LDmegq2aBBrw2o4jjbUhNipump,soltracker,4.621,56.87,6479,no,,,skip,bonding curve only 56.87%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,OFC,4H79c1KrqAHq9RCXWer59az8NGLxTejcyLxqT7Copump,soltracker,18.04,52.01,4344,no,,,skip,bonding curve only 52.01%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,LIFE,ELCkRvT3bP4r4mw9stSFhZoFLGWFARpm7hcZksqdpump,soltracker,2.888,50.83,2095,no,,,skip,bonding curve only 50.83%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,Vincent,BFwRP4a19Akb71ny5KgGsSk91x1VnoxbEVty775Kpump,soltracker,7.188,50.18,4227,no,,,skip,bonding curve only 50.18%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,jewdog,A1jq8HgaX5ghS7uVVDzB4yXYGjrGUsPvmDD8nxCipump,soltracker,3.021,48.98,6957,no,,,skip,bonding curve only 48.98%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,SAT,7rQA1XEjX7ko5v4296auSaDU2nPtpNg2PHeQizRpoY3j,soltracker,27.17,45.2,6131,no,,,skip,bonding curve only 45.2%
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,NUREMBERG,7R3RnGmpV9mZXwSyHyKN5LEddiZRmGsYrAZPgDJqpump,jup_trend,3.406e+04,,4934,yes,,,skip,already graduated
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,MotoMoto,7mQ33vd1un2dN2sAv5U6PxMJcx8HERSVKpMY7asrpump,soltracker,2.397,91.84,8586,no,8.586e-06,0,skip,"market cap $8,586 outside range"
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,Slap,A6pKoPtSEnZzCDdmW8JAhn1JgegeamBz3LPn6Mqmpump,soltracker,9.597,87.55,13874,no,1.387e-05,0,BOUGHT,
+2026-12-07T16:55:28Z,2026-12-07T16:55:20Z,FOLDED,EJN8APJy9dN1De1eKqmJ6oznFCenQDcqHj97RbYpump,soltracker,1.93,85.46,12977,no,1.297e-05,0,skip,tracker fail: top10 62%; snipers 46%; risk 10/10
