@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-07 20:50 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-07 20:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $15.04 (-85.0%) = cash $13.04 + open coins $2.00 (started $100.00)
-- Closed trades: 100 | wins 17 | win rate 17% | open 1
-- Profit: -$84.96 | average win +$5.67 | average loss -$2.18
-- How trades ended: stop loss 81, take profit 16, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| BABYGRINCH | 12-07 20:45 | $2.00 | +1% | [DEX](https://dexscreener.com/solana/BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump) |
+- Account value: $17.00 (-83.0%) = cash $17.00 + open coins $0.00 (started $100.00)
+- Closed trades: 101 | wins 18 | win rate 18% | open 0
+- Profit: -$83.00 | average win +$5.46 | average loss -$2.18
+- How trades ended: stop loss 81, take profit 17, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-06 22:00 | LATTICE | -$1.04 | stop loss (-51%) | [DEX](https://dexscreener.com/solana/DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump) |
 | 12-06 22:10 | bottom | -$1.56 | stop loss (-78%) | [DEX](https://dexscreener.com/solana/GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump) |
 | 12-06 23:05 | IRL | -$1.27 | stop loss (-63%) | [DEX](https://dexscreener.com/solana/4bXhhyhx3ZfYSbNKDyosckQwmucBAErUNYznW4GihZNw) |
 | 12-07 00:45 | quant  | -$1.03 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/A1yQmTwNfJ8mPuxiSY31KKor1gD46iUEgdRtXSxbpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-07 20:50 UTC. Fake money only. Buys coins the tracker just logge
 | 12-07 14:50 | Xiaobai | -$1.13 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF) |
 | 12-07 17:15 | Slap | -$0.94 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/A6pKoPtSEnZzCDdmW8JAhn1JgegeamBz3LPn6Mqmpump) |
 | 12-07 17:35 | SHIP | -$0.93 | stop loss (-45%) | [DEX](https://dexscreener.com/solana/CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump) |
+| 12-07 20:55 | BABYGRINCH | +$1.96 | take profit (+102%) | [DEX](https://dexscreener.com/solana/BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.

@@ -3420,3 +3420,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T20:45:32Z,2026-12-07T20:45:24Z,Shrek,bykrhkExmjWco2mFxKGX3XPmPVaZB9JJp9MkRe8pump,jup_trend,1.397e+05,,21333,yes,,,skip,already graduated
 2026-12-07T20:45:32Z,2026-12-07T20:45:24Z,BABYGRINCH,BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump,soltracker,2.824,86.47,12830,no,1.282e-05,0,BOUGHT,
 2026-12-07T20:45:32Z,2026-12-07T20:45:24Z,MCGA,HraBQ6crdwnRXKcJsCEmd8hCiPFd3yTa62hsRJrPpump,soltracker,2.924,75.22,6205,no,6.204e-06,0,skip,"market cap $6,205 outside range"
+2026-12-07T20:55:31Z,2026-12-07T20:55:21Z,MIAOMIAO,DD31NzN4FrxkN8gLaMLNSJzgBm3BBuaTRqhBNiXrpump,jup_trend,6.866,,19863,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
