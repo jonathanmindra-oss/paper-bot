@@ -3046,3 +3046,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,miracle,BiQsuSW467RuLHE4J5etMcf9LRn9MRMimNqPDfHQpump,soltracker,19.78,79.34,10001,no,1e-05,0,skip,"market cap $10,001 outside range"
 2026-12-07T04:55:31Z,2026-12-07T04:55:16Z,Jesus,ADdBjEamAwUaeEbyt1jjPxij1d5v74ynhLJ3LKrppump,copytop,150.7,,1120,yes,,,skip,already graduated
 2026-12-07T04:55:31Z,2026-12-07T04:55:16Z,JENSEN,49Qaevu8iQk5xYhiUyHozVmAa9VQeqy9gW8fDc6npump,copytop,151.6,,1726,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T05:05:34Z,2026-12-07T05:05:22Z,QTC,2xHFp7h26rxs7SbjKZjYtf8MJhgMe7kekCUGWyTipump,copytop,147,,1726,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T05:05:34Z,2026-12-07T05:05:22Z,QTC,Aot6LkfQUuzACgBsRSMjrDgxmEhzUc7NxDcZGY9vpump,copytop,150.5,,1732,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T05:05:34Z,2026-12-07T05:05:22Z,Miracle,7xeTJSZNQVB6oCbGb6UDozfRwiXRbzPs4tQKkLevpump,jup_trend,9.338,,37678,yes,,,skip,already graduated
