@@ -3229,3 +3229,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T13:55:28Z,2026-12-07T13:55:18Z,MINTED,GTgjABt7mPcWJ14SLuFDdaCn6Wf7rALo8zyzhjpHpump,jup_trend,137,,21193,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T14:00:43Z,2026-12-07T14:00:33Z,HASH,2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump,jup_trend,48.04,,9918,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T14:05:29Z,2026-12-07T14:05:24Z,COLA,CoLAyH8CRuBLyr2BRDozka3dJ5XH97BSa6WpZL9NAqWL,jup_trend,3.325e+05,,92818,yes,,,skip,already graduated
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,BITCOINER,4tZSZGzFNnrTXs3VX8vVC8RqJ7byRfTTX9yrFo1wpump,soltracker,309.2,54.54,4828,no,,,skip,bonding curve only 54.54%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,ballsmith,qRiwzcHg9XtQkEeH12XfzuR95soEi3m23Q4wg23pump,soltracker,220.3,53.1,4799,no,,,skip,bonding curve only 53.1%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,ASND,F1sjSkpVmmn59oUTZNDT7EtnoL4D1AzovdUFkj7Xpump,soltracker,97.79,51.64,4527,no,,,skip,bonding curve only 51.64%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,BABY,7wfGwUauZx4sxoHQhT9ecEWZ2mxfTRMdSBfKD6nApump,soltracker,440.7,50.21,4616,no,,,skip,bonding curve only 50.21%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,PROF,HJdfKYdpKuyM7EjeK128esGD1XnzTnrkQCwJajTXpump,soltracker,155.3,45.89,3824,no,,,skip,bonding curve only 45.89%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,University,Gp7boaRdAFNtBSfThEiiaLYBxGYWxxKBivXiw89hpump,soltracker,381.7,44.37,5553,no,,,skip,bonding curve only 44.37%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,KNTA,4LLC1vUXkZdqTGmoW8eh6eLvkM99PHaXTRKAeXxkinta,soltracker,96.38,44.26,10238,no,,,skip,bonding curve only 44.26%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,GROKTORA,4R3MhG6MqZpctF6z6g8N96FkUbqeHGqu9eiS8aXDpump,soltracker,873.6,43.05,3585,no,,,skip,bonding curve only 43.05%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,BAGCARD,8TSVjDkvLXFnUi59dDvatMyeMEbeRuAh1b59DfZxpump,soltracker,155.8,42.72,3290,no,,,skip,bonding curve only 42.72%
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,BASALT,9mx55thYawijZRJchDxT8WtdUrEbDBbt9Uw4vKkH7Z7C,jup_trend,10.66,,36472,yes,,,skip,already graduated
+2026-12-07T14:10:39Z,2026-12-07T14:10:25Z,EWZ,EWZzCki1igp2y73UyUM4RCG4QUVMQAtnrQUVNaDHzDxJ,jup_trend,1.507e+05,,62051,yes,,,skip,already graduated
