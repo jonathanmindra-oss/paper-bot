@@ -1,22 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 09:50 UTC. Fake money only.
+Updated 2026-12-07 09:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $54.56 (-45.4%) = cash $52.25 + open coins $2.31 (started $100.00)
-- Closed trades: 75 | wins 18 | open 1
-- Profit: -$44.42 | average win +$6.50 | average loss -$2.83
-- Profit without the single best trade: -$57.06
-- How trades ended: stop loss 57, take profit 18
-
-| Holding | Bought (UTC) | In | Now |
-|---|---|---|---|
-| DOOM | 12-07 08:45 | $3.33 | -30% |
+- Account value: $54.03 (-46.0%) = cash $54.03 + open coins $0.00 (started $100.00)
+- Closed trades: 76 | wins 18 | open 0
+- Profit: -$45.97 | average win +$6.50 | average loss -$2.81
+- Profit without the single best trade: -$58.61
+- How trades ended: stop loss 58, take profit 18
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-06 16:10 | FAIR | -$1.73 | stop loss (-44%) |
 | 12-06 17:15 | ELEPHANT | +$3.95 | take profit (+110%) |
 | 12-06 18:50 | abcdef | -$2.34 | stop loss (-58%) |
 | 12-06 19:10 | CAT | -$2.52 | stop loss (-65%) |
@@ -26,8 +21,9 @@ Updated 2026-12-07 09:50 UTC. Fake money only.
 | 12-07 00:40 | 👍 | -$2.80 | stop loss (-75%) |
 | 12-07 05:55 | Singularity | -$1.69 | stop loss (-47%) |
 | 12-07 07:40 | GOON | -$1.41 | stop loss (-40%) |
+| 12-07 09:55 | DOOM | -$1.55 | stop loss (-46%) |
 
-**Alert scorecard** (3500 FOMO alerts logged, 76 bought; 1166 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (3501 FOMO alerts logged, 76 bought; 1167 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,8 +65,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1166 | -20% | -36% | +1537% | -69% | -62% | -86% |
-| skip: only … top traders still holding | 1116 | -38% | -66% | -54% | -80% | -56% | -88% |
+| skip: under … FOMO traders | 1167 | -20% | -36% | +1537% | -69% | -62% | -86% |
+| skip: only … top traders still holding | 1117 | -38% | -66% | -54% | -80% | -56% | -88% |
 | skip: top traders already selling | 901 | -24% | -44% | -47% | -70% | -60% | -80% |
 | skip: coin is … min old | 630 | -5% | -10% | -15% | -26% | -25% | -53% |
 | skip: market cap $… outside range | 353 | -4% | -2% | -4% | -4% | -22% | -16% |
