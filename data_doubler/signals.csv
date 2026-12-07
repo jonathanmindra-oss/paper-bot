@@ -3028,3 +3028,19 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,hoss,4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump,jup_trend,20.76,,34605,yes,,,skip,already graduated
 2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,wealth,GFRxeCdpomjJaYQEuwPDAPghyBD3H9zqnWY2HJPjpump,jup_trend,1.099e+06,,56789,yes,,,skip,already graduated
 2026-12-07T04:45:35Z,2026-12-07T04:45:23Z,REX,CmQJNJ185pjzQoebPbcqZu1kTykHxJbn4gER1Af7pump,jup_trend,2.391e+05,,50277,yes,,,skip,already graduated
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,abc,77mKp3e1pYjrDEFSpvrSxZWscabnskBiNArxCW9QPe4D,copytop,153.1,,2852,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,BITCAT,NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs,copytop,154.6,,2049,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,WADDLE,ofr6KDP2FNaeEgyDcJx5xzwCNxJYTxpRReHY6f2pump,soltracker,14.29,65.57,9223,no,,,skip,bonding curve only 65.57%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,DIRECTOR,FzdcekCdVh7Bkdfd1WWYjzvkaYofk8M9ma43D1Hpump,soltracker,32.13,64.94,11899,no,,,skip,bonding curve only 64.94%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,TITCOIN,DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG,soltracker,28.79,64.19,9945,no,,,skip,bonding curve only 64.19%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,Next,8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump,soltracker,6.79,60.62,10131,no,,,skip,bonding curve only 60.62%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,SIRIUS,Cs3Y58WLZyMi3eP5rECiMqvoiJ4fxk7SqPNwytA8ETCH,soltracker,19.03,46.94,5157,no,,,skip,bonding curve only 46.94%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,AAMC,PVqmSiJa5rAUwFWrSTDgTsSHo7zYBTWvSYbrZTppump,soltracker,10.83,42.45,7791,no,,,skip,bonding curve only 42.45%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,goku coin,9oC1wzdECT3A2TeJcsa8CovczgyaCo8thuWMkrXMpump,soltracker,61.26,41.36,3575,no,,,skip,bonding curve only 41.36%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,AMC,HhaY3K8WRniHsyKQizNiv8252i2mXKuaFoQC9bEMpump,jup_trend,15.56,,53549,yes,,,skip,already graduated
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,CAKE,DAemPFNc3RtibBDKkUA4eL2Ns11q9VRdbpptmqm8DGqN,jup_trend,1.026e+05,,27237,yes,,,skip,already graduated
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,AMC,GpTEmPGmgx9HDThCR44xMyJoXZkDYtzTkPs5zAY7YDcY,jup_trend,1.215e+05,,8242,yes,,,skip,already graduated
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,FISHBILL,9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump,soltracker,13.06,94.88,19252,no,1.925e-05,0,skip,tracker fail: top10 75%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,AMC,23vYjCuSpGw9Jg7C7ufvGJA7SquXo6CHzuaLjtuspump,soltracker,5.878,92.37,17026,no,1.702e-05,0,skip,tracker fail: top10 64%; dev 11%
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,Nutti,CFr4sdbzUjaj16kbH6Xj1FtdYfFBh31imW9smDUupump,soltracker,4.045,83.61,11694,no,1.169e-05,0,skip,"market cap $11,694 outside range"
+2026-12-07T04:50:38Z,2026-12-07T04:50:25Z,miracle,BiQsuSW467RuLHE4J5etMcf9LRn9MRMimNqPDfHQpump,soltracker,19.78,79.34,10001,no,1e-05,0,skip,"market cap $10,001 outside range"
