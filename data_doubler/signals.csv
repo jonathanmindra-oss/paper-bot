@@ -3185,3 +3185,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T10:10:30Z,2026-12-07T10:10:17Z,PSYOP,AaBt5bHNvrM5aLR8gfDEHwBTtTHZiPbre251UVGwpump,copytop,3.217e+04,,12255,yes,,,skip,already graduated
 2026-12-07T10:10:30Z,2026-12-07T10:10:17Z,MINER,64jNFbK3axFcAhA6e1AbmuCK5oD1N3KWcs1rFeb8ETCH,copytop,89.24,,4028,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T10:15:23Z,2026-12-07T10:15:18Z,🎒,HMaJxXp3Ja81jSwigF6zGaMt79hNZuczrw6i7LjTbonk,jup_trend,7.485e+05,,173166,yes,,,skip,already graduated
+2026-12-07T10:20:35Z,2026-12-07T10:20:21Z,GTA 7 VII,6aVcx69CQw2saSDDmAAhQ7BDyZDoW1LzmTGAvPqgWzeQ,soltracker,107.5,90.47,15825,no,,,skip,coin is 108 min old
+2026-12-07T10:20:35Z,2026-12-07T10:20:21Z,ZEC,6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump,jup_trend,13.92,,12757,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
