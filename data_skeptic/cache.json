@@ -135,6 +135,23 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "2QnRcoLr15fQjJpq5DDrvH3QDWP4Vo62S4yTjaWypump": {
+   "bundler_pct": "2.61",
+   "buys": "123",
+   "unique_buyers": "73",
+   "unique_ratio": "0.593",
+   "buy_cv": "2.2",
+   "same_size_share": "0.106",
+   "dev_wallet": "BoEVpctnMRtB7XhaJ99gNRGhP88HojtPvJ76BwX1gUwQ",
+   "dev_coins": "95",
+   "dev_rugs": "0",
+   "sniper_pct": "7.82",
+   "insider_pct": "0",
+   "t": "2026-12-07T06:30:37Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -177,26 +194,14 @@
    "t": "2026-12-07T05:55:27Z",
    "coins": 0,
    "rugs": 0
+  },
+  "BoEVpctnMRtB7XhaJ99gNRGhP88HojtPvJ76BwX1gUwQ": {
+   "t": "2026-12-07T06:30:37Z",
+   "coins": 95,
+   "rugs": 0
   }
  },
  "watch": {
-  "4bXhhyhx3ZfYSbNKDyosckQwmucBAErUNYznW4GihZNw|2.101e-05|2026-12-06T22:55:33Z": {
-   "t": "2026-12-06T22:55:33Z",
-   "hits": [
-    [
-     "one_candle",
-     "one-candle launch: 66% of the rise from launch happened in the first 2 min (over 60%)"
-    ]
-   ],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-06T22:49:26Z",
-    "launch_pool": "pumpfun:7GotocqNqbQcZy1yzbNuij1NNwiK8uSaY9TUuinJSg9r",
-    "launch_price": "4.32658e-06",
-    "price_2m": "1.5349e-05",
-    "one_candle_share": "0.661"
-   }
-  },
   "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump|2.447e-05|2026-12-06T23:40:18Z": {
    "t": "2026-12-06T23:40:18Z",
    "hits": [],
@@ -318,6 +323,23 @@
     "launch_price": "1.77151e-06",
     "price_2m": "4.45484e-06",
     "one_candle_share": "0.232"
+   }
+  },
+  "2QnRcoLr15fQjJpq5DDrvH3QDWP4Vo62S4yTjaWypump|1.396e-05|2026-12-07T06:30:37Z": {
+   "t": "2026-12-07T06:30:37Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 100% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-07T06:26:49Z",
+    "launch_pool": "pumpfun:2MAr85XUeviHqXZbi4uPDxbS2fd1gGwrZjBeZp8uHmkV",
+    "launch_price": "3.57781e-06",
+    "price_2m": "1.3947e-05",
+    "one_candle_share": "0.999"
    }
   }
  }
