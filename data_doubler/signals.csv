@@ -2949,3 +2949,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T01:45:34Z,2026-12-07T01:45:21Z,LIFT,64tHAhLRANfe2YPiq4nRcsgpdP5zG9M7oigxhQ3Hpump,jup_trend,65.29,,112427,yes,,,skip,already graduated
 2026-12-07T01:50:32Z,2026-12-07T01:50:22Z,CLITCOIN,3FVnFu6iP6wUPm6tYC6JramquyYT5nwyCdi99w6kJ8du,jup_trend,11.1,,36092,yes,,,skip,already graduated
 2026-12-07T02:05:28Z,2026-12-07T02:05:18Z,0xB00B5,97fna2V4jJbVmKsTcqNp7nkDaduse94u1R458Lf1pump,jup_trend,4.223,,27566,yes,,,skip,already graduated
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,ADAMTOSHI,ZRwAfoMvG82gwEAeB9fEPkYJuRHX4m4TcYpA9agpump,soltracker,32.06,85.3,10231,no,,,skip,coin is 32 min old
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,TIT,6Wi1ZcVRVEx1DGY4otduFB4wuSUjBP3ywwxfDCXNpump,soltracker,2.507,66.62,9373,no,,,skip,bonding curve only 66.62%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,JENSEN,AyGBxgiXGNHQxcJDdrrVAGRXqyH7YizfoFw6was3pump,soltracker,4.241,60.17,5552,no,,,skip,bonding curve only 60.17%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,RUNES,28YYuR7MW23u9LGe5uBznNo1NAjr2w5HMcDzCkMCpump,soltracker,28.97,60.12,6749,no,,,skip,bonding curve only 60.12%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,UEI,EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie,soltracker,9.224,54.03,12692,no,,,skip,bonding curve only 54.03%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,Sirius,twYT1RW6xpW74VW5cBAx46uSTCFZk83vDUSsQ3df78p,soltracker,85.09,46.6,6286,no,,,skip,bonding curve only 46.6%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,QUANTARK,3APC35sVmSEm3SdMTXBM3jEeUgjbodEBPQyZwPJ2pump,soltracker,10.76,43.62,3747,no,,,skip,bonding curve only 43.62%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,LOSTBTC,DCm8dwPv6f6CK8FdQ5NMPLJbHjxyVPz7qcj4KPsDXnYW,soltracker,12.14,42.78,5776,no,,,skip,bonding curve only 42.78%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,0xb00b5,8jZDdefmGntrs2EakejeM1fVbsZvhHf1PDbds3jtpump,soltracker,5.191,40.17,2233,no,,,skip,bonding curve only 40.17%
+2026-12-07T02:10:35Z,2026-12-07T02:10:21Z,B00B5,H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump,jup_trend,12.02,,50916,yes,,,skip,already graduated
