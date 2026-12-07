@@ -2,30 +2,6 @@
  "coins": {},
  "devs": {},
  "watch": {
-  "9mx55thYawijZRJchDxT8WtdUrEbDBbt9Uw4vKkH7Z7C|2.636e-05|2026-12-07T14:05:20Z": {
-   "t": "2026-12-07T14:05:20Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-07T14:00:00Z",
-    "launch_pool": "pumpfun:F4HYmohfbG8YiVuQfViGBDGrfgaW58gaUATJRKuKqxmb",
-    "launch_price": "1.98711e-06",
-    "price_2m": "9.07562e-06",
-    "one_candle_share": "0.291"
-   }
-  },
-  "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH|3.848e-05|2026-12-07T14:10:22Z": {
-   "t": "2026-12-07T14:10:22Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-07T13:24:03Z",
-    "launch_pool": "pumpfun:Hjc6BtSE7n2AQgQWKvS7XvGQaTWF6Mn6JNDxk9YKFhxo",
-    "launch_price": "3.03484e-06",
-    "price_2m": "6.24168e-06",
-    "one_candle_share": "0.090"
-   }
-  },
   "8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF|1.502e-05|2026-12-07T14:45:33Z": {
    "t": "2026-12-07T14:45:33Z",
    "hits": [
@@ -191,6 +167,18 @@
     "launch_price": "1.83565e-06",
     "price_2m": "1.46643e-05",
     "one_candle_share": "1.168"
+   }
+  },
+  "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH|4.559e-05|2026-12-07T21:15:19Z": {
+   "t": "2026-12-07T21:15:19Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-06T23:04:57Z",
+    "launch_pool": "pumpfun:Cvf8KokLdrMbptZR21KvU3jattFiChz7GVRy7hr5jZZN",
+    "launch_price": "2.83165e-06",
+    "price_2m": "1.66743e-05",
+    "one_candle_share": "0.324"
    }
   }
  }
