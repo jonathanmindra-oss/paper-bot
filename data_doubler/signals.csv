@@ -3326,3 +3326,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T17:20:31Z,2026-12-07T17:20:21Z,SANTAHAT,4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru,jup_trend,4.376,,119853,yes,,,skip,already graduated
 2026-12-07T17:20:31Z,2026-12-07T17:20:21Z,SANTAHAT,Ho8bf9iF737bWKUCDnEaxGFpieBEdPauM3gEer1w2bez,jup_trend,3.91,,24140,yes,,,skip,already graduated
 2026-12-07T17:25:29Z,2026-12-07T17:25:19Z,RSH,9pkHttm5S5CGkMUyG3ASmGjiToGkDquthhW2DHbmpump,jup_trend,5.35,,32672,yes,,,skip,already graduated
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,Chadpepe,4nUpiNJi71sULnRAoajYB56hnVbiJu8npBFCFaXjpump,soltracker,31.62,71.92,6583,no,,,skip,bonding curve only 71.92%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,Nakamoto,8jaq5zdFmKRWa649M3HwJpM4h1QqH4SVYZjkU63Rpump,soltracker,10.67,57.24,8601,no,,,skip,bonding curve only 57.24%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,GIG,9vVUUwo53tZKqLWkGvYRpSLRMiRtBjzf3QjVv775Vdkw,soltracker,11.85,56.29,2661,no,,,skip,bonding curve only 56.29%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,ELONSAN,5e23KWthfRpqigJVYgNoTWYXw2eF3XM43eNoYbJxpump,soltracker,2.735,54.5,2597,no,,,skip,bonding curve only 54.5%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,SANTA,EPrpCi38iLYSp85LwcTdjRNs9TgjrfmzTyoGAAnDpump,soltracker,35.7,53.63,4572,no,,,skip,bonding curve only 53.63%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,kimiko,6vVCn9YtCuPAU4dvhxRbnNYUyVufYQt3sHDmqGJTbMB,soltracker,75.25,53.18,3994,no,,,skip,bonding curve only 53.18%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,BUTTHOLE,3UetNrY4rqcDXk5q9tA2HdwX2eMSUXP7nVmnJvG2pump,soltracker,4.135,48.59,4102,no,,,skip,bonding curve only 48.59%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,PRIVY,D4FX9wmUY7iYzMqGshUFHUvhqVwUzppXda4myLZFpump,soltracker,5.285,47.81,4727,no,,,skip,bonding curve only 47.81%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,SODL,GXNYG3PzcXFmxCN5VBQgDc3tHNbhvZZSSfFgJsuQe5bo,soltracker,263.5,41.39,5731,no,,,skip,bonding curve only 41.39%
+2026-12-07T17:30:44Z,2026-12-07T17:30:31Z,SHIP,CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump,soltracker,16.92,95.65,19546,no,1.954e-05,0,BOUGHT,
