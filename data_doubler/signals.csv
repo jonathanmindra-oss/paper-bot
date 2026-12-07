@@ -3133,3 +3133,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T08:15:35Z,2026-12-07T08:15:22Z,QTC,7uLdfeHRe7bb9JbPJpMmQ6LD8bZiBED6HjWLR63Apump,copytop,166.4,,1721,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T08:25:34Z,2026-12-07T08:25:21Z,CINEMA,GnveW1e17WhFshNYsjAhkYPuRSneQRqDuA5w1qVH482B,copytop,1.35e+05,,17203,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-07T08:25:34Z,2026-12-07T08:25:21Z,QTC,Fk194TgAtMZvMnjXPUZ3K6USxTkzfYtWAJn9njEcpump,copytop,175.2,,1751,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,Next,DkRYK3Gv9AfF1AQzqeRKvusodQhkMkv9ErEskHwCpump,copytop,165.8,,1719,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,EKitty,C1EbqAsq6GmV6BwYeUMTesUgsmckutejdk8jYiBVpump,copytop,5772,,3485,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-07T08:35:28Z,2026-12-07T08:35:15Z,Next,Bt1wy1gi66UMh4NCyfRm5tuuPaBob7VvKVVBdGUNpump,copytop,167.5,,1718,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
