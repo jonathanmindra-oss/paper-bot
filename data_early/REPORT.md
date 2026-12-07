@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-07 07:20 UTC. Fake money only.
+Updated 2026-12-07 07:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-07 07:20 UTC. Fake money only.
 | 12-07 00:40 | 👍 | -$2.80 | stop loss (-75%) |
 | 12-07 05:55 | Singularity | -$1.69 | stop loss (-47%) |
 
-**Alert scorecard** (3470 FOMO alerts logged, 74 bought; 1145 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (3471 FOMO alerts logged, 74 bought; 1146 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 3185 | -16% | -31% | 26% | +45% | -18% |
+| 1 hour | 3186 | -16% | -31% | 26% | +45% | -18% |
 | 6 hours | 3047 | -36% | -55% | 19% | -32% | -36% |
-| 24 hours | 2608 | -42% | -73% | 12% | +9% | -44% |
+| 24 hours | 2609 | -42% | -73% | 12% | +9% | -44% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,37 +37,37 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 1239 | -14% | -23% | 27% |
+| 1 hour | Trending | 1240 | -14% | -23% | 27% |
 | 1 hour | Not trending | 1946 | -18% | -38% | 25% |
-| 1 hour | Graduated | 2513 | -9% | -18% | 30% |
+| 1 hour | Graduated | 2514 | -9% | -18% | 30% |
 | 1 hour | Still bonding | 672 | -44% | -100% | 11% |
 | 6 hours | Trending | 1190 | -32% | -46% | 19% |
 | 6 hours | Not trending | 1857 | -39% | -62% | 19% |
 | 6 hours | Graduated | 2423 | -29% | -40% | 22% |
 | 6 hours | Still bonding | 624 | -64% | -100% | 6% |
 | 24 hours | Trending | 989 | -35% | -66% | 13% |
-| 24 hours | Not trending | 1619 | -47% | -79% | 12% |
-| 24 hours | Graduated | 2090 | -36% | -62% | 14% |
+| 24 hours | Not trending | 1620 | -47% | -79% | 12% |
+| 24 hours | Graduated | 2091 | -36% | -62% | 14% |
 | 24 hours | Still bonding | 518 | -68% | -100% | 5% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 1251 | -9% | -16% | 32% |
+| 1 hour | Copycat | 1252 | -9% | -16% | 32% |
 | 1 hour | Not copycat | 1934 | -21% | -45% | 22% |
 | 6 hours | Copycat | 1205 | -29% | -37% | 23% |
 | 6 hours | Not copycat | 1842 | -41% | -69% | 16% |
 | 24 hours | Copycat | 1087 | -36% | -66% | 11% |
-| 24 hours | Not copycat | 1521 | -47% | -80% | 13% |
+| 24 hours | Not copycat | 1522 | -47% | -80% | 13% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1145 | -19% | -36% | +1572% | -70% | -62% | -86% |
+| skip: under … FOMO traders | 1146 | -19% | -36% | +1572% | -70% | -62% | -86% |
 | skip: only … top traders still holding | 1098 | -38% | -67% | -53% | -80% | -56% | -88% |
-| skip: top traders already selling | 900 | -24% | -44% | -46% | -69% | -60% | -80% |
+| skip: top traders already selling | 901 | -24% | -44% | -46% | -69% | -60% | -80% |
 | skip: coin is … min old | 626 | -5% | -10% | -15% | -25% | -25% | -53% |
 | skip: market cap $… outside range | 353 | -4% | -2% | -4% | -5% | -22% | -16% |
 | skip: liquidity only $… | 163 | +39% | -100% | -42% | -100% | -21% | -95% |
