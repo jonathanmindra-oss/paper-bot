@@ -1,11 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-07 20:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-07 20:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $15.04 (-85.0%) = cash $15.04 + open coins $0.00 (started $100.00)
-- Closed trades: 100 | wins 17 | win rate 17% | open 0
+- Account value: $15.01 (-85.0%) = cash $13.04 + open coins $1.97 (started $100.00)
+- Closed trades: 100 | wins 17 | win rate 17% | open 1
 - Profit: -$84.96 | average win +$5.67 | average loss -$2.18
 - How trades ended: stop loss 81, take profit 16, time limit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| BABYGRINCH | 12-07 20:45 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
