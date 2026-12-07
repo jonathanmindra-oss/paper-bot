@@ -3274,3 +3274,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-07T15:20:37Z,2026-12-07T15:20:24Z,Poppy,EPxEmYLT5FsTCa9FyJdYmuSAFmJSwzfuf6eqPPUzpump,soltracker,4.831,77.25,2924,no,2.924e-06,0,skip,"market cap $2,924 outside range"
 2026-12-07T15:25:30Z,2026-12-07T15:25:19Z,POPPY,BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump,jup_trend,3.633,,37774,yes,,,skip,already graduated
 2026-12-07T15:25:30Z,2026-12-07T15:25:19Z,BOBOHOOD,Brezy49cQhd5EkTBxYoif7KT6cKzRkpCatydsx8npump,jup_trend,1.686e+05,,34300,yes,,,skip,already graduated
+2026-12-07T15:30:36Z,2026-12-07T15:30:26Z,Poppy,6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8,jup_trend,14.82,,37314,yes,,,skip,already graduated
