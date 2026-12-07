@@ -27,7 +27,7 @@ Updated 2026-12-07 19:35 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 3520 | -17% | -31% | 26% | +41% | -19% |
+| 1 hour | 3524 | -17% | -31% | 26% | +41% | -19% |
 | 6 hours | 3300 | -37% | -55% | 19% | -33% | -37% |
 | 24 hours | 2820 | -41% | -74% | 12% | +0% | -42% |
 
@@ -37,10 +37,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 1380 | -13% | -22% | 27% |
-| 1 hour | Not trending | 2140 | -20% | -40% | 24% |
-| 1 hour | Graduated | 2765 | -9% | -18% | 30% |
-| 1 hour | Still bonding | 755 | -46% | -100% | 10% |
+| 1 hour | Trending | 1381 | -13% | -22% | 27% |
+| 1 hour | Not trending | 2143 | -20% | -40% | 24% |
+| 1 hour | Graduated | 2768 | -9% | -18% | 30% |
+| 1 hour | Still bonding | 756 | -46% | -100% | 10% |
 | 6 hours | Trending | 1291 | -32% | -45% | 19% |
 | 6 hours | Not trending | 2009 | -40% | -62% | 19% |
 | 6 hours | Graduated | 2594 | -29% | -40% | 22% |
@@ -54,8 +54,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 1396 | -8% | -17% | 32% |
-| 1 hour | Not copycat | 2124 | -23% | -45% | 21% |
+| 1 hour | Copycat | 1398 | -8% | -17% | 32% |
+| 1 hour | Not copycat | 2126 | -23% | -45% | 21% |
 | 6 hours | Copycat | 1282 | -27% | -36% | 24% |
 | 6 hours | Not copycat | 2018 | -43% | -70% | 15% |
 | 24 hours | Copycat | 1132 | -37% | -66% | 11% |
