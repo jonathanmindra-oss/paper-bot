@@ -3750,3 +3750,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,BONSAI,BVcroCAbz1vNwHZc1wYax3cNUDnZF3a7WT8q6aVFpump,soltracker,24.98,43.98,7001,no,,,skip,bonding curve only 43.98%
 2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,MEMPOOL,3qJCukJUiESY1wi9KTX8kSU1RLTAM54FTTDD1cXmfB7c,soltracker,18.33,43.65,6483,no,,,skip,bonding curve only 43.65%
 2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,TREEHORSE,gTbCCNV2iUmTsmizqNhihxsB3DMiRAXPhBY3anEpump,soltracker,6.988,80.96,10620,no,1.062e-05,0,skip,"market cap $10,620 outside range"
+2026-12-08T13:15:30Z,2026-12-08T13:15:20Z,BlackWhale,8y45AJzCUBSZL1UDFQRzCKovQBLQFudBrpPeg5yNpump,jup_trend,5.018e+05,,16621,yes,,,skip,already graduated
