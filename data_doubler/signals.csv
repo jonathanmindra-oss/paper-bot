@@ -3639,3 +3639,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T06:00:42Z,2026-12-08T06:00:30Z,Ötzi,5QdUkJCih6beZgRd5pHxcbZFPa4n64hJAohs3y8RPDVo,soltracker,15.43,72.63,7497,no,7.496e-06,0,skip,"market cap $7,497 outside range"
 2026-12-08T06:05:33Z,2026-12-08T06:05:23Z,YELLOW,ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump,jup_trend,8.006,,31690,yes,,,skip,already graduated
 2026-12-08T06:05:33Z,2026-12-08T06:05:23Z,CATMARIO,Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump,jup_trend,2.674e+04,,14221,yes,,,skip,already graduated
+2026-12-08T06:30:44Z,2026-12-08T06:30:30Z,ALM,D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ,soltracker,13.74,55.5,4838,no,,,skip,bonding curve only 55.5%
+2026-12-08T06:30:44Z,2026-12-08T06:30:30Z,Angel,J8g6rCpVX8CczgxRUKWpTZJWS3WJXG8AtMBSruVFpump,soltracker,199.3,54.57,4154,no,,,skip,bonding curve only 54.57%
+2026-12-08T06:30:44Z,2026-12-08T06:30:30Z,lockcoin,8MddWTdveSDaRvE9YCJp3uwN4YaYzymGM4FnfAv3pump,soltracker,7.503,76.28,9740,no,9.74e-06,0,skip,"market cap $9,740 outside range"
