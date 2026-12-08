@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-08 12:35 UTC. Fake money only.
+Updated 2026-12-08 12:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $62.11 (-37.9%) = cash $52.68 + open coins $9.43 (started $100.00)
+- Account value: $62.05 (-38.0%) = cash $52.68 + open coins $9.37 (started $100.00)
 - Closed trades: 92 | wins 24 | open 2
 - Profit: -$40.27 | average win +$6.03 | average loss -$2.72
 - Profit without the single best trade: -$52.91
@@ -13,7 +13,7 @@ Updated 2026-12-08 12:35 UTC. Fake money only.
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
 | TECH | 12-07 19:40 | $3.47 | +9% |
-| URANUS | 12-08 11:00 | $3.58 | +59% |
+| URANUS | 12-08 11:00 | $3.58 | +58% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -33,8 +33,8 @@ Updated 2026-12-08 12:35 UTC. Fake money only.
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 4001 | -19% | -31% | 25% | +33% | -20% |
-| 6 hours | 3934 | -37% | -56% | 19% | -34% | -37% |
-| 24 hours | 3279 | -39% | -74% | 13% | -1% | -39% |
+| 6 hours | 3938 | -37% | -56% | 19% | -34% | -37% |
+| 24 hours | 3280 | -39% | -74% | 13% | -1% | -39% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -47,13 +47,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Graduated | 3129 | -10% | -19% | 29% |
 | 1 hour | Still bonding | 872 | -50% | -100% | 10% |
 | 6 hours | Trending | 1553 | -31% | -45% | 20% |
-| 6 hours | Not trending | 2381 | -40% | -65% | 19% |
-| 6 hours | Graduated | 3087 | -29% | -41% | 23% |
-| 6 hours | Still bonding | 847 | -66% | -100% | 6% |
+| 6 hours | Not trending | 2385 | -40% | -65% | 19% |
+| 6 hours | Graduated | 3088 | -29% | -41% | 23% |
+| 6 hours | Still bonding | 850 | -66% | -100% | 6% |
 | 24 hours | Trending | 1277 | -30% | -67% | 14% |
-| 24 hours | Not trending | 2002 | -44% | -79% | 12% |
+| 24 hours | Not trending | 2003 | -44% | -79% | 12% |
 | 24 hours | Graduated | 2577 | -33% | -63% | 15% |
-| 24 hours | Still bonding | 702 | -60% | -100% | 6% |
+| 24 hours | Still bonding | 703 | -60% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
@@ -61,17 +61,17 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1572 | -9% | -17% | 32% |
 | 1 hour | Not copycat | 2429 | -25% | -44% | 21% |
-| 6 hours | Copycat | 1550 | -27% | -39% | 24% |
-| 6 hours | Not copycat | 2384 | -43% | -69% | 16% |
+| 6 hours | Copycat | 1551 | -27% | -39% | 24% |
+| 6 hours | Not copycat | 2387 | -43% | -69% | 16% |
 | 24 hours | Copycat | 1276 | -30% | -66% | 12% |
-| 24 hours | Not copycat | 2003 | -44% | -80% | 13% |
+| 24 hours | Not copycat | 2004 | -44% | -80% | 13% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1473 | -21% | -36% | +1167% | -69% | -60% | -86% |
-| skip: only … top traders still holding | 1385 | -40% | -68% | -54% | -80% | -48% | -88% |
+| skip: under … FOMO traders | 1473 | -21% | -36% | +1165% | -69% | -60% | -86% |
+| skip: only … top traders still holding | 1385 | -40% | -68% | -55% | -81% | -48% | -88% |
 | skip: top traders already selling | 1157 | -24% | -42% | -42% | -71% | -54% | -82% |
 | skip: coin is … min old | 788 | -5% | -9% | -17% | -26% | -25% | -53% |
 | skip: market cap $… outside range | 394 | -3% | -2% | -5% | -3% | -14% | -13% |
