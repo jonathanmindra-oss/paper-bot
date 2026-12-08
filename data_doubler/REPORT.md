@@ -1,11 +1,15 @@
 # Doubler paper bot
 
-Updated 2026-12-08 04:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 04:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $15.48 (-84.5%) = cash $15.48 + open coins $0.00 (started $100.00)
-- Closed trades: 105 | wins 19 | win rate 18% | open 0
+- Account value: $15.45 (-84.5%) = cash $13.48 + open coins $1.97 (started $100.00)
+- Closed trades: 105 | wins 19 | win rate 18% | open 1
 - Profit: -$84.52 | average win +$5.30 | average loss -$2.15
 - How trades ended: stop loss 84, take profit 18, time limit 3
+
+| Holding | Bought (UTC) | In | Now | Link |
+|---|---|---|---|---|
+| ELON-SAN | 12-08 04:20 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|

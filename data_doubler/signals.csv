@@ -3597,3 +3597,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T03:45:34Z,2026-12-08T03:45:21Z,NORMAL,9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump,soltracker,7.038,81.88,10328,no,1.032e-05,0,skip,"market cap $10,328 outside range"
 2026-12-08T04:00:42Z,2026-12-08T04:00:37Z,(.)(.),3VQFfxi7oKAXS6BARhSmUDbVqZrc1eU4rb5NoKQspump,jup_trend,4.251,,18644,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T04:00:42Z,2026-12-08T04:00:37Z,Asami,DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump,jup_trend,2.919e+04,,16951,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,runner,3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump,soltracker,31.34,94.02,19588,no,,,skip,coin is 31 min old
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,ELON-SAN,6wGH7Td8hxCS9vmzQj5UuNHtoTU4odZYkhkLFzJhpump,soltracker,7.903,71.87,6744,no,,,skip,bonding curve only 71.87%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,Jacksam,Ctd67UVDeiFSWcu7fT8hksayRNhmAUf64eG43GyApump,soltracker,3.019,71.12,12203,no,,,skip,bonding curve only 71.12%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,RUFLOON,FRGSyadiB9GH893qXTj67ynudeBWgzusJaeZJstzpump,soltracker,11.62,63.16,6136,no,,,skip,bonding curve only 63.16%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,27,FJiGVGqkgkQVVhBXQttPPNmkJhFJ2TjsstTxV86Bpump,soltracker,32.44,57.64,4879,no,,,skip,bonding curve only 57.64%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,fuck,2sZ7E1hMjrVzc5zJoToFbpyZVN71HuSGCZbq1uTd7oVe,soltracker,12.47,42.06,3187,no,,,skip,bonding curve only 42.06%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,MEMELIFE,7gEdspRqWj7URzKUcsWEoitnFxzm735KX61XY2iYpump,soltracker,5.719,40.68,2183,no,,,skip,bonding curve only 40.68%
+2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,ELON-SAN,3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump,jup_trend+soltracker,8.338,92.94,34927,no,3.492e-05,0,BOUGHT,
