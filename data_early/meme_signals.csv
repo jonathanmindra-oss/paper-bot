@@ -5737,3 +5737,5 @@ ev_3b594066331e75d1,2026-12-08T09:01:29Z,2026-12-08T09:05:15Z,HANUKKOIN,5NhmmBES
 ev_5e650f8430311c0f,2026-12-08T09:07:25Z,2026-12-08T09:10:19Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,2,1337,0,19129,1.99e-05,0,19900,skip: liquidity only $0,,,,yes,no,,no
 ev_2f43ecd255d6648e,2026-12-08T09:07:27Z,2026-12-08T09:10:19Z,Pikku,7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump,heat Coin_Master_1,3,3,5811,1564,90988,9.215e-05,20258,92159,skip: coin is 906 min old,,,,yes,yes,903,yes
 ev_513c063d70558aac,2026-12-08T09:08:13Z,2026-12-08T09:10:19Z,PFP,HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump,RVRR itsaejiaa,2,0,1622,1682,96374,8.817e-05,20281,88177,skip: only 0 top traders still holding,,,,yes,yes,40,no
+ev_df66e2a5f26a818f,2026-12-08T09:14:37Z,2026-12-08T09:15:19Z,PFP,HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump,RVRR itsaejiaa,2,1,1991,2029,65123,6.519e-05,17662,65200,skip: only 1 top traders still holding,,,,yes,yes,46,no
+ev_042058352a760223,2026-12-08T09:14:42Z,2026-12-08T09:15:19Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,1,2306,933,15707,1.534e-05,0,15344,skip: only 1 top traders still holding,,,,yes,no,,no
