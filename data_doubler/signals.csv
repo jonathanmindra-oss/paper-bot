@@ -3762,3 +3762,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T13:50:28Z,2026-12-08T13:50:25Z,PENGUINS,BpAtibYRbP89qSKj1ChzXruWeMqwMoo7AwqHMqeRFUQy,jup_trend,16.88,,14914,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T13:50:28Z,2026-12-08T13:50:25Z,FUN,8cn4JeRLiHTtfX6maZAsipGGyyZPdEcos3s2X3Hw3BS6,jup_trend,5.143e+05,,35373,yes,,,skip,already graduated
 2026-12-08T14:10:21Z,2026-12-08T14:10:18Z,Shitcoin,26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump,jup_trend,9.546,,39978,yes,,,skip,already graduated
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,fire,6MYNQANFzhWaBkTtLQiueWNmjwL4idZoEhMbiWwFpump,soltracker,26,66.95,5994,no,,,skip,bonding curve only 66.95%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,FREEHIRE,EU6fsqDx5mZTccN3hty6oSPKCdpvY6S4N9asvKNFpump,soltracker,3.843,63.48,7786,no,,,skip,bonding curve only 63.48%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,STRN,DkPZzESTJ5WzxTGAv9h8aqCZU5G9DCKaCujc4U9Xpump,soltracker,25.72,59.18,5289,no,,,skip,bonding curve only 59.18%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,Mittens,3dRCbS4e9VbMn3dYsJxwWz65THrDoTzbybNqhzyDpump,soltracker,21.35,56.44,4929,no,,,skip,bonding curve only 56.44%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,PENGUIN,BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi,soltracker,151.8,54.76,4681,no,,,skip,bonding curve only 54.76%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,Mosquito,FhNzKpU2qJkRRoBhh9s6bQRe6dqWH3tttoTWcxdwpump,soltracker,1313,52.24,4420,no,,,skip,bonding curve only 52.24%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,Jeje,Bpz3uBaP7RtP2y7p6v9L7pZfsiweqNEQZpD7p7rgpump,soltracker,241.2,46.55,3958,no,,,skip,bonding curve only 46.55%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,STICKLIT,mDmMJCh2M68yNDHpLLKbcX8qdCfavgfmmPNQz33pump,soltracker,8.128,94.04,16743,no,1.674e-05,0,skip,tracker fail: snipers 21%
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,SHT,6ni3Fcm3GwdnawJgsus3F35KHnPvVuFnLys9CLT82sPb,jup_trend+soltracker,10.08,93.04,16084,no,1.608e-05,0,BOUGHT,
+2026-12-08T14:15:28Z,2026-12-08T14:15:20Z,Duge,BmTLGEBZFdVgfAeJBUgArMbHmNDbRnsdpLGS1qK1pump,soltracker,2.611,81.75,10693,no,1.069e-05,0,skip,"market cap $10,693 outside range"
