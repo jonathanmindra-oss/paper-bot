@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-08 19:35 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 19:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $18.69 (-81.3%) = cash $15.10 + open coins $3.59 (started $100.00)
-- Closed trades: 113 | wins 22 | win rate 19% | open 1
-- Profit: -$82.90 | average win +$4.91 | average loss -$2.10
-- How trades ended: stop loss 89, take profit 21, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| SATOSHI | 12-08 19:15 | $2.00 | +81% | [DEX](https://dexscreener.com/solana/BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd) |
+- Account value: $21.59 (-78.4%) = cash $21.59 + open coins $0.00 (started $100.00)
+- Closed trades: 114 | wins 23 | win rate 20% | open 0
+- Profit: -$78.41 | average win +$4.89 | average loss -$2.10
+- How trades ended: stop loss 89, take profit 22, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-07 17:15 | Slap | -$0.94 | stop loss (-46%) | [DEX](https://dexscreener.com/solana/A6pKoPtSEnZzCDdmW8JAhn1JgegeamBz3LPn6Mqmpump) |
 | 12-07 17:35 | SHIP | -$0.93 | stop loss (-45%) | [DEX](https://dexscreener.com/solana/CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump) |
 | 12-07 20:55 | BABYGRINCH | +$1.96 | take profit (+102%) | [DEX](https://dexscreener.com/solana/BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump) |
 | 12-07 22:10 | MOTY | -$1.38 | stop loss (-68%) | [DEX](https://dexscreener.com/solana/BEnnp5gfsYsXN7Wtsb6sz4VifHadcDRfuUVe2WVxBwFk) |
@@ -27,6 +22,7 @@ Updated 2026-12-08 19:35 UTC. Fake money only. Buys coins the tracker just logge
 | 12-08 14:20 | SHT | -$1.39 | stop loss (-69%) | [DEX](https://dexscreener.com/solana/6ni3Fcm3GwdnawJgsus3F35KHnPvVuFnLys9CLT82sPb) |
 | 12-08 15:25 | ONEGIF | +$2.47 | take profit (+128%) | [DEX](https://dexscreener.com/solana/YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump) |
 | 12-08 19:30 | Jeje | -$0.84 | stop loss (-41%) | [DEX](https://dexscreener.com/solana/71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump) |
+| 12-08 19:40 | SATOSHI | +$4.49 | take profit (+231%) | [DEX](https://dexscreener.com/solana/BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd) |
 | 12-08 19:30 | SHRINCS | -$0.83 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
