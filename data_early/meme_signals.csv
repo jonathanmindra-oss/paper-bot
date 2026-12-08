@@ -6138,3 +6138,9 @@ ev_4b7a8d933a8327d0,2026-12-08T20:54:03Z,2026-12-08T20:55:48Z,Apple,7AKBp83ZbREV
 ev_d672aeb2a6d8d2b2,2026-12-08T20:54:13Z,2026-12-08T20:55:48Z,BITCOINER,CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH,dr_crypto_calls muly,3,2,3936,2199,138268,0.000302,53420,301522,skip: top traders already selling,,,,yes,yes,2630,no
 ev_5c4c2f4ebcd31d2f,2026-12-08T20:54:30Z,2026-12-08T21:00:26Z,Washington,7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu,,3,2,3819,805,81254,0.0001169,23547,116831,skip: under 1 FOMO traders,,,,yes,yes,1319,yes
 ev_178683d0805cb044,2026-12-08T20:57:37Z,2026-12-08T21:00:26Z,QUBIT,ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit,,5,3,9086,2100,81227,7.944e-05,21803,75581,skip: under 1 FOMO traders,,,,no,yes,87710,no
+ev_7acfe361d2d8211a,2026-12-08T20:59:33Z,2026-12-08T21:05:18Z,KEK,3J1MYQPC2VFPfwzshXLiKYwyUF5xo9xxzH1dNjpd62kF,1928 cometcalls,2,2,3194,0,152602,,,,skip: no DEX Screener price yet,,,,yes,yes,111814,no
+ev_7e8b27753d3b31f5,2026-12-08T21:00:41Z,2026-12-08T21:05:18Z,BRO,7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH,realred,2,2,466,0,28864,,,,skip: top traders only bought $466,,,,yes,yes,5436,no
+ev_ca504f7a750f440a,2026-12-08T21:01:13Z,2026-12-08T21:05:18Z,ZCAT,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,midmighty pointfarmcap,2,2,3147,2577,16911371,,,,skip: top traders already selling,,,,yes,no,,no
+ev_de78bc26f9965e85,2026-12-08T21:01:25Z,2026-12-08T21:05:18Z,STONK,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,deloochs pointfarmcap,3,2,1695,1315,56936030,,,,skip: top traders already selling,,,,yes,yes,,no
+ev_528ac47e6e86277c,2026-12-08T21:02:37Z,2026-12-08T21:05:18Z,Jeje,71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump,moon1185,4,2,2067,261,31015,,,,skip: no DEX Screener price yet,,,,no,yes,142,no
+ev_9d6e66ccba96202c,2026-12-08T21:04:03Z,2026-12-08T21:05:18Z,VERT,9TbisYEysot9zvKsuBWiXfUgrKSoSwUoAgGshjoeF9G7,0xsneakky moon1185 thenextbigthing555,5,3,5914,1956,0,,,,skip: no DEX Screener price yet,,,,no,yes,6,no
