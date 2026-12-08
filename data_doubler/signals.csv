@@ -3708,3 +3708,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T10:25:31Z,2026-12-08T10:25:18Z,SATOSHI,EcBPw2Lv7faYHsyNcZHjt6ooaLi5hL8fQvRmUA3GETCH,soltracker,6.559,49.98,7243,no,,,skip,bonding curve only 49.98%
 2026-12-08T10:50:31Z,2026-12-08T10:50:21Z,OREN,57vAaMsnAJXkvULtAz7fsi6gRn3bHRJFJsJV1okNpump,jup_trend,5.754e+04,,12064,yes,,,skip,already graduated
 2026-12-08T10:55:19Z,2026-12-08T10:55:16Z,BUCKAZOIDS,3WHEaDUJfWDZoSAQ5AZpvvNLSfJUD8J3BHKuD53g1Mc7,jup_trend,1205,,15218,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,PIZZA,2dYFowqgRJQeVWswoZCpZ1ggbUDesssv3WCRx8D7oMUy,soltracker,14.8,59.07,6851,no,,,skip,bonding curve only 59.07%
+2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,FAUCAT,H9k9umBPNmiG4KhumdJdBsib11ZBhTJoWE6HH37wZAYi,soltracker,24.62,51.22,7285,no,,,skip,bonding curve only 51.22%
+2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,RFC1149,H7tJNVa2H8AZqyuk24j2H2fECMZmFVR6XNBBmsZepump,soltracker,9.349,40.76,2413,no,,,skip,bonding curve only 40.76%
+2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,URANUS,H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF,jup_trend,11.1,,193555,yes,,,skip,already graduated
+2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,BRICK,BF4cmhB6szsR6hz1dKgEAvspJvGWGjVL1j6m4vjPpump,soltracker,5.227,79.08,10618,no,1.061e-05,0,skip,"market cap $10,618 outside range"
