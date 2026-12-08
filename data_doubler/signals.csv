@@ -3713,3 +3713,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,RFC1149,H7tJNVa2H8AZqyuk24j2H2fECMZmFVR6XNBBmsZepump,soltracker,9.349,40.76,2413,no,,,skip,bonding curve only 40.76%
 2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,URANUS,H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF,jup_trend,11.1,,193555,yes,,,skip,already graduated
 2026-12-08T11:00:50Z,2026-12-08T11:00:38Z,BRICK,BF4cmhB6szsR6hz1dKgEAvspJvGWGjVL1j6m4vjPpump,soltracker,5.227,79.08,10618,no,1.061e-05,0,skip,"market cap $10,618 outside range"
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,ARTURO,261zaRS2v1vzSuXRHiTuo6XQrTvybQCWmfLZZmGNjxb1,soltracker,9.411,56.61,5176,no,,,skip,bonding curve only 56.61%
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,PUMPCASH,4jju4VQ4aki6G1fmJk49vHZnUtdPV4VrSYhXuBETpump,soltracker,16.89,54.05,5353,no,,,skip,bonding curve only 54.05%
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,BMONEY,yP6UsZCx6NiTtE5kdc2PpFgXMfxTLhwZVqba2JgETCH,soltracker,68.71,51.78,8026,no,,,skip,bonding curve only 51.78%
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,Elves,pB3x3cnUW4F7zpXFRme5z9X1PQi6ffRJB4qQTRgpump,soltracker,1130,43.03,3131,no,,,skip,bonding curve only 43.03%
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,QTC,ERFc4b2syuJJZyktTw9hY6MxBQRUQr84tpMXzSr4pump,soltracker,5.979,94.68,18613,no,1.861e-05,0,skip,tracker fail: top10 52%; dev 11%; risk 10/10
+2026-12-08T11:35:19Z,2026-12-08T11:35:13Z,Hanukkah,DfHZkUJHYusACPpPnRAw8RaTfJDkuHdSpjRuqUWBpump,soltracker,3.295,80.76,11486,no,1.148e-05,0,skip,"market cap $11,486 outside range"
