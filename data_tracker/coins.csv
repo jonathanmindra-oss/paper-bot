@@ -7354,3 +7354,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-08T21:25:19Z,soltracker,SUPERMAN,Superman Man Of Tomorrow ,6sbZgcrDUHdMKERWjNugFohoLihCR4rvnM6RwrcPrRjg,150.4,6770,4949,23,26.39,0,0,0,6,off,off,0,1,1,41.1942,7,1,547.71,yes,no,no,no,no,43.4,,,,6.7704405e-06,pass,ok
 2026-12-08T21:25:19Z,soltracker,Strangers,TwoStrangers,4HL5y1xgabJG2zZ7pzTzbHqdvZzvcu58pasrxs36JN5D,8.804,3260,2506,25,21.97,0,0,0,6,off,off,0,28,23,1878,83,68,6844,yes,no,yes,no,no,42.42,,,,3.2597549e-06,pass,ok
 2026-12-08T21:25:19Z,soltracker,test,test,AnKP1nEc8Cm57FezU8y734yWk7mQdhBjMXg3MKGHpump,45.34,3242,2566,26,25.33,0,0,0,8,off,off,0,85,48,3997,179,128,10413,no,no,no,no,no,40.67,,,,3.2423032e-06,pass,ok
+2026-12-08T21:30:29Z,jup_trend,HODL,HODL,84NdpWVhTGVuPFximNBXHQyQQPKumTjBYfFYGqt4bonk,732150,25601,7373,2235,12.01,0.004773,,,,off,off,0,149,140,1234,150,141,1235,yes,yes,yes,yes,yes,,,,,2.560288e-05,pass,"ok (unknown: snipers, bundlers, risk)"
