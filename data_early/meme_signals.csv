@@ -5595,7 +5595,7 @@ ev_49c05196b18fa0bc,2026-12-08T03:51:24Z,2026-12-08T03:55:12Z,Charm,FwxDRLWfNLD5
 ev_ca1fa442bbd475ee,2026-12-08T03:54:01Z,2026-12-08T03:55:12Z,Quanticular,jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr,heat,6,6,5642,1303,59966,5.748e-05,15846,57488,skip: coin is 3503 min old,4.909e-05,,,yes,yes,3502,no
 ev_9dffbd10f2607a56,2026-12-08T03:57:51Z,2026-12-08T04:00:27Z,SANTAHAT,4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru,,2,1,1153,313,122854,0.0001283,26845,128377,skip: under 1 FOMO traders,0.0001597,,,no,yes,641,yes
 ev_3f22c6bd6aacd0c4,2026-12-08T03:58:02Z,2026-12-08T04:00:27Z,Levent,42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP,,6,2,4708,1569,11621,3.294e-05,11099,32881,skip: under 1 FOMO traders,2.144e-05,,,no,yes,2,no
-ev_38cdeec1eed2e3dd,2026-12-08T04:04:02Z,2026-12-08T04:05:16Z,JCqu3iEg,JCqu3iEgJmpyFuTg8pkWVK5HJe3RK9rrEgAgTNK2pump,,4,2,2202,1179,0,2.937e-05,10454,29348,skip: under 1 FOMO traders,,,,no,yes,2,no
+ev_38cdeec1eed2e3dd,2026-12-08T04:04:02Z,2026-12-08T04:05:16Z,JCqu3iEg,JCqu3iEgJmpyFuTg8pkWVK5HJe3RK9rrEgAgTNK2pump,,4,2,2202,1179,0,2.937e-05,10454,29348,skip: under 1 FOMO traders,1.444e-06,,,no,yes,2,no
 ev_f5a17eb7a0320c10,2026-12-08T04:08:10Z,2026-12-08T04:10:16Z,(.)(.),3VQFfxi7oKAXS6BARhSmUDbVqZrc1eU4rb5NoKQspump,,8,3,4125,2899,0,2.976e-05,10187,29768,skip: under 1 FOMO traders,,,,no,yes,1,yes
 ev_0304470ad76cc5cf,2026-12-08T04:08:38Z,2026-12-08T04:10:16Z,Levent,42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP,,6,2,7455,4555,56304,4.199e-05,12461,41918,skip: under 1 FOMO traders,,,,yes,yes,13,no
 ev_52f75a7a593e99c8,2026-12-08T04:09:00Z,2026-12-08T04:10:16Z,Asami,DRbi7m7h4Qb7m6QswG1XmNkjQtuAPRQgHvVL9D78pump,,3,3,4574,2875,17626,2.2e-05,8567,21971,skip: under 1 FOMO traders,,,,no,yes,6,no
@@ -5625,3 +5625,7 @@ ev_f7865e51790e5055,2026-12-08T04:54:02Z,2026-12-08T04:55:17Z,Shibe,9vU7ZPhAoRox
 ev_17a72500d68374a8,2026-12-08T04:55:00Z,2026-12-08T05:00:30Z,JACKY,Dsr2m6smjEmzXQrN6ksQ3swddaP3pYc5q6m2tkpCg7p2,0xFishCaptain guaguagua,2,1,1318,7,28533,2.849e-05,10083,28500,skip: only 1 top traders still holding,,,,no,yes,3191,no
 ev_890b161afd4ccc37,2026-12-08T04:55:32Z,2026-12-08T05:00:30Z,EdtgD7hL,EdtgD7hL5ay93Nf2CRbLuh2kjiURtSUEH9A8Gagypump,DopamineFeenFr1 Jebbapluv Trenchexe,3,1,1162,422,6732,7.31e-06,0,7310,skip: only 1 top traders still holding,,,,no,no,,no
 ev_cb5f89e4bcfd5d02,2026-12-08T04:58:31Z,2026-12-08T05:00:30Z,Shibe,9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump,,10,4,7560,5626,34957,3.218e-05,11068,32183,skip: under 1 FOMO traders,,,,yes,yes,7,no
+ev_f5d80276c66f140b,2026-12-08T05:04:30Z,2026-12-08T05:05:16Z,EdtgD7hL,EdtgD7hL5ay93Nf2CRbLuh2kjiURtSUEH9A8Gagypump,DopamineFeenFr1 Jebbapluv bagright26,3,1,1850,554,7175,8.595e-06,0,8596,skip: only 1 top traders still holding,,,,no,no,,no
+ev_f979f0adb7cf1613,2026-12-08T05:04:34Z,2026-12-08T05:05:16Z,CRYPTO,ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5,nadomac,3,3,490,63,3911,9.997e-06,0,9998,skip: top traders only bought $490,,,,no,no,,yes
+ev_a59ad50d9a842c07,2026-12-08T05:01:22Z,2026-12-08T05:05:16Z,Shibe,9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump,,10,3,7808,5881,33020,3.023e-05,10874,30231,skip: under 1 FOMO traders,,,,yes,yes,10,no
+ev_8e371eb9ce4ef0aa,2026-12-08T05:02:09Z,2026-12-08T05:05:16Z,Levent,42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP,,2,1,5711,3276,23867,2.567e-05,9682,25629,skip: under 1 FOMO traders,,,,no,yes,66,no

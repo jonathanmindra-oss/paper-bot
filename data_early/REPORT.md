@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-08 05:00 UTC. Fake money only.
+Updated 2026-12-08 05:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-08 05:00 UTC. Fake money only.
 | 12-08 02:00 | CALLHOUSE | -$2.55 | stop loss (-65%) |
 | 12-08 04:45 | T37 | -$1.80 | stop loss (-45%) |
 
-**Alert scorecard** (4213 FOMO alerts logged, 92 bought; 1413 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4215 FOMO alerts logged, 92 bought; 1415 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,13 +69,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1413 | -19% | -35% | +1277% | -69% | -60% | -86% |
-| skip: only … top traders still holding | 1324 | -38% | -66% | -55% | -81% | -48% | -88% |
+| skip: under … FOMO traders | 1415 | -19% | -35% | +1277% | -69% | -60% | -86% |
+| skip: only … top traders still holding | 1325 | -38% | -66% | -55% | -81% | -48% | -88% |
 | skip: top traders already selling | 1147 | -24% | -43% | -43% | -71% | -53% | -82% |
 | skip: coin is … min old | 762 | -6% | -10% | -16% | -25% | -26% | -54% |
 | skip: market cap $… outside range | 387 | -3% | -1% | -5% | -3% | -14% | -13% |
 | skip: liquidity only $… | 195 | +19% | -100% | -43% | -100% | -33% | -100% |
-| skip: top traders only bought $… | 139 | -18% | -5% | -19% | -9% | -21% | -25% |
+| skip: top traders only bought $… | 140 | -18% | -5% | -19% | -9% | -21% | -25% |
 | skip: no DEX Screener price yet | 103 | - | - | - | - | - | - |
 | skip: already holding it | 37 | +47% | -28% | -48% | -79% | +4% | -92% |
 | skip: bought it recently | 13 | -10% | -44% | -55% | -75% | -76% | -92% |

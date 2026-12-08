@@ -3616,3 +3616,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T04:55:33Z,2026-12-08T04:55:19Z,Suzu,DdxmkYwvoHWkgV2HDVhqFTXNswb9uRjiqecpBUjmpump,soltracker,5.547,45.45,2289,no,,,skip,bonding curve only 45.45%
 2026-12-08T04:55:33Z,2026-12-08T04:55:19Z,Snowcoin,9nkGo7ZvUaTCK4viPg1x3YEzScyDw9dzav4o6uQopump,soltracker,6.634,79.25,10282,no,1.028e-05,0,skip,"market cap $10,282 outside range"
 2026-12-08T04:55:33Z,2026-12-08T04:55:19Z,Inumas,93yxUspGvV19hnkpNMdaQcQP4Cuq8htzcmoRWWXkpump,soltracker,6.617,78.87,9528,no,9.528e-06,0,skip,"market cap $9,528 outside range"
+2026-12-08T05:05:29Z,2026-12-08T05:05:19Z,ElonSan,HF3r6eEDiYtv5HZoERzMQv58pWtZgNJ2zcrsndurpump,jup_trend,3.756e+04,,14887,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T05:05:29Z,2026-12-08T05:05:19Z,crapto,G1MKr1Jj5pDfLcPoFLQQeXcweViaaUz96CmctL1Lpump,jup_trend,13.46,,15145,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
