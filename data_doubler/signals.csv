@@ -3606,3 +3606,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,MEMELIFE,7gEdspRqWj7URzKUcsWEoitnFxzm735KX61XY2iYpump,soltracker,5.719,40.68,2183,no,,,skip,bonding curve only 40.68%
 2026-12-08T04:20:35Z,2026-12-08T04:20:27Z,ELON-SAN,3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump,jup_trend+soltracker,8.338,92.94,34927,no,3.492e-05,0,BOUGHT,
 2026-12-08T04:25:22Z,2026-12-08T04:25:17Z,Animates,6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump,jup_trend,3.414,,30727,yes,,,skip,already graduated
+2026-12-08T04:45:26Z,2026-12-08T04:45:22Z,Shibe,9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump,jup_trend,12.8,,15325,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T04:45:26Z,2026-12-08T04:45:22Z,SI,DpRPWxMz9gBAVmEjndEyc8sR6bCPNLRoBqCeerPCpump,jup_trend,4.064,,15066,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T04:45:26Z,2026-12-08T04:45:22Z,USDF,7MuvW6G2pDTGSjzpjqeDYigUsXqqd6TmEzLgvRRopump,jup_trend,9.956e+04,,28393,yes,,,skip,already graduated
