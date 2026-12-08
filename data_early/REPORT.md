@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-08 14:50 UTC. Fake money only.
+Updated 2026-12-08 14:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $60.62 (-39.4%) = cash $52.68 + open coins $7.94 (started $100.00)
+- Account value: $61.56 (-38.4%) = cash $52.68 + open coins $8.88 (started $100.00)
 - Closed trades: 92 | wins 24 | open 2
 - Profit: -$40.27 | average win +$6.03 | average loss -$2.72
 - Profit without the single best trade: -$52.91
@@ -13,7 +13,7 @@ Updated 2026-12-08 14:50 UTC. Fake money only.
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
 | TECH | 12-07 19:40 | $3.47 | -11% |
-| URANUS | 12-08 11:00 | $3.58 | +36% |
+| URANUS | 12-08 11:00 | $3.58 | +63% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Updated 2026-12-08 14:50 UTC. Fake money only.
 | 12-08 04:45 | T37 | -$1.80 | stop loss (-45%) |
 | 12-08 08:25 | USFF | -$3.79 | stop loss (-99%) |
 
-**Alert scorecard** (4362 FOMO alerts logged, 94 bought; 1491 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4362 FOMO alerts logged, 94 bought; 1492 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1491 | -21% | -36% | +1147% | -69% | -61% | -86% |
+| skip: under … FOMO traders | 1492 | -21% | -36% | +1147% | -69% | -61% | -86% |
 | skip: only … top traders still holding | 1396 | -40% | -68% | -55% | -81% | -49% | -88% |
 | skip: top traders already selling | 1158 | -24% | -43% | -42% | -70% | -54% | -82% |
 | skip: coin is … min old | 792 | -5% | -9% | -17% | -25% | -25% | -53% |
