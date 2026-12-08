@@ -3663,3 +3663,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T07:35:29Z,2026-12-08T07:35:16Z,z0,4FJV4q91bVKACenUUV8rTdm4fh5WRWd1DyRs9M9FzRS7,soltracker,9.602,80.17,10026,no,1.002e-05,0,skip,"market cap $10,026 outside range"
 2026-12-08T07:50:19Z,2026-12-08T07:50:14Z,WIGNERS,4nWQ51keZZu4kukjseoEFAHFX7D8pPnNwpgQ8hqRpump,jup_trend,11.38,,13126,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T07:55:20Z,2026-12-08T07:55:15Z,Jennily,7RgpBCus6zWth1gK8QBn9AJCoGx7bPq2sRcrbGTfjTvx,jup_trend,10.71,,13677,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,BAB,A3oipqRfLdpHcbfikYJngZUNYLqFFZioCAzRKyTBpump,soltracker,5.253,70.86,6006,no,,,skip,bonding curve only 70.86%
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,PINGAN,D6TLwwVwjnJoWRosPu6mEzLNkwewSQBhbw6NamRkpump,soltracker,10.75,48.9,4304,no,,,skip,bonding curve only 48.9%
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,EwokOS,CnJ3xc3HkcWxkkXcPf6XzqzhUey4a4zD4ArU9Mwapump,soltracker,28.62,48.89,3758,no,,,skip,bonding curve only 48.89%
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,FIREGOAT,9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT,soltracker,9.897,86.46,15769,no,1.576e-05,0,BOUGHT,
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,平安幸福,7BjDwzRy8wzd49UAWvTuhdFUEMQYd9JrgvDX8epTpump,soltracker,10.85,86.21,13108,no,1.31e-05,0,BOUGHT,
+2026-12-08T08:10:27Z,2026-12-08T08:10:20Z,wifmas,Gs1iKhii2b3eSUNtU9Abq7pczDz4XvEuKefkULcupump,soltracker,12.55,73.58,1986,no,1.985e-06,0,skip,"market cap $1,986 outside range"
