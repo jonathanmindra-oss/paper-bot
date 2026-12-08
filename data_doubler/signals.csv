@@ -3564,3 +3564,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T02:10:33Z,2026-12-08T02:10:20Z,Flokimas,EuvucXVfYmK6Yg8PsHvoZsqxoXteMPRfYykK4NHPpump,soltracker,9.344,88.4,13786,no,1.378e-05,0,skip,tracker fail: top10 66%; snipers 23%; bundlers 45%; risk 10/10
 2026-12-08T02:25:28Z,2026-12-08T02:25:18Z,ASAMI,FcqhcP7ULFftAP3va1yLBCHKb1SjxCjhtfs8MXTupump,jup_trend,2.91e+04,,18247,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T02:25:28Z,2026-12-08T02:25:18Z,CALLING,AQLcfNNbv7FQ9WXznWH1HktvGoxnx1b8cYAjp5Hjo3f9,jup_trend,5.884,,10538,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T02:35:27Z,2026-12-08T02:35:17Z,SINGRA,3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u,jup_trend,13.79,,28838,yes,,,skip,already graduated
