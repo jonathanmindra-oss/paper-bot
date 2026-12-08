@@ -3547,3 +3547,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T01:20:23Z,2026-12-08T01:20:18Z,TAXLESS,2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK,jup_trend,59.16,,40666,yes,,,skip,already graduated
 2026-12-08T01:30:35Z,2026-12-08T01:30:25Z,Callout,AagK78be1TMo7YDzHbyBUSYAVKiHmNZPvRAyRkBSpump,jup_trend,5.294,,19933,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T01:35:26Z,2026-12-08T01:35:20Z,THINKING,CJ3aNuQ4uNtJxuvEZmZuJfKoz5SXcG62VBRRPAsMpump,jup_trend,7.591,,12884,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,SCF,4sEfiRGXBC8Cimq67kq4NYKqr8N2cK4BcRcBoWakpump,soltracker,32.28,70.18,9099,no,,,skip,bonding curve only 70.18%
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,Retail,HESVDeyg1ef6Ne4nNMHG16yrTtLcQzwU9gxackfopump,soltracker,3.895,66.61,5333,no,,,skip,bonding curve only 66.61%
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,ASAMI,6QjYEEbTxmkbdDXouXSYmPwgkLK4SAFnZEPSu71hpump,soltracker,19.59,44.31,4483,no,,,skip,bonding curve only 44.31%
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,BitJesus,2h8FVXBpuabLjSN2NoCQjGKTy7oLkV9mi2Niwtcjpump,soltracker,68.84,43.03,6520,no,,,skip,bonding curve only 43.03%
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,Callooor,EkNf4r3cBSqDXnSFoymsg3TuMnPiMGqyvvPEA4dCpump,soltracker,54.48,42.86,6705,no,,,skip,bonding curve only 42.86%
+2026-12-08T01:40:33Z,2026-12-08T01:40:20Z,CALLHOUSE,BQKARoZyHFQfvzj9Qi5cTqxDqM2vAiK8b7gvRVoDpump,soltracker,6.264,81.84,19069,no,1.906e-05,0,BOUGHT,
