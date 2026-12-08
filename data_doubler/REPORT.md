@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-08 07:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 07:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $15.48 (-84.5%) = cash $11.93 + open coins $3.55 (started $100.00)
-- Closed trades: 106 | wins 19 | win rate 18% | open 1
-- Profit: -$86.07 | average win +$5.30 | average loss -$2.15
-- How trades ended: stop loss 85, take profit 18, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Even | 12-08 07:05 | $2.00 | +78% | [DEX](https://dexscreener.com/solana/5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump) |
+- Account value: $16.50 (-83.5%) = cash $16.50 + open coins $0.00 (started $100.00)
+- Closed trades: 107 | wins 20 | win rate 19% | open 0
+- Profit: -$83.50 | average win +$5.16 | average loss -$2.15
+- How trades ended: stop loss 85, take profit 19, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-07 04:00 | QI | -$1.82 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/2zS42SkLq6a9qtcUAsnmWHimud5escYGbaWXktJjzV28) |
 | 12-07 05:30 | survivor | -$1.75 | stop loss (-87%) | [DEX](https://dexscreener.com/solana/uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump) |
 | 12-07 06:10 | Zhdun | +$2.37 | take profit (+123%) | [DEX](https://dexscreener.com/solana/DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump) |
 | 12-07 06:05 | Tato | -$1.46 | stop loss (-72%) | [DEX](https://dexscreener.com/solana/FaQ4ZBGXT3oQmXHTLym53BQAx9hF3sJSKBhV2AsNpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-08 07:20 UTC. Fake money only. Buys coins the tracker just logge
 | 12-08 01:50 | CALLHOUSE | +$2.37 | take profit (+123%) | [DEX](https://dexscreener.com/solana/BQKARoZyHFQfvzj9Qi5cTqxDqM2vAiK8b7gvRVoDpump) |
 | 12-08 02:15 | HI | -$1.13 | stop loss (-56%) | [DEX](https://dexscreener.com/solana/566KVAmwhMNpHxFk5TuXXNN6Bn7ZM8NcJAhkqB1fWvF3) |
 | 12-08 04:25 | ELON-SAN | -$1.55 | stop loss (-77%) | [DEX](https://dexscreener.com/solana/3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump) |
+| 12-08 07:25 | Even | +$2.57 | take profit (+133%) | [DEX](https://dexscreener.com/solana/5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
