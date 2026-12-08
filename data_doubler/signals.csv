@@ -3973,3 +3973,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T21:50:31Z,2026-12-08T21:50:21Z,Quantis,2tiBLXDx13xNgJiW8cq5FVk4PNBJ15CgnkrtMNpfLoat,jup_trend,29.27,,34248,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T21:50:31Z,2026-12-08T21:50:21Z,RUMORS,CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump,jup_trend,6.321,,36462,yes,,,skip,already graduated
 2026-12-08T21:55:29Z,2026-12-08T21:55:18Z,ORANGE,piHWYTryx1uJtGaT8XPjhtyjTqokZTuvGFtTwtcCPKQ,jup_trend,29.68,,11763,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,TARDS,2ecxvLjRurJEcACEn3yqmJGJHLQD2U6yK2HCUCxUpump,soltracker,21.13,74.7,8584,no,,,skip,coin is 21 min old
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,gm,HdvcbrioweCKHBVGYLWcG5JEH95Td5chf9JKXdckpump,soltracker,32.34,64,10955,no,,,skip,bonding curve only 64%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,TWO,D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump,soltracker,6.346,63.97,6165,no,,,skip,bonding curve only 63.97%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,cryptomnesia,J5ZLdjVjP9XmWhdSjJpx3GRDwCiTGrc6K6SLEPmQf2Zy,soltracker,6.246,59.34,5644,no,,,skip,bonding curve only 59.34%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,RUMORS,87fX7pk78RXv8YiqF3Cu2LkgUPd7yf9mR4edVaFtpump,soltracker,15.66,55.18,7486,no,,,skip,bonding curve only 55.18%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,POTETOLANG,DM9fZB5q2iwMjQwGRp6zy9mqkGquhXfYgzRed6o9pump,soltracker,1273,52.8,4433,no,,,skip,bonding curve only 52.8%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,DORK,6R5wetkp2oX5Gaj4oCmaa6FxJQdyz8BQSgJyN4hBpump,soltracker,2.079,46.03,3955,no,,,skip,bonding curve only 46.03%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,QBTC,HHprY6RisTvGVxx2wuqW5dNTYBhY9GoeEhMPBoR1oD7W,soltracker,3.896,97.2,19512,no,1.951e-05,0,skip,tracker fail: top10 74%
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,DB,s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump,soltracker,16.83,86.06,12261,no,1.226e-05,0,skip,"market cap $12,261 outside range"
+2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,call,DN6VnzWj47PnwDjuo1N7ppYHX1ay9GzKN3khiGXhpump,soltracker,3.629,79.08,16812,no,1.681e-05,0,BOUGHT,
