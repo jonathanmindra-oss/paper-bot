@@ -2833,3 +2833,6 @@ ev_f2aaa65472dd7bbe,2026-12-08T16:13:47Z,2026-12-08T16:15:16Z,Shitcoin,26fF1MMy3
 ev_1bba31a167028b1f,2026-12-08T16:16:32Z,2026-12-08T16:20:15Z,EXPLAIN,Hpphh88aDbcXPcwM54heKcEhYqomJjse2AAh8S1npump,fuhyu EmrysEmryssnr,2,1,1300,698,7371,7.732e-06,0,7732,skip: only 1 top traders still holding,,,,no,no,,no
 ev_7d65f7671d35c60e,2026-12-08T16:16:37Z,2026-12-08T16:20:15Z,BISONS,B3AbaDPcpSJV5fY8ZkbDoBBChEwgP794w6t57MRYpump,0xsneakky igaincurrency,3,2,1633,190,19327,1.86e-05,0,18606,skip: liquidity only $0,,,,no,no,,no
 ev_343a5e01806916f9,2026-12-08T16:18:10Z,2026-12-08T16:20:15Z,Shitcoin,26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump,,3,2,9175,6815,143745,0.000147,26132,147076,skip: under 2 FOMO traders,,,,no,yes,134,no
+ev_28f70c42e8a3abbb,2026-12-08T16:22:35Z,2026-12-08T16:25:12Z,EXPLAIN,Hpphh88aDbcXPcwM54heKcEhYqomJjse2AAh8S1npump,fuhyu EmrysEmryssnr,2,1,1335,698,8796,8.796e-06,0,8796,skip: only 1 top traders still holding,,,,no,no,,no
+ev_bd24472b54d7bc4e,2026-12-08T16:21:13Z,2026-12-08T16:25:12Z,SANTAHAT,4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru,,3,3,645,30,188299,0.0001882,33256,188299,skip: under 2 FOMO traders,,,,yes,yes,1385,yes
+ev_6561b0365f6134bd,2026-12-08T16:22:01Z,2026-12-08T16:25:12Z,BXBL,BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i,flooroftests,2,1,834,103,97740,0.8151,60865,97815,skip: under 2 FOMO traders,,,,no,yes,,no
