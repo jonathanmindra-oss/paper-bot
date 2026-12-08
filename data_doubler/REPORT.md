@@ -1,20 +1,18 @@
 # Doubler paper bot
 
-Updated 2026-12-08 23:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 23:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $17.95 (-82.1%) = cash $13.22 + open coins $4.73 (started $100.00)
-- Closed trades: 117 | wins 23 | win rate 20% | open 2
-- Profit: -$82.78 | average win +$4.89 | average loss -$2.08
-- How trades ended: stop loss 92, take profit 22, time limit 3
+- Account value: $16.25 (-83.7%) = cash $13.56 + open coins $2.69 (started $100.00)
+- Closed trades: 118 | wins 23 | win rate 19% | open 1
+- Profit: -$84.44 | average win +$4.89 | average loss -$2.07
+- How trades ended: stop loss 93, take profit 22, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| AMERICA | 12-08 23:05 | $2.00 | +16% | [DEX](https://dexscreener.com/solana/FvM7HhGhT8EGHAo4MxB9jq6AAnZhEkJe9iLZF5ZRJg37) |
-| RUMOR | 12-08 23:05 | $2.00 | +21% | [DEX](https://dexscreener.com/solana/8ZT5j6eDVdetAWcpGZFLksWRHViretHz7V4C1EHvpump) |
+| AMERICA | 12-08 23:05 | $2.00 | +35% | [DEX](https://dexscreener.com/solana/FvM7HhGhT8EGHAo4MxB9jq6AAnZhEkJe9iLZF5ZRJg37) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-07 23:45 | good | -$1.38 | stop loss (-68%) | [DEX](https://dexscreener.com/solana/HJwUzTbggWnkTERGShZnEaq8X5ERBFtqwk3vsTtwpump) |
 | 12-08 01:50 | CALLHOUSE | +$2.37 | take profit (+123%) | [DEX](https://dexscreener.com/solana/BQKARoZyHFQfvzj9Qi5cTqxDqM2vAiK8b7gvRVoDpump) |
 | 12-08 02:15 | HI | -$1.13 | stop loss (-56%) | [DEX](https://dexscreener.com/solana/566KVAmwhMNpHxFk5TuXXNN6Bn7ZM8NcJAhkqB1fWvF3) |
 | 12-08 04:25 | ELON-SAN | -$1.55 | stop loss (-77%) | [DEX](https://dexscreener.com/solana/3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump) |
@@ -29,5 +27,6 @@ Updated 2026-12-08 23:10 UTC. Fake money only. Buys coins the tracker just logge
 | 12-08 20:56 | Nvidia | -$1.13 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/5czTp6w6Rc6wgNLHUQDUvXqhQch5mzMCYm2ahFWKsDzc) |
 | 12-08 21:40 | callouts | -$1.83 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/4gT753WEQC76stkCTV7qND17UfbEYpM8ARyfwcwWpump) |
 | 12-08 22:15 | call | -$1.41 | stop loss (-70%) | [DEX](https://dexscreener.com/solana/DN6VnzWj47PnwDjuo1N7ppYHX1ay9GzKN3khiGXhpump) |
+| 12-08 23:15 | RUMOR | -$1.66 | stop loss (-83%) | [DEX](https://dexscreener.com/solana/8ZT5j6eDVdetAWcpGZFLksWRHViretHz7V4C1EHvpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
