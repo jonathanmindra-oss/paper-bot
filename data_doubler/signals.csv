@@ -3821,3 +3821,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T15:50:38Z,2026-12-08T15:50:26Z,ロデオ,34dcgGJQwiwHNj69AmgxvC67nC4dxAVAiCF1PVfkpump,soltracker,11.37,43.01,2778,no,,,skip,bonding curve only 43.01%
 2026-12-08T15:50:38Z,2026-12-08T15:50:26Z,BEANIE,CwutMX5QjPqJt16dE7YWG9Afj3yhfGFmi5rpcm8Dpump,soltracker,101,41.1,3488,no,,,skip,bonding curve only 41.1%
 2026-12-08T15:50:38Z,2026-12-08T15:50:26Z,LilPump,5BsapsHjjo8pKwMF4DGbefaQVYrgWbk6BBf5FU7mpump,soltracker,5.893,76.93,10253,no,1.025e-05,0,skip,"market cap $10,253 outside range"
+2026-12-08T16:05:25Z,2026-12-08T16:05:20Z,hug,5TjMEzdd8RZhdA2UnGGkqbp9Qf47kGkjaRzMtCFyNza3,jup_trend,8.462,,62911,yes,,,skip,already graduated
