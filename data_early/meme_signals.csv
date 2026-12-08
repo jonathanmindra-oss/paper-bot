@@ -5750,7 +5750,7 @@ ev_5136caee211d525f,2026-12-08T09:36:06Z,2026-12-08T09:40:17Z,SHRINCS,BKGYsKkJ8f
 ev_59c85b1704fdc099,2026-12-08T09:36:57Z,2026-12-08T09:40:17Z,BOB,GdtEYC3YunZVAxXDcozDzcvGC3UsWAcaBP8Vh18W4JA6,Crypton_on_x,2,2,622,74,7277,7.277e-06,0,7277,skip: liquidity only $0,,,,no,no,,yes
 ev_0b0218ef7c501330,2026-12-08T09:37:37Z,2026-12-08T09:40:17Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,0,4284,1680,36128,3.67e-05,0,36706,skip: only 0 top traders still holding,1.582e-05,,,yes,yes,-3,no
 ev_764382f47bd87b3e,2026-12-08T09:42:25Z,2026-12-08T09:45:15Z,DUGE,FdWusA4doE3yxvJiRNmaxP8dp1xtJ3Uq4imbqMANpump,Bigwhale007,2,2,542,0,5449,5.487e-06,0,5488,skip: liquidity only $0,,,,no,no,,no
-ev_a4922952ebeac048,2026-12-08T09:44:03Z,2026-12-08T09:45:15Z,RETA,XzC5SwuoRYUCXaqMNybdzbNyVL14wyzuiWHps5iqtgf,0xdetweiler,6,6,1864,0,22982,2.199e-05,16596,21996,skip: coin is 158169 min old,,,,no,no,,no
+ev_a4922952ebeac048,2026-12-08T09:44:03Z,2026-12-08T09:45:15Z,RETA,XzC5SwuoRYUCXaqMNybdzbNyVL14wyzuiWHps5iqtgf,0xdetweiler,6,6,1864,0,22982,2.199e-05,16596,21996,skip: coin is 158169 min old,1.871e-05,,,no,no,,no
 ev_ccf08958508edf70,2026-12-08T09:43:59Z,2026-12-08T09:50:17Z,RETA,XzC5SwuoRYUCXaqMNybdzbNyVL14wyzuiWHps5iqtgf,0xdetweiler,6,2,1864,880,17937,1.88e-05,14903,18807,"skip: market cap $18,807 outside range",,,,no,no,,no
 ev_fcacb04e9a7fb587,2026-12-08T09:48:10Z,2026-12-08T09:50:17Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,0,4648,1798,34122,2.595e-05,11736,25916,skip: only 0 top traders still holding,,,,no,yes,8,no
 ev_612a60c8ebf8b405,2026-12-08T09:48:31Z,2026-12-08T09:50:17Z,Oatmeal,Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump,Hotguy,4,4,572,79,13924,1.576e-05,0,15765,skip: liquidity only $0,,,,no,no,,no
@@ -5774,3 +5774,6 @@ ev_b1ca2b694f73390d,2026-12-08T10:28:51Z,2026-12-08T10:35:16Z,XBT,5aFtHDVv5Ycwf7
 ev_57dc61c9547a8f2e,2026-12-08T10:29:03Z,2026-12-08T10:35:16Z,BITCAT,NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs,nodrogelo,6,0,1690,1036,0,,,,skip: only 0 top traders still holding,,,,no,no,,yes
 ev_78759327abd5a488,2026-12-08T10:38:39Z,2026-12-08T10:40:21Z,BITCAT,NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs,nodrogelo,6,0,2090,1036,0,,,,skip: only 0 top traders still holding,,,,no,no,,yes
 ev_4221bc293ce1b946,2026-12-08T10:36:32Z,2026-12-08T10:40:21Z,pippin,5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump,,9,3,3165,2098,29470,2.74e-05,9789,27354,skip: under 1 FOMO traders,,,,no,yes,0,no
+ev_fa536ba9a4f895d7,2026-12-08T10:41:43Z,2026-12-08T10:45:17Z,Oatmeal,Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump,Jeff___86,6,1,3400,4075,12616,1.186e-05,6080,11863,skip: only 1 top traders still holding,,,,no,yes,17,no
+ev_7ecec1b472ada211,2026-12-08T10:42:57Z,2026-12-08T10:45:17Z,Poppy,6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8,portelongcatstanks,2,2,577,0,266512,0.0002618,38053,261879,skip: coin is 1159 min old,,,,yes,yes,1157,yes
+ev_fd810641974199f8,2026-12-08T10:43:28Z,2026-12-08T10:45:17Z,pippin,5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump,,9,4,3476,2424,22283,2.411e-05,9240,24068,skip: under 1 FOMO traders,,,,no,yes,7,no
