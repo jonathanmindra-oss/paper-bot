@@ -1,23 +1,21 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-08 08:20 UTC. Fake money only.
+Updated 2026-12-08 08:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $63.10 (-36.9%) = cash $56.24 + open coins $6.86 (started $100.00)
-- Closed trades: 91 | wins 24 | open 2
-- Profit: -$36.48 | average win +$6.03 | average loss -$2.70
-- Profit without the single best trade: -$49.12
-- How trades ended: stop loss 67, take profit 24
+- Account value: $59.19 (-40.8%) = cash $56.26 + open coins $2.93 (started $100.00)
+- Closed trades: 92 | wins 24 | open 1
+- Profit: -$40.27 | average win +$6.03 | average loss -$2.72
+- Profit without the single best trade: -$52.91
+- How trades ended: stop loss 68, take profit 24
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| TECH | 12-07 19:40 | $3.47 | -10% |
-| USFF | 12-08 08:20 | $3.81 | -1% |
+| TECH | 12-07 19:40 | $3.47 | -15% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-07 20:00 | MIAOMIAO | +$6.01 | take profit (+179%) |
 | 12-07 20:50 | 52iPuUUE | -$3.25 | stop loss (-85%) |
 | 12-07 23:25 | SATS | -$1.57 | stop loss (-42%) |
 | 12-07 21:45 | PUPPE | -$1.93 | stop loss (-52%) |
@@ -27,6 +25,7 @@ Updated 2026-12-08 08:20 UTC. Fake money only.
 | 12-08 01:50 | ballhog | +$3.89 | take profit (+112%) |
 | 12-08 02:00 | CALLHOUSE | -$2.55 | stop loss (-65%) |
 | 12-08 04:45 | T37 | -$1.80 | stop loss (-45%) |
+| 12-08 08:25 | USFF | -$3.79 | stop loss (-99%) |
 
 **Alert scorecard** (4273 FOMO alerts logged, 93 bought; 1453 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
