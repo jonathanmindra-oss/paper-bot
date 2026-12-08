@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-08 20:45 UTC. Fake money only.
+Updated 2026-12-08 20:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -28,7 +28,7 @@ Updated 2026-12-08 20:45 UTC. Fake money only.
 | 12-08 19:35 | seih88Pk | -$1.99 | stop loss (-63%) |
 | 12-08 20:25 | INU | +$2.90 | take profit (+100%) |
 
-**Alert scorecard** (4555 FOMO alerts logged, 100 bought; 1574 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4560 FOMO alerts logged, 100 bought; 1574 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -72,12 +72,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 1574 | -20% | -36% | +1117% | -69% | -60% | -86% |
 | skip: only … top traders still holding | 1452 | -40% | -68% | -55% | -81% | -49% | -87% |
-| skip: top traders already selling | 1208 | -24% | -42% | -42% | -71% | -49% | -82% |
+| skip: top traders already selling | 1211 | -24% | -42% | -42% | -71% | -49% | -82% |
 | skip: coin is … min old | 822 | -6% | -10% | -16% | -25% | -24% | -53% |
 | skip: market cap $… outside range | 413 | -3% | -2% | -5% | -3% | -13% | -12% |
 | skip: liquidity only $… | 228 | +8% | -100% | -47% | -100% | -33% | -100% |
 | skip: top traders only bought $… | 150 | -18% | -5% | -18% | -8% | -24% | -28% |
-| skip: no DEX Screener price yet | 116 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 118 | - | - | - | - | - | - |
 | skip: already holding it | 38 | +42% | -30% | -44% | -76% | -5% | -92% |
 | skip: bought it recently | 13 | -10% | -44% | -57% | -68% | -77% | -87% |
 | skip: already up …% since the alert | 9 | +6% | -51% | -83% | -89% | -91% | -91% |
