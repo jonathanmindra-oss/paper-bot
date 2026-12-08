@@ -3983,3 +3983,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,QBTC,HHprY6RisTvGVxx2wuqW5dNTYBhY9GoeEhMPBoR1oD7W,soltracker,3.896,97.2,19512,no,1.951e-05,0,skip,tracker fail: top10 74%
 2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,DB,s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump,soltracker,16.83,86.06,12261,no,1.226e-05,0,skip,"market cap $12,261 outside range"
 2026-12-08T22:00:39Z,2026-12-08T22:00:27Z,call,DN6VnzWj47PnwDjuo1N7ppYHX1ay9GzKN3khiGXhpump,soltracker,3.629,79.08,16812,no,1.681e-05,0,BOUGHT,
+2026-12-08T22:10:31Z,2026-12-08T22:10:21Z,META,METADDFL6wWMWEoKTFJwcThTbUmtarRJZjRpzUvkxhr,jup_trend,1.317e+06,,47995989,yes,,,skip,already graduated
