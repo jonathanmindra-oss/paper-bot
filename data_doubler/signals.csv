@@ -3517,3 +3517,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T00:00:44Z,2026-12-08T00:00:31Z,Invader,49XrojedZNEZMq3feY1YpvA3JUiFhnxWg5V873iBpump,soltracker,36.69,43.11,3406,no,,,skip,bonding curve only 43.11%
 2026-12-08T00:00:44Z,2026-12-08T00:00:31Z,Murai,LR3rF6r6iacCmRkikp2bY3mptheX8DZETSDvkR4pump,soltracker,3.178,73.84,4521,no,4.52e-06,0,skip,"market cap $4,521 outside range"
 2026-12-08T00:05:31Z,2026-12-08T00:05:20Z,FCK925,EbFogghDYCPxg8NDzWJXyJMykNVjfLLgm1o3h7H7pump,jup_trend,8.555e+05,,312338,yes,,,skip,already graduated
+2026-12-08T00:15:32Z,2026-12-08T00:15:21Z,solANON,4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump,jup_trend,190.2,,38987,yes,,,skip,already graduated
