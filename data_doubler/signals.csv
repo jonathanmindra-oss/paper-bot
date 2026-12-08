@@ -3901,3 +3901,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T19:05:35Z,2026-12-08T19:05:25Z,QI,CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit,jup_trend,5599,,31937,yes,,,skip,already graduated
 2026-12-08T19:05:35Z,2026-12-08T19:05:25Z,Etchy10,C33RYruCfn965pVkDE7BsVMvHGpsooCgobsq9hsvpump,jup_trend,5.198,,13089,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T19:10:31Z,2026-12-08T19:10:21Z,SMOOTH,GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS,jup_trend,2.562,,1135214,yes,,,skip,already graduated
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,401K9,4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA,soltracker,22.76,89.88,14379,no,,,skip,coin is 23 min old
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SATOSHI,9TWt6Hgo64HKRWWCqr2ZWC3pTv4mEqvnAaoEsnzXEpX7,soltracker,9.82,64.8,10295,no,,,skip,bonding curve only 64.8%
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,CLUDY,5f1c5jYG8b4yCQkEEkazZVCRvPyZydxU6uZ7uoUHpump,soltracker,6.67,62.54,5794,no,,,skip,bonding curve only 62.54%
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,MEOW,CPL5w14VfDVJjNgTxZdBsfARuAa26Z9riCJj7wSQ8ngj,soltracker,28.56,47.67,7336,no,,,skip,bonding curve only 47.67%
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,QRT,FE24gVjku7FRhG8VWio2hRjmCXxH5Dri8VmPRyhZpump,soltracker,9.503,44.74,4419,no,,,skip,bonding curve only 44.74%
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,NANNY,HRsSKak5xV8exszBTx6o6kjPKHgKrQNk4rSuoXRMpump,soltracker,29.94,43.84,3707,no,,,skip,bonding curve only 43.84%
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,CHARLESTONAI,nVs4Ec4nCVdCQk1xKSZ8YWMUYDUAfCdZkNRPM6fTsNH,jup_trend,1.454e+05,,23636,yes,,,skip,already graduated
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,BXBL,BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i,jup_trend,4.879e+04,,49264,yes,,,skip,already graduated
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SEEKIA,CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump,soltracker,8.9,96.61,20604,no,2.06e-05,0,skip,skeptic: no data (token info: daily API budget of 35 calls used; trades: daily API budget of 35 calls used); few holders: 20 holders (under 50) [block]; one-candle launch: 104% of the rise from launch happened in the first 2 min (over 60%) [watch-only]
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SATOSHI,BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd,jup_trend+soltracker,10.35,84.22,21555,no,2.155e-05,0,BOUGHT,
+2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SHRINCS,FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit,jup_trend+soltracker,11.12,76.53,16531,no,1.653e-05,0,BOUGHT,
