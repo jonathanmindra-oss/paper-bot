@@ -3757,3 +3757,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,Dolly,32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9,soltracker,30.29,75.37,11362,no,,,skip,coin is 30 min old
 2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,LEVY,3APkBNCn6qgGJmZ1ohbjFmqCEmiNCEERVHRX7UqPpump,soltracker,749.1,57.54,5202,no,,,skip,bonding curve only 57.54%
 2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,PGT,9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1,soltracker,20.47,51.55,7482,no,,,skip,bonding curve only 51.55%
+2026-12-08T13:45:25Z,2026-12-08T13:45:22Z,PQM,3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c,jup_trend,3.913,,68717,yes,,,skip,already graduated
+2026-12-08T13:45:25Z,2026-12-08T13:45:22Z,3EYES,G63pAYWkZd71Jdy83bbdvs6HMQxaYVWy5jsS1hK3pump,jup_trend,4.734e+05,,15938,yes,,,skip,already graduated
