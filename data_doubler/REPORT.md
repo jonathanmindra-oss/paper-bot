@@ -1,16 +1,16 @@
 # Doubler paper bot
 
-Updated 2026-12-08 08:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 08:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $16.44 (-83.6%) = cash $12.50 + open coins $3.94 (started $100.00)
+- Account value: $17.55 (-82.5%) = cash $12.50 + open coins $5.05 (started $100.00)
 - Closed trades: 107 | wins 20 | win rate 19% | open 2
 - Profit: -$83.50 | average win +$5.16 | average loss -$2.15
 - How trades ended: stop loss 85, take profit 19, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| FIREGOAT | 12-08 08:10 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT) |
-| 平安幸福 | 12-08 08:10 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/7BjDwzRy8wzd49UAWvTuhdFUEMQYd9JrgvDX8epTpump) |
+| FIREGOAT | 12-08 08:10 | $2.00 | +39% | [DEX](https://dexscreener.com/solana/9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT) |
+| 平安幸福 | 12-08 08:10 | $2.00 | +15% | [DEX](https://dexscreener.com/solana/7BjDwzRy8wzd49UAWvTuhdFUEMQYd9JrgvDX8epTpump) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
