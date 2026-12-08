@@ -5740,7 +5740,7 @@ ev_513c063d70558aac,2026-12-08T09:08:13Z,2026-12-08T09:10:19Z,PFP,HCXaBi8H7JT7BT
 ev_df66e2a5f26a818f,2026-12-08T09:14:37Z,2026-12-08T09:15:19Z,PFP,HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump,RVRR itsaejiaa,2,1,1991,2029,65123,6.519e-05,17662,65200,skip: only 1 top traders still holding,4.258e-06,,,yes,yes,46,no
 ev_042058352a760223,2026-12-08T09:14:42Z,2026-12-08T09:15:19Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,1,2306,933,15707,1.534e-05,0,15344,skip: only 1 top traders still holding,3.027e-05,,,yes,no,,no
 ev_3f375a6ad3738f7c,2026-12-08T09:15:15Z,2026-12-08T09:20:16Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,1,3396,1126,24800,2.339e-05,0,23392,skip: only 1 top traders still holding,2.61e-05,,,yes,no,,no
-ev_227f32a344be9eeb,2026-12-08T09:21:21Z,2026-12-08T09:25:19Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,2,3631,1196,16927,1.906e-05,0,19062,skip: liquidity only $0,,,,yes,no,,no
+ev_227f32a344be9eeb,2026-12-08T09:21:21Z,2026-12-08T09:25:19Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,2,3631,1196,16927,1.906e-05,0,19062,skip: liquidity only $0,2.448e-05,,,yes,no,,no
 ev_d08a8150206dcbb0,2026-12-08T09:23:27Z,2026-12-08T09:30:22Z,BUDDY,BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62,butlers,2,0,3697,1660,26890,2.981e-05,0,29816,skip: only 0 top traders still holding,,,,yes,no,,no
 ev_40f98a90dcf943c1,2026-12-08T09:29:19Z,2026-12-08T09:30:22Z,ABTC,Dxbv4Ly3NYS8dBNov7rVWHq76GNtrwAr1psrLHbNETCH,Jeff___86 Crypton_on_x sash_solami,3,3,620,58,6741,6.773e-06,5537,6741,"skip: market cap $6,741 outside range",,,,no,yes,1923,yes
 ev_4dffaba14b24ffe9,2026-12-08T09:30:42Z,2026-12-08T09:35:15Z,SHRINCS,BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T,0xAnilens,2,2,425,0,92019,0.0001011,27469,100996,skip: top traders only bought $425,,,,yes,yes,1003,yes
@@ -5769,3 +5769,4 @@ ev_d2d4ece51290c73c,2026-12-08T10:13:07Z,2026-12-08T10:15:21Z,BUDDY,BbvpossNpcHG
 ev_db884a93188fd0de,2026-12-08T10:19:37Z,2026-12-08T10:25:16Z,BITCAT,NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs,nodrogelo,6,4,1590,781,0,,,,skip: no DEX Screener price yet,,,,no,no,,yes
 ev_6e2f14998323a01e,2026-12-08T10:21:10Z,2026-12-08T10:25:16Z,hCAT,2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh,Kaaox Jeff___86,2,2,1006,0,254673,0.0002546,32749,254673,skip: coin is 22053 min old,,,,no,yes,22049,no
 ev_3a373df874a024be,2026-12-08T10:24:34Z,2026-12-08T10:25:16Z,MIM,CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE,Osakye,2,2,611,105,4850,5.788e-06,0,5789,skip: liquidity only $0,,,,no,no,,yes
+ev_6417bd70adacfd90,2026-12-08T10:24:01Z,2026-12-08T10:30:19Z,SATS,FfpTMZeRJ1a1MyFtRwZCM62yYqS5bbkb61Lr8hoHETCH,Bigwhale007,3,1,684,373,0,3.392e-06,0,3393,skip: only 1 top traders still holding,,,,no,no,,yes
