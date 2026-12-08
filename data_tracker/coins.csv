@@ -7087,3 +7087,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-08T09:50:20Z,soltracker,PAID,Paid DEX,4hgsPQqEbafkThsgC1Qu2gSJ8Cbhvc6Rs24jPMeapump,29.59,10353,6113,214,23.09,0.04282,0,0.5942,6,off,off,0,68,50,2659,1575,1790,71508,yes,no,yes,no,no,60.34,,,,1.0353344e-05,pass,ok
 2026-12-08T09:50:20Z,soltracker,NETCOIN,Netcoin,HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH,790.8,8210,5429,42,23.14,0,0,0,6,off,off,0,11,16,1172,74,44,6990,yes,no,yes,no,no,54.18,,,,8.2098177e-06,pass,ok
 2026-12-08T09:50:20Z,soltracker,AGENQ,AgenQ,8geNvLzaw26r9ymNyQJ2XwAWvciUvVWN1WqFvfgPpump,23.99,6201,4700,50,24.88,0.05108,1.22,0,7,off,off,0,25,15,1369,302,226,17800,yes,no,yes,no,no,41.1,,,,6.2006091e-06,pass,ok
+2026-12-08T10:20:17Z,jup_trend,SATOSHI,Satoshicoin,D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH,8.109,27190,9800,411,21.86,,,,,off,off,0,907,633,50069,1094,725,59937,yes,no,yes,no,yes,,,,,2.7189595e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
