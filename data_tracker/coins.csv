@@ -7047,3 +7047,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-08T07:35:16Z,soltracker,BIAO,Biaoqing Panda,B1F8EzfQKU6skKpPRE3jk6WXd1Hm11BFdnUubNKcpump,8.39,3030,2429,25,25.1,0,4.069,0,6,off,off,0,75,66,2742,323,215,11118,yes,no,no,no,no,43.11,,,,3.0300685e-06,pass,ok
 2026-12-08T07:35:16Z,soltracker,KYZORA,KYZORA,AwTTvJpxBpw3rL3v1ecA4gbvcaXLVA2R9ougMbUdpump,7.19,3668,2595,71,16.34,3.397,0.481,0,7,off,off,0,53,19,1651,102,27,2456,yes,no,yes,no,no,42.52,,,,3.6681411e-06,pass,ok
 2026-12-08T07:35:16Z,soltracker,DADDY,Bundle Daddy,QwGLP183T1mYfR2GXcNzmasNqpBQCgXwxXoaoybpump,515.2,3456,2567,20,30.61,4.231,0,4.231,7,off,off,0,0,0,,6,2,335.99,yes,no,yes,no,no,41.72,,,,3.4556253e-06,fail,top10 31%
+2026-12-08T07:50:14Z,jup_trend,WIGNERS,Wigners,4nWQ51keZZu4kukjseoEFAHFX7D8pPnNwpgQ8hqRpump,11.28,13126,5019,251,27.67,1e-13,,,,off,off,0,352,283,17103,1460,982,66260,yes,no,yes,no,yes,,,,,1.3126183e-05,pass,"ok (unknown: snipers, bundlers, risk)"
