@@ -1,17 +1,17 @@
 # Doubler paper bot
 
-Updated 2026-12-08 19:15 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-08 19:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $18.96 (-81.0%) = cash $12.77 + open coins $6.19 (started $100.00)
+- Account value: $18.05 (-81.9%) = cash $12.77 + open coins $5.28 (started $100.00)
 - Closed trades: 111 | wins 22 | win rate 20% | open 3
 - Profit: -$81.23 | average win +$4.91 | average loss -$2.13
 - How trades ended: stop loss 87, take profit 21, time limit 3
 
 | Holding | Bought (UTC) | In | Now | Link |
 |---|---|---|---|---|
-| Jeje | 12-08 18:40 | $2.00 | +13% | [DEX](https://dexscreener.com/solana/71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump) |
-| SATOSHI | 12-08 19:15 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd) |
-| SHRINCS | 12-08 19:15 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit) |
+| Jeje | 12-08 18:40 | $2.00 | -4% | [DEX](https://dexscreener.com/solana/71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump) |
+| SATOSHI | 12-08 19:15 | $2.00 | +8% | [DEX](https://dexscreener.com/solana/BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd) |
+| SHRINCS | 12-08 19:15 | $2.00 | -38% | [DEX](https://dexscreener.com/solana/FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit) |
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
