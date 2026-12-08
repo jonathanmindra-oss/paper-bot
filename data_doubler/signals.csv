@@ -3928,3 +3928,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T19:45:38Z,2026-12-08T19:45:25Z,Snowflake,D87VQjKfM8yAJMf3FiFHwimWeUZsLgt5W3W7aQwjpump,soltracker,5.651,75,8134,no,8.133e-06,0,skip,"market cap $8,134 outside range"
 2026-12-08T19:50:33Z,2026-12-08T19:50:22Z,lean,9ZC1Bhq6agae9PDqgT2eG8ZCqrtLMFsK6pVKXf9Npump,jup_trend,9.701,,26585,yes,,,skip,already graduated
 2026-12-08T20:00:41Z,2026-12-08T20:00:30Z,RobRun,FKk57Kk5z5ZFN3wt9bftSqbTiecPYxXiFVhm9rT5pump,jup_trend,3.987e+04,,31099,yes,,,skip,already graduated
+2026-12-08T20:05:30Z,2026-12-08T20:05:19Z,INU,A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A,jup_trend,10.88,,36530,yes,,,skip,already graduated
