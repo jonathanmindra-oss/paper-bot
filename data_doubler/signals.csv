@@ -3912,3 +3912,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SEEKIA,CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump,soltracker,8.9,96.61,20604,no,2.06e-05,0,skip,skeptic: no data (token info: daily API budget of 35 calls used; trades: daily API budget of 35 calls used); few holders: 20 holders (under 50) [block]; one-candle launch: 104% of the rise from launch happened in the first 2 min (over 60%) [watch-only]
 2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SATOSHI,BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd,jup_trend+soltracker,10.35,84.22,21555,no,2.155e-05,0,BOUGHT,
 2026-12-08T19:15:34Z,2026-12-08T19:15:22Z,SHRINCS,FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit,jup_trend+soltracker,11.12,76.53,16531,no,1.653e-05,0,BOUGHT,
+2026-12-08T19:30:35Z,2026-12-08T19:30:24Z,cepsey,EZMThqq3XJvwjhZSYWUQyvKSwQk8TQaWMpgJvkeKpump,jup_trend,9.255,,32817,yes,,,skip,already graduated
