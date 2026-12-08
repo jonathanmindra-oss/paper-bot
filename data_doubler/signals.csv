@@ -3739,3 +3739,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T12:35:23Z,2026-12-08T12:35:18Z,drained,6iqXDmQk4PxQaPvT3ioongF4xCBHXstysTqD64UWkDso,soltracker,8.147,82.87,10382,no,1.038e-05,0,skip,"market cap $10,382 outside range"
 2026-12-08T12:35:23Z,2026-12-08T12:35:18Z,STICKLIT,6zThBxAnvokYioNxAWFwmhsa5YMzCBqkXtcCaDzpump,soltracker,2.43,81.72,10764,no,1.076e-05,0,skip,"market cap $10,764 outside range"
 2026-12-08T13:00:33Z,2026-12-08T13:00:30Z,BOT,HukaK2eHhbTyiuUwuKMntjPJP4aGdD4VwiExsNmyT8WJ,jup_trend,1.711e+05,,14453,yes,,,skip,already graduated
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,Infinite,6eN2GrYab5GfqytGTaqquWtUyE2FccF38rtPECPM3hCS,soltracker,5.133,65.29,6339,no,,,skip,bonding curve only 65.29%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,Starknet,CE5dG9iD6hvegw197UdLd2ZUcKzEur3Ytkdj9tLtpump,soltracker,5.733,60.7,19389,no,,,skip,bonding curve only 60.7%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,FINE,5Q1sSqHCcY4JidUtASASqgYZEwfTwnT7vj7Wyc2jpump,soltracker,10.45,53.56,4610,no,,,skip,bonding curve only 53.56%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,CAMEYE,93T1pGJw4jkP6QK9Uq44YdBHXgPjR4nfVVrxtn5Xpump,soltracker,189.1,51.93,4421,no,,,skip,bonding curve only 51.93%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,Starknet,5UihLYLsB54Ltv1McoNRkMr3oumZUBbgZ7oe6FSFpump,soltracker,17.43,49.74,4144,no,,,skip,bonding curve only 49.74%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,Ora,GoqQLpEB8Wmm5ii4AbnSBLu7SooYKmCBD3o9kyMxs6vV,soltracker,11.13,47.27,3317,no,,,skip,bonding curve only 47.27%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,Starknet,4rgurVKxuzunJkmjSqoW3YCHzHn2uCmKB2NHg9QMpump,soltracker,13.86,46.21,3858,no,,,skip,bonding curve only 46.21%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,SIMPSONS,6USLKJqwfU7viHHnEq3rY8Ns83fewJyecF1e46hPTKZx,soltracker,208.4,44.82,6976,no,,,skip,bonding curve only 44.82%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,BONSAI,BVcroCAbz1vNwHZc1wYax3cNUDnZF3a7WT8q6aVFpump,soltracker,24.98,43.98,7001,no,,,skip,bonding curve only 43.98%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,MEMPOOL,3qJCukJUiESY1wi9KTX8kSU1RLTAM54FTTDD1cXmfB7c,soltracker,18.33,43.65,6483,no,,,skip,bonding curve only 43.65%
+2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,TREEHORSE,gTbCCNV2iUmTsmizqNhihxsB3DMiRAXPhBY3anEpump,soltracker,6.988,80.96,10620,no,1.062e-05,0,skip,"market cap $10,620 outside range"
