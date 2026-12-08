@@ -3952,3 +3952,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T20:51:07Z,2026-12-08T20:50:50Z,AU79,AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o,jup_trend,7.273e+05,,246054,yes,,,skip,already graduated
 2026-12-08T20:51:07Z,2026-12-08T20:50:50Z,PIZZA,GtFrGhX8zi7Tvi6F7sSqe7r6tqZSDkfSJMjixEtnETCH,soltracker,11.24,83.29,18817,no,1.881e-05,0,skip,tracker fail: top10 37%; dev 20%; risk 10/10
 2026-12-08T20:51:07Z,2026-12-08T20:50:50Z,Nvidia,5czTp6w6Rc6wgNLHUQDUvXqhQch5mzMCYm2ahFWKsDzc,soltracker,5.778,80.89,24151,no,2.415e-05,0,BOUGHT,
+2026-12-08T20:56:24Z,2026-12-08T20:56:19Z,PEACE,73qWYYtJCNmbPbQuVMyAMPXH7Kmmx6okupT8J2W4pump,jup_trend,4.468e+05,,29104,yes,,,skip,already graduated
