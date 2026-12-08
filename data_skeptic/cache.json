@@ -1,48 +1,7 @@
 {
- "coins": {
-  "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump": {
-   "bundler_pct": "0",
-   "buys": "136",
-   "unique_buyers": "123",
-   "unique_ratio": "0.904",
-   "buy_cv": "1.57",
-   "same_size_share": "0.0515",
-   "dev_wallet": "HyVL5bZ8KKi1tNgDV5aspom1C6pfdQoo9GmtCUtnKxzb",
-   "dev_coins": "0",
-   "dev_rugs": "0",
-   "sniper_pct": "0.135",
-   "insider_pct": "0",
-   "t": "2026-12-08T15:20:34Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  }
- },
- "devs": {
-  "HyVL5bZ8KKi1tNgDV5aspom1C6pfdQoo9GmtCUtnKxzb": {
-   "t": "2026-12-08T15:20:34Z",
-   "coins": 0,
-   "rugs": 0
-  }
- },
+ "coins": {},
+ "devs": {},
  "watch": {
-  "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump|1.594e-05|2026-12-08T15:20:34Z": {
-   "t": "2026-12-08T15:20:34Z",
-   "hits": [
-    [
-     "one_candle",
-     "one-candle launch: 63% of the rise from launch happened in the first 2 min (over 60%)"
-    ]
-   ],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-08T15:10:52Z",
-    "launch_pool": "pumpfun:F8YDz3JzgT48eWooyFcKmL4zA49giuy8Hm7pr7GMuNfP",
-    "launch_price": "9.33285e-06",
-    "price_2m": "1.34898e-05",
-    "one_candle_share": "0.629"
-   }
-  },
   "Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG|3.106e-05|2026-12-08T16:15:20Z": {
    "t": "2026-12-08T16:15:20Z",
    "hits": [],
@@ -229,6 +188,35 @@
     "launch_price": "3.72607e-06",
     "price_2m": "1.73114e-05",
     "one_candle_share": "1.038"
+   }
+  },
+  "FvM7HhGhT8EGHAo4MxB9jq6AAnZhEkJe9iLZF5ZRJg37|2.114e-05|2026-12-08T23:05:33Z": {
+   "t": "2026-12-08T23:05:33Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 77% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-08T23:01:26Z",
+    "launch_pool": "pumpfun:BWRn6VatM6R7XPA5ELruh7eGb1ombBhQsNFfqgyeumq5",
+    "launch_price": "4.66558e-06",
+    "price_2m": "1.7347e-05",
+    "one_candle_share": "0.770"
+   }
+  },
+  "8ZT5j6eDVdetAWcpGZFLksWRHViretHz7V4C1EHvpump|1.365e-05|2026-12-08T23:05:35Z": {
+   "t": "2026-12-08T23:05:35Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-08T23:01:07Z",
+    "launch_pool": "pumpfun:Gt4RtxHaA9WWdgDJiXG8xgfE4p4p5pWNTFzucHMUQ9TW",
+    "launch_price": "3.23148e-06",
+    "price_2m": "7.54737e-06",
+    "one_candle_share": "0.414"
    }
   }
  }
