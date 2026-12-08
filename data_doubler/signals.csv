@@ -3804,3 +3804,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T15:20:34Z,2026-12-08T15:20:21Z,GTA,3vuSmrpYmEBuPMqdaLzg7EoRGWDoNJLjoXBhDDKopump,soltracker,28.05,40.23,3335,no,,,skip,bonding curve only 40.23%
 2026-12-08T15:20:34Z,2026-12-08T15:20:21Z,MIM,J7zdh1RngSpc4Gz1MTL8dcxCLqzGeyaTY85u6GA6pump,soltracker,7.546,95.38,18951,no,1.895e-05,0,skip,tracker fail: top10 48%; dev 10%; risk 10/10
 2026-12-08T15:20:34Z,2026-12-08T15:20:21Z,ONEGIF,YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump,soltracker,9.713,92.41,15947,no,1.594e-05,0,BOUGHT,
+2026-12-08T15:30:37Z,2026-12-08T15:30:26Z,ELEVENLABS,Preyed6v4a4aEdqssFTHqVWmTKgrWG8Yi33KSztpJU1,jup_trend,2.081e+04,,106473,yes,,,skip,already graduated
