@@ -1,9 +1,9 @@
 # Coin tracker
 
-Updated 2026-12-08 16:40 UTC. Tracking only: no trades, real or paper.
+Updated 2026-12-08 16:45 UTC. Tracking only: no trades, real or paper.
 
-- Coins logged: 7222 (each once, at first sight)
-- Scam filter: 5287 pass, 1935 fail
+- Coins logged: 7224 (each once, at first sight)
+- Scam filter: 5289 pass, 1935 fail
 
 Change = price at 1h / 6h / 24h after first sight vs the price at first sight. Rugged = liquidity under $1,000 at any sample (share of coins at least 1h old). 6h max gain = highest sampled price in the first 6h vs first sight (coins at least 6h old). A coin seen by several sources counts in each.
 
@@ -14,28 +14,28 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | copytop | 1242 | 1238 | -9% | -6% | 1238 | -32% | -27% | 1238 | -38% | -45% | 36% of 1242 | +63% |
-| jup_trend | 2591 | 2586 | -12% | -1% | 2563 | -18% | -4% | 2449 | -21% | -8% | 14% of 2586 | +35594% |
+| jup_trend | 2593 | 2587 | -12% | -1% | 2563 | -18% | -4% | 2451 | -21% | -8% | 14% of 2587 | +35594% |
 | soltracker | 3564 | 3537 | -16% | -48% | 3458 | -29% | -59% | 3163 | -39% | -64% | 15% of 3540 | +110% |
 
 ### By on_fomo
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| (unknown) | 7222 | 7186 | -13% | -16% | 7085 | -25% | -43% | 6683 | -31% | -52% | 18% of 7193 | +12935% |
+| (unknown) | 7224 | 7187 | -13% | -16% | 7085 | -25% | -43% | 6685 | -31% | -52% | 18% of 7194 | +12935% |
 
 ### By filter
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | fail | 1935 | 1929 | -6% | -3% | 1904 | -32% | -29% | 1823 | -32% | -47% | 21% of 1930 | +47915% |
-| pass | 5287 | 5257 | -16% | -23% | 5181 | -22% | -46% | 4860 | -31% | -53% | 17% of 5263 | +76% |
+| pass | 5289 | 5258 | -16% | -23% | 5181 | -22% | -46% | 4862 | -31% | -53% | 17% of 5264 | +76% |
 
 ### By graduated (yes) vs bonding (no)
 
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| no | 4517 | 4489 | -17% | -46% | 4403 | -30% | -58% | 4070 | -39% | -64% | 17% of 4493 | +100% |
-| yes | 2705 | 2697 | -7% | -0% | 2682 | -16% | -3% | 2613 | -20% | -7% | 19% of 2700 | +34015% |
+| no | 4517 | 4489 | -17% | -46% | 4403 | -30% | -58% | 4071 | -39% | -64% | 17% of 4493 | +100% |
+| yes | 2707 | 2698 | -7% | -0% | 2682 | -16% | -3% | 2614 | -20% | -7% | 19% of 2701 | +34015% |
 
 ### By Jupiter trending at first sight
 
@@ -43,4 +43,4 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | (blank) | 14 | 14 | -26% | -51% | 14 | -27% | -58% | 14 | +2% | -59% | 0% of 14 | +33% |
 | no | 4617 | 4586 | -14% | -38% | 4508 | -29% | -55% | 4220 | -38% | -61% | 20% of 4593 | +98% |
-| yes | 2591 | 2586 | -12% | -1% | 2563 | -18% | -4% | 2449 | -21% | -8% | 14% of 2586 | +35594% |
+| yes | 2593 | 2587 | -12% | -1% | 2563 | -18% | -4% | 2451 | -21% | -8% | 14% of 2587 | +35594% |

@@ -3837,3 +3837,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T16:25:32Z,2026-12-08T16:25:19Z,ABTC,HyidCUWEDz6KJEjeGWkFXdny3YBEGjcY4FssKbaiETCH,jup_trend,7.18e+04,,35781,yes,,,skip,already graduated
 2026-12-08T16:25:32Z,2026-12-08T16:25:19Z,STRN,D8nWcqir2A4YgZrs8uc5PabRzGBvXH7DT2iM1fo6pump,soltracker,9.3,94.74,18365,no,1.836e-05,0,skip,tracker fail: top10 39%; dev 11%
 2026-12-08T16:25:32Z,2026-12-08T16:25:19Z,Mica,DpLhNB35HSmbNWcw8sSikw8JWWJSjnCCuTq3h8g9BYhs,soltracker,9.734,83.94,11754,no,1.175e-05,0,skip,"market cap $11,754 outside range"
+2026-12-08T16:45:34Z,2026-12-08T16:45:23Z,AIStonk,GFdVYJLdJRaWwLYTnYhwFG3sjpsKUXPqch3esf7Zpump,jup_trend,5.4,,44016,yes,,,skip,already graduated
+2026-12-08T16:45:34Z,2026-12-08T16:45:23Z,Olive,C22Vxj3MRxMMgyTddHEWcwHMybEUQHwc1sWZgBzTSSFb,jup_trend,3.266,,30530,yes,,,skip,already graduated
