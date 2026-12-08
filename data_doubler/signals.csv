@@ -3752,3 +3752,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T13:05:27Z,2026-12-08T13:05:21Z,TREEHORSE,gTbCCNV2iUmTsmizqNhihxsB3DMiRAXPhBY3anEpump,soltracker,6.988,80.96,10620,no,1.062e-05,0,skip,"market cap $10,620 outside range"
 2026-12-08T13:15:30Z,2026-12-08T13:15:20Z,BlackWhale,8y45AJzCUBSZL1UDFQRzCKovQBLQFudBrpPeg5yNpump,jup_trend,5.018e+05,,16621,yes,,,skip,already graduated
 2026-12-08T13:30:37Z,2026-12-08T13:30:27Z,FUN,FUNtwYkmTzxeHtTJu8hVJZ9nEXXdFh18e32eLZCEyaEM,jup_trend,4.985e+04,,29555,yes,,,skip,already graduated
+2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,QUANT,AUf3HkHfE4wvu5j3HxTbXEAp1ys9o4oD3N9szZmYpump,soltracker,35.37,86.91,12779,no,,,skip,coin is 35 min old
+2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,TREEHORSE,ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump,soltracker,28.89,86.77,13764,no,,,skip,coin is 29 min old
+2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,Dolly,32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9,soltracker,30.29,75.37,11362,no,,,skip,coin is 30 min old
+2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,LEVY,3APkBNCn6qgGJmZ1ohbjFmqCEmiNCEERVHRX7UqPpump,soltracker,749.1,57.54,5202,no,,,skip,bonding curve only 57.54%
+2026-12-08T13:40:24Z,2026-12-08T13:40:19Z,PGT,9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1,soltracker,20.47,51.55,7482,no,,,skip,bonding curve only 51.55%
