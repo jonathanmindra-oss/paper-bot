@@ -3618,3 +3618,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-08T04:55:33Z,2026-12-08T04:55:19Z,Inumas,93yxUspGvV19hnkpNMdaQcQP4Cuq8htzcmoRWWXkpump,soltracker,6.617,78.87,9528,no,9.528e-06,0,skip,"market cap $9,528 outside range"
 2026-12-08T05:05:29Z,2026-12-08T05:05:19Z,ElonSan,HF3r6eEDiYtv5HZoERzMQv58pWtZgNJ2zcrsndurpump,jup_trend,3.756e+04,,14887,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-08T05:05:29Z,2026-12-08T05:05:19Z,crapto,G1MKr1Jj5pDfLcPoFLQQeXcweViaaUz96CmctL1Lpump,jup_trend,13.46,,15145,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,Shintaro,CvPesVTtnpPN4ZdH7DJva6oFTNZNro4JAJjcAbtcxuWP,soltracker,24.29,87.26,12487,no,,,skip,coin is 24 min old
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,WIRE,9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump,soltracker,27.7,69.11,6764,no,,,skip,bonding curve only 69.11%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,fred,3Bk9SPgJfdAZXMno4ppfJvZmYCQtDK8QEKW5qRtopump,soltracker,5.77,66.29,4096,no,,,skip,bonding curve only 66.29%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,Rodriguez,3D8qnispfNzdPGypSPhDnNeKh3FLd7faQ2wVVGj9pump,soltracker,32.32,65.06,6765,no,,,skip,bonding curve only 65.06%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,NOMANS,JCcFn1VbjhzPqG49YJcQnLnY7XiggcvBdwrRP3pjpump,soltracker,2.936,51.09,4339,no,,,skip,bonding curve only 51.09%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,$SSP,EdtgD7hL5ay93Nf2CRbLuh2kjiURtSUEH9A8Gagypump,soltracker,37.47,51,4814,no,,,skip,bonding curve only 51%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,Zaar,26p6GwbvWnpExJWCTrLxWa2qJz2f7DdnrAzYiHJCpump,soltracker,28.49,49.01,3577,no,,,skip,bonding curve only 49.01%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,WNV,HcaYR1BR9hw6Rz7GMjC95bz1zGGYTNQ7xViHC2DDpump,soltracker,34.79,46.54,3827,no,,,skip,bonding curve only 46.54%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,ALM,2pj6QmbmWgZV25JaPswoReQQhSCsJcHgynTSojMwpump,soltracker,8.42,42.83,3759,no,,,skip,bonding curve only 42.83%
+2026-12-08T05:30:38Z,2026-12-08T05:30:26Z,bizcoin,5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump,soltracker,14.23,74.12,8233,no,8.233e-06,0,skip,"market cap $8,233 outside range"
