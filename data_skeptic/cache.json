@@ -1,96 +1,7 @@
 {
- "coins": {
-  "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE": {
-   "bundler_pct": "0",
-   "buys": "109",
-   "unique_buyers": "77",
-   "unique_ratio": "0.706",
-   "buy_cv": "1.76",
-   "same_size_share": "0.0734",
-   "dev_wallet": "6NR3A6J8PFdk7WyuA48kDKu9EaDsSroFEt8kvevxBjPa",
-   "dev_coins": "0",
-   "dev_rugs": "0",
-   "sniper_pct": "0.485",
-   "insider_pct": "0",
-   "t": "2026-12-09T06:00:42Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  }
- },
- "devs": {
-  "6NR3A6J8PFdk7WyuA48kDKu9EaDsSroFEt8kvevxBjPa": {
-   "t": "2026-12-09T06:00:42Z",
-   "coins": 0,
-   "rugs": 0
-  }
- },
+ "coins": {},
+ "devs": {},
  "watch": {
-  "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE|1.874e-05|2026-12-09T06:00:42Z": {
-   "t": "2026-12-09T06:00:42Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T05:52:35Z",
-    "launch_pool": "pumpfun:5c4DzwGzAvaYGENHZCU8WJ9uuT1hpzC1QsG4DGU1d983",
-    "launch_price": "2.21911e-06",
-    "price_2m": "9.63574e-06",
-    "one_candle_share": "0.449"
-   }
-  },
-  "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump|6.604e-05|2026-12-09T06:05:20Z": {
-   "t": "2026-12-09T06:05:20Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T05:17:38Z",
-    "launch_pool": "pumpfun:Gyq1s6FqPA6W3WeNXR6uZ2Meewvh8HD8Bhy6GwgVJuNR",
-    "launch_price": "2.73853e-06",
-    "price_2m": "6.6236e-06",
-    "one_candle_share": "0.061"
-   }
-  },
-  "6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m|2.386e-05|2026-12-09T06:25:17Z": {
-   "t": "2026-12-09T06:25:17Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T06:17:57Z",
-    "launch_pool": "pumpfun:84p5hSuU5pFwCzcm2xozGFm5Taf8R17ifsPokk3SCdoa",
-    "launch_price": "2.11143e-06",
-    "price_2m": "4.50892e-06",
-    "one_candle_share": "0.110"
-   }
-  },
-  "5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump|2.885e-05|2026-12-09T07:00:30Z": {
-   "t": "2026-12-09T07:00:30Z",
-   "hits": [
-    [
-     "one_candle",
-     "one-candle launch: 136% of the rise from launch happened in the first 2 min (over 60%)"
-    ]
-   ],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T06:55:22Z",
-    "launch_pool": "pumpfun:7cQhGtiw2aaewZEszSRgwov7EV8oYDmDboiQbSTnDg9z",
-    "launch_price": "4.37892e-06",
-    "price_2m": "3.75997e-05",
-    "one_candle_share": "1.358"
-   }
-  },
-  "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump|3.293e-05|2026-12-09T07:30:24Z": {
-   "t": "2026-12-09T07:30:24Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T07:00:20Z",
-    "launch_pool": "pumpfun:36hrkMo8FMgXNVJKC8gSiouRpj2vDGtuxxdEQ8PDhfDT",
-    "launch_price": "6.20335e-06",
-    "price_2m": "9.17519e-06",
-    "one_candle_share": "0.111"
-   }
-  },
   "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump|4.24e-05|2026-12-09T08:10:17Z": {
    "t": "2026-12-09T08:10:17Z",
    "hits": [],
@@ -190,6 +101,17 @@
     "launch_price": "1.89739e-06",
     "price_2m": "5.27186e-06",
     "one_candle_share": "0.118"
+   }
+  },
+  "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump|1.252e-05|2026-12-09T14:45:35Z": {
+   "t": "2026-12-09T14:45:35Z",
+   "hits": [],
+   "notes": [
+    "one_candle: no candles on the launch pool"
+   ],
+   "fields": {
+    "launch_utc": "2026-12-09T14:44:26Z",
+    "launch_pool": "pumpfun:53VktiAPkVZoec9LvwoZinuS7ibB9KRrXZwnKWnC5Vzs"
    }
   }
  }
