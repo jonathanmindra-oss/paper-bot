@@ -4132,3 +4132,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T02:45:34Z,2026-12-09T02:45:21Z,Clavtoshi,84hVoEJtehtM5H8Uf9wkfUaVRtdPMnkuGdmtb1sMpump,soltracker,4.702,80.55,10022,no,1.002e-05,0,skip,"market cap $10,022 outside range"
 2026-12-09T02:45:34Z,2026-12-09T02:45:21Z,Shitcoin,4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump,soltracker,5.536,79.29,15857,no,1.585e-05,0,BOUGHT,
 2026-12-09T02:45:34Z,2026-12-09T02:45:21Z,NOPTO,ZaStrWD8KuUppoWBpx17SkgCRw6H41i5ijgkmwGpump,soltracker,0.9189,77.09,9678,no,9.677e-06,0,skip,"market cap $9,678 outside range"
+2026-12-09T03:00:37Z,2026-12-09T03:00:27Z,Pumpswap,GMk6j2defJhS7F194toqmJNFNhAkbDXhYJo5oR3Rpump,jup_trend,1.117e+06,,68056,yes,,,skip,already graduated
