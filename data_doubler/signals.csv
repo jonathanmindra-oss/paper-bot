@@ -4143,3 +4143,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,SHILLBAG,F8pECZoqHUtBu3JmTqpuYkZVVopacsDUzFbNtMz4pump,soltracker,1.443,47.96,3971,no,,,skip,bonding curve only 47.96%
 2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,STILLLEGAL,12HbSN7xvHcr8wtWkaJVrpKAk2cAshLdA4ffgGnUpump,soltracker,8.491,93.88,19071,no,1.907e-05,0,skip,tracker fail: snipers 26%
 2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Clavtoshi,BeMvYKEuhKjB672BM8q6GRC6fjr8Y6fucAujGtSspump,soltracker,4.774,77.61,7291,no,7.291e-06,0,skip,"market cap $7,291 outside range"
+2026-12-09T03:25:29Z,2026-12-09T03:25:19Z,PORD,95iAy8tDPsQNrFffFCPEc2J2TdsGzFeZVmCkoPT8pump,jup_trend,1.721e+04,,33760,yes,,,skip,already graduated
