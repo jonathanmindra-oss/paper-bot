@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-09 02:50 UTC. Fake money only.
+Updated 2026-12-09 02:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $53.24 (-46.8%) = cash $42.81 + open coins $10.43 (started $100.00)
+- Account value: $53.26 (-46.7%) = cash $42.81 + open coins $10.45 (started $100.00)
 - Closed trades: 98 | wins 25 | open 3
 - Profit: -$46.96 | average win +$5.90 | average loss -$2.67
 - Profit without the single best trade: -$59.60
@@ -13,7 +13,7 @@ Updated 2026-12-09 02:50 UTC. Fake money only.
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
 | TECH | 12-07 19:40 | $3.47 | +9% |
-| URANUS | 12-08 11:00 | $3.58 | -15% |
+| URANUS | 12-08 11:00 | $3.58 | -14% |
 | GIRO | 12-09 02:05 | $3.18 | +14% |
 
 | Sold (UTC) | Coin | P&L | Why |
@@ -29,13 +29,13 @@ Updated 2026-12-09 02:50 UTC. Fake money only.
 | 12-08 19:35 | seih88Pk | -$1.99 | stop loss (-63%) |
 | 12-08 20:25 | INU | +$2.90 | take profit (+100%) |
 
-**Alert scorecard** (4792 FOMO alerts logged, 101 bought; 1691 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4793 FOMO alerts logged, 101 bought; 1692 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 4374 | -20% | -31% | 25% | +30% | -21% |
 | 6 hours | 4213 | -37% | -56% | 19% | -36% | -37% |
-| 24 hours | 3870 | -38% | -75% | 14% | -5% | -39% |
+| 24 hours | 3872 | -38% | -75% | 14% | -5% | -39% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -51,9 +51,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 2559 | -40% | -65% | 19% |
 | 6 hours | Graduated | 3282 | -28% | -41% | 23% |
 | 6 hours | Still bonding | 931 | -67% | -100% | 6% |
-| 24 hours | Trending | 1536 | -30% | -68% | 16% |
-| 24 hours | Not trending | 2334 | -43% | -79% | 13% |
-| 24 hours | Graduated | 3044 | -32% | -63% | 16% |
+| 24 hours | Trending | 1537 | -30% | -68% | 16% |
+| 24 hours | Not trending | 2335 | -43% | -79% | 13% |
+| 24 hours | Graduated | 3046 | -32% | -63% | 16% |
 | 24 hours | Still bonding | 826 | -61% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -65,15 +65,15 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 1624 | -26% | -39% | 25% |
 | 6 hours | Not copycat | 2589 | -44% | -68% | 16% |
 | 24 hours | Copycat | 1540 | -28% | -67% | 14% |
-| 24 hours | Not copycat | 2330 | -45% | -80% | 14% |
+| 24 hours | Not copycat | 2332 | -45% | -80% | 14% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1691 | -20% | -34% | +1055% | -70% | -58% | -86% |
+| skip: under … FOMO traders | 1692 | -20% | -34% | +1055% | -70% | -58% | -86% |
 | skip: only … top traders still holding | 1504 | -40% | -68% | -55% | -81% | -49% | -88% |
-| skip: top traders already selling | 1295 | -23% | -42% | -42% | -70% | -49% | -83% |
+| skip: top traders already selling | 1296 | -23% | -42% | -42% | -70% | -49% | -83% |
 | skip: coin is … min old | 877 | -6% | -10% | -16% | -25% | -25% | -53% |
 | skip: market cap $… outside range | 419 | -4% | -2% | -5% | -3% | -13% | -12% |
 | skip: liquidity only $… | 238 | +5% | -100% | -50% | -100% | -37% | -100% |

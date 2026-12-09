@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-09 02:50 UTC. Fake money only.
+Updated 2026-12-09 02:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -31,8 +31,8 @@ Updated 2026-12-09 02:50 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 1927 | -17% | -16% | 30% | -16% | -17% |
-| 6 hours | 1864 | -27% | -34% | 24% | -46% | -27% |
+| 1 hour | 1928 | -17% | -16% | 30% | -16% | -17% |
+| 6 hours | 1866 | -27% | -34% | 24% | -46% | -27% |
 | 24 hours | 1731 | -28% | -55% | 18% | -67% | -28% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -42,12 +42,12 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 813 | -12% | -16% | 28% |
-| 1 hour | Not trending | 1113 | -20% | -16% | 31% |
-| 1 hour | Graduated | 1648 | -10% | -12% | 32% |
+| 1 hour | Not trending | 1114 | -20% | -16% | 31% |
+| 1 hour | Graduated | 1649 | -10% | -12% | 32% |
 | 1 hour | Still bonding | 279 | -59% | -100% | 16% |
-| 6 hours | Trending | 785 | -20% | -31% | 24% |
-| 6 hours | Not trending | 1078 | -32% | -38% | 23% |
-| 6 hours | Graduated | 1591 | -22% | -28% | 26% |
+| 6 hours | Trending | 786 | -20% | -31% | 24% |
+| 6 hours | Not trending | 1079 | -32% | -38% | 23% |
+| 6 hours | Graduated | 1593 | -22% | -28% | 26% |
 | 6 hours | Still bonding | 273 | -60% | -100% | 9% |
 | 24 hours | Trending | 738 | -15% | -52% | 20% |
 | 24 hours | Not trending | 992 | -38% | -59% | 17% |
@@ -59,9 +59,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 481 | -2% | -11% | 36% |
-| 1 hour | Not copycat | 1446 | -22% | -19% | 28% |
+| 1 hour | Not copycat | 1447 | -22% | -19% | 28% |
 | 6 hours | Copycat | 481 | -16% | -26% | 29% |
-| 6 hours | Not copycat | 1383 | -31% | -38% | 22% |
+| 6 hours | Not copycat | 1385 | -31% | -38% | 22% |
 | 24 hours | Copycat | 468 | -15% | -53% | 17% |
 | 24 hours | Not copycat | 1263 | -33% | -57% | 19% |
 
