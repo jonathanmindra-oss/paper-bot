@@ -6672,7 +6672,7 @@ ev_21a9515734f9c377,2026-12-09T08:11:31Z,2026-12-09T08:15:15Z,dogtwt,6X9xUnoEvMr
 ev_ceda246f2ddfb98c,2026-12-09T08:12:59Z,2026-12-09T08:15:15Z,dogtwt,2mAQtiyayQ8CZUrWQzdhMTRXhjZ5f8BUzo5so68mpump,justcook,2,1,1832,1511,5696,5.829e-06,0,5830,skip: only 1 top traders still holding,0,,,no,no,,yes
 ev_a31a177c35d18d49,2026-12-09T08:13:07Z,2026-12-09T08:15:15Z,ASAMI,F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump,jshock9,6,6,3259,1763,39549,3.973e-05,12144,39731,skip: top traders already selling,1.213e-05,,,yes,yes,11,no
 ev_9577fcf231cc59fe,2026-12-09T08:14:10Z,2026-12-09T08:20:18Z,®️,Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump,Bayc364,2,2,4553,1755,155447,0.000157,35434,157055,skip: coin is 121 min old,5.491e-05,,,no,yes,115,yes
-ev_b0271187d21d0a1c,2026-12-09T08:17:51Z,2026-12-09T08:20:18Z,HUSH,6QF3wmpT2h4Rmxcr91pXokmYXNmoKrY8DjPu6RrTpump,jshock9,2,1,275,84,0,5.461e-06,0,5461,skip: only 1 top traders still holding,,,,no,no,,no
+ev_b0271187d21d0a1c,2026-12-09T08:17:51Z,2026-12-09T08:20:18Z,HUSH,6QF3wmpT2h4Rmxcr91pXokmYXNmoKrY8DjPu6RrTpump,jshock9,2,1,275,84,0,5.461e-06,0,5461,skip: only 1 top traders still holding,0,,,no,no,,no
 ev_f6dadd1ae4258796,2026-12-09T08:18:33Z,2026-12-09T08:20:18Z,ASAMI,F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump,jshock9,6,5,4033,2101,23328,2.043e-05,8582,20436,skip: top traders already selling,1.203e-05,,,no,yes,16,no
 ev_42738860d3332282,2026-12-09T08:19:19Z,2026-12-09T08:20:18Z,dogtwt,6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump,justcook,2,1,2253,1093,19787,1.971e-05,8123,19714,skip: only 1 top traders still holding,6.393e-06,,,no,yes,2,yes
 ev_ed212d580d6d72ad,2026-12-09T08:21:53Z,2026-12-09T08:25:16Z,dogtwt,6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump,justcook,2,1,2392,1425,11463,8.954e-06,5099,8954,skip: only 1 top traders still holding,6.393e-06,,,no,yes,5,yes
@@ -6712,3 +6712,7 @@ ev_a5a6beb7eac9a3e6,2026-12-09T09:32:19Z,2026-12-09T09:35:17Z,ANI,B3idFtHbJDtMmL
 ev_1f24b0a9ec189b86,2026-12-09T09:33:10Z,2026-12-09T09:35:17Z,APE,HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump,jshock9,2,0,1888,873,6631,6.269e-06,0,6270,skip: only 0 top traders still holding,,,,no,no,,no
 ev_2c7dbfc4893bb6b4,2026-12-09T09:33:53Z,2026-12-09T09:35:17Z,TESSTNO-2,BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump,axu0119,5,0,5399,5947,0,,,,skip: only 0 top traders still holding,,,,yes,yes,17,no
 ev_55eb6ac0da195b37,2026-12-09T09:33:53Z,2026-12-09T09:35:17Z,TWO,D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump,,2,2,1507,0,23182,2.073e-05,8420,20734,skip: under 1 FOMO traders,,,,no,yes,0,no
+ev_a1578f2cc877859f,2026-12-09T09:38:14Z,2026-12-09T09:40:15Z,ANI,B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump,MichaelLerro,2,0,2664,1284,10623,1.109e-05,0,11097,skip: only 0 top traders still holding,,,,no,no,,no
+ev_2dcc21fbfbb0f25f,2026-12-09T09:38:17Z,2026-12-09T09:40:15Z,W&K,DyiNyKdkaNR5zzC6bXXX9sSep2RUpn3cuCojCPJJYGtX,MagicMo,2,2,3538,2432,13066,1.02e-05,5528,10206,skip: top traders already selling,,,,no,yes,6,yes
+ev_2fec1960699667b9,2026-12-09T09:38:27Z,2026-12-09T09:40:15Z,TESSTNO-2,BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump,axu0119,5,0,5524,5947,0,,,,skip: only 0 top traders still holding,,,,yes,yes,22,no
+ev_b7d97ff8ab52e4af,2026-12-09T09:38:08Z,2026-12-09T09:40:15Z,TWO,D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump,,3,3,3452,0,46062,4.117e-05,12269,41180,skip: under 1 FOMO traders,,,,yes,yes,4,no
