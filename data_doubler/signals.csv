@@ -4511,3 +4511,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T20:22:56Z,2026-12-09T20:22:50Z,UG,C9HiugESEPRWyjSSZZsppE3kmgC9RNz6UAi3s5yY3JJf,jup_trend,1402,,43422,yes,,,skip,already graduated
 2026-12-09T20:33:46Z,2026-12-09T20:33:28Z,Pumpscribe,FpX6x91nKTB16bNDDDywqnEe5VyNYkgKsYnCbYu4pump,soltracker,33.32,71.35,17532,no,,,skip,bonding curve only 71.35%
 2026-12-09T20:49:19Z,2026-12-09T20:49:04Z,NT,7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump,jup_trend,9.523,,14485,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-09T21:04:49Z,2026-12-09T21:04:31Z,VLX,FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump,soltracker,69.25,95.94,19581,no,,,skip,coin is 69 min old
+2026-12-09T21:04:49Z,2026-12-09T21:04:31Z,DeTards,Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump,soltracker,48.49,55.74,5386,no,,,skip,bonding curve only 55.74%
