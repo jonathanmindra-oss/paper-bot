@@ -4312,3 +4312,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T12:40:27Z,2026-12-09T12:40:19Z,y=mx+b,3rj8k2UchkDcN1zQpQ1MXP1QPpNJWcgkNMv3eMTtRmbX,soltracker,1.039,51.89,4454,no,,,skip,bonding curve only 51.89%
 2026-12-09T12:40:27Z,2026-12-09T12:40:19Z,ratoshi,4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump,soltracker,16.42,40,3646,no,,,skip,bonding curve only 40%
 2026-12-09T12:40:27Z,2026-12-09T12:40:19Z,Guy,1tYTux3S5y9fhgAvXNX6W6hBc8uxiyDEJREp4zSKaDX,soltracker,15.95,73.63,8452,no,8.452e-06,0,skip,"market cap $8,452 outside range"
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,fomo,DvxZVgkWDarpQUC1kGKiaHw4dpMK2bNfhjFqw8ujpump,soltracker,20.36,93.03,17718,no,,,skip,coin is 20 min old
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,eˣ,7NR2KgjUtiEuu42YkFhhoefnBUA2PwWQQoQ9UViYj2WZ,soltracker,29.34,72.91,7329,no,,,skip,coin is 29 min old
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,Lift,4JFCd6o5vtCZ4vfvvBm3H2K8JssyRZrvuvKD9v1EpKN1,soltracker,2.446,70.74,7426,no,,,skip,bonding curve only 70.74%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,BTC,8DiTeHBtPfm8PZco9nvE9yUkrHttzQW5EZMa3LND7A67,soltracker,14.14,69.18,13214,no,,,skip,bonding curve only 69.18%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,MOG,GcqAptscQjZaiW72Hha5HcM7GndAqJwuA2R9ANWCpump,soltracker,2.462,63.74,6725,no,,,skip,bonding curve only 63.74%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,QROOT,AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ,soltracker,35.34,57.56,5030,no,,,skip,bonding curve only 57.56%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,zBaguette,EUmgVAqnLFe5iZjYEgeKHkbdcMi6TVtiHGwHc2qrDFTz,soltracker,23.26,55.88,7987,no,,,skip,bonding curve only 55.88%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,CLOWNFLARE,25RePBq9t27ka3QQhUoeiQg2hA61bFBeVusNE9fZpurp,soltracker,25.53,45.45,7107,no,,,skip,bonding curve only 45.45%
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,FIGHT,CPoKGGrRnyztDaFQABD8zKs8DrVfE3MezgoMEAPWAD7w,soltracker,10.72,88.94,14752,no,1.475e-05,0,skip,tracker fail: top10 48%; risk 10/10
+2026-12-09T13:10:36Z,2026-12-09T13:10:23Z,Quby,BvmsTVomV7tSzyyR7zrQ3GKtm7er61viWxtx8PNZpump,soltracker,6.105,79.12,10108,no,1.01e-05,0,skip,"market cap $10,108 outside range"
