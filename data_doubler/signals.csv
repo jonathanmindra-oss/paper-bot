@@ -4300,3 +4300,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,AAPL,HzzKAT5L2cqmwYb25LyenwYaSUALim5ti1aejscQDSTn,soltracker,6.708,85.8,12693,no,1.269e-05,0,skip,tracker fail: top10 48%; risk 10/10
 2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,Kumar,13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi,soltracker,8.041,76.73,8283,no,8.282e-06,0,skip,"market cap $8,283 outside range"
 2026-12-09T12:10:21Z,2026-12-09T12:10:15Z,XSPA,8Hg96R1AGDe5vKABwniVPT2LHdhZHmCTFijZAXXZpump,jup_trend,9.746e+05,,423419,yes,,,skip,already graduated
+2026-12-09T12:25:22Z,2026-12-09T12:25:16Z,chomik,EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM,jup_trend,8.073e+05,,136960,yes,,,skip,already graduated
