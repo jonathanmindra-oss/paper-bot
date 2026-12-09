@@ -6836,3 +6836,6 @@ ev_2b3b030f0e3c0a4a,2026-12-09T14:14:56Z,2026-12-09T14:15:18Z,one,8YuNnBJytPnkiV
 ev_17b53e395d5c16e8,2026-12-09T14:16:05Z,2026-12-09T14:20:19Z,PQC,Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef,QR1012Calls,3,1,1709,356,15353,1.744e-05,0,17444,skip: only 1 top traders still holding,,,,no,no,,no
 ev_7fb16cfd18f41620,2026-12-09T14:16:18Z,2026-12-09T14:20:19Z,LEANPAD,7yFs9vnakgweuHAxhpBVFwuCAinBhodeqtf4thn1Lean,rizerya,2,0,1153,651,12277,1.182e-05,0,11824,skip: only 0 top traders still holding,,,,no,no,,no
 ev_dadb38c26e3b8710,2026-12-09T14:18:21Z,2026-12-09T14:20:19Z,QC,9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh,,7,6,9491,5024,66238,7.859e-05,18359,78472,skip: under 1 FOMO traders,,,,yes,yes,7,no
+ev_19d0e53b0a08e01f,2026-12-09T14:21:32Z,2026-12-09T14:25:14Z,Kumar,13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi,guaguagua,2,0,1442,653,13977,1.357e-05,6728,13571,skip: only 0 top traders still holding,,,,no,yes,121,no
+ev_5b00679b9d3842eb,2026-12-09T14:21:17Z,2026-12-09T14:25:14Z,QC,9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh,,7,4,10816,8999,68457,6.494e-05,17113,64846,skip: under 1 FOMO traders,,,,yes,yes,10,no
+ev_85d164e4f179a904,2026-12-09T14:22:18Z,2026-12-09T14:25:14Z,PQC,Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef,,5,3,3198,1186,19876,2.372e-05,9308,23725,skip: under 1 FOMO traders,,,,no,yes,-0,no

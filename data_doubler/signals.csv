@@ -4345,3 +4345,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,one,8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a,jup_trend,12.87,,28576,yes,,,skip,already graduated
 2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,Rockstar,7noq3ttoZjK2LnfpLUHCnbPA8pmGo2fWHXFcx14Spump,soltracker,9.43,96.01,20589,no,2.058e-05,0,skip,tracker fail: top10 66%; dev 26%; risk 10/10
 2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,BURNOUT,1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump,soltracker,4.23,90.11,12714,no,1.271e-05,0,skip,tracker fail: top10 42%; snipers 24%
+2026-12-09T14:25:22Z,2026-12-09T14:25:17Z,咕咕嘎嘎,6cgUrnK8ix3ahDSCVcctCW4LNaegMn8SnPexMh4Upump,jup_trend,3.976e+05,,22592,yes,,,skip,already graduated
