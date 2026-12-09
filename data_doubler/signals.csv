@@ -4277,3 +4277,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T11:05:31Z,2026-12-09T11:05:19Z,Dolly,Ec3nXitkg3AEgxigNRuMA7TDZSPYpgTpm9EnUVwzkG1Z,soltracker,1311,52.23,4584,no,,,skip,bonding curve only 52.23%
 2026-12-09T11:05:31Z,2026-12-09T11:05:19Z,Balognese,BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx,jup_trend+soltracker,18.72,96.63,20609,no,2.06e-05,0,BOUGHT,
 2026-12-09T11:05:31Z,2026-12-09T11:05:19Z,AAPL,FpjyR3EFK69aE2raJMcXe8fuDun6vjM142T2r3qSnCKY,soltracker,5.85,95.83,19883,no,1.988e-05,0,skip,tracker fail: top10 67%; dev 11%
+2026-12-09T11:15:33Z,2026-12-09T11:15:22Z,SAN,J5HCtfNxMMqijXYsRqWnxp9VDR1gKzG1p3qEBZm3BAGS,jup_trend,4.704e+05,,121229,yes,,,skip,already graduated
