@@ -7963,3 +7963,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T23:10:26Z,soltracker,UNICEF,UNICEF 80th anniversary,DzbWGAHwTR2mMNrR2yU3SJTHaJK11nWdhG8hPFzcpump,4.145,4449,2983,36,25.37,1.475,0,0,7,off,off,0,70,19,2396,70,19,2396,yes,no,no,no,no,45.1,,,,4.4494718e-06,pass,ok
 2026-12-09T23:10:26Z,soltracker,Nimrod,Nimrod Workman,7Dw8h6W13sVnu8DRNRqeK2DT4HXaoDrwPo8nNaeZpump,1422,3702,2722,25,28.96,0,0,0,6,off,off,0,3,5,95.2085,107,105,5598,yes,no,no,no,no,42.67,,,,3.7019394e-06,pass,ok
 2026-12-09T23:10:26Z,soltracker,NEWASML,ASMLcompany V2,hPnabQizBxrYhHv38AqYcPV3CCQcMu3HqcDTnMtpump,28.6,3543,2661,73,24.79,0,0,0,8,off,off,0,2,4,186.646,86,14,1486,no,no,no,no,no,40.59,,,,3.5433479e-06,pass,ok
+2026-12-09T23:15:22Z,jup_trend,Bob,Bob,3chY93aRRabwg1ttTrVokhktXpwXB2AijdvKu8xZpump,3.816,15969,5904,176,24.44,,,,,off,off,0,611,455,37212,611,455,37212,yes,no,yes,no,yes,,,,,1.5969458e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
