@@ -4067,3 +4067,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,Luke,BJ5SC4XqG4FaB6PCydyz1MyRrcA2Lr6nc7c8iGefpump,soltracker,587.8,42.89,3588,no,,,skip,bonding curve only 42.89%
 2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,MAXX,5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump,soltracker,1.665,86.76,15189,no,1.518e-05,0,BOUGHT,
 2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,MOG,BZ27j45358pZxBaVXufkzsuFeQqEJVY4HxtJoc9Dpump,soltracker,6.131,79.46,12731,no,1.273e-05,0,skip,tracker fail: snipers 27%
+2026-12-09T00:45:25Z,2026-12-09T00:45:20Z,NEW,4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump,jup_trend,20.86,,231748,yes,,,skip,already graduated

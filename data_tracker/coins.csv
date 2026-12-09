@@ -7453,3 +7453,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T00:40:21Z,soltracker,HEARER,The Hearer,HoV1aotav2HLjB8GfrasLz2FQJvY74e4zX4G7BMXpump,43.9,1437,1287,40,25.5,0,0,0,6,off,off,0,0,1,0.0121893,45,73,4295,yes,no,yes,no,no,44.3,,,,1.4373902e-06,pass,ok
 2026-12-09T00:40:21Z,soltracker,PRUNCE,Matthew Prunce,2SJdjiZyknb6VCE6FCryBiD7DoKTXSNP4JxsSmLq3ZDC,33.45,1509,1149,21,32.28,0,0,0,6,off,off,0,0,0,0,25,22,1041,yes,no,yes,no,no,42.99,,,,1.509472e-06,fail,top10 32%
 2026-12-09T00:40:21Z,soltracker,Luke,Luke Mawhinney,BJ5SC4XqG4FaB6PCydyz1MyRrcA2Lr6nc7c8iGefpump,587.6,3588,2632,38,20.74,0,0,0,6,off,off,39.03,73,56,4652,223,182,15288,yes,no,no,no,no,42.89,,,,3.5877941e-06,pass,ok
+2026-12-09T00:45:20Z,jup_trend,NEW,NEW,4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump,20.77,231748,16262,462,27.72,4.203,,,,off,off,0,902,712,116504,1598,1313,164398,yes,no,yes,yes,yes,,,,,0.00024348495,pass,"ok (unknown: snipers, bundlers, risk)"

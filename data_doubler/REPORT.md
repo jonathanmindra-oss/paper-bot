@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-09 00:40 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-09 00:45 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $14.25 (-85.7%) = cash $12.28 + open coins $1.97 (started $100.00)
-- Closed trades: 119 | wins 23 | win rate 19% | open 1
-- Profit: -$85.72 | average win +$4.89 | average loss -$2.06
-- How trades ended: stop loss 94, take profit 22, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| MAXX | 12-09 00:40 | $2.00 | -1% | [DEX](https://dexscreener.com/solana/5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump) |
+- Account value: $12.60 (-87.4%) = cash $12.60 + open coins $0.00 (started $100.00)
+- Closed trades: 120 | wins 23 | win rate 19% | open 0
+- Profit: -$87.40 | average win +$4.89 | average loss -$2.06
+- How trades ended: stop loss 95, take profit 22, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-08 02:15 | HI | -$1.13 | stop loss (-56%) | [DEX](https://dexscreener.com/solana/566KVAmwhMNpHxFk5TuXXNN6Bn7ZM8NcJAhkqB1fWvF3) |
 | 12-08 04:25 | ELON-SAN | -$1.55 | stop loss (-77%) | [DEX](https://dexscreener.com/solana/3jCFAxNerBZYzA17nbEhEUf969qrfQKXLzhcXKJUpump) |
 | 12-08 07:25 | Even | +$2.57 | take profit (+133%) | [DEX](https://dexscreener.com/solana/5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump) |
 | 12-08 08:30 | FIREGOAT | -$1.08 | stop loss (-53%) | [DEX](https://dexscreener.com/solana/9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT) |
@@ -28,5 +23,6 @@ Updated 2026-12-09 00:40 UTC. Fake money only. Buys coins the tracker just logge
 | 12-08 22:15 | call | -$1.41 | stop loss (-70%) | [DEX](https://dexscreener.com/solana/DN6VnzWj47PnwDjuo1N7ppYHX1ay9GzKN3khiGXhpump) |
 | 12-08 23:30 | AMERICA | -$1.28 | stop loss (-63%) | [DEX](https://dexscreener.com/solana/FvM7HhGhT8EGHAo4MxB9jq6AAnZhEkJe9iLZF5ZRJg37) |
 | 12-08 23:15 | RUMOR | -$1.66 | stop loss (-83%) | [DEX](https://dexscreener.com/solana/8ZT5j6eDVdetAWcpGZFLksWRHViretHz7V4C1EHvpump) |
+| 12-09 00:45 | MAXX | -$1.68 | stop loss (-84%) | [DEX](https://dexscreener.com/solana/5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
