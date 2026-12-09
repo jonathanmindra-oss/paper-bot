@@ -4052,3 +4052,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T00:10:34Z,2026-12-09T00:10:21Z,Downflare,FpS2PsihkU7YfobVoWsZdFKgkzcRLn4uJaUWRo5Mpump,soltracker,18.92,88.46,20262,no,,,skip,no DEX Screener price yet
 2026-12-09T00:10:34Z,2026-12-09T00:10:21Z,LELO,7QXTFNzxW3pygZQZ4f9bwVmPa5uVWHp21a71Qu4Bpump,soltracker,0.6217,73.33,11006,no,,,skip,no DEX Screener price yet
 2026-12-09T00:10:34Z,2026-12-09T00:10:21Z,FARTCOIN,GkUiDPJKU7pdBR7CDCqWiv868Ed7AxdnCXpG8ahhpump,soltracker,4.368,72.68,8598,no,8.598e-06,0,skip,"market cap $8,598 outside range"
+2026-12-09T00:20:31Z,2026-12-09T00:20:21Z,Cloudfart,FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump,jup_trend,8.124,,38308,yes,,,skip,already graduated
+2026-12-09T00:20:31Z,2026-12-09T00:20:21Z,Slingoor,9rZR9nCQbaiBvotWVpifN8z1vckVFshnsATuAJrXpump,jup_trend,5.239e+04,,5528,yes,,,skip,already graduated
