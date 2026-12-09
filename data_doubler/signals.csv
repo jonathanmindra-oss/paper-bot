@@ -4228,3 +4228,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T08:20:33Z,2026-12-09T08:20:21Z,FARTCAM,rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump,soltracker,1.366,88.52,14475,no,1.447e-05,0,skip,tracker fail: top10 66%; snipers 41%; risk 10/10
 2026-12-09T08:20:33Z,2026-12-09T08:20:21Z,Warren,3Puvm8MhYp9Lz1mNzk4FUQ5iWcRetGm4dHWbJrc3pump,soltracker,0.3369,82.42,11044,no,,,skip,no DEX Screener price yet
 2026-12-09T08:20:33Z,2026-12-09T08:20:21Z,FATIGUE,8frnavnC7ZxfL5tYYNdh2NR1AN95Qg93Xz8X6mH4pump,soltracker,4.816,76.45,7990,no,7.99e-06,0,skip,"market cap $7,990 outside range"
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,GIF,DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump,soltracker,2.89,68.37,7840,no,,,skip,bonding curve only 68.37%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,TESSTNO-2,3VWU5mAXKGp9Gzmu517EirSzuTpHiiVzxiW3LsSn1u5L,soltracker,25.62,65.66,11485,no,,,skip,bonding curve only 65.66%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,Perro,45PTxsi5iwY3SwVaDRbWooZbSgumay7mENdhgEcNpump,soltracker,1.041,63.11,5466,no,,,skip,bonding curve only 63.11%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,Treasures,G91Cd8q8V6o79ZaUCbRvnPtyy9igGz9k6YPCxwjGpump,soltracker,0.6238,58.79,5297,no,,,skip,bonding curve only 58.79%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,Clownflare,25Jk5411pShuaRv3rojHREC6nZQoJgZYfbWJt2Q8purp,soltracker,425,56.13,9020,no,,,skip,bonding curve only 56.13%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,GIFERATOR,61Fgt5DFnNWASWkux6DPZbKetxTLoAyodYEBV4Gzs7gq,soltracker,298.9,51.65,4340,no,,,skip,bonding curve only 51.65%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,TNO-2,2A3FG5ULnFdqZeQAw6EFe7nXw4bq4tLxXitGjvDW5c66,soltracker,833.3,50.73,7835,no,,,skip,bonding curve only 50.73%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,Fishtopher,wjk2XaYZxmfMku4dJntfpDY9QyHQrAUPNPtHQ9Yv6rZ,soltracker,26.85,49.99,4243,no,,,skip,bonding curve only 49.99%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,QWAP,83c758jDPzpYezxaBUZ52QFHkpTpNDvFnEXQF1sWpump,soltracker,13.82,45.68,3812,no,,,skip,bonding curve only 45.68%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,GENEVAC,9uMX5dJVuNTcz5HqCGhngqNXHLEbSizRf8JKBNvrpump,soltracker,41.49,40.3,3421,no,,,skip,bonding curve only 40.3%
+2026-12-09T08:55:24Z,2026-12-09T08:55:18Z,OpenStock,9iafXVBFrhzaGLHssaoMJE5ZuR3wKmLZ3muQHXsnpump,soltracker,1094,40.21,6097,no,,,skip,bonding curve only 40.21%
