@@ -4188,3 +4188,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T05:30:39Z,2026-12-09T05:30:27Z,Clavtoshi,7B8nsM3eGtUgQXmiQ941qZ62zNfSdn8QhAv42UMMpump,soltracker,17.4,78.65,9272,no,9.271e-06,0,skip,"market cap $9,272 outside range"
 2026-12-09T05:30:39Z,2026-12-09T05:30:27Z,LDR,63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump,soltracker,13.03,73.38,9415,no,9.414e-06,0,skip,"market cap $9,415 outside range"
 2026-12-09T05:50:33Z,2026-12-09T05:50:23Z,MADDENGIFS,G8MSSaDqdLD1AvgVDBZ4Tme4L5N17oVHcZjGgkvYpump,jup_trend,19.87,,20717,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,Insider,CSjN863GMwZjnSos4U9Jp87HUDx15codxFak6zgWpump,soltracker,25.6,88.51,12966,no,,,skip,coin is 26 min old
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,DUMBMONEY,4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump,soltracker,11.28,70.77,7581,no,,,skip,bonding curve only 70.77%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,MIM,FKgkViQHpRbHmTmG4V2zusTxvDVNyU4TAnjJErmDpump,soltracker,0.4177,57.51,11339,no,,,skip,bonding curve only 57.51%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,RUBY,HA8hby6UdS6NdkSvnH5roLJE9wwSbZ4fiWECHfJtpump,soltracker,3.051,57.31,5378,no,,,skip,bonding curve only 57.31%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,BOTTOM,A4a1WN98Ljt4UYHG5khmRy1XEF8Aw7dEYJ8dBDwCpump,soltracker,4.218,56.26,4876,no,,,skip,bonding curve only 56.26%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,torpad,Dwgi7mBhcmDaF7F293UgrFBXK1hiocqYUoJyDFJkktor,soltracker,0.5677,51.54,4111,no,,,skip,bonding curve only 51.54%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,WHOPPER,CCJqzSt5F8RyikuVSnZzACpSyK1r8FuLKBwPZ8Swpump,soltracker,9.535,49.62,4134,no,,,skip,bonding curve only 49.62%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,MrBeast,CBEMsCbHNe7iwr4qKkRrJo5pJc6CRhbMVpV6FMCtpump,soltracker,9.181,96.27,20017,no,2.001e-05,0,skip,tracker fail: top10 68%; dev 15%
+2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,vaporwave,6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE,soltracker,8.115,94.24,18742,no,1.874e-05,0,BOUGHT,
