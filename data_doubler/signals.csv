@@ -4133,3 +4133,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T02:45:34Z,2026-12-09T02:45:21Z,Shitcoin,4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump,soltracker,5.536,79.29,15857,no,1.585e-05,0,BOUGHT,
 2026-12-09T02:45:34Z,2026-12-09T02:45:21Z,NOPTO,ZaStrWD8KuUppoWBpx17SkgCRw6H41i5ijgkmwGpump,soltracker,0.9189,77.09,9678,no,9.677e-06,0,skip,"market cap $9,678 outside range"
 2026-12-09T03:00:37Z,2026-12-09T03:00:27Z,Pumpswap,GMk6j2defJhS7F194toqmJNFNhAkbDXhYJo5oR3Rpump,jup_trend,1.117e+06,,68056,yes,,,skip,already graduated
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Keyhole,key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ,soltracker,29.66,83.66,11316,no,,,skip,coin is 30 min old
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Dug,9hP7xSW4ViLWsBQWwYiFUa96UrPbBL9nfFECoUt2pump,soltracker,27.33,78.58,9040,no,,,skip,coin is 27 min old
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,ALM,HhSBj6AJcPCcZbG9vgyB1jXEq1p1VuuQhSq6pnwCpump,soltracker,5.093,69.92,7634,no,,,skip,bonding curve only 69.92%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Godgwawa,6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump,soltracker,21.75,69.2,12802,no,,,skip,bonding curve only 69.2%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,nuncy,H4SD2fVN5x1BYuCoCvvaNVPp1JDFr2QpgmBfmjMFpump,soltracker,8.66,59.75,9689,no,,,skip,bonding curve only 59.75%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Saturn,A6XALbjXA8HUYsQ64kDoGWR5BF9QYbA8YaaeUZffpump,soltracker,10.36,58.73,5193,no,,,skip,bonding curve only 58.73%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,MCINU,CrUUsKv9JBjTgDL85JEMiqHzmimU6QmWPQyQhmgNpump,soltracker,1.36,54.49,4163,no,,,skip,bonding curve only 54.49%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,SHILLBAG,F8pECZoqHUtBu3JmTqpuYkZVVopacsDUzFbNtMz4pump,soltracker,1.443,47.96,3971,no,,,skip,bonding curve only 47.96%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,STILLLEGAL,12HbSN7xvHcr8wtWkaJVrpKAk2cAshLdA4ffgGnUpump,soltracker,8.491,93.88,19071,no,1.907e-05,0,skip,tracker fail: snipers 26%
+2026-12-09T03:20:32Z,2026-12-09T03:20:20Z,Clavtoshi,BeMvYKEuhKjB672BM8q6GRC6fjr8Y6fucAujGtSspump,soltracker,4.774,77.61,7291,no,7.291e-06,0,skip,"market cap $7,291 outside range"
