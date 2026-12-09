@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-09 06:05 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-09 06:10 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $8.14 (-91.9%) = cash $6.89 + open coins $1.25 (started $100.00)
-- Closed trades: 127 | wins 24 | win rate 19% | open 1
-- Profit: -$91.11 | average win +$4.82 | average loss -$2.01
-- How trades ended: stop loss 101, take profit 23, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| vaporwave | 12-09 06:00 | $2.00 | -37% | [DEX](https://dexscreener.com/solana/6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE) |
+- Account value: $7.65 (-92.3%) = cash $7.65 + open coins $0.00 (started $100.00)
+- Closed trades: 128 | wins 24 | win rate 19% | open 0
+- Profit: -$92.35 | average win +$4.82 | average loss -$2.00
+- How trades ended: stop loss 102, take profit 23, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-08 19:40 | SATOSHI | +$4.49 | take profit (+231%) | [DEX](https://dexscreener.com/solana/BpVdDZLy5srsaAkAQZem6RiDDzsQdwT7TMzzHzyGvUCd) |
 | 12-08 19:30 | SHRINCS | -$0.83 | stop loss (-40%) | [DEX](https://dexscreener.com/solana/FzWVtAA4dc1PVdnP2AGxEPDgb8hGnhrWVDCPu6j3qbit) |
 | 12-08 20:56 | Nvidia | -$1.13 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/5czTp6w6Rc6wgNLHUQDUvXqhQch5mzMCYm2ahFWKsDzc) |
 | 12-08 21:40 | callouts | -$1.83 | stop loss (-91%) | [DEX](https://dexscreener.com/solana/4gT753WEQC76stkCTV7qND17UfbEYpM8ARyfwcwWpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-09 06:05 UTC. Fake money only. Buys coins the tracker just logge
 | 12-09 04:25 | SP | -$1.49 | stop loss (-74%) | [DEX](https://dexscreener.com/solana/9DqGEJtfLPVGD8seKw8uceSHrtfywMb9b8SBNhDHpump) |
 | 12-09 05:55 | ForeFork | +$3.25 | take profit (+168%) | [DEX](https://dexscreener.com/solana/9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump) |
 | 12-09 05:50 | PUMPCHY | -$0.91 | stop loss (-44%) | [DEX](https://dexscreener.com/solana/9cZ7fgVASk5t39mNG9uXB3geyWX5ABDo1PjJdWQcpump) |
+| 12-09 06:10 | vaporwave | -$1.24 | stop loss (-61%) | [DEX](https://dexscreener.com/solana/6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
