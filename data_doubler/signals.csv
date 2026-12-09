@@ -4197,3 +4197,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,WHOPPER,CCJqzSt5F8RyikuVSnZzACpSyK1r8FuLKBwPZ8Swpump,soltracker,9.535,49.62,4134,no,,,skip,bonding curve only 49.62%
 2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,MrBeast,CBEMsCbHNe7iwr4qKkRrJo5pJc6CRhbMVpV6FMCtpump,soltracker,9.181,96.27,20017,no,2.001e-05,0,skip,tracker fail: top10 68%; dev 15%
 2026-12-09T06:00:41Z,2026-12-09T06:00:29Z,vaporwave,6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE,soltracker,8.115,94.24,18742,no,1.874e-05,0,BOUGHT,
+2026-12-09T06:05:34Z,2026-12-09T06:05:23Z,DREAM,33q5Kax2piZ6mwyuxbEn8cbWD9XzTZ9Bkykfj4emuNBd,jup_trend,1.413e+06,,83849,yes,,,skip,already graduated
