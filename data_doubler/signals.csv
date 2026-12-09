@@ -4055,3 +4055,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T00:20:31Z,2026-12-09T00:20:21Z,Cloudfart,FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump,jup_trend,8.124,,38308,yes,,,skip,already graduated
 2026-12-09T00:20:31Z,2026-12-09T00:20:21Z,Slingoor,9rZR9nCQbaiBvotWVpifN8z1vckVFshnsATuAJrXpump,jup_trend,5.239e+04,,5528,yes,,,skip,already graduated
 2026-12-09T00:35:29Z,2026-12-09T00:35:19Z,MAX,2QGvSBmfjGLFCNB8g5ZGnpabKEJBiVaqMmCeC1Jypump,jup_trend,5.213,,32204,yes,,,skip,already graduated
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,stuke,2GGbznKKfsHhZnP9bfosN78RQrA1xCYA5wZN4AMfFhw7,soltracker,24.73,84.07,11622,no,,,skip,coin is 25 min old
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,qCATS,96CuR87SUd3WNbXfKxRMoFUpMjcT682Ymte8EF1Qpump,soltracker,3.878,71.09,7582,no,,,skip,bonding curve only 71.09%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,2027,BNXxgU8hwkznKb9VLgNqaA8GWrFRJUXFKf6cPyaMD4Dm,soltracker,51.74,57.14,4362,no,,,skip,bonding curve only 57.14%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,NET,6x2AKqig7LVp12T9vDBiShko4L8FEDMSmKqQ4WieQh8e,soltracker,33.66,54.49,5816,no,,,skip,bonding curve only 54.49%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,FOG,4ejNM6NUTLHQsxkeGegXYETWQPMEvadq9XEeeQGwpump,soltracker,2.945,47.53,3173,no,,,skip,bonding curve only 47.53%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,₿,2qyjdYkdYXKpYB4QbLD2i9MUNxctBk1xHmX1mjzqPLpQ,soltracker,19.14,47.12,6999,no,,,skip,bonding curve only 47.12%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,BELLMAN,HqwdzecacrCQhJjKo3LW4RMrdGGdBGwomDvk2mMupump,soltracker,35.96,44.3,6790,no,,,skip,bonding curve only 44.3%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,HEARER,HoV1aotav2HLjB8GfrasLz2FQJvY74e4zX4G7BMXpump,soltracker,44.13,44.3,1437,no,,,skip,bonding curve only 44.3%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,PRUNCE,2SJdjiZyknb6VCE6FCryBiD7DoKTXSNP4JxsSmLq3ZDC,soltracker,33.68,42.99,1509,no,,,skip,bonding curve only 42.99%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,Luke,BJ5SC4XqG4FaB6PCydyz1MyRrcA2Lr6nc7c8iGefpump,soltracker,587.8,42.89,3588,no,,,skip,bonding curve only 42.89%
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,MAXX,5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump,soltracker,1.665,86.76,15189,no,1.518e-05,0,BOUGHT,
+2026-12-09T00:40:34Z,2026-12-09T00:40:21Z,MOG,BZ27j45358pZxBaVXufkzsuFeQqEJVY4HxtJoc9Dpump,soltracker,6.131,79.46,12731,no,1.273e-05,0,skip,tracker fail: snipers 27%
