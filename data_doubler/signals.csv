@@ -4335,3 +4335,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T13:45:33Z,2026-12-09T13:45:21Z,P,5Ev3KLjxfCdubo7xk3hQPnyGvzPTBKbdu2WVniuGpump,soltracker,3.228,96.89,20538,no,2.053e-05,0,skip,tracker fail: top10 75%
 2026-12-09T14:00:42Z,2026-12-09T14:00:31Z,Engrave,5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump,jup_trend,13.24,,20359,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-09T14:10:24Z,2026-12-09T14:10:18Z,QC,9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh,jup_trend,24.03,,17323,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,ATOMS,529HBfLoGuvLV3a7suo18FFvSrLJgiSBkymZhP4Wvfcr,soltracker,1198,77.22,16878,no,,,skip,coin is 1198 min old
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,QC,GCsBAaJduXWLXDKfeVGfBRTdjJhzhh43xkvPSamJRGn5,soltracker,16.97,66.02,6974,no,,,skip,bonding curve only 66.02%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,IBEX,Gr4ESBsAZEWzbuZ1X34K22SBizQEmpat1G5qLZgRpump,soltracker,1.987,64.51,8738,no,,,skip,bonding curve only 64.51%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,PQC,Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef,soltracker,3.387,53.61,6771,no,,,skip,bonding curve only 53.61%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,KOMP,HXmfUF5gek1xJrPwDHva4xBSDcYkHjvBuKuKTQ42pump,soltracker,14.95,52.64,4653,no,,,skip,bonding curve only 52.64%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,SPHX,346o5NKZUvdeXT9U7AKVyqMuNmwgF4pkPFrQ6eGs6ZZU,soltracker,22.92,47.98,4122,no,,,skip,bonding curve only 47.98%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,QN,43Z4sjFM3dBB6iAqwAwm7y4eTqB6VFmBXRMJwENhpump,soltracker,8.953,45.01,3905,no,,,skip,bonding curve only 45.01%
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,one,8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a,jup_trend,12.87,,28576,yes,,,skip,already graduated
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,Rockstar,7noq3ttoZjK2LnfpLUHCnbPA8pmGo2fWHXFcx14Spump,soltracker,9.43,96.01,20589,no,2.058e-05,0,skip,tracker fail: top10 66%; dev 26%; risk 10/10
+2026-12-09T14:15:33Z,2026-12-09T14:15:21Z,BURNOUT,1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump,soltracker,4.23,90.11,12714,no,1.271e-05,0,skip,tracker fail: top10 42%; snipers 24%
