@@ -4279,3 +4279,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T11:05:31Z,2026-12-09T11:05:19Z,AAPL,FpjyR3EFK69aE2raJMcXe8fuDun6vjM142T2r3qSnCKY,soltracker,5.85,95.83,19883,no,1.988e-05,0,skip,tracker fail: top10 67%; dev 11%
 2026-12-09T11:15:33Z,2026-12-09T11:15:22Z,SAN,J5HCtfNxMMqijXYsRqWnxp9VDR1gKzG1p3qEBZm3BAGS,jup_trend,4.704e+05,,121229,yes,,,skip,already graduated
 2026-12-09T11:30:27Z,2026-12-09T11:30:22Z,UPDOG,G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U,jup_trend,9.216,,20889,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,Charlie,3sHaddXdXg2oThNjNTPyb4nuwkagdnFmkS6bKf4Spump,soltracker,5.112,61.64,5654,no,,,skip,bonding curve only 61.64%
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,RS,4zaJx7Z2dEZyjL45f1YDf87eScoCWeQB89UNBTapump,soltracker,0.8289,51.44,4374,no,,,skip,bonding curve only 51.44%
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,SICNORP,7mvXspsRp2ohUkPXoGkjtXRHw4EHV4HQyYCJ3eAvFvqy,soltracker,1196,48.45,4257,no,,,skip,bonding curve only 48.45%
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,Pickle,5Zx5a7twLtFL9AWdRHjZFtZVFej6bMdzpECPwb9Mpump,soltracker,1.145,40.72,6233,no,,,skip,bonding curve only 40.72%
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,杏香,E4YzqhvT7MKp7fF61rcy428vSsxr94GJ9txvFAN4pump,soltracker,68.06,40.61,3471,no,,,skip,bonding curve only 40.61%
+2026-12-09T11:35:31Z,2026-12-09T11:35:19Z,COW,2we3QfTPcjLwxYXrJjEapFCGH7ZpY8QHix17gW5sw87F,soltracker,18.24,86.8,13302,no,1.33e-05,0,BOUGHT,
