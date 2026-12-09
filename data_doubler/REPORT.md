@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-09 19:20 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-09 19:25 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $3.45 (-96.6%) = cash $1.97 + open coins $1.48 (started $100.00)
-- Closed trades: 134 | wins 25 | win rate 19% | open 1
-- Profit: -$96.03 | average win +$4.76 | average loss -$1.97
-- How trades ended: stop loss 107, take profit 24, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| pumpmas | 12-09 19:00 | $2.00 | -26% | [DEX](https://dexscreener.com/solana/Axad6uA9KheJQGCzeAgJNc1SGjbCvhPMdPHWuVnFLsvx) |
+- Account value: $3.12 (-96.9%) = cash $3.12 + open coins $0.00 (started $100.00)
+- Closed trades: 135 | wins 25 | win rate 19% | open 0
+- Profit: -$96.88 | average win +$4.76 | average loss -$1.96
+- How trades ended: stop loss 108, take profit 24, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-09 00:45 | MAXX | -$1.68 | stop loss (-84%) | [DEX](https://dexscreener.com/solana/5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump) |
 | 12-09 01:55 | AGPAD | -$1.44 | stop loss (-71%) | [DEX](https://dexscreener.com/solana/5Fvv5W1jguuUUbePdBzf6ZgygFcYivMBmacXUrXmpump) |
 | 12-09 03:30 | Shitcoin | -$0.93 | stop loss (-45%) | [DEX](https://dexscreener.com/solana/4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump) |
 | 12-09 03:55 | Solmas | -$1.16 | stop loss (-57%) | [DEX](https://dexscreener.com/solana/6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-09 19:20 UTC. Fake money only. Buys coins the tracker just logge
 | 12-09 14:55 | PQC | +$3.37 | take profit (+174%) | [DEX](https://dexscreener.com/solana/F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump) |
 | 12-09 15:20 | Igor | -$1.59 | stop loss (-79%) | [DEX](https://dexscreener.com/solana/FJPCsFQU52sEkdwWgGYHUw5Hz1tg1GegvauSr2xxpump) |
 | 12-09 15:55 | profit | -$1.11 | stop loss (-55%) | [DEX](https://dexscreener.com/solana/CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8) |
+| 12-09 19:25 | pumpmas | -$0.85 | stop loss (-42%) | [DEX](https://dexscreener.com/solana/Axad6uA9KheJQGCzeAgJNc1SGjbCvhPMdPHWuVnFLsvx) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
