@@ -4399,3 +4399,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Kotetsu,DcxtRKkN333gLWVyFdrvMHQ32Ad2MBA9cZw6FvKQpump,soltracker,4.288,55.21,4148,no,,,skip,bonding curve only 55.21%
 2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,21,2XsQxnzWdX5YnZp7DLwa7zvHXzjsKVy9AuaJysFQhojc,soltracker,1.388,43.04,5816,no,,,skip,bonding curve only 43.04%
 2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Cockstar ,8t8AYELnz7drr6WFNVdEUKAj9os2CNwu2WdXmV3kpump,soltracker,22.37,42.51,2526,no,,,skip,bonding curve only 42.51%
+2026-12-09T16:30:38Z,2026-12-09T16:30:28Z,BITCORN,2UVDQZ4CB66CmJ3kXZx3ba6nzJbBhbpJsxRFT6J29c9z,jup_trend,1.294e+05,,18901,yes,,,skip,already graduated

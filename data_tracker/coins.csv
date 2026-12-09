@@ -7785,3 +7785,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T16:20:29Z,soltracker,Kotetsu,Kotetsu-Kun,DcxtRKkN333gLWVyFdrvMHQ32Ad2MBA9cZw6FvKQpump,4.145,4148,6330,56,24.11,0,0.3336,0,6,off,off,,392,341,23698,392,341,23698,yes,no,yes,no,,55.21,,,,4.148e-06,pass,ok
 2026-12-09T16:20:29Z,soltracker,21,21coin,2XsQxnzWdX5YnZp7DLwa7zvHXzjsKVy9AuaJysFQhojc,1.245,5816,9644,45,17.36,0,2.659,0,6,off,off,,83,57,6549,83,57,6549,yes,no,no,no,,43.04,,,,5.815e-06,pass,ok
 2026-12-09T16:20:29Z,soltracker,Cockstar ,Victor Cipolla ,8t8AYELnz7drr6WFNVdEUKAj9os2CNwu2WdXmV3kpump,22.23,2526,5464,42,21.65,0.9922,1.402,0,6,off,off,,0,6,90.96,57,43,2392,yes,no,yes,no,,42.51,,,,2.526e-06,pass,ok
+2026-12-09T16:30:28Z,jup_trend,BITCORN,BITCORN,2UVDQZ4CB66CmJ3kXZx3ba6nzJbBhbpJsxRFT6J29c9z,129398,18901,5315,348,27.93,,,,,off,off,0,24,16,2353,42,18,3147,yes,no,yes,yes,yes,,,,,1.8901526e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
