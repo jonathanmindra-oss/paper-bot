@@ -7536,3 +7536,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T03:50:21Z,soltracker,BITLINGS,BITLINGS,8YDBD7gFHiQAgjJVwrqVBWUrzaUn7mNBHhWBFNCKpump,5.841,8566,5495,83,21.13,0,0,0,6,off,off,0,240,140,14473,262,148,15970,yes,no,yes,no,no,53.73,,,,8.5658195e-06,pass,ok
 2026-12-09T03:50:21Z,soltracker,CIG,cig,cigv5HziFca8QrifrdNbd4E2PagonaXHoaoDTkWAKWc,13.56,3942,2753,42,27.61,0,0,0,6,off,off,0,46,40,2458,581,548,26210,yes,no,yes,no,no,47.94,,,,3.9418811e-06,pass,ok
 2026-12-09T03:50:21Z,soltracker,BUCK,Buck,CphdeMM7E6EZHX5m2XYX3tW6s82NCnxpeL8CD5Ympump,7.691,8767,6402,41,21.88,0,4.171,2.204,6,off,off,0,147,127,15065,301,217,29268,yes,no,no,no,no,43.53,,,,8.7665265e-06,pass,ok
+2026-12-09T04:15:21Z,jup_trend,BUNKER,Bunker,6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL,16.96,15445,5454,225,24.71,0.3738,,,,off,off,0,277,163,8971,1778,1300,80474,yes,no,yes,no,yes,,,,,1.5445446e-05,pass,"ok (unknown: snipers, bundlers, risk)"
