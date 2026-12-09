@@ -6698,3 +6698,5 @@ ev_c045c3ba8c0f4404,2026-12-09T08:43:23Z,2026-12-09T08:45:25Z,ASAMI,28QLxgkZP6C6
 ev_9863cd707909e67f,2026-12-09T08:48:59Z,2026-12-09T08:50:17Z,ASAMI,FcqhcP7ULFftAP3va1yLBCHKb1SjxCjhtfs8MXTupump,jshock9,6,3,4412,2796,17211,1.66e-05,9282,16608,skip: top traders already selling,,,,no,yes,23,yes
 ev_fd329654b550e6df,2026-12-09T08:49:22Z,2026-12-09T08:50:17Z,BATUKO,4VANtun1SET6PBnC3GH5jH1DvMbc1AVDBXKvuRRnpump,jshock9,3,2,847,452,5867,3.302e-06,0,3302,skip: top traders already selling,,,,no,no,,no
 ev_fde10b489f7b3704,2026-12-09T08:53:25Z,2026-12-09T08:55:15Z,Gilbert,8rgfaEwaSmvfUUxJp6azXJ6WSqESwfFUTXMGcEeBpump,jshock9,4,0,5634,4313,8470,1.026e-05,5586,10268,skip: only 0 top traders still holding,,,,no,yes,18,no
+ev_d2912d62dec8ca3c,2026-12-09T09:07:04Z,2026-12-09T09:10:16Z,ANI,B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump,MichaelLerro,2,1,1982,813,22104,2.21e-05,0,22104,skip: only 1 top traders still holding,,,,no,no,,no
+ev_fc0a4ef48b6f4957,2026-12-09T09:06:53Z,2026-12-09T09:10:16Z,MIRACLETIP,f5Po7Ef7ocY16xEtxF4pdtWPp8E9YF3GFVTBnP4pump,,2,2,604,0,45968,4.601e-05,12988,45968,skip: under 1 FOMO traders,,,,no,yes,4,no
