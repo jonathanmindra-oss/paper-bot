@@ -2,58 +2,6 @@
  "coins": {},
  "devs": {},
  "watch": {
-  "8wgeqMg7KiQ5irtihq2MKjbTCd2kLZfLQTg2j6sppump|1.625e-05|2026-12-09T12:05:27Z": {
-   "t": "2026-12-09T12:05:27Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T11:56:01Z",
-    "launch_pool": "pumpfun:6S1VNPjWjCafGoLeNUyqhSs6J18b7dDWFeRagguiUPWi",
-    "launch_price": "1.7567e-06",
-    "price_2m": "1.72644e-06",
-    "one_candle_share": "-0.002"
-   }
-  },
-  "key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ|3.06e-05|2026-12-09T12:55:15Z": {
-   "t": "2026-12-09T12:55:15Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T02:50:53Z",
-    "launch_pool": "pumpfun:FaxsSW326g3Memhm5B9uh7CT3Q5P1BX9bWUS8c9bsbie",
-    "launch_price": "1.89739e-06",
-    "price_2m": "5.27186e-06",
-    "one_candle_share": "0.118"
-   }
-  },
-  "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump|1.252e-05|2026-12-09T14:45:35Z": {
-   "t": "2026-12-09T14:45:35Z",
-   "hits": [],
-   "notes": [
-    "one_candle: no candles on the launch pool"
-   ],
-   "fields": {
-    "launch_utc": "2026-12-09T14:44:26Z",
-    "launch_pool": "pumpfun:53VktiAPkVZoec9LvwoZinuS7ibB9KRrXZwnKWnC5Vzs"
-   }
-  },
-  "FJPCsFQU52sEkdwWgGYHUw5Hz1tg1GegvauSr2xxpump|1.382e-05|2026-12-09T15:15:36Z": {
-   "t": "2026-12-09T15:15:36Z",
-   "hits": [
-    [
-     "one_candle",
-     "one-candle launch: 105% of the rise from launch happened in the first 2 min (over 60%)"
-    ]
-   ],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-09T15:12:10Z",
-    "launch_pool": "pumpfun:Fy8V81ni7X38bCnH1NYf517K3GhW1VZZur1ymLkp9orM",
-    "launch_price": "3.1611e-06",
-    "price_2m": "1.43863e-05",
-    "one_candle_share": "1.053"
-   }
-  },
   "CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8|2.163e-05|2026-12-09T15:45:36Z": {
    "t": "2026-12-09T15:45:36Z",
    "hits": [],
@@ -100,6 +48,18 @@
     "launch_price": "5.03278e-06",
     "price_2m": "3.98598e-06",
     "one_candle_share": "-0.052"
+   }
+  },
+  "9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat|6.727e-05|2026-12-09T22:40:22Z": {
+   "t": "2026-12-09T22:40:22Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-09T22:28:02Z",
+    "launch_pool": "pumpfun:7Sjeqb81CVHxg1CTCWfPFScKuGJwnziArLTZeD82JNyv",
+    "launch_price": "3.39637e-06",
+    "price_2m": "8.93188e-06",
+    "one_candle_share": "0.087"
    }
   }
  }

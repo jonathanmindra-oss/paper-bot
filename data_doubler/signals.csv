@@ -4548,3 +4548,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T22:35:23Z,2026-12-09T22:35:17Z,CAT,9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat,jup_trend,7.36,,26155,yes,,,skip,already graduated
 2026-12-09T22:35:23Z,2026-12-09T22:35:17Z,CAT,3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump,jup_trend,13.88,,17587,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-09T22:35:23Z,2026-12-09T22:35:17Z,SPOT,FHaAfUGLVwi1A41MSHjrJYgGWxNtHAtQJuePNvgbpump,jup_trend,8.143,,9352,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,QTC,9VHpsgmLtEdeukszPiSExoQ5UtdPfCZQMETaV5DEpump,soltracker,24.68,85.03,12625,no,,,skip,coin is 25 min old
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,SPATE,MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump,soltracker,34,81.86,11695,no,,,skip,coin is 34 min old
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,Stacymas,AV58rr7KbSYbUndD7typm5WiLjgajzWiufq837Ucpump,soltracker,25.32,76.16,7576,no,,,skip,coin is 25 min old
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,what,CX88HPHdbWAa93ahnXNvEbvkYbokx1bqosaZuZhqpump,soltracker,61.03,67.65,6980,no,,,skip,bonding curve only 67.65%
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,frens,CRJgPD96PJykCdyKr8ePcvuj16QPko1HuRdpfqaTpump,soltracker,0.5117,67.15,7967,no,,,skip,bonding curve only 67.15%
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,Barking,FCcEsB6JuQKyb5QRQu7auZV7B96Du7APehLeBbjzpump,soltracker,1219,62.69,6049,no,,,skip,bonding curve only 62.69%
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,PILL,AX2oCTR8QsnZLxTPYf9Mo2ZsEmUmNiLoNxa19LHHjT4a,soltracker,1.928,49.34,9839,no,,,skip,bonding curve only 49.34%
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,Bullrun,CXehpCC9vT1KFMWk2XWNgqz4UVSggwDnqkkZ3az9pump,soltracker,4.912,48.79,4268,no,,,skip,bonding curve only 48.79%
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,EXPERIMENT,JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump,jup_trend,118.8,,43097,yes,,,skip,already graduated
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,CHAOS,Hahv1jbN9emRMv4qgKXs4kgKcTKnZjSjdQxBtJ57pump,soltracker,16.72,96.13,20775,no,2.077e-05,0,skip,tracker fail: top10 64%; snipers 63%; risk 10/10
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,Holosol,3aCsNdufaa5LKRmLo4ktU146hP71EEy9kvPDbUXapump,soltracker,13.67,75.65,8803,no,8.802e-06,0,skip,"market cap $8,803 outside range"
+2026-12-09T22:40:36Z,2026-12-09T22:40:24Z,HFM,2jHeSWvdyV9ZDgfG6p41GGxSHqYumZKzkSBiE1r9SyRe,soltracker,2.716,72.4,8579,no,8.578e-06,0,skip,"market cap $8,579 outside range"
