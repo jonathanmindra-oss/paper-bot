@@ -4592,3 +4592,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T23:45:38Z,2026-12-09T23:45:26Z,EVE,v9FVFCPz3nMPwxSLs5NaUSq2t3abcHhyf6DA5Fxpump,soltracker,0.6922,40.83,3378,no,,,skip,bonding curve only 40.83%
 2026-12-09T23:45:38Z,2026-12-09T23:45:26Z,DOG,Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG,soltracker,19.37,85.14,12598,no,1.259e-05,0,BOUGHT,
 2026-12-09T23:45:38Z,2026-12-09T23:45:26Z,YUZU,811v4FerP6cky2TZMLpPFz24vXMRpjPccQX51rvzpump,soltracker,1.216,82.2,7838,no,7.837e-06,0,skip,"market cap $7,838 outside range"
+2026-12-09T23:55:28Z,2026-12-09T23:55:18Z,satoshi,9vvF3ui359xNaZE2xrkE97MNdWyzd3qBJoNuncBvpump,jup_trend,4.695,,7368,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
