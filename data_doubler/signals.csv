@@ -4441,3 +4441,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T17:25:33Z,2026-12-09T17:25:20Z,HermesWorld,2YF1qxgYVY9x6UWVfampZp9er7PHXRYRDKi3isFnYhH9,jup_trend,3.151e+05,,44835,yes,,,skip,already graduated
 2026-12-09T17:25:33Z,2026-12-09T17:25:20Z,SAH,6z5ZhAF8zBLESR8nSQBFhR22s1D6PnuZqwwxVhXDpump,soltracker,2.921,81.47,11101,no,1.11e-05,0,skip,"market cap $11,101 outside range"
 2026-12-09T17:35:36Z,2026-12-09T17:35:26Z,EARNFI,FradHppu1s67CegxxSARmQmyJ26yCF8soUZaSE9qpump,jup_trend,5.114e+05,,19328,yes,,,skip,already graduated
+2026-12-09T17:40:33Z,2026-12-09T17:40:22Z,TYRION,7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump,jup_trend,2.372,,30128,yes,,,skip,already graduated
