@@ -4288,3 +4288,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T11:40:20Z,2026-12-09T11:40:17Z,CARRY,7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV,jup_trend,1084,,20035,yes,,,skip,already graduated
 2026-12-09T11:40:20Z,2026-12-09T11:40:17Z,AQC,5EkcKr582FkAPVnRmaDdnkekTtnNRzNNSxmQxqrFpump,jup_trend,6.778e+05,,62311,yes,,,skip,already graduated
 2026-12-09T12:00:35Z,2026-12-09T12:00:28Z,Pumpball,BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy,jup_trend,14.11,,43378,yes,,,skip,already graduated
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,Charlie,8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump,soltracker,1089,71.14,7542,no,,,skip,bonding curve only 71.14%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,QUAMP,Ga1gziUKcMM3E5WmrfrZd3whpXBC4HCbiby6vqoqUAMP,soltracker,29.22,68.24,6740,no,,,skip,bonding curve only 68.24%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,Pumptoshi,FFibpVJn8C98Zmv5fZhn7YTysc1wU9anbznPJGuppump,soltracker,1.7,66.49,6562,no,,,skip,bonding curve only 66.49%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,DAISY,9Ta7GmHG94g5qY67bCTsKQwcSVYJFSDzUJcANqwrjjUA,soltracker,4,64.3,5893,no,,,skip,bonding curve only 64.3%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,CUTOFF,7Fo38YjqNbVvbXMsqPC1hikk4iZq9uH9sDZ7hJ19pump,soltracker,19.45,62.38,6085,no,,,skip,bonding curve only 62.38%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,soltracker,6.184,61.1,5647,no,,,skip,bonding curve only 61.1%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,DD6F9B,6mPEaZRF7NhSg2TC7jyRGkVbJ7ztWZVAZ5DftcVUCsFc,soltracker,3.184,49.04,4151,no,,,skip,bonding curve only 49.04%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,MATH,45kfemRmm4ESJVYdrnBPaZoU2F6No8U4KoSB4G2eAwZV,soltracker,22.28,42.33,4061,no,,,skip,bonding curve only 42.33%
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,KCAT,8wgeqMg7KiQ5irtihq2MKjbTCd2kLZfLQTg2j6sppump,soltracker,9.441,91.56,16253,no,1.625e-05,0,skip,skeptic: no data (token info: daily API budget of 35 calls used; trades: daily API budget of 35 calls used); few holders: 23 holders (under 50) [block]
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,AAPL,HzzKAT5L2cqmwYb25LyenwYaSUALim5ti1aejscQDSTn,soltracker,6.708,85.8,12693,no,1.269e-05,0,skip,tracker fail: top10 48%; risk 10/10
+2026-12-09T12:05:27Z,2026-12-09T12:05:19Z,Kumar,13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi,soltracker,8.041,76.73,8283,no,8.282e-06,0,skip,"market cap $8,283 outside range"
