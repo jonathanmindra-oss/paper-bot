@@ -3239,3 +3239,5 @@ ev_f13d7853d8e54b6f,2026-12-09T10:03:50Z,2026-12-09T10:05:13Z,W&K,2pu6cxsbryrQtY
 ev_dd4184857288a76a,2026-12-09T10:08:46Z,2026-12-09T10:10:16Z,TESSTNO-2,BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump,axu0119 mickeymantled,2,0,6424,4919,0,,,,skip: only 0 top traders still holding,,,,no,yes,52,no
 ev_5904606ed87177c6,2026-12-09T10:10:26Z,2026-12-09T10:15:15Z,JOSE,nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ,Kaaox Jeff___86,6,3,3083,1893,36623,4.666e-05,13234,46594,skip: top traders already selling,,,,yes,yes,10,no
 ev_e38440d4e10f57b6,2026-12-09T10:13:16Z,2026-12-09T10:15:15Z,NICKY,G6ZaAxzwRY2WVp3GQznJXiVo1e1CckhGw2SKggzHpump,axu0119 fauni,2,1,1067,781,7551,7.622e-06,0,7622,skip: only 1 top traders still holding,,,,no,no,,no
+ev_3caaa0748bfb3b55,2026-12-09T10:17:04Z,2026-12-09T10:20:20Z,JOSE,nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ,Kaaox Jeff___86,7,4,3775,3519,52167,5.146e-05,14289,51389,skip: top traders already selling,,,,yes,yes,17,no
+ev_e24fda8df7623d0f,2026-12-09T10:17:29Z,2026-12-09T10:20:20Z,Punch,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,,6,0,6243,4077,314427,0.0003145,114686,314442,skip: under 2 FOMO traders,,,,yes,yes,442156,no

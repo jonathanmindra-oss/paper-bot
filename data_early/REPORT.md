@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-09 10:15 UTC. Fake money only.
+Updated 2026-12-09 10:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $42.10 (-57.9%) = cash $39.39 + open coins $2.71 (started $100.00)
+- Account value: $42.12 (-57.9%) = cash $39.39 + open coins $2.73 (started $100.00)
 - Closed trades: 108 | wins 26 | open 1
 - Profit: -$57.14 | average win +$5.81 | average loss -$2.54
 - Profit without the single best trade: -$69.78
@@ -27,7 +27,7 @@ Updated 2026-12-09 10:15 UTC. Fake money only.
 | 12-09 08:35 | ASAMI | -$1.31 | stop loss (-47%) |
 | 12-09 08:55 | Gilbert | -$1.58 | stop loss (-58%) |
 
-**Alert scorecard** (4963 FOMO alerts logged, 109 bought; 1770 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4964 FOMO alerts logged, 109 bought; 1772 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,9 +69,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1770 | -20% | -34% | +969% | -68% | -59% | -87% |
+| skip: under … FOMO traders | 1772 | -20% | -34% | +969% | -68% | -59% | -87% |
 | skip: only … top traders still holding | 1568 | -40% | -67% | -55% | -80% | -50% | -88% |
-| skip: top traders already selling | 1358 | -25% | -43% | -42% | -70% | -49% | -83% |
+| skip: top traders already selling | 1359 | -25% | -43% | -42% | -70% | -49% | -83% |
 | skip: coin is … min old | 884 | -6% | -10% | -17% | -26% | -25% | -53% |
 | skip: market cap $… outside range | 425 | -4% | -1% | -5% | -3% | -14% | -12% |
 | skip: liquidity only $… | 252 | -1% | -100% | -52% | -100% | -39% | -100% |
