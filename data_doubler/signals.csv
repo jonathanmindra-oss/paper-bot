@@ -4387,3 +4387,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T16:10:35Z,2026-12-09T16:10:25Z,TATE,6ke1Spo4n6H2j3FRjAkusngLv6ovm9mibgPa9wHSpump,jup_trend,5.44e+05,,19995,yes,,,skip,already graduated
 2026-12-09T16:15:33Z,2026-12-09T16:15:22Z,titsbuttass,Fv6dzhJ4W4hxtENqJkPyae31iDVjdRgzAEFCuPURpump,jup_trend,12.22,,36541,yes,,,skip,already graduated
 2026-12-09T16:15:33Z,2026-12-09T16:15:22Z,AU79,5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump,jup_trend,2427,,1923825,yes,,,skip,already graduated
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,AH,7rJYmDaSVSzBCsy7yqFM2H6hjgs98sbVBFdKcmcbpump,soltracker,19.87,71.47,8456,no,,,skip,bonding curve only 71.47%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Sonic,Fwmwa1J98uRuKrfXuriF4os1FER7HokM3bnxmnXsqoRL,soltracker,1.088,67.61,8828,no,,,skip,bonding curve only 67.61%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,QPASS,2VMVKoPxT6frfWNiJdHsQj9nJRpTnGZhzuEvAQwvpump,soltracker,27,66.3,6709,no,,,skip,bonding curve only 66.3%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Starknet,5vdgdLU9vF58jLmRcrQw3wfjEGMjZJpDsiGpcJMopump,soltracker,2.222,60.95,5743,no,,,skip,bonding curve only 60.95%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,SDOG,EfbCrBR4D1dedMMpzbB6FJdh5B1TcQCApuiFvCx7pump,soltracker,34.49,59.8,5611,no,,,skip,bonding curve only 59.8%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,TENEO,6YkFnvfN81gyDbnaN6x5gfDpXcrDbU2J1K1uu4cgpump,soltracker,4.122,58.5,5402,no,,,skip,bonding curve only 58.5%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,NBSC,CsNDp8w7TbhEk3BS2bxqvLoBfHTVPMFhvgdJMKFZiu9d,soltracker,4.205,57.99,6623,no,,,skip,bonding curve only 57.99%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,QSC,EktmsxWUgTFizWWGPHjKUVWrmntZvfrFKnqY37zotFMw,soltracker,49.07,57.17,7831,no,,,skip,bonding curve only 57.17%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Shor,ECEciRtpS8RW7a4Ucee8S3YMakqnm5RLLdgUautjxtgo,soltracker,5.072,56.81,6443,no,,,skip,bonding curve only 56.81%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Kotetsu,DcxtRKkN333gLWVyFdrvMHQ32Ad2MBA9cZw6FvKQpump,soltracker,4.288,55.21,4148,no,,,skip,bonding curve only 55.21%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,21,2XsQxnzWdX5YnZp7DLwa7zvHXzjsKVy9AuaJysFQhojc,soltracker,1.388,43.04,5816,no,,,skip,bonding curve only 43.04%
+2026-12-09T16:20:37Z,2026-12-09T16:20:29Z,Cockstar ,8t8AYELnz7drr6WFNVdEUKAj9os2CNwu2WdXmV3kpump,soltracker,22.37,42.51,2526,no,,,skip,bonding curve only 42.51%
