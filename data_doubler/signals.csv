@@ -4471,3 +4471,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T18:30:29Z,2026-12-09T18:30:21Z,Mittens,Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump,soltracker,9.73,77.13,8667,no,8.666e-06,0,skip,"market cap $8,667 outside range"
 2026-12-09T18:30:29Z,2026-12-09T18:30:21Z,401K,3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump,soltracker,7.93,74.78,9576,no,9.576e-06,0,skip,"market cap $9,576 outside range"
 2026-12-09T18:30:29Z,2026-12-09T18:30:21Z,HAPPY,CGiaQ3gXmKVhdcxC85iNjNFarbvUSdMqckvFanxVuU9e,soltracker,5.43,72.5,8887,no,8.886e-06,0,skip,"market cap $8,887 outside range"
+2026-12-09T18:45:31Z,2026-12-09T18:45:26Z,WALRUSE,J5DZ3NjtkDsH72LJEFsmsBK8tkJRMiyyLcMxinq2wsZC,jup_trend,6.009,,32002,yes,,,skip,already graduated
