@@ -4486,3 +4486,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T19:10:33Z,2026-12-09T19:10:22Z,$daumen,T1oYbAejEESrZLtSAjumAXhzFqZGNxQ4kVN9vPUoxMv,jup_trend,1.472e+06,,56713,yes,,,skip,already graduated
 2026-12-09T19:15:33Z,2026-12-09T19:15:22Z,DEBT,vLieQF5eDqUuuk8RzRaqgAHkXr7bSEBZaWk9Zfibonk,jup_trend,7.255e+05,,29050,yes,,,skip,already graduated
 2026-12-09T19:20:32Z,2026-12-09T19:20:21Z,Ye-I,7M3A35cr3cjw43W8ps98P71K5Y1V8PrEH1bFBxsKpump,jup_trend,9.072e+05,,51313,yes,,,skip,already graduated
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,BRIEFED,EbobayyXiHrmwDDGY8iKFjuDRLuumCK4ySb1fiSepump,soltracker,1233,81.17,20157,no,,,skip,coin is 1233 min old
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,DICKBUTT,HoC6bgeLogQ1sFzYxT1vWjGfo9DkazdKdwLhEsv1BMsL,soltracker,22.73,69.94,7305,no,,,skip,bonding curve only 69.94%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,CIA,Axx4rrmv3M4Wf7UWz4JPrcKckvtbXG7jo3K1UahgNvBb,soltracker,1.543,69.93,8313,no,,,skip,bonding curve only 69.93%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,QCAT,yGBgxLUUDyaLB2yHmLQZV2H72bRtNK7b6SQjc7zpump,soltracker,20.83,64.46,6242,no,,,skip,bonding curve only 64.46%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,Starknet,wMv16xfGJXtZ8Z9c4DBzQt1Ra69bnxAPf53Nbefpump,soltracker,8.026,61.52,5750,no,,,skip,bonding curve only 61.52%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,WISDOM,4zWipBYkrnkaWFNRH7mEZdBjfQwHwax5DoZdqzGRpump,soltracker,21.51,60.06,5443,no,,,skip,bonding curve only 60.06%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,BITCAT,4wq4SaywsTBNK6HNT7mV8ySw54JqWZwQkZqhpYPdpump,soltracker,2.043,58.81,5517,no,,,skip,bonding curve only 58.81%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,JewGwekko,7w5f2CQvykYZzRGbKjSuXZkCmRZ7SsqjRwDsEWqupump,soltracker,17.26,52.89,3869,no,,,skip,bonding curve only 52.89%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,CGB,BFnDXYGVdTGFNdJQFksV8iJUbyh8XEdj33ejpivsCVCJ,soltracker,55.23,49.48,7438,no,,,skip,bonding curve only 49.48%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,LHASO,39D8G39XkosSkQuAADHC4m9EF9AmVkryvYMZvEpCETCH,soltracker,31.61,41.38,6209,no,,,skip,bonding curve only 41.38%
+2026-12-09T19:30:40Z,2026-12-09T19:30:28Z,SIAM,EznYKSiRSTvzEGzPCVPftRgXMwkXdzoJ54C7vBGUpump,soltracker,8.016,96.96,21247,no,2.124e-05,0,skip,tracker fail: top10 66%
