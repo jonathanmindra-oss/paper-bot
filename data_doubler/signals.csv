@@ -4383,3 +4383,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-09T15:45:36Z,2026-12-09T15:45:23Z,Razena,71Wb3NomK3vHDCpV2oyw4HjK3kYSLz7chX9N68hcpump,soltracker,6.767,82.03,11307,no,1.13e-05,0,skip,"market cap $11,307 outside range"
 2026-12-09T15:45:36Z,2026-12-09T15:45:23Z,profit,CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8,soltracker,18.55,81.88,21632,no,2.163e-05,0,BOUGHT,
 2026-12-09T15:45:36Z,2026-12-09T15:45:23Z,Anthropad,4oTqvSrBAkGgPpyqi8GYBwM2ZV3zfPXVu6gDAqBJPi5D,soltracker,1.717,72.13,8048,no,8.048e-06,0,skip,"market cap $8,048 outside range"
+2026-12-09T15:50:26Z,2026-12-09T15:50:20Z,TopG,41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM,jup_trend,14.78,,29875,yes,,,skip,already graduated
