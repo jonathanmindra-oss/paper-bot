@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-09 17:15 UTC. Fake money only.
+Updated 2026-12-09 17:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-09 17:15 UTC. Fake money only.
 | 12-08 02:30 | XStrategy | +$8.78 | take profit (+105%) |
 | 12-08 19:35 | seih88Pk | -$5.70 | stop loss (-59%) |
 
-**Alert scorecard** (2226 FOMO alerts logged, 11 bought; 1134 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2227 FOMO alerts logged, 11 bought; 1135 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,8 +69,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1134 | -11% | -13% | -32% | -37% | -45% | -68% |
-| skip: top traders already selling | 549 | -22% | -32% | -39% | -62% | -42% | -74% |
+| skip: under … FOMO traders | 1135 | -11% | -13% | -32% | -37% | -45% | -68% |
+| skip: top traders already selling | 550 | -22% | -32% | -39% | -62% | -42% | -74% |
 | skip: only … top traders still holding | 486 | -35% | -48% | -40% | -70% | -36% | -82% |
 | skip: coin is … min old | 388 | -4% | -8% | -10% | -16% | -23% | -46% |
 | skip: liquidity only $… | 385 | -19% | -38% | -43% | -59% | -25% | -71% |
@@ -85,7 +85,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $43.94 (-12.1%)
+- Buy and hold: $43.78 (-12.4%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
