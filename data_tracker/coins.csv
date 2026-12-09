@@ -7685,3 +7685,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T12:05:19Z,soltracker,TWO,TwoStrangers,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,6.043,5647,3322,61,29.36,0.03524,9.837,0,6,off,off,0,108,57,3838,157,70,5686,yes,yes,yes,no,no,61.1,,,,5.6468514e-06,pass,ok
 2026-12-09T12:05:19Z,soltracker,DD6F9B,NLS::DD6F.9BDA,6mPEaZRF7NhSg2TC7jyRGkVbJ7ztWZVAZ5DftcVUCsFc,3.043,4151,2858,38,25.55,0,0,0,8,off,off,0,85,44,4231,85,44,4231,no,no,yes,no,no,49.04,,,,4.1512554e-06,pass,ok
 2026-12-09T12:05:19Z,soltracker,MATH,mathcoin,45kfemRmm4ESJVYdrnBPaZoU2F6No8U4KoSB4G2eAwZV,22.14,4061,2817,29,26.35,0,0,0,6,off,off,0,30,13,1539,503,459,24477,yes,no,yes,no,no,42.33,,,,4.0613456e-06,pass,ok
+2026-12-09T12:10:15Z,jup_trend,XSPA,XSPA,8Hg96R1AGDe5vKABwniVPT2LHdhZHmCTFijZAXXZpump,974551,423419,26145,16473,69.98,8.706e-11,,,,off,off,0,1,0,191.991,3,1,730.456,yes,yes,yes,yes,yes,,,,,0.00042369621,fail,"top10 70% (unknown: snipers, bundlers, risk)"
