@@ -7625,3 +7625,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-09T08:55:18Z,soltracker,QWAP,Qwap,83c758jDPzpYezxaBUZ52QFHkpTpNDvFnEXQF1sWpump,13.71,3812,2720,27,24.68,1e-13,4.31,0,6,off,off,0,12,9,655.335,96,74,4696,yes,no,yes,no,no,45.68,,,,3.8116705e-06,pass,ok
 2026-12-09T08:55:18Z,soltracker,GENEVAC,Geneva Gambit,9uMX5dJVuNTcz5HqCGhngqNXHLEbSizRf8JKBNvrpump,41.38,3421,2579,20,25.51,2.565,0,0,8,off,off,0,0,0,,29,11,1084,no,no,yes,no,no,40.3,,,,3.4211129e-06,pass,ok
 2026-12-09T08:55:18Z,soltracker,OpenStock,OpenStock,9iafXVBFrhzaGLHssaoMJE5ZuR3wKmLZ3muQHXsnpump,1094,6097,4623,24,20.2,1.799,0,0,7,off,off,0,8,1,951.943,26,18,3265,yes,no,yes,no,no,40.21,,,,6.0967948e-06,pass,ok
+2026-12-09T09:05:20Z,jup_trend,snowball,snowball,Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump,512246,40681,17061,7581,38.67,,,,,off,off,0,6,4,602.17,6,4,751.953,yes,yes,yes,yes,yes,,,,,4.3280264e-05,fail,"top10 39% (unknown: dev, snipers, bundlers, risk)"
