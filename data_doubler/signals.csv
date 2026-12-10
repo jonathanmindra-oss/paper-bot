@@ -4915,3 +4915,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T13:35:31Z,2026-12-10T13:35:18Z,Shitcoin,83GbLBNNFALy5aNjAxuDQnF1yfzDmQj7ZcU2fVkCLpBS,soltracker,9.674,89.26,15564,no,1.556e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T13:35:31Z,2026-12-10T13:35:18Z,ETHPAD,2qHpnmfVPmbgKwCM9a1aXakaQQUga5fMdoX9PDjfpump,soltracker,6.758,86.37,14500,no,1.449e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T13:55:29Z,2026-12-10T13:55:19Z,Netunyehu,F2gp3Btg27iiVxWRsHcgxtJE3STSfiEtrZSvrxbkpump,jup_trend,17.31,,30079,yes,,,skip,already graduated
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,QIM,5i5N2NxaftXsiarw9shVMMooMzSh9bhEjv7mazQHpump,soltracker,13.7,63.09,10696,no,,,skip,bonding curve only 63.09%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,DRIVEL,13hzyD7VaddoM81QmL37Jt93Fsbcnq5z43Zex8b7pump,soltracker,35.84,56.14,4921,no,,,skip,bonding curve only 56.14%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,kim,A5QzcDLmdda4hgnqnjC3u1vEbhSZNefnTiRM2jZ9pump,soltracker,8.598,50.01,3769,no,,,skip,bonding curve only 50.01%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,Aeyong,GT6R2G1rc1HCua8UBZzX7qn8uxbF1QA51TZmi9Avpump,soltracker,0.8315,42.61,2967,no,,,skip,bonding curve only 42.61%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,MINECRAFT,AzHbpA1tFNxwA2mrDMFcz7EvDSwnPcA6QE26t5bPpump,soltracker,106.9,41.75,6240,no,,,skip,bonding curve only 41.75%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,QROGE,DDj1y1gM9nZGuYf5BFAPTMiYVh5kwL8NHWkdxGnRpump,soltracker,41.34,40.02,3461,no,,,skip,bonding curve only 40.02%
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,Otis,BqSMBQqW3b9xLMYN7nrt4eudzbhkcYfnPofSCJVjpump,jup_trend+soltracker,5.109,95.33,19581,no,1.958e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,SHIBAGETTI,DT5z3K7By1H1vwszsMtp1JtGRhhYpo1rm9UUrympump,soltracker,3.176,92.85,18730,no,1.872e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,Jeff,7SEuEbmH8BKGUFfh86myJvfGdgBBKVZ6SAo7CUaapump,soltracker,15.11,76.58,8887,no,8.887e-06,0,skip,"market cap $8,887 outside range"
+2026-12-10T14:05:33Z,2026-12-10T14:05:20Z,kitler,7sXvaW4nujp6RmEko2aCiKygxSGWHZLtPdowJSkxpump,soltracker,5.043,75.57,7725,no,7.725e-06,0,skip,"market cap $7,725 outside range"
