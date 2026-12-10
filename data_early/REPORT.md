@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 04:50 UTC. Fake money only.
+Updated 2026-12-10 04:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $41.30 (-58.7%) = cash $32.05 + open coins $9.25 (started $100.00)
+- Account value: $40.76 (-59.2%) = cash $32.05 + open coins $8.71 (started $100.00)
 - Closed trades: 122 | wins 29 | open 3
 - Profit: -$60.36 | average win +$5.62 | average loss -$2.40
 - Profit without the single best trade: -$73.00
@@ -12,9 +12,9 @@ Updated 2026-12-10 04:50 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| MADDENGIFS | 12-09 17:50 | $2.50 | +76% |
+| MADDENGIFS | 12-09 17:50 | $2.50 | +69% |
 | SpiderMan | 12-10 00:15 | $2.73 | -17% |
-| Engrave | 12-10 03:35 | $2.36 | +11% |
+| Engrave | 12-10 03:35 | $2.36 | -5% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Updated 2026-12-10 04:50 UTC. Fake money only.
 | 12-10 04:30 | Goat | -$1.29 | stop loss (-50%) |
 | 12-10 04:40 | SCAT | -$1.17 | stop loss (-45%) |
 
-**Alert scorecard** (5612 FOMO alerts logged, 125 bought; 2038 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (5614 FOMO alerts logged, 125 bought; 2042 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -71,12 +71,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2038 | -18% | -33% | +854% | -72% | -59% | -85% |
+| skip: under … FOMO traders | 2042 | -18% | -33% | +854% | -72% | -59% | -85% |
 | skip: only … top traders still holding | 1749 | -41% | -66% | -54% | -80% | -52% | -88% |
 | skip: top traders already selling | 1531 | -25% | -42% | -41% | -70% | -50% | -83% |
 | skip: coin is … min old | 990 | -4% | -9% | -15% | -25% | -25% | -52% |
-| skip: market cap $… outside range | 482 | -4% | -1% | -5% | -3% | -15% | -12% |
-| skip: liquidity only $… | 294 | -5% | -100% | -54% | -100% | -45% | -100% |
+| skip: market cap $… outside range | 483 | -4% | -1% | -5% | -3% | -15% | -12% |
+| skip: liquidity only $… | 295 | -5% | -100% | -54% | -100% | -45% | -100% |
 | skip: top traders only bought $… | 203 | -18% | -5% | -17% | -5% | -26% | -30% |
 | skip: no DEX Screener price yet | 158 | - | - | - | - | - | - |
 | skip: already holding it | 45 | +35% | -30% | -48% | -79% | +14% | -89% |
