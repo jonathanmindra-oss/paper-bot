@@ -5056,3 +5056,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T17:55:38Z,2026-12-10T17:55:25Z,BOBHOUSE,2fkAwEAcPHtEqq5JWr2aijnJJEyTCjFUBerepNdFpump,soltracker,1.589,76.58,8555,no,8.554e-06,0,skip,"market cap $8,555 outside range"
 2026-12-10T17:55:38Z,2026-12-10T17:55:25Z,Tuktak,58nUz2CBoocq64Se1Puszxhd7KxbfSwRP99SiiR7pump,soltracker,8.039,76.56,10552,no,1.055e-05,0,skip,"market cap $10,552 outside range"
 2026-12-10T17:55:38Z,2026-12-10T17:55:25Z,GARLIC,4QBRDAtBG8GHLRopW8wG9Q4aHLyLDySFwc8RbPqspump,soltracker,16.99,73.54,7914,no,7.913e-06,0,skip,"market cap $7,914 outside range"
+2026-12-10T18:00:39Z,2026-12-10T18:00:29Z,ZETA,BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK,jup_trend,4.157e+04,,48791962,yes,,,skip,already graduated
