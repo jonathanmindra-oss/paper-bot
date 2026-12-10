@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 08:10 UTC. Fake money only.
+Updated 2026-12-10 08:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-10 08:10 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 2290 | -18% | -17% | 30% | -21% | -18% |
+| 1 hour | 2293 | -18% | -17% | 30% | -21% | -18% |
 | 6 hours | 2221 | -28% | -35% | 23% | -51% | -28% |
 | 24 hours | 1992 | -31% | -57% | 18% | -67% | -31% |
 
@@ -37,9 +37,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 981 | -13% | -16% | 29% |
-| 1 hour | Not trending | 1305 | -21% | -17% | 31% |
-| 1 hour | Graduated | 1950 | -11% | -13% | 32% |
+| 1 hour | Trending | 982 | -13% | -16% | 29% |
+| 1 hour | Not trending | 1307 | -21% | -17% | 31% |
+| 1 hour | Graduated | 1953 | -11% | -13% | 32% |
 | 1 hour | Still bonding | 337 | -59% | -100% | 15% |
 | 6 hours | Trending | 951 | -23% | -32% | 23% |
 | 6 hours | Not trending | 1266 | -32% | -38% | 24% |
@@ -54,8 +54,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 540 | -5% | -12% | 35% |
-| 1 hour | Not copycat | 1750 | -22% | -19% | 28% |
+| 1 hour | Copycat | 541 | -5% | -13% | 35% |
+| 1 hour | Not copycat | 1752 | -22% | -19% | 28% |
 | 6 hours | Copycat | 519 | -19% | -29% | 27% |
 | 6 hours | Not copycat | 1702 | -31% | -37% | 22% |
 | 24 hours | Copycat | 500 | -18% | -54% | 16% |
@@ -81,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $42.53 (-14.9%)
+- Buy and hold: $42.31 (-15.4%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
