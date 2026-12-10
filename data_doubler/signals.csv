@@ -4627,3 +4627,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T01:05:30Z,2026-12-10T01:05:20Z,QINU,7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump,jup_trend,3.285,,39124,yes,,,skip,already graduated
 2026-12-10T01:05:30Z,2026-12-10T01:05:20Z,earth,BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3,jup_trend,14.97,,21343,yes,,,skip,already graduated
 2026-12-10T01:20:30Z,2026-12-10T01:20:20Z,BALLS,Dcm11dKPzVeVjvb1sox2gZJ5TnDjobW3PDmRZRS4ETCH,jup_trend,7.287,,19313,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,QEPE,6m3WZcGCuLZ7nvnHjWrZstEMkQgNjWoSJ7ZpU6TYFJRu,soltracker,36.16,71.44,13282,no,,,skip,bonding curve only 71.44%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,Bitmas,FvgyDgrHkRwjUd93spRF4SZWLzvWbvEspvHsnknspump,soltracker,1.528,65.48,7373,no,,,skip,bonding curve only 65.48%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,FORMANT,7xwbgvQ9N6fz9tx5rntibM6QWU9LJC8TuSMDU9pLpump,soltracker,2.595,59.44,5561,no,,,skip,bonding curve only 59.44%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,BALLS,YQQyhsavZboNEJLgG9SZyLVt2KArwP1H3NTdhTtETCH,soltracker,3.111,59.25,9249,no,,,skip,bonding curve only 59.25%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,SCAT,CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa,soltracker,36.44,49.53,7599,no,,,skip,bonding curve only 49.53%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,SEE,4Z8cqir7BDQg4KjStk4VWCxVbPEEpEmKaN67FH8cpump,soltracker,4.511,43.29,3404,no,,,skip,bonding curve only 43.29%
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,WILDFIRE,8uB4J984kssMqsXENP1wYeciuB7uCrSHW5YUDzyxpump,soltracker,18.7,75.45,8576,no,8.576e-06,0,skip,"market cap $8,576 outside range"
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,PING,8cygkbwYYPQQ1gsqyxV14mnUX2MXj7EVAECGj6h4pump,soltracker,5.187,74.66,8261,no,8.261e-06,0,skip,"market cap $8,261 outside range"
+2026-12-10T01:25:31Z,2026-12-10T01:25:18Z,SHRINCSnet,96sKt7ZXVx7aJZzVF4yAa6MypZit4qQejDHbQr5Gpump,soltracker,10.69,73.7,9623,no,9.622e-06,0,skip,"market cap $9,623 outside range"
