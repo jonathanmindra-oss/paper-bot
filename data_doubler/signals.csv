@@ -5058,3 +5058,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T17:55:38Z,2026-12-10T17:55:25Z,GARLIC,4QBRDAtBG8GHLRopW8wG9Q4aHLyLDySFwc8RbPqspump,soltracker,16.99,73.54,7914,no,7.913e-06,0,skip,"market cap $7,914 outside range"
 2026-12-10T18:00:39Z,2026-12-10T18:00:29Z,ZETA,BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK,jup_trend,4.157e+04,,48791962,yes,,,skip,already graduated
 2026-12-10T18:05:32Z,2026-12-10T18:05:21Z,CNT,A24Mr3TMNm8Dsv86rRauGwvLTWSnfoanxPK6eneHpump,jup_trend,1.69,,40727,yes,,,skip,already graduated
+2026-12-10T18:15:34Z,2026-12-10T18:15:23Z,5,DKa98Ui9QW3xHkGpcRcM3bPGSVgGNFoFg2amowi6pump,jup_trend,3.957,,21175,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
