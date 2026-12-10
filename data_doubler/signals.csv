@@ -5012,3 +5012,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,BITCORN,6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH,jup_trend,43.14,,29841,yes,,,skip,already graduated
 2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,maxing,9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump,jup_trend,10.2,,17238,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,FCAT,2YPWT4QK1Why57mxBZGwBAFckBC4nLwEAL2t6CcCQtvw,jup_trend,1.121e+05,,17248,yes,,,skip,already graduated
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,PATRICK,D64XxsUwu3vZ9cCL4jJEim8rJs88TZN462veKgyYpump,soltracker,3.24,68.72,8307,no,,,skip,bonding curve only 68.72%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,BITCOIN,AGduipPUPfgq9bfMWpwdnctZAXkExr4j4B2wE6UkETCH,soltracker,26.44,65.97,11620,no,,,skip,bonding curve only 65.97%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,Satoimo,Di6cviJui3Kth4r723GeswVsA5W8t4qTwQBsP9Drpump,soltracker,174.4,62.67,5780,no,,,skip,bonding curve only 62.67%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,cursed,28g7TkZXXvMcKM2c1m1cYE4nPhZrwDQtUaFBi1fApump,soltracker,14.34,62.52,5662,no,,,skip,bonding curve only 62.52%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,gary,516HtBogPdAHoVXpDtGaQdMF1Th5s7hA7x3H3cyC5fCw,soltracker,23.53,51.22,4436,no,,,skip,bonding curve only 51.22%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,USD,23tnum8ryCgFsfuzdNJ6ytk48MJmh8sz5q4X6AhApump,soltracker,0.6233,44.18,2094,no,,,skip,bonding curve only 44.18%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,AGENT47,CyZbSjZ1fgvYHoCKWDVAW9Fm1XYsDmaMhLDMbAujTVBo,soltracker,1.623,42.48,8631,no,,,skip,bonding curve only 42.48%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,NiV,6vy783qZViLSVf4mDrZtVzu1h3eFwoWfyVnMGk57pump,soltracker,1051,42.06,6326,no,,,skip,bonding curve only 42.06%
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,SWANFAKE,v2VMtagCfTjDzuSqpG13yYHgerkL6tgo8SE4ZBfpump,soltracker,1.066,86.66,13682,no,1.368e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,Geekedward,4j6VgXNzm4n2oW2RcQQkPVoXSrRQPWPszzFtn2egpump,jup_trend+soltracker,6.05,80.98,10415,no,1.041e-05,0,skip,"market cap $10,415 outside range"
+2026-12-10T17:20:39Z,2026-12-10T17:20:27Z,Trenchmas,14gKyEDXo5LytBLL4XpCb85NYpUT1AkQhNUMtZP3pump,soltracker,3.816,79.06,18583,no,1.858e-05,0,skip,bet $0.08 is under the $2 minimum buy
