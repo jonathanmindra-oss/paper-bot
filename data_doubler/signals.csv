@@ -5238,3 +5238,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T23:30:37Z,2026-12-10T23:30:25Z,TESLA,CwfSQbVjRTxz2kPyvX1DYDHzjYt8jo6r7xxUu37HvMQd,jup_trend,6.188,,44802,yes,,,skip,already graduated
 2026-12-10T23:30:37Z,2026-12-10T23:30:25Z,MER,B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech,jup_trend,3769,,30827,yes,,,skip,already graduated
 2026-12-10T23:35:32Z,2026-12-10T23:35:20Z,SpaceBeyond,HoUTd3DczoWrBr2kj3zVLQ9SvthiqoCDkAgp18rge38F,jup_trend,2.371,,6716,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,slh-dsa,EEn3AqaD52icKZbhyz35TmHeRLGqEUgwjrGk9RCdpump,soltracker,1.633,64.98,6093,no,,,skip,bonding curve only 64.98%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,POPPY,BG8porgAYB9gRjBzN8JB7ukzLna3GBKRDifB9hkfG5ZU,soltracker,0.8667,64.72,1896,no,,,skip,bonding curve only 64.72%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,NAKA,4DQ3Ya1E2jwJMRuNia4wUTyMTBMk64DdRiQkXAA9pump,soltracker,3.05,60.91,6124,no,,,skip,bonding curve only 60.91%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,SHAME,9m8uMWWrMD4MzeWk3oQSqD9pcoFtERPfgmoReCMppump,soltracker,92.61,57.7,4999,no,,,skip,bonding curve only 57.7%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,PROFIT,Fm9RA6gDQjabz9V4Ss23dKv6rYUxd4zJS7KLt5TSETCH,soltracker,25.71,55.4,8810,no,,,skip,bonding curve only 55.4%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,TUNES,7W7rFX1u2wJwtHEcTwciuC69fnu5dZFPNSCfUjWCtune,soltracker,2.25,50.86,3882,no,,,skip,bonding curve only 50.86%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,Bitcorn,7ob3nrEdaU1YB7SdYhk1EFNZMiGTK3yJMWPSma24pump,soltracker,9.017,41.22,3409,no,,,skip,bonding curve only 41.22%
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,FACTORY,VyNpLdEEMKweVqz4acvpc7yPG7MfNGkd8Xtw7hopump,jup_trend,13.8,,43212,yes,,,skip,already graduated
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,FACTORY,3Vicf2W2dFFPaWfw8fmYg9NwNshHnzMpASZB2g2B4K8U,jup_trend,10.23,,25441,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,BUY,HXC3BKi3b68WL9S9UmjHZ3f1uzAvEuvLcEHT1gzrpump,soltracker,17.63,99.48,154723,no,,,skip,no DEX Screener price yet
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,HOURSALE,4rKKWw4TNFpDX5gKZy76aXR2ZhC83iZE7AKZ6KVApump,soltracker,8.061,81.94,11361,no,1.136e-05,0,skip,"market cap $11,361 outside range"
+2026-12-10T23:45:36Z,2026-12-10T23:45:22Z,BLOCX,2QJ1MjuwFUFWeyfwbrKJ6bBBBs9eb84GCaPU1NASpump,soltracker,14.79,72.61,7659,no,7.658e-06,0,skip,"market cap $7,659 outside range"
