@@ -4862,3 +4862,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T11:15:36Z,2026-12-10T11:15:24Z,QEPE,Bfz9SdjmXBRT3MFzyBu7dU6MVbUx4ccYicDgtk9bpump,soltracker,2.233,88.25,13824,no,1.382e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T11:25:30Z,2026-12-10T11:25:20Z,JtgFlix,3t3usjrH6nJgYjNtniVjZqd4BKgTJLHwPMJhDYwAGLZX,jup_trend,6.663,,17533,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T11:35:21Z,2026-12-10T11:35:16Z,$MOOTS,5ToS6BfYcgAyEDXMDHzvSCAGuYqSCCedXW63gZFfpump,jup_trend,11.06,,33265,yes,,,skip,already graduated
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,HYPNOTOAD,4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH,soltracker,41.54,92.63,30506,no,,,skip,coin is 42 min old
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,QWG,AaDgm6NjN8fgbFnc7kPEHhYzEtRz6i3qY6qH3TQdsqUj,soltracker,35.13,85.61,12403,no,,,skip,coin is 35 min old
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,Topblast,AqUUjHYB3bwVzYsAC5tpAFq5aNWVVdVVoSb14XiFpump,soltracker,34.64,79.27,9821,no,,,skip,coin is 35 min old
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,SANYUE,9sY4AWMKx3TaMFE7pexsyKtJUpDX9JdFxNWwehM6pump,soltracker,32.21,66.42,6580,no,,,skip,bonding curve only 66.42%
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,KOVA,3dHxNgJKKeQEUzqhirYx9tAzF7i2AVSTCGki3stGpump,soltracker,43.76,65.46,6307,no,,,skip,bonding curve only 65.46%
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,GNOME,DjdyZGZm5d8KVKiffuXNcUbYWceUSBSuRFJEUvXMpump,soltracker,29.28,63.99,4912,no,,,skip,bonding curve only 63.99%
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,Beta,2pgEBhDYAia5fBm3dZp6Wm1V2HLVjdmPnsaVb1HEpump,soltracker,1.695,50.76,4161,no,,,skip,bonding curve only 50.76%
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,RUMORS,kTRKxUZuB83QcsknkPixozMGdmwN3Awt8XTCCdNpump,soltracker,9.331,85.96,12587,no,1.258e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,ALM,F2RADC1Y3cdUCaHUtdoLB1bfeZYVaNPwvjQVDMJEpump,soltracker,0.9474,85.22,12020,no,1.202e-05,0,skip,"market cap $12,020 outside range"
+2026-12-10T11:50:35Z,2026-12-10T11:50:22Z,Beta,Ag1bFUN4Nud9vcU8juxPpgiai3kKXzKPPC4qUWU4pump,soltracker,5.897,84.68,12878,no,1.287e-05,0,skip,bet $0.08 is under the $2 minimum buy
