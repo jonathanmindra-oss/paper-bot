@@ -4609,3 +4609,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T00:20:35Z,2026-12-10T00:20:22Z,Crack,GHwNxHE1EzP3T9xW2ro5QUj44DMcYspfdUw3h86G98m7,soltracker,5.225,81.47,18944,no,1.894e-05,0,BOUGHT,
 2026-12-10T00:20:35Z,2026-12-10T00:20:22Z,Rake,6oAjYi8eBdWrmnHfdJpBUojAT9LvZDt2B7snvwgzZnSK,soltracker,8.308,78.47,10456,no,1.045e-05,0,skip,"market cap $10,456 outside range"
 2026-12-10T00:25:29Z,2026-12-10T00:25:19Z,SPRTN,3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump,jup_trend,27.96,,170972,yes,,,skip,already graduated
+2026-12-10T00:30:39Z,2026-12-10T00:30:29Z,RUNES,7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH,jup_trend,2.929,,322122,yes,,,skip,already graduated
