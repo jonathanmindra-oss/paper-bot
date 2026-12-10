@@ -8103,3 +8103,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-10T04:10:24Z,soltracker,SCAT,Satoshi's Cat,CN3DZUM9bMWaapySq8KnRpYBF9pbrZ3djpm6ZBqgQks9,181.9,7306,5008,35,20.31,0,0,0,8,off,off,0,22,28,2964,162,107,14906,no,no,yes,no,no,48.72,,,,7.3063843e-06,pass,ok
 2026-12-10T04:10:24Z,soltracker,THREE,ThreeStrangers,5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump,25.8,4075,2833,38,27.64,0.1,0,0,6,off,off,0,38,15,1170,122,70,5180,yes,yes,yes,no,no,48.45,,,,4.0745321e-06,pass,ok
 2026-12-10T04:10:24Z,soltracker,SCAT,Satoshi's Cat,81jtzJBAX3FcDskjXTdFTFsAWWRWE8w5dXSDNtR67h9x,177,6382,4693,32,22.42,0,5.032,0,6,off,off,0,90,66,7767,111,83,9908,yes,no,yes,no,no,43.32,,,,6.3823823e-06,pass,ok
+2026-12-10T04:25:22Z,jup_trend,QOGE,Quantum Doge,D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump,7.39,43812,7788,433,15.59,2.043,,,,off,off,0,717,556,46440,1119,776,82966,yes,no,yes,yes,yes,,,,,4.4503344e-05,pass,"ok (unknown: snipers, bundlers, risk)"
