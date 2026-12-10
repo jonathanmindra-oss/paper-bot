@@ -5009,3 +5009,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T16:50:36Z,2026-12-10T16:50:23Z,krab,S9tEfqfFbXEtLGrW6LBto2iFy7L3yA9CnaSRVDrz6ib,soltracker,4.513,74.38,8188,no,8.188e-06,0,skip,"market cap $8,188 outside range"
 2026-12-10T16:55:30Z,2026-12-10T16:55:20Z,XRP,83WuTBUf1vMDShCZyMD2PrDbd5ZY9DZVQd6vpfy1pump,jup_trend,7.047e+04,,41412,yes,,,skip,already graduated
 2026-12-10T17:00:41Z,2026-12-10T17:00:30Z,TSMx,XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV,jup_trend,6.396e+05,,15719699,yes,,,skip,already graduated
+2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,BITCORN,6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH,jup_trend,43.14,,29841,yes,,,skip,already graduated
+2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,maxing,9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump,jup_trend,10.2,,17238,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T17:15:32Z,2026-12-10T17:15:22Z,FCAT,2YPWT4QK1Why57mxBZGwBAFckBC4nLwEAL2t6CcCQtvw,jup_trend,1.121e+05,,17248,yes,,,skip,already graduated
