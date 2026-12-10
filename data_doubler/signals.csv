@@ -4719,3 +4719,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T04:10:32Z,2026-12-10T04:10:24Z,Qrog,3ABJkhEKij63G6m9uRqi5GYTb6JcazbSCHLyV52kpump,soltracker,1.115,88.35,5487,no,5.486e-06,0,skip,"market cap $5,487 outside range"
 2026-12-10T04:25:32Z,2026-12-10T04:25:22Z,QOGE,D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump,jup_trend,7.562,,43812,yes,,,skip,already graduated
 2026-12-10T04:35:34Z,2026-12-10T04:35:23Z,QATE,CP1nCCSvB6yxq51D8DVbAsoL51QGQAjBzQLzynswModh,jup_trend,18.1,,17232,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,QALPACA,2Kd5VmTTzyRboQYwTUP7gjjt62RB6maRBzNjNrinpump,soltracker,34.65,74.84,10819,no,,,skip,coin is 35 min old
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,SEPE,7ujsKpAJCanD6t2By4vqHaSa6jxW8j4DsuGEhuVFpWtj,soltracker,13.47,65.09,5232,no,,,skip,bonding curve only 65.09%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,BOXABL,J6cfwAfB3eLLDbtGcsMZxwH6aTBNbYoHoFj5fR58pump,soltracker,2.184,58.41,5164,no,,,skip,bonding curve only 58.41%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,qGuy,3ZG9kVSioj7CL9ESbfbUB6nZESY4cTp8wMQWCPampump,soltracker,2.417,57.4,5684,no,,,skip,bonding curve only 57.4%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,BLOCKRONS,ELbVT4v78QKDY6FTGyuWFvfZEknZ8tdFz15cu6rWpump,soltracker,23.55,43.89,3917,no,,,skip,bonding curve only 43.89%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,GROG,6gRrm8UmuuTGwt74q1bJW3jg7VwcmkHWrKFxqRtkpump,soltracker,9.534,43.87,3404,no,,,skip,bonding curve only 43.87%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,PROWLER,7sRnkxyLyhzuHNBMeSQYDoDUhHpgBhnpkXTm7sTkpump,soltracker,246.7,41.22,1738,no,,,skip,bonding curve only 41.22%
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,QINU,xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump,soltracker,9.978,87.31,20187,no,2.018e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,Degenmas,7Xcd3ia6nWFb6hZhhx87EzYuWNpueU9oXeC6hhGGpump,soltracker,4.061,84.23,12009,no,1.2e-05,0,skip,"market cap $12,009 outside range"
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,qDave,DYXXakQfFgNqQ1Haeet2srZB4XQysbevXgaDrcDKpump,soltracker,6.711,83.6,13034,no,1.303e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T04:45:35Z,2026-12-10T04:45:22Z,QSOL,RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump,soltracker,2.478,74.51,7955,no,7.955e-06,0,skip,"market cap $7,955 outside range"
