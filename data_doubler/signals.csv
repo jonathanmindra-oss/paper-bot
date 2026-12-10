@@ -5154,3 +5154,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T20:50:36Z,2026-12-10T20:50:23Z,CT,APKSKsGrTTY8rKQrXjqsRfvWjkHkmPnKrmKnwJmdpump,jup_trend,9.155,,15438,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T20:55:32Z,2026-12-10T20:55:20Z,CLAVTOSHI,8iztcNp2egR333m7oiLNooENVMyQmys8ChmyZs2iW2Gu,jup_trend,6083,,17321,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T21:00:41Z,2026-12-10T21:00:29Z,mETH,GRRecqGzjGxa6YSeRzYmPXuMxw3JbmoszWKMa62NmETH,jup_trend,90.2,,33508,yes,,,skip,already graduated
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,eisenkot,A4oDNkyHCV2ykfDxN25HhVQ1PaQs22LCPpDSTQKKpump,soltracker,48.8,79.13,8516,no,,,skip,coin is 49 min old
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,CLAVTOSHI,Gn8299TdoQWqZtx6QpxFwqxw8UyzesSHv42qf4dYpump,soltracker,8.39,61.62,5377,no,,,skip,bonding curve only 61.62%
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,Trollflower,BGoFGyFaTxrZ9DirFAQh7qdXVtfgKGFs9kuNcA3Gpump,soltracker,23.99,56.54,4822,no,,,skip,bonding curve only 56.54%
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,Eizenkut,37Kho9TAhD1X9dFeRV9RUWNJoUnAXc4AXsrGyM3epump,soltracker,6.424,50.07,4110,no,,,skip,bonding curve only 50.07%
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,ARM,DJFJVL46S4z2ZYz6W3GCB7aXYAkAKLMPCtWj9SWppump,soltracker,1.557,43.18,4402,no,,,skip,bonding curve only 43.18%
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,fomo,7Ezx5iLbHJVZVRb9U1zRvw5DS1Y8JAD1PZpp8wVppump,soltracker,14.3,94.46,18322,no,1.832e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T21:05:37Z,2026-12-10T21:05:22Z,Mogfather,8w72FrQ2AeJjaCBCwCUYxQzcDpG1RLM3xTYtYP24tqLM,soltracker,4.987,79.29,9496,no,9.496e-06,0,skip,"market cap $9,496 outside range"
