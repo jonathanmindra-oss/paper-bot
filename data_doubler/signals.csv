@@ -5190,3 +5190,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,Charity,8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump,jup_trend,20.58,,54645,yes,,,skip,already graduated
 2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,BITBUX,Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump,jup_trend,6.22,,23146,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,RI,BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3,jup_trend,6.77,,15137,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,Starknet,Du9fmwo9Uh9cBYpZvooB6YFvizJCzfZawNAiFbMr9c6C,soltracker,123.1,96.47,20039,no,,,skip,coin is 123 min old
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,fomo,3qhZxuFaTBy2Vn1cKQrpxrkS7QCPt9NBv4MyrRaLpump,soltracker,38.67,94.92,18457,no,,,skip,coin is 39 min old
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,RTM,2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump,soltracker,4.953,69.45,6471,no,,,skip,bonding curve only 69.45%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,QROCK,BYS44xDiWRK3w2R8mMzMNDziPyHoeFS3L1hdVANopump,soltracker,20.52,66.83,12019,no,,,skip,bonding curve only 66.83%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,BITBUX,GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH,jup_trend+soltracker,10.4,64.7,11301,no,,,skip,bonding curve only 64.7%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,FTKC,8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump,soltracker,5.303,58.58,5112,no,,,skip,bonding curve only 58.58%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,RUNE,Asi3YqaDTKKHz3VEaWctBCQTM9PAk8PqTwgv1puRUNE,soltracker,0.9367,57.22,5141,no,,,skip,bonding curve only 57.22%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,Banks,Fw8tsBiGNq1epWutXsWDBXa3WtyzfHJ1upUGw3c5pump,soltracker,15.82,56.11,4828,no,,,skip,bonding curve only 56.11%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,INVINCIBLE,21TFDtv4xNgdoTuqTxGQgYSSN5Lsq3x9qN7RdYbbpump,soltracker,4.053,55.18,8623,no,,,skip,bonding curve only 55.18%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,BITBUX,3i2UdwFsU47XnKoBGtjynom9vUsLX8Wq5ZytDsZVETCH,soltracker,10.75,45.77,6597,no,,,skip,bonding curve only 45.77%
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,GIVE,EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS,jup_trend,35.99,,36370,yes,,,skip,already graduated
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,GTA6 Coin,4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump,soltracker,16.12,95.59,19101,no,1.91e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,CAT,21RLaoTFKR54LWWwaEZhi5ZKAAA747zJpuEbDJnqpump,soltracker,7.755,81.48,19326,no,1.932e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,XMAS,4pfsdA6mvRCjLw4SuV5FBdQy7fh2ijQC3b6y3Dyspump,soltracker,2.788,74.27,7850,no,7.849e-06,0,skip,"market cap $7,850 outside range"
