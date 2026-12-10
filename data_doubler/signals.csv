@@ -5061,3 +5061,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T18:15:34Z,2026-12-10T18:15:23Z,5,DKa98Ui9QW3xHkGpcRcM3bPGSVgGNFoFg2amowi6pump,jup_trend,3.957,,21175,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T18:20:35Z,2026-12-10T18:20:24Z,TRENCHES,LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump,jup_trend,2.896,,47218,yes,,,skip,already graduated
 2026-12-10T18:25:29Z,2026-12-10T18:25:19Z,Satoshi,2aTVC3S72ByDy9nj3L5RXQsTKBvvMPTp8vhd3NfBpump,jup_trend,15.35,,12903,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,OOF,2kgZKNEoxYQ53L8at1zzQ74yULLMKP3pcNAmGPkApump,soltracker,7.611,65.53,11526,no,,,skip,bonding curve only 65.53%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,Prisoners,FvQcvijZN8pSVFczcBeShEYUq9As9oAXTvi68FRKpump,soltracker,25.29,64.94,6083,no,,,skip,bonding curve only 64.94%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,LOLCOIN,BkB2ByBHdZ1EkeuDWkkLVyRdPpxASMrBaJ166FqaETCH,soltracker,34.71,64.75,11289,no,,,skip,bonding curve only 64.75%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,SATSWEEP,7vCgkCZENe8JgkPfsongETok5PKFH57G6C5jArWgpump,soltracker,29.29,64.25,5948,no,,,skip,bonding curve only 64.25%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,SparkNet,8hf8zpDE2ULE1Ny2HgD4rSMD1u9UK4LyPW4Sxe8gpump,soltracker,14.22,62.75,5758,no,,,skip,bonding curve only 62.75%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,ARM,DZPaxYS8JaHt5Z38hFLSNq59Nm3YuihgcE8nsW31NfQk,soltracker,3.561,47.83,4590,no,,,skip,bonding curve only 47.83%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,SATOSHI,ChoP3MPvcLri9pca9cxqf5EVgjeUtt8piiVK1vJPETCH,soltracker,19.86,47.2,7217,no,,,skip,bonding curve only 47.2%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,PHALANX,2c7T2KNNHKD9FfFpz6DxR1Y76x758g8bmqMnYbFwpump,soltracker,11.51,43.89,4189,no,,,skip,bonding curve only 43.89%
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,ANIMAL,HVD1oxNS45iboUtxySCGp8A9XknQLiuEE6LrZiSTpump,soltracker,2.603,87.83,11923,no,1.192e-05,0,skip,"market cap $11,923 outside range"
+2026-12-10T18:30:36Z,2026-12-10T18:30:27Z,Mogtoshi,A8BzkHdthriLHgywQXcmC5awJUiG4EYEUqHzCVqsnhgV,soltracker,11.35,72.93,8306,no,8.305e-06,0,skip,"market cap $8,306 outside range"
