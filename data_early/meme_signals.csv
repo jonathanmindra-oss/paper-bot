@@ -7732,3 +7732,8 @@ ev_f08a6e505f9f9f2a,2026-12-10T06:06:32Z,2026-12-10T06:10:21Z,mutation,6Di6CNn8h
 ev_cea0615218e2cbc2,2026-12-10T06:06:36Z,2026-12-10T06:10:21Z,MEMOJI,A37wZx8zLsdgioZcAyuoxRfXNmVVa3QD7jgChpYpmemo,zoryvek,3,3,889,266,0,7.493e-06,0,7494,skip: liquidity only $0,,,,no,no,,no
 ev_d1017c9e74cc75ce,2026-12-10T06:08:16Z,2026-12-10T06:10:21Z,QEPE,A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL,TequilaBlanco,3,0,17816,5917,618682,0.0006064,89860,606422,skip: only 0 top traders still holding,,,,no,yes,408,yes
 ev_c0bb598bf2f0b7d2,2026-12-10T06:07:56Z,2026-12-10T06:10:21Z,Engrave,5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump,,6,2,9567,2609,171070,0.0001698,35130,169493,skip: under 1 FOMO traders,,,,yes,yes,154,no
+ev_3dedaa3c7a777806,2026-12-10T06:09:48Z,2026-12-10T06:15:18Z,MEMOJI,A37wZx8zLsdgioZcAyuoxRfXNmVVa3QD7jgChpYpmemo,Gho3tt,4,4,2333,1323,14305,1.456e-05,0,14570,skip: top traders already selling,,,,no,yes,-5,no
+ev_660931ee73bda810,2026-12-10T06:10:51Z,2026-12-10T06:15:18Z,QEPE,A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL,TequilaBlanco,2,0,15856,7399,588036,0.0005767,87990,576744,skip: only 0 top traders still holding,,,,no,yes,410,yes
+ev_0961a4c3d81b9001,2026-12-10T06:11:30Z,2026-12-10T06:15:18Z,ECAT,253VnGyc4DCqcbHhvpd9ghsxhx8P4JAmzgvhV9k5nbVC,PoomPoomPowa,2,2,753,145,10584,1.052e-05,0,10530,skip: liquidity only $0,,,,no,no,,no
+ev_baf4fc7ae616c619,2026-12-10T06:12:28Z,2026-12-10T06:15:18Z,AC,E8FEUmNVVNGwE3XpJJ8phUW8BEiciWSvjN8s4kZnpump,heat,5,5,4275,3006,12111,1.278e-05,0,12787,skip: top traders already selling,,,,no,no,,no
+ev_09d0678103a55973,2026-12-10T06:14:42Z,2026-12-10T06:15:18Z,NEBULA,66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump,,2,2,7149,4849,59465,5.732e-05,16954,57235,skip: under 1 FOMO traders,,,,yes,yes,112,no
