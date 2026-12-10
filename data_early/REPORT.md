@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 15:10 UTC. Fake money only.
+Updated 2026-12-10 15:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $42.14 (-57.9%) = cash $36.97 + open coins $5.17 (started $100.00)
+- Account value: $42.22 (-57.8%) = cash $36.97 + open coins $5.25 (started $100.00)
 - Closed trades: 126 | wins 31 | open 2
 - Profit: -$57.77 | average win +$5.47 | average loss -$2.39
 - Profit without the single best trade: -$70.41
@@ -12,8 +12,8 @@ Updated 2026-12-10 15:10 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| SpiderMan | 12-10 00:15 | $2.73 | +24% |
-| LHASO | 12-10 15:00 | $2.53 | -29% |
+| SpiderMan | 12-10 00:15 | $2.73 | +26% |
+| LHASO | 12-10 15:00 | $2.53 | -27% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -28,13 +28,13 @@ Updated 2026-12-10 15:10 UTC. Fake money only.
 | 12-10 07:30 | QINU | -$1.50 | stop loss (-58%) |
 | 12-10 09:15 | DEBTDOG | -$2.33 | stop loss (-87%) |
 
-**Alert scorecard** (5883 FOMO alerts logged, 128 bought; 2195 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (5883 FOMO alerts logged, 128 bought; 2197 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 5386 | -21% | -31% | 26% | +19% | -22% |
 | 6 hours | 5263 | -35% | -56% | 19% | -36% | -35% |
-| 24 hours | 4655 | -37% | -75% | 14% | -15% | -37% |
+| 24 hours | 4658 | -37% | -75% | 14% | -15% | -37% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -50,9 +50,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 3194 | -40% | -64% | 19% |
 | 6 hours | Graduated | 4072 | -27% | -41% | 23% |
 | 6 hours | Still bonding | 1187 | -64% | -100% | 8% |
-| 24 hours | Trending | 1821 | -28% | -67% | 16% |
-| 24 hours | Not trending | 2834 | -43% | -79% | 13% |
-| 24 hours | Graduated | 3622 | -29% | -63% | 17% |
+| 24 hours | Trending | 1822 | -28% | -67% | 16% |
+| 24 hours | Not trending | 2836 | -43% | -79% | 13% |
+| 24 hours | Graduated | 3625 | -29% | -63% | 17% |
 | 24 hours | Still bonding | 1033 | -65% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -63,14 +63,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not copycat | 3385 | -27% | -41% | 22% |
 | 6 hours | Copycat | 1964 | -24% | -41% | 25% |
 | 6 hours | Not copycat | 3299 | -42% | -65% | 16% |
-| 24 hours | Copycat | 1765 | -22% | -69% | 14% |
-| 24 hours | Not copycat | 2890 | -46% | -79% | 15% |
+| 24 hours | Copycat | 1766 | -22% | -69% | 14% |
+| 24 hours | Not copycat | 2892 | -46% | -79% | 15% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2195 | -19% | -32% | +785% | -70% | -44% | -86% |
+| skip: under … FOMO traders | 2197 | -19% | -32% | +784% | -70% | -44% | -86% |
 | skip: only … top traders still holding | 1848 | -40% | -66% | -53% | -80% | -45% | -87% |
 | skip: top traders already selling | 1592 | -25% | -43% | -42% | -70% | -48% | -82% |
 | skip: coin is … min old | 1035 | -4% | -9% | -13% | -24% | -20% | -52% |

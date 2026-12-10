@@ -4943,3 +4943,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T14:55:30Z,2026-12-10T14:55:20Z,ALM,8G711yHjw4hoVRh8yvxtivNnE9oc1W2xSAS5i3TEpump,jup_trend,9.543,,39295,yes,,,skip,already graduated
 2026-12-10T15:05:22Z,2026-12-10T15:05:16Z,QTUNG,2NW3beBcUdGjUiR6b7BZQVb9v3aqRZJWLnBRhqTiETCH,jup_trend,18.24,,12796,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T15:10:36Z,2026-12-10T15:10:26Z,TBC,BbbwE8rudhjK4husSRc37X54mYyDBRcykJ7fk5oHpump,jup_trend,7.872e+05,,41455,yes,,,skip,already graduated
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,APOLLO,9RP31MEvZedS9RtUh6NmsZVMziLTGpjp89zJfVjhpump,jup_trend+soltracker,27.28,90.84,15313,no,,,skip,coin is 27 min old
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,白色雄鹰,ATFnBCS1Pa3WeHLMEUUb4Bp7P3evdoWdTzQFL1QZ8w5n,soltracker,133.5,75.97,8590,no,,,skip,coin is 134 min old
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,PRISM,ACNEUkQSn8n98Eru1Zq9xrpJuxAF2v2cMYK6RukDpump,soltracker,2.248,59.07,5141,no,,,skip,bonding curve only 59.07%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,URANUS,3HiMg5m2bPB3Cazd7u5QLNDG4ndHwX46T7DaWbXEpump,soltracker,29.86,55.28,4715,no,,,skip,bonding curve only 55.28%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,白色雄鹰,Fgs9U4zuRPLCMpS5r2VLV33NBNuH6spLct8iaViKpump,soltracker,19.28,55.04,4821,no,,,skip,bonding curve only 55.04%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,QUANTSEM,8kd1eohZ2PVzx8fxVgvuTn9tvapQcA74mJvYi5GhETCH,soltracker,5.331,53.94,8458,no,,,skip,bonding curve only 53.94%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,MCAFEE,7o2dbjQKkvo67Wpi3BRjrQgsMryd7vRH9UVHLWsJETCH,soltracker,10.93,51.5,7936,no,,,skip,bonding curve only 51.5%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,4REAL,2XpNKk9MB3V7xcubFvQhJR5BtFdwg7aKXUz7YxaKpump,soltracker,112.4,49.25,4084,no,,,skip,bonding curve only 49.25%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,CHIP,FaLSVa6PuGfHURa9cYEotUvgu14PsQb9NM7AnAUKpump,soltracker,5.131,47.02,6485,no,,,skip,bonding curve only 47.02%
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,ZDC,DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump,jup_trend,13.73,,60582,yes,,,skip,already graduated
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,TESORO,iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump,soltracker,4.492,95.78,19042,no,1.904e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,GILLA,EcbQREtiYkfbeXGDTTmpK5SZwKX5kCPznqkpcogspump,soltracker,5.358,77.6,10000,no,1e-05,0,skip,"market cap $10,000 outside range"
+2026-12-10T15:15:37Z,2026-12-10T15:15:24Z,ALON,2mRvJLCJRuv6JTt8hKyBSK94WUdyerm4W8a25siBpump,soltracker,1.108,76.76,5760,no,5.76e-06,0,skip,"market cap $5,760 outside range"
