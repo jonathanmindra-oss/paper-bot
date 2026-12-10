@@ -5111,3 +5111,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T19:40:34Z,2026-12-10T19:40:23Z,NIGGER,2LLJbM9WXiCL1yuqnnLdX1zJRzNZxJLWdcUe1F7ipump,jup_trend,3.695,,18716,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T19:45:34Z,2026-12-10T19:45:24Z,ClearST,ZGf5nq4VPErmnviahWrDc4xseyacisUfUgBBeWN535m,jup_trend,3.072,,60910,yes,,,skip,already graduated
 2026-12-10T19:45:34Z,2026-12-10T19:45:24Z,ClearST,9Q5iSN36e8WhGekPRnGYLictHiKMGauJZ5pP6tEwGH9M,jup_trend,2.655,,12200,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T19:55:31Z,2026-12-10T19:55:20Z,TAXDOG,G4TwugoMf3sboa1JsRpmUabEZoyTcB4Y1Apsp3T2pump,jup_trend,4.422,,20058,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T19:55:31Z,2026-12-10T19:55:20Z,NYAN,FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B,jup_trend,1.063e+06,,344233,yes,,,skip,already graduated
+2026-12-10T19:55:31Z,2026-12-10T19:55:20Z,ELON,BftUiGB2iDkNDa8AKdhtLuJHHXiUfqLvTNmiXaSopump,jup_trend,9.952e+05,,168304,yes,,,skip,already graduated
