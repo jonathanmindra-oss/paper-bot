@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 19:10 UTC. Fake money only.
+Updated 2026-12-10 19:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-10 19:10 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 2391 | -18% | -16% | 30% | -24% | -18% |
+| 1 hour | 2392 | -18% | -16% | 30% | -24% | -18% |
 | 6 hours | 2327 | -28% | -35% | 23% | -51% | -28% |
 | 24 hours | 2102 | -27% | -57% | 18% | -67% | -27% |
 
@@ -38,9 +38,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 1024 | -13% | -16% | 29% |
-| 1 hour | Not trending | 1363 | -22% | -16% | 31% |
+| 1 hour | Not trending | 1364 | -22% | -16% | 30% |
 | 1 hour | Graduated | 2040 | -11% | -12% | 32% |
-| 1 hour | Still bonding | 348 | -60% | -100% | 15% |
+| 1 hour | Still bonding | 349 | -60% | -100% | 15% |
 | 6 hours | Trending | 994 | -23% | -32% | 23% |
 | 6 hours | Not trending | 1329 | -32% | -38% | 24% |
 | 6 hours | Graduated | 1979 | -23% | -30% | 25% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 564 | -4% | -12% | 35% |
-| 1 hour | Not copycat | 1827 | -22% | -18% | 28% |
+| 1 hour | Not copycat | 1828 | -22% | -18% | 28% |
 | 6 hours | Copycat | 554 | -20% | -32% | 26% |
 | 6 hours | Not copycat | 1773 | -30% | -37% | 23% |
 | 24 hours | Copycat | 501 | -18% | -54% | 16% |
@@ -81,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.82 (-16.4%)
+- Buy and hold: $41.81 (-16.4%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
