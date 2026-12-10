@@ -4832,3 +4832,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T09:35:34Z,2026-12-10T09:35:20Z,Jamtis,HQHxdPYDs3D8fC9QnYTAg6nxhbjMftLV6gkEVUBkpump,soltracker,11.07,45.31,3499,no,,,skip,bonding curve only 45.31%
 2026-12-10T09:35:34Z,2026-12-10T09:35:20Z,Grok Bot,AkRkohmmQf5PqW3uB1Y9Tgknq3yw5oXUJ1qMP4QFpump,soltracker,14.67,97.84,21954,no,2.195e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T09:50:24Z,2026-12-10T09:50:18Z,MOGGED,EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw,jup_trend,6.531,,27781,yes,,,skip,already graduated
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,pigeon,8iR18poxDtNE2nFbRET11ZGM1ZYyXDLL4bUY69k3pump,soltracker,33.53,81.12,10475,no,,,skip,coin is 34 min old
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,NEURABRAIN,HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump,soltracker,31.6,75.85,8664,no,,,skip,coin is 32 min old
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,FOUR,B6ZKtmqyUDT23pqAfWvbKzauYUXNsxkELJsqzm1Vpump,soltracker,200,72.7,7784,no,,,skip,coin is 200 min old
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,NUPU,BAJPFWkoo1zsrJHEkkpiQVwYe9hPvCnt3oXVi6ffpump,soltracker,1205,56.59,4899,no,,,skip,bonding curve only 56.59%
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,1,9TQXnzB67HLcr9GGb1a7rMqGTE6NSqrtuskiZCuJRWXH,soltracker,744.5,44.22,6841,no,,,skip,bonding curve only 44.22%
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,Путин,3bYGRuCKqfBesc7cfUwtQfnPL9YniDAn5HJu228Upump,soltracker,4.631,43.77,1744,no,,,skip,bonding curve only 43.77%
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,saddog,Fp2Eb8BunVrkt3EfEWEnGqLomkXp3ixGGUfpPqkpump,soltracker,2.231,40.85,3427,no,,,skip,bonding curve only 40.85%
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,OREY,2nB8hRZcSGKbxpfazRd749nXbWRgG27q6yQcasWcThse,jup_trend,4.88e+04,,25542,yes,,,skip,already graduated
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,PI,HgZctwKPVREBULDYb1KqNQXfUepEbKNnJi3kHAPJpump,soltracker,9.705,80.21,10009,no,1e-05,0,skip,"market cap $10,009 outside range"
+2026-12-10T10:10:35Z,2026-12-10T10:10:22Z,SUKI,4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump,soltracker,2.039,73.87,8032,no,8.031e-06,0,skip,"market cap $8,032 outside range"
