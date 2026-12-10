@@ -1,22 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 15:35 UTC. Fake money only.
+Updated 2026-12-10 15:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $75.40 (-24.6%) = cash $69.52 + open coins $5.88 (started $100.00)
-- Closed trades: 14 | wins 2 | open 1
-- Profit: -$22.76 | average win +$16.61 | average loss -$4.67
-- Profit without the single best trade: -$47.21
-- How trades ended: stop loss 11, take profit 2, time limit 1
-
-| Holding | Bought (UTC) | In | Now |
-|---|---|---|---|
-| LHASO | 12-10 15:00 | $7.72 | -23% |
+- Account value: $73.17 (-26.8%) = cash $73.17 + open coins $0.00 (started $100.00)
+- Closed trades: 15 | wins 2 | open 0
+- Profit: -$26.83 | average win +$16.61 | average loss -$4.62
+- Profit without the single best trade: -$51.28
+- How trades ended: stop loss 12, take profit 2, time limit 1
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-04 21:45 | qCAT | -$4.80 | stop loss (-42%) |
 | 12-05 02:40 | 56A4As1E | -$6.64 | stop loss (-64%) |
 | 12-05 19:05 | pode | -$3.95 | stop loss (-40%) |
 | 12-06 16:10 | FAIR | -$4.30 | stop loss (-46%) |
@@ -26,8 +21,9 @@ Updated 2026-12-10 15:35 UTC. Fake money only.
 | 12-09 23:45 | CAT | -$4.72 | stop loss (-52%) |
 | 12-10 06:30 | DEKO | -$3.57 | stop loss (-41%) |
 | 12-10 00:50 | RUNES | -$3.85 | stop loss (-44%) |
+| 12-10 15:40 | LHASO | -$4.07 | stop loss (-52%) |
 
-**Alert scorecard** (2515 FOMO alerts logged, 15 bought; 1426 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2516 FOMO alerts logged, 15 bought; 1427 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,11 +65,11 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1426 | -10% | -13% | -22% | -35% | -41% | -69% |
+| skip: under … FOMO traders | 1427 | -10% | -13% | -22% | -35% | -41% | -69% |
 | skip: top traders already selling | 614 | -24% | -33% | -41% | -64% | -44% | -75% |
 | skip: only … top traders still holding | 555 | -36% | -45% | -39% | -67% | -33% | -81% |
 | skip: coin is … min old | 432 | -3% | -8% | -6% | -15% | -13% | -45% |
-| skip: liquidity only $… | 426 | -19% | -38% | -41% | -58% | -30% | -73% |
+| skip: liquidity only $… | 427 | -19% | -38% | -41% | -58% | -30% | -73% |
 | skip: market cap $… outside range | 302 | -2% | -1% | -2% | -1% | -12% | -10% |
 | skip: top traders only bought $… | 91 | -3% | -1% | -1% | +0% | -7% | -16% |
 | skip: no DEX Screener price yet | 68 | - | - | - | - | - | - |
@@ -85,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.63 (-16.7%)
+- Buy and hold: $41.85 (-16.3%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
