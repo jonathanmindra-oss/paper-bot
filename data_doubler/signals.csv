@@ -5207,3 +5207,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,PIXIE,GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix,jup_trend,20.85,,28315,yes,,,skip,already graduated
 2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,HOURBID,D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump,jup_trend,9.878,,21716,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-10T22:30:37Z,2026-12-10T22:30:25Z,PUMPCHAN,zW5a2gK3MoRvtR9Ap8AvwgYFKVyBBaLYaaRif7Ppump,jup_trend,3.663,,12113,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,MINECAT,J1AvwGxru3dD5LMUjgpDRDsbuz753EK1TVhm2bKkMdo7,jup_trend+soltracker,35.26,85.46,22232,no,,,skip,coin is 35 min old
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,nori,HWpTmfAmzD8VSNjGhbdv7Rp146iYq7pXLYQcFjbCpump,soltracker,8.805,69.84,6624,no,,,skip,bonding curve only 69.84%
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,apesik,2J9PNPQGTCbtuHusfsdhBhzdLhdGLxMm1qUDKHnSpump,soltracker,12.42,69.21,5940,no,,,skip,bonding curve only 69.21%
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,QRCOIN,6C4xRJy8F4i4AYWLAxw38J4btQBk9Z2CfgqmELt3ETCH,soltracker,26.46,66.73,11324,no,,,skip,bonding curve only 66.73%
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,sniffinu,4nNX5ENLGn6tF4dVAhiJ5EBC34y21vFGXJp8D6ZDpump,soltracker,6.788,56.22,1952,no,,,skip,bonding curve only 56.22%
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,NEMO,FUWA4W5jqJgmyUjr2BaxWDu1pD4zkj7HXSDo5zTqpump,soltracker,23.56,44.32,6636,no,,,skip,bonding curve only 44.32%
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,tippin,CLhBhMewfNfv6dJJJLav2eqTW6oXMWkQ2qC6xKrWpump,jup_trend,5.905,,39818,yes,,,skip,already graduated
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,MCLEAN,4RMUSAhHjMpTpZw4EFz8RcYw3T8H7bZayX58x1B2pump,soltracker,10.38,96.64,20127,no,2.012e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T22:40:42Z,2026-12-10T22:40:28Z,ROCK,DXeh8LErKg2WtetfbdwBHvX8PP76gZLZyQJghuY1pump,soltracker,5.616,87.92,13865,no,1.386e-05,0,skip,bet $0.08 is under the $2 minimum buy
