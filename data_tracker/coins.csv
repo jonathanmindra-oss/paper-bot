@@ -8258,3 +8258,4 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-10T11:50:22Z,soltracker,KOVA,KOVA,3dHxNgJKKeQEUzqhirYx9tAzF7i2AVSTCGki3stGpump,43.53,6307,3477,82,24.14,1e-13,0,2.521,6,off,off,0,45,26,2165,318,211,17658,yes,no,yes,no,no,65.46,,,,6.3073458e-06,pass,ok
 2026-12-10T11:50:22Z,soltracker,GNOME,Gnome Kirk,DjdyZGZm5d8KVKiffuXNcUbYWceUSBSuRFJEUvXMpump,29.05,4912,2809,45,27.45,0,3.614,0,6,off,off,0,11,6,784.236,38,21,2460,yes,no,no,no,no,63.99,,,,4.9116036e-06,pass,ok
 2026-12-10T11:50:22Z,soltracker,Beta,Beta,2pgEBhDYAia5fBm3dZp6Wm1V2HLVjdmPnsaVb1HEpump,1.464,4161,2853,46,27.25,0,13.18,0.5741,8,off,off,0,162,112,7986,162,112,7986,yes,no,yes,no,no,50.76,,,,4.160877e-06,pass,ok
+2026-12-10T12:00:32Z,jup_trend,Snowball,Snowball,EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump,6.671,18223,5941,411,18.63,0.8773,,,,off,off,0,1119,631,40562,1736,964,73418,yes,no,yes,no,yes,,,,,1.8227498e-05,pass,"ok (unknown: snipers, bundlers, risk)"
