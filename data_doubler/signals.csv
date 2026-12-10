@@ -4961,3 +4961,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T15:30:38Z,2026-12-10T15:30:27Z,europoor,FFGQzvcNAucVQXueT7gPZegS8fK4aghXHNzGEvxWpump,jup_trend,2.807e+05,,73446,yes,,,skip,already graduated
 2026-12-10T15:35:31Z,2026-12-10T15:35:20Z,NORMIE,4MrsXQzaosYNyFd4wKDvgnC5xRtRqgXRrijFTGj9pump,jup_trend,2.32e+05,,13253,yes,,,skip,already graduated
 2026-12-10T15:40:33Z,2026-12-10T15:40:22Z,canelcorn,76WApFF6weYWkhCYHrAogDe6YfrGj5uZYvBdi945pump,jup_trend,1.066e+06,,20217,yes,,,skip,already graduated
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,BABYBTC,92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH,soltracker,30.08,96.01,35865,no,,,skip,coin is 30 min old
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,PANIC,95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw,soltracker,347.6,94.72,18333,no,,,skip,coin is 348 min old
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,RISE,6Jswrwpa5TKfqeVN8UWUUDtFkYm88SHP11pKNNvHpump,soltracker,24.68,86.84,12874,no,,,skip,coin is 25 min old
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,ALM,8ki1fsyKaYMJ3Jw7XeRQEpqJjssdGJ6u1Ce3WhiLi8ar,soltracker,21.28,86.61,12725,no,,,skip,coin is 21 min old
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,Nestlé,EUVe6amNF8WTLLy5mtDa8ShGky7p6mMCFxxf2iV7pump,soltracker,3.995,57.64,5865,no,,,skip,bonding curve only 57.64%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,FACTORY,5i6PMr1VNsEBGVtJLCCzL7CwqjB8TqSut9eMeaqNpump,soltracker,3.828,55.78,9229,no,,,skip,bonding curve only 55.78%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,0047,D6SiAwEK4tJDPA9HaPZHWSHqhgtoZPVgrNnjp3KAsppP,soltracker,22.93,53.83,9336,no,,,skip,bonding curve only 53.83%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,TRUMP,BSTRcHwwjy1quAJ94vrHhFhRwbaNV1Xk8iEu1voFpump,soltracker,13.33,45.73,6854,no,,,skip,bonding curve only 45.73%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,DOG,13otwW3Go7TnXvwRs8YnWu7kUfEVKqofVT4Er9S9pump,soltracker,27.64,44.35,6678,no,,,skip,bonding curve only 44.35%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,DIGGY,9hnUq78ac9onT1zJ7HroMnMQEKZ6BFYWBi1jHLjdiggy,soltracker,21.14,43.53,6502,no,,,skip,bonding curve only 43.53%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,Milton,45jWmKFvbQ7fXwnkPvzZN3s16n6xacyNtrHD37YYpump,soltracker,267.3,41.05,3377,no,,,skip,bonding curve only 41.05%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,TWO,8DGoZViYmXnV4hr8B9z1Ua7pqMGSdf2bZdwEmCD6pump,soltracker,17.81,40.56,3367,no,,,skip,bonding curve only 40.56%
+2026-12-10T15:45:38Z,2026-12-10T15:45:25Z,FACTORY,CKoexsdiRnjy8MKQcGHGBVHRkTvmg6Se2F19bj9zpump,soltracker,3.04,78.21,9652,no,9.652e-06,0,skip,"market cap $9,652 outside range"
