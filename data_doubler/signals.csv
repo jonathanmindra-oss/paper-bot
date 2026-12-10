@@ -5204,3 +5204,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,GTA6 Coin,4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump,soltracker,16.12,95.59,19101,no,1.91e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,CAT,21RLaoTFKR54LWWwaEZhi5ZKAAA747zJpuEbDJnqpump,soltracker,7.755,81.48,19326,no,1.932e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,XMAS,4pfsdA6mvRCjLw4SuV5FBdQy7fh2ijQC3b6y3Dyspump,soltracker,2.788,74.27,7850,no,7.849e-06,0,skip,"market cap $7,850 outside range"
+2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,PIXIE,GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix,jup_trend,20.85,,28315,yes,,,skip,already graduated
+2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,HOURBID,D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump,jup_trend,9.878,,21716,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
