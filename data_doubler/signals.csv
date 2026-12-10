@@ -5187,3 +5187,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T21:40:38Z,2026-12-10T21:40:23Z,NYX,B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump,soltracker,14.91,78.66,9910,no,9.909e-06,0,skip,"market cap $9,910 outside range"
 2026-12-10T21:50:35Z,2026-12-10T21:50:22Z,DonateGG,9ZHQdxZdhuKXjsHi4GJehxiFKbetzEzVxRJJj34upump,jup_trend,4.844,,76564,yes,,,skip,already graduated
 2026-12-10T22:00:50Z,2026-12-10T22:00:37Z,cryptoshekel,9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump,jup_trend,5.039,,34424,yes,,,skip,already graduated
+2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,Charity,8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump,jup_trend,20.58,,54645,yes,,,skip,already graduated
+2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,BITBUX,Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump,jup_trend,6.22,,23146,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T22:05:32Z,2026-12-10T22:05:20Z,RI,BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3,jup_trend,6.77,,15137,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
