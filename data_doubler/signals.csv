@@ -4914,3 +4914,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T13:35:31Z,2026-12-10T13:35:18Z,LEVY,4g7hRtkWCuWBYdwuYer1ZdVRKxT7yP6PQ8GfKPrZpump,soltracker,2.688,44.78,3723,no,,,skip,bonding curve only 44.78%
 2026-12-10T13:35:31Z,2026-12-10T13:35:18Z,Shitcoin,83GbLBNNFALy5aNjAxuDQnF1yfzDmQj7ZcU2fVkCLpBS,soltracker,9.674,89.26,15564,no,1.556e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T13:35:31Z,2026-12-10T13:35:18Z,ETHPAD,2qHpnmfVPmbgKwCM9a1aXakaQQUga5fMdoX9PDjfpump,soltracker,6.758,86.37,14500,no,1.449e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-10T13:55:29Z,2026-12-10T13:55:19Z,Netunyehu,F2gp3Btg27iiVxWRsHcgxtJE3STSfiEtrZSvrxbkpump,jup_trend,17.31,,30079,yes,,,skip,already graduated
