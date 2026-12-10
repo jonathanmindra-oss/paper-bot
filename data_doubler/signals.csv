@@ -4686,3 +4686,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T03:00:40Z,2026-12-10T03:00:28Z,QDOGE,9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump,soltracker,1.696,88.05,22731,no,,,skip,no DEX Screener price yet
 2026-12-10T03:00:40Z,2026-12-10T03:00:28Z,CRN,4QTD49geg3djrJCtPkCmF8RwSw4i1NkFCXwTzo41pump,soltracker,9.097,84.8,12606,no,1.26e-05,0,skip,bet $0.15 is under the $2 minimum buy
 2026-12-10T03:00:40Z,2026-12-10T03:00:28Z,WALRUSE,Hyn7yd4JxjRA59TiYaY1Q19sYY4zL7XiJWFSMwV6pump,soltracker,0.7966,79.29,6417,no,6.417e-06,0,skip,"market cap $6,417 outside range"
+2026-12-10T03:20:28Z,2026-12-10T03:20:23Z,QOGE,4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump,jup_trend,4.799,,27523,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
