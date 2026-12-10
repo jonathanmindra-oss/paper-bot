@@ -1,19 +1,14 @@
 # Doubler paper bot
 
-Updated 2026-12-10 00:55 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
+Updated 2026-12-10 01:00 UTC. Fake money only. Buys coins the tracker just logged that are 20 min old or less, market cap $12,500–$50,000, bonding curve 72%+.
 
-- Account value: $3.21 (-96.8%) = cash $1.99 + open coins $1.22 (started $100.00)
-- Closed trades: 137 | wins 26 | win rate 19% | open 1
-- Profit: -$96.01 | average win +$4.69 | average loss -$1.96
-- How trades ended: stop loss 109, take profit 25, time limit 3
-
-| Holding | Bought (UTC) | In | Now | Link |
-|---|---|---|---|---|
-| Crack | 12-10 00:20 | $2.00 | -39% | [DEX](https://dexscreener.com/solana/GHwNxHE1EzP3T9xW2ro5QUj44DMcYspfdUw3h86G98m7) |
+- Account value: $3.07 (-96.9%) = cash $3.07 + open coins $0.00 (started $100.00)
+- Closed trades: 138 | wins 26 | win rate 19% | open 0
+- Profit: -$96.93 | average win +$4.69 | average loss -$1.95
+- How trades ended: stop loss 110, take profit 25, time limit 3
 
 | Sold (UTC) | Coin | P&L | Why | Link |
 |---|---|---|---|---|
-| 12-09 03:55 | Solmas | -$1.16 | stop loss (-57%) | [DEX](https://dexscreener.com/solana/6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump) |
 | 12-09 04:05 | Billy | -$1.03 | stop loss (-50%) | [DEX](https://dexscreener.com/solana/6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump) |
 | 12-09 04:25 | SP | -$1.49 | stop loss (-74%) | [DEX](https://dexscreener.com/solana/9DqGEJtfLPVGD8seKw8uceSHrtfywMb9b8SBNhDHpump) |
 | 12-09 05:55 | ForeFork | +$3.25 | take profit (+168%) | [DEX](https://dexscreener.com/solana/9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump) |
@@ -28,5 +23,6 @@ Updated 2026-12-10 00:55 UTC. Fake money only. Buys coins the tracker just logge
 | 12-09 19:25 | pumpmas | -$0.85 | stop loss (-42%) | [DEX](https://dexscreener.com/solana/Axad6uA9KheJQGCzeAgJNc1SGjbCvhPMdPHWuVnFLsvx) |
 | 12-10 00:00 | DOG | +$2.72 | take profit (+141%) | [DEX](https://dexscreener.com/solana/Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG) |
 | 12-10 00:30 | KIMERA | -$1.85 | stop loss (-92%) | [DEX](https://dexscreener.com/solana/ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump) |
+| 12-10 01:00 | Crack | -$0.92 | stop loss (-45%) | [DEX](https://dexscreener.com/solana/GHwNxHE1EzP3T9xW2ro5QUj44DMcYspfdUw3h86G98m7) |
 
 Fees + slippage on a $5 paper trade cost about 3% round trip (0.5% fee and 1% slippage each way), same as the meme bots.
