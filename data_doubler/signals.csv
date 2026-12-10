@@ -5206,3 +5206,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T22:10:34Z,2026-12-10T22:10:23Z,XMAS,4pfsdA6mvRCjLw4SuV5FBdQy7fh2ijQC3b6y3Dyspump,soltracker,2.788,74.27,7850,no,7.849e-06,0,skip,"market cap $7,850 outside range"
 2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,PIXIE,GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix,jup_trend,20.85,,28315,yes,,,skip,already graduated
 2026-12-10T22:20:33Z,2026-12-10T22:20:21Z,HOURBID,D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump,jup_trend,9.878,,21716,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-10T22:30:37Z,2026-12-10T22:30:25Z,PUMPCHAN,zW5a2gK3MoRvtR9Ap8AvwgYFKVyBBaLYaaRif7Ppump,jup_trend,3.663,,12113,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
