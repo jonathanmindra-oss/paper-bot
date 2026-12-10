@@ -1,23 +1,21 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 18:45 UTC. Fake money only.
+Updated 2026-12-10 18:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $40.66 (-59.3%) = cash $34.28 + open coins $6.38 (started $100.00)
-- Closed trades: 131 | wins 32 | open 2
-- Profit: -$60.63 | average win +$5.39 | average loss -$2.36
-- Profit without the single best trade: -$73.27
-- How trades ended: stop loss 98, take profit 32, time limit 1
+- Account value: $40.22 (-59.8%) = cash $35.49 + open coins $4.73 (started $100.00)
+- Closed trades: 132 | wins 32 | open 1
+- Profit: -$61.78 | average win +$5.39 | average loss -$2.34
+- Profit without the single best trade: -$74.42
+- How trades ended: stop loss 99, take profit 32, time limit 1
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| SpiderMan | 12-10 00:15 | $2.73 | +75% |
-| ABTC | 12-10 18:30 | $2.36 | -31% |
+| SpiderMan | 12-10 00:15 | $2.73 | +74% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-10 06:05 | Engrave | +$3.97 | take profit (+173%) |
 | 12-10 04:30 | Goat | -$1.29 | stop loss (-50%) |
 | 12-10 04:40 | SCAT | -$1.17 | stop loss (-45%) |
 | 12-10 07:30 | QINU | -$1.50 | stop loss (-58%) |
@@ -27,8 +25,9 @@ Updated 2026-12-10 18:45 UTC. Fake money only.
 | 12-10 16:35 | bob | +$3.14 | take profit (+140%) |
 | 12-10 17:50 | Satoimo | -$1.16 | stop loss (-45%) |
 | 12-10 18:10 | ALPHABET | -$1.44 | stop loss (-58%) |
+| 12-10 18:50 | ABTC | -$1.15 | stop loss (-48%) |
 
-**Alert scorecard** (6041 FOMO alerts logged, 133 bought; 2267 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (6044 FOMO alerts logged, 133 bought; 2270 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -70,9 +69,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2267 | -19% | -32% | +766% | -69% | -45% | -87% |
-| skip: only … top traders still holding | 1881 | -41% | -66% | -53% | -79% | -46% | -88% |
-| skip: top traders already selling | 1642 | -25% | -42% | -42% | -70% | -47% | -82% |
+| skip: under … FOMO traders | 2270 | -19% | -32% | +766% | -69% | -45% | -87% |
+| skip: only … top traders still holding | 1883 | -41% | -66% | -53% | -79% | -46% | -88% |
+| skip: top traders already selling | 1643 | -25% | -42% | -42% | -70% | -47% | -82% |
 | skip: coin is … min old | 1061 | -5% | -9% | -13% | -25% | -18% | -52% |
 | skip: market cap $… outside range | 528 | -4% | -2% | -6% | -3% | -14% | -12% |
 | skip: liquidity only $… | 323 | -10% | -100% | -37% | -100% | -47% | -100% |
