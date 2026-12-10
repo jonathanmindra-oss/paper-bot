@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-10 17:00 UTC. Fake money only.
+Updated 2026-12-10 17:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-10 17:00 UTC. Fake money only.
 | 12-10 00:50 | RUNES | -$3.85 | stop loss (-44%) |
 | 12-10 15:40 | LHASO | -$4.07 | stop loss (-52%) |
 
-**Alert scorecard** (2539 FOMO alerts logged, 15 bought; 1440 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (2539 FOMO alerts logged, 15 bought; 1442 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 2352 | -18% | -16% | 30% | -24% | -18% |
-| 6 hours | 2310 | -28% | -35% | 24% | -51% | -28% |
-| 24 hours | 2079 | -27% | -57% | 18% | -67% | -27% |
+| 6 hours | 2311 | -28% | -35% | 24% | -51% | -28% |
+| 24 hours | 2080 | -27% | -57% | 18% | -67% | -27% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -41,13 +41,13 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Not trending | 1343 | -21% | -16% | 31% |
 | 1 hour | Graduated | 2003 | -11% | -12% | 32% |
 | 1 hour | Still bonding | 346 | -59% | -100% | 15% |
-| 6 hours | Trending | 988 | -23% | -32% | 23% |
+| 6 hours | Trending | 989 | -23% | -32% | 23% |
 | 6 hours | Not trending | 1318 | -31% | -38% | 24% |
 | 6 hours | Graduated | 1967 | -22% | -30% | 26% |
-| 6 hours | Still bonding | 340 | -59% | -100% | 12% |
+| 6 hours | Still bonding | 341 | -59% | -100% | 12% |
 | 24 hours | Trending | 872 | -19% | -53% | 19% |
-| 24 hours | Not trending | 1203 | -33% | -62% | 18% |
-| 24 hours | Graduated | 1773 | -23% | -51% | 20% |
+| 24 hours | Not trending | 1204 | -33% | -62% | 18% |
+| 24 hours | Graduated | 1774 | -23% | -51% | 20% |
 | 24 hours | Still bonding | 303 | -53% | -100% | 8% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -57,15 +57,15 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Copycat | 558 | -5% | -12% | 35% |
 | 1 hour | Not copycat | 1794 | -22% | -18% | 28% |
 | 6 hours | Copycat | 549 | -20% | -31% | 26% |
-| 6 hours | Not copycat | 1761 | -30% | -37% | 23% |
+| 6 hours | Not copycat | 1762 | -30% | -37% | 23% |
 | 24 hours | Copycat | 501 | -18% | -54% | 16% |
-| 24 hours | Not copycat | 1578 | -30% | -60% | 19% |
+| 24 hours | Not copycat | 1579 | -30% | -60% | 19% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1440 | -10% | -13% | -22% | -34% | -41% | -69% |
+| skip: under … FOMO traders | 1442 | -10% | -13% | -22% | -34% | -41% | -69% |
 | skip: top traders already selling | 622 | -24% | -33% | -41% | -64% | -44% | -75% |
 | skip: only … top traders still holding | 562 | -36% | -45% | -39% | -67% | -33% | -81% |
 | skip: coin is … min old | 432 | -3% | -8% | -6% | -15% | -6% | -44% |
@@ -81,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.93 (-16.1%)
+- Buy and hold: $41.95 (-16.1%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
