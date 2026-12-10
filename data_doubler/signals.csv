@@ -4799,3 +4799,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-10T08:00:38Z,2026-12-10T08:00:26Z,Starknet,4x4h6mkoNx7FrMKnCXb4a4bV6eXVAM9oKS8EaTz6pump,soltracker,6.511,94.66,18700,no,1.87e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-10T08:00:38Z,2026-12-10T08:00:26Z,サンペイ,FtaX4c6GBZveHqd94iGnc84j3gmash9R1pLgutTUpump,soltracker,10.26,72.72,10171,no,1.017e-05,0,skip,"market cap $10,171 outside range"
 2026-12-10T08:25:22Z,2026-12-10T08:25:16Z,AU79,dzs7u3RWCYPg9d5qM9CaJsKso5c4nkKaT95P6Hspump,jup_trend,13.93,,619882571,yes,,,skip,already graduated
+2026-12-10T08:35:32Z,2026-12-10T08:35:19Z,QEDRA,QEDd9Q5FEFS7A3EwdTSqr9BXh92wuyLqxePTQD6Rt38,soltracker,5.76,63.83,5331,no,,,skip,bonding curve only 63.83%
+2026-12-10T08:35:32Z,2026-12-10T08:35:19Z,Wisdom,4sEXD23FDfUx9BqgMC2sN71G1kF8ci3tGMhcGpE7pump,soltracker,1.877,55.6,4246,no,,,skip,bonding curve only 55.6%
+2026-12-10T08:35:32Z,2026-12-10T08:35:19Z,Debt,28fftooANQPpBAfCNcreTGtzFYnio73z56zepicepump,soltracker,1.743,41.62,2581,no,,,skip,bonding curve only 41.62%
+2026-12-10T08:35:32Z,2026-12-10T08:35:19Z,QTC,7rbEKTuKfGfJgczFWSkPbFmFLUvRYXLbUxn9uPCspump,soltracker,11.49,85.97,13455,no,1.345e-05,0,skip,bet $0.08 is under the $2 minimum buy
