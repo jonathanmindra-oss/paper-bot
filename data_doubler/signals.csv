@@ -5537,3 +5537,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,HIGHER,Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump,soltracker,1.458,74.47,5797,no,5.797e-06,0,skip,"market cap $5,797 outside range"
 2026-12-11T12:45:31Z,2026-12-11T12:45:21Z,KOJI,HBqQNwMGG8GdEzSeqJTXdaDn8A67TrEQXJ8UxXgDpump,jup_trend,8.699e+04,,5265,yes,,,skip,already graduated
 2026-12-11T12:50:31Z,2026-12-11T12:50:21Z,boob,9zqre5sRRdFvKqyTyvEd1jcKDRF4g47s7mZSGUnQpump,jup_trend,4.834e+05,,64753,yes,,,skip,already graduated
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,STRANGER,H7rQV7fNn2RGpcSW1C3hDhkGYrrstC2jg6qtJYaHpump,soltracker,8.633,70.78,6741,no,,,skip,bonding curve only 70.78%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,PORD,D3BT1cDYMmbospQaUAs2gPuMTdTWm5sHtbmG64Hgpump,soltracker,793.3,69.82,6209,no,,,skip,bonding curve only 69.82%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,Keyboard,BnZQB6RFSbgv4sgTREPJFZUejwjMaNmEXUnNkbbLpump,soltracker,30.07,63.29,5807,no,,,skip,bonding curve only 63.29%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,TODD,9LVkUhvLvWekeY3mZsTUxdzdMBC3FfXcyCYsGKevpump,soltracker,1026,59.23,9303,no,,,skip,bonding curve only 59.23%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,Pnut,8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump,soltracker,2.817,55.69,4312,no,,,skip,bonding curve only 55.69%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,NEXT,A4V6Jec15z2gspmEk4cMKRb8rQuWMT62mzvpeUvapump,soltracker,581.7,53.14,4326,no,,,skip,bonding curve only 53.14%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,STRANGER,HRcemPG39wwqV2Zw8C1ecGEmK9C7hRGfsiwN2Rttpump,soltracker,10.42,51.72,3557,no,,,skip,bonding curve only 51.72%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,Smirkcat,HHAUnvZoKVNLJXFRZfPYePCWodgRf51KrD3HZXJJZpBc,soltracker,1032,48.59,3905,no,,,skip,bonding curve only 48.59%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,dca,2obJKGQqxQiNv5tnyN6ecpckRwK2cAFBr9E5cpLtpump,soltracker,12.43,47.67,3615,no,,,skip,bonding curve only 47.67%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,GUKESHA,D1aAzbF7URHyRzWzoa3g9FJJ5x817XsRFWCcohRVpump,soltracker,130.2,46.3,3690,no,,,skip,bonding curve only 46.3%
+2026-12-11T13:15:39Z,2026-12-11T13:15:27Z,QPANIC,A2rxrjmmGTuTGSEnzd6mhdDj8XaJ8bEhhc4uVj1XSEj1,soltracker,4.295,84.24,11230,no,1.122e-05,0,skip,"market cap $11,230 outside range"
