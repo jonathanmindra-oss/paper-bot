@@ -5736,3 +5736,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T20:30:44Z,2026-12-11T20:30:32Z,ASTRA,Yur87mUEzcrW3MH8ARUbMet7ZYrZSdki7txUuKZpump,soltracker,2.426,96.56,3047,no,3.046e-06,0,skip,"market cap $3,047 outside range"
 2026-12-11T20:50:35Z,2026-12-11T20:50:24Z,Milwaukee,EfTrdfCYteiDUhpvfx4AyN1rc4XAbRCU52oTg9Sbpump,jup_trend,10.53,,18709,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-11T20:50:35Z,2026-12-11T20:50:24Z,CALIGULA,AArgHYFLnKs7GMPXfSELm9Cg3HkE3vA2EaaZxBn2pump,jup_trend,20.98,,14675,yes,,,skip,already graduated
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,Claudeligula,4TfTBERSN3uQhkpWJpVbjo4ZZMdLs9HD55Eup4zTpump,soltracker,50.33,80.58,18817,no,,,skip,coin is 50 min old
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,Milwaukee,DPJepwW867bWpbRc8V1gZdi9RVduXorzKx5MpThTvNr4,soltracker,9.766,66.61,6223,no,,,skip,bonding curve only 66.61%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,MORALFAGGING,ANCgxKMJzNtW9MZxdecsuf8oHgprKFcNmP1ZPi4bpump,soltracker,5.049,65.74,5626,no,,,skip,bonding curve only 65.74%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,STARKPAD,9vJzcwSrtRwpiKZWPJAGGNyXy41dHTDgkMTQPj3bpump,soltracker,1.782,64.91,5767,no,,,skip,bonding curve only 64.91%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,HOPE,Dpxjq91V3pLtjdfgWeyAvWBfqyCQHrA48QQ5DYxipump,soltracker,1.349,61.93,5206,no,,,skip,bonding curve only 61.93%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,FAB,3NcFPxouffBoecybLV5xuvqBz1aeZKwJNZc4SJHYpump,soltracker,22.86,58.08,4801,no,,,skip,bonding curve only 58.08%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,honse,6T5kp96LXYBHc4m2N3ZseY29MTqbhKfe3NXe4dqHpump,soltracker,5.532,51.64,8098,no,,,skip,bonding curve only 51.64%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,LIGULA,5kFZmY2pxupwdVrCa3PuhtrBf5J1xJAMAnaMeiozpump,soltracker,19.2,49.53,7733,no,,,skip,bonding curve only 49.53%
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,ASI,BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE,jup_trend,13.9,,63320,yes,,,skip,already graduated
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,Starknet,7kXjSTjQH9JygCN3jFeiLRVs6PuFqjtJ9iCTtTP5pump,soltracker,7.838,96.32,18863,no,1.886e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T21:05:29Z,2026-12-11T21:05:16Z,Doom,nLN1ajRRJbxK2bViJENkaVeAuLigPEWycc1fXHLpump,soltracker,6.488,82.52,9685,no,9.684e-06,0,skip,"market cap $9,685 outside range"
