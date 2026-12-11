@@ -5604,3 +5604,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T15:35:31Z,2026-12-11T15:35:18Z,TESLA ERA,DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump,soltracker,11.05,95.83,20265,no,2.026e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T15:35:31Z,2026-12-11T15:35:18Z,REDOFNOSE,13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump,soltracker,1.388,86.67,10617,no,1.061e-05,0,skip,"market cap $10,617 outside range"
 2026-12-11T15:55:31Z,2026-12-11T15:55:20Z,Stratum,GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT,jup_trend,58.92,,29217,yes,,,skip,already graduated
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,FALCON9,HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump,soltracker,27.54,96.35,19216,no,,,skip,coin is 28 min old
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,TIME,ADHekAw6GzfwWnLEBvtdQE3YN3xpQL3rbFFVhm2Zpump,soltracker,12.69,67.98,6458,no,,,skip,bonding curve only 67.98%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,NUTMEG,GxXss59LdzhJne5NyBtswnJne6iKbBUbrm9DK7g5BsT6,soltracker,2.077,58.15,6479,no,,,skip,bonding curve only 58.15%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,BITTY,DpQjJ7D9pp3VnzPy1nQYr8Bc8H5rAb9CKbWhfQvGETCH,soltracker,1.394,51.51,8079,no,,,skip,bonding curve only 51.51%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,GATES,6saWCSThRBQwu1BDMH1ZK689XBWfQdVpcwne7otKpump,soltracker,2.911,46.88,2400,no,,,skip,bonding curve only 46.88%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,BabyPunch,3ynxKf8NbB8K4tsxYKRtuSoNu1RgxTTZvqEpKSVapump,soltracker,24.26,43.75,3233,no,,,skip,bonding curve only 43.75%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,BITTY,CGiT15H5KPA54soVm9txrbikLNJzqVmygaXw7s1KETCH,soltracker,26.89,40.41,6167,no,,,skip,bonding curve only 40.41%
+2026-12-11T16:05:33Z,2026-12-11T16:05:20Z,BCAT,8fwbfgyW1SBpnamWcQr6K1AYmHEg6SX1pgr53zw1ETCH,soltracker,54.31,40.18,6166,no,,,skip,bonding curve only 40.18%
