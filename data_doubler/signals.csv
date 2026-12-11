@@ -5295,3 +5295,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T01:20:38Z,2026-12-11T01:20:26Z,MOONDOG,76JsTDyCJybva26NZ1DmJF6fQdZj3XQ45jc5Xvb4pump,soltracker,15.1,41.88,1641,no,,,skip,bonding curve only 41.88%
 2026-12-11T01:20:38Z,2026-12-11T01:20:26Z,MOONCAT,EmJX5uA3TmFWDz9A79oFXQMp4dqUq9Kn56y1nhbT6WqG,jup_trend,17.27,,20760,yes,,,skip,already graduated
 2026-12-11T01:20:38Z,2026-12-11T01:20:26Z,PEPE,2drbqrDAsWnEmKWiHHN6xnvPmSqz3GCfizgFmBE3ETCH,jup_trend+soltracker,14.01,85.6,24887,no,2.488e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T01:35:32Z,2026-12-11T01:35:19Z,Asteroid,J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump,jup_trend,4.889,,30074,yes,,,skip,already graduated
+2026-12-11T01:35:32Z,2026-12-11T01:35:19Z,OPENFACE,6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump,jup_trend,12.65,,39893,yes,,,skip,already graduated
