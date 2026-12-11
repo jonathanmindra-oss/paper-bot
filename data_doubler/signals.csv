@@ -5634,3 +5634,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T16:40:37Z,2026-12-11T16:40:23Z,Mochi,D6qkqCVt8NoJa4NhbXwGANQKJAuEdjJBkfmu7fs3pump,soltracker,54.66,44.19,3471,no,,,skip,bonding curve only 44.19%
 2026-12-11T16:40:37Z,2026-12-11T16:40:23Z,Plushie,E1kdLyddTQ6rQ4SfEzGab9W8fRPnciMi21HUGf8bpump,soltracker,14.32,81.04,9908,no,9.907e-06,0,skip,"market cap $9,908 outside range"
 2026-12-11T16:40:37Z,2026-12-11T16:40:23Z,HORSEPOWER,hKCkXCCbQs9DM3EgDhuJB8pm5UsC8TVw8Ap16bzpump,soltracker,2.418,78.96,8416,no,8.415e-06,0,skip,"market cap $8,416 outside range"
+2026-12-11T16:55:30Z,2026-12-11T16:55:20Z,ASTROCEO,4J1KzJN7jc7mQ6xC4fWyaRJSTkc9eiX3vwFS2AMcpump,jup_trend,7.369e+05,,7099,yes,,,skip,already graduated
