@@ -8788,3 +8788,16 @@ time_utc,sources,symbol,name,mint,age_min,mcap_usd,liquidity_usd,holders,top10_p
 2026-12-11T05:15:21Z,jup_trend,RSI,Recursive Super Inu,8hDKCWvoEsYhuVUgAnHAAGMh6suLGeTvNMKkhjHpump,9.352,32708,11122,293,21.37,,,,,off,off,0,604,369,31132,1306,889,81685,yes,no,yes,no,yes,,,,,3.2707749e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
 2026-12-11T05:15:21Z,jup_trend,RANDSEND,Randsend,5UxSCz4HHuMNExwd5gtgJ4sNazrGzQdnfg7vJSRGETCH,38.7,27812,5575,108,29.91,2.493,,,,off,off,37.07,52,39,4669,611,452,51533,yes,no,yes,yes,yes,,,,,2.7812323e-05,pass,"ok (unknown: snipers, bundlers, risk)"
 2026-12-11T05:20:22Z,jup_trend,BOT,Dot.com,4WPn1oGVE7rza6PjFJwYpEXZn6qtjwxEKkCV9EtAxhUU,104396,19346,8458,1515,28.59,,,,,off,off,0,2,0,466.948,2,0,466.948,yes,no,no,yes,yes,,,,,1.934951e-05,pass,"ok (unknown: dev, snipers, bundlers, risk)"
+2026-12-11T05:40:23Z,soltracker,Alfred,Alfred,DNVaupRJh93vsfob6QU6T2JLnUKWUUCaZVebY3fmpump,631.7,41060,12679,260,25.51,0,0,1.333,6,off,off,0,535,376,40634,605,404,44835,yes,no,yes,no,no,94.99,,,,4.1059845e-05,pass,ok
+2026-12-11T05:40:23Z,jup_trend+soltracker,AAAC,"Anti
+Anthropic
+Anthrope
+Club",7TM7VvzH3k4FkpjPbCVvXGViap6AftSKyiy9gtFipump,18.31,14829,5341,160,25.19,0,0,2.483,6,off,off,0,172,110,9560,1432,1085,74031,yes,no,yes,no,yes,90.12,,,,1.4828881e-05,pass,ok
+2026-12-11T05:40:23Z,soltracker,toshi,toshi,85BGQbRSDyhjDwA3GPyrvvkKWXZ7jXmCn5fSQ2DNpump,24.99,11394,6256,99,21.12,0,0,4.463,6,off,off,0,98,75,8615,690,433,39390,yes,no,yes,no,no,66.06,,,,1.1393855e-05,pass,ok
+2026-12-11T05:40:23Z,soltracker,HighDad,High Dad,3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump,1.257,5962,3380,105,21.23,0,8.325,0,6,off,off,0,315,201,12617,315,201,12617,yes,no,yes,no,no,63.35,,,,5.9620005e-06,pass,ok
+2026-12-11T05:40:23Z,soltracker,FOLD,The Fold,r6x8QiPqxFTxoXuKa6yNnDWUuAdDVR3aWF1uRQBpump,2.891,5052,3062,89,30.81,15.76,0.1002,10.36,10,off,off,0,105,77,3130,105,77,3130,yes,no,yes,no,no,59.24,,,,5.0520567e-06,fail,top10 31%; dev 16%; risk 10/10
+2026-12-11T05:40:23Z,soltracker,CRYSTAL,Crystal Research,H7vWcpLRSC5vbngk3Y6B6cLjgYftc4x1PUdfpDf9Labs,4.707,4706,3006,60,13.75,0,15.55,1.072,8,off,off,0,156,103,6654,156,103,6654,yes,no,yes,no,no,56.6,,,,4.7059663e-06,pass,ok
+2026-12-11T05:40:23Z,soltracker,DOTS,Dots,48KM9UQyPCsjW5ProqBgCH3wiUnsdj6cdmWLme46pump,1.674,8922,5731,65,23.98,0,0.5848,2.713,6,off,off,0,144,104,10460,144,104,10460,yes,no,yes,no,no,54.42,,,,8.9219558e-06,pass,ok
+2026-12-11T05:40:23Z,soltracker,callcoin,callcoin,APLCp4mDvsnGxWzpmtcDbv8fMaYB6w3fNxM5bEdeXP7Q,20.77,2737,1855,27,29.6,0,0,0,8,off,off,0,3,4,233.519,13,17,897.751,no,no,no,no,no,48.27,,,,2.7372005e-06,pass,ok
+2026-12-11T05:40:23Z,soltracker,BTC,Build The CA,BTCFruJH4Y9jnLnwVNNujUZwUKd5xs8tB1fVQRHdHtCA,6.141,7152,5017,55,19.99,2.732,0,0,7,off,off,0,80,51,5897,98,60,7328,yes,no,yes,no,no,47.31,,,,7.1519633e-06,pass,ok
+2026-12-11T05:40:23Z,soltracker,Holodisc,Holodisc,4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump,32.84,3586,2581,35,19.94,0,6.965,0,6,off,off,0,3,11,542.146,374,286,18262,yes,no,yes,no,no,44.58,,,,3.5860238e-06,pass,ok

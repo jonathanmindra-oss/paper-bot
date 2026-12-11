@@ -5402,3 +5402,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T05:15:31Z,2026-12-11T05:15:21Z,RSI,8hDKCWvoEsYhuVUgAnHAAGMh6suLGeTvNMKkhjHpump,jup_trend,9.525,,32708,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-11T05:15:31Z,2026-12-11T05:15:21Z,RANDSEND,5UxSCz4HHuMNExwd5gtgJ4sNazrGzQdnfg7vJSRGETCH,jup_trend,38.87,,27812,yes,,,skip,already graduated
 2026-12-11T05:20:27Z,2026-12-11T05:20:22Z,BOT,4WPn1oGVE7rza6PjFJwYpEXZn6qtjwxEKkCV9EtAxhUU,jup_trend,1.044e+05,,19346,yes,,,skip,already graduated
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,Alfred,DNVaupRJh93vsfob6QU6T2JLnUKWUUCaZVebY3fmpump,soltracker,631.8,94.99,41060,no,,,skip,coin is 632 min old
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,toshi,85BGQbRSDyhjDwA3GPyrvvkKWXZ7jXmCn5fSQ2DNpump,soltracker,25.12,66.06,11394,no,,,skip,bonding curve only 66.06%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,HighDad,3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump,soltracker,1.389,63.35,5962,no,,,skip,bonding curve only 63.35%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,FOLD,r6x8QiPqxFTxoXuKa6yNnDWUuAdDVR3aWF1uRQBpump,soltracker,3.023,59.24,5052,no,,,skip,bonding curve only 59.24%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,CRYSTAL,H7vWcpLRSC5vbngk3Y6B6cLjgYftc4x1PUdfpDf9Labs,soltracker,4.839,56.6,4706,no,,,skip,bonding curve only 56.6%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,DOTS,48KM9UQyPCsjW5ProqBgCH3wiUnsdj6cdmWLme46pump,soltracker,1.806,54.42,8922,no,,,skip,bonding curve only 54.42%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,callcoin,APLCp4mDvsnGxWzpmtcDbv8fMaYB6w3fNxM5bEdeXP7Q,soltracker,20.9,48.27,2737,no,,,skip,bonding curve only 48.27%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,BTC,BTCFruJH4Y9jnLnwVNNujUZwUKd5xs8tB1fVQRHdHtCA,soltracker,6.273,47.31,7152,no,,,skip,bonding curve only 47.31%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,Holodisc,4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump,soltracker,32.97,44.58,3586,no,,,skip,bonding curve only 44.58%
+2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,AAAC,7TM7VvzH3k4FkpjPbCVvXGViap6AftSKyiy9gtFipump,jup_trend+soltracker,18.43,90.12,15759,no,1.575e-05,0,skip,bet $0.08 is under the $2 minimum buy
