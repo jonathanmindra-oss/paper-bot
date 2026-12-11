@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-11 15:30 UTC. Fake money only.
+Updated 2026-12-11 15:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-11 15:30 UTC. Fake money only.
 | 12-11 05:05 | keith | -$1.01 | stop loss (-44%) |
 | 12-11 13:50 | LIMINAL | -$1.31 | stop loss (-59%) |
 
-**Alert scorecard** (6890 FOMO alerts logged, 143 bought; 2556 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (6893 FOMO alerts logged, 143 bought; 2557 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2556 | -20% | -32% | +660% | -68% | -43% | -86% |
-| skip: only … top traders still holding | 2127 | -40% | -66% | -52% | -79% | -48% | -87% |
-| skip: top traders already selling | 1939 | -24% | -41% | -41% | -69% | -50% | -82% |
-| skip: coin is … min old | 1207 | -5% | -9% | -15% | -25% | -18% | -51% |
+| skip: under … FOMO traders | 2557 | -20% | -32% | +660% | -68% | -43% | -86% |
+| skip: only … top traders still holding | 2128 | -40% | -66% | -52% | -79% | -48% | -87% |
+| skip: top traders already selling | 1940 | -24% | -41% | -41% | -69% | -50% | -82% |
+| skip: coin is … min old | 1208 | -5% | -9% | -15% | -25% | -18% | -51% |
 | skip: market cap $… outside range | 595 | -4% | -1% | -8% | -5% | -16% | -13% |
 | skip: liquidity only $… | 362 | -17% | -100% | -42% | -100% | -40% | -100% |
 | skip: top traders only bought $… | 245 | -20% | -5% | -21% | -7% | -25% | -25% |
