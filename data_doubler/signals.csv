@@ -5526,3 +5526,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Calypso,AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump,soltracker,4.422,83.68,10457,no,1.045e-05,0,skip,"market cap $10,457 outside range"
 2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,xQc,258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump,soltracker,15.79,80.11,19374,no,,,skip,no DEX Screener price yet
 2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,QPANIC,TJqtFve3xZ1CQSRTJ5YPV1xYZPAeMc7sPdYFNgzQUv1,soltracker,1.638,73.03,7577,no,7.577e-06,0,skip,"market cap $7,577 outside range"
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,NEURAPAUSE,DT9AHVwCFQmyoH7dzhfS3n6EGNgdva5X5ezhpWFqpump,soltracker,1.936,68.45,6339,no,,,skip,bonding curve only 68.45%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,PI,HzTEgBpc7W8RhsS3bRuJNko8VBhzKJSacXE7tCwsoMMq,soltracker,7.836,62.95,5589,no,,,skip,bonding curve only 62.95%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,CALLIT,4pZshMyRY5NvLmBkGn9Dz9jC61TC7uV2PimcRX73pump,soltracker,3.77,62.68,5416,no,,,skip,bonding curve only 62.68%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,Cheeky,9F5ciuboT72SvZWh1ydD1mSYmFNwTbQKPPSsZvsepJx3,soltracker,10.07,58.42,5072,no,,,skip,bonding curve only 58.42%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,NYANCAT,HWv1NPFdZTH9FbT69VJhqgWC4FzrrMR8hpM1xd2Fpump,soltracker,29.84,57.93,4956,no,,,skip,bonding curve only 57.93%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,apeinu,GtWbpqNgr736L9dQjHfhMwCNJfisAvUKeNWf7rRHpump,soltracker,13.24,48.73,3908,no,,,skip,bonding curve only 48.73%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,Ginbato,GP9rgf1tbduJczWQ7HVmD6TY3tgB8fkescqbbzumpump,soltracker,6.12,42.76,3391,no,,,skip,bonding curve only 42.76%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,BAXTER,6tq4xBeMBffpNtxVwG9wjDixDpaxuaPQ3yZFtdpHpump,soltracker,4.92,42.17,3386,no,,,skip,bonding curve only 42.17%
+2026-12-11T12:40:34Z,2026-12-11T12:40:25Z,HIGHER,Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump,soltracker,1.458,74.47,5797,no,5.797e-06,0,skip,"market cap $5,797 outside range"
