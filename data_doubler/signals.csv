@@ -5603,3 +5603,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T15:35:31Z,2026-12-11T15:35:18Z,T800,EV9YWXW8Rmjx68KPEDKG4LfvfEF89HffriZP7a2Rpump,jup_trend,1.184e+05,,16002,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-11T15:35:31Z,2026-12-11T15:35:18Z,TESLA ERA,DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump,soltracker,11.05,95.83,20265,no,2.026e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T15:35:31Z,2026-12-11T15:35:18Z,REDOFNOSE,13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump,soltracker,1.388,86.67,10617,no,1.061e-05,0,skip,"market cap $10,617 outside range"
+2026-12-11T15:55:31Z,2026-12-11T15:55:20Z,Stratum,GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT,jup_trend,58.92,,29217,yes,,,skip,already graduated
