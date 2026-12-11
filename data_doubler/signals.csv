@@ -5813,3 +5813,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T23:15:31Z,2026-12-11T23:15:23Z,DevilGates,EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump,soltracker,7.143,96.13,19083,no,1.908e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T23:15:31Z,2026-12-11T23:15:23Z,GTA6 Coin,HZF6BhySwrzf1bMD6BsmiGQBnjHKBnx891PhfvaZpump,soltracker,7.743,93.99,17410,no,1.74e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T23:30:40Z,2026-12-11T23:30:29Z,capybara,CjJktXRtff9rKqRRkeqQgC3x5FdmtAxbAY2pbKEUpump,jup_trend,7.231,,40202,yes,,,skip,already graduated
+2026-12-11T23:35:30Z,2026-12-11T23:35:19Z,Aftershock,HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump,jup_trend,7.683,,50160,yes,,,skip,already graduated
