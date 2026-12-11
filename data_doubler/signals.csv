@@ -5734,3 +5734,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T20:30:44Z,2026-12-11T20:30:32Z,CALYPSO,8PHqhuHvr3LVUQTrwiRDauMGUqcyXiJQrp2ZAsunpump,soltracker,24.25,43.63,6644,no,,,skip,bonding curve only 43.63%
 2026-12-11T20:30:44Z,2026-12-11T20:30:32Z,DMS,DLyZUTgBsHFcs3GTGXwso4iS1yDu1d58gKCHieqpump,soltracker,2.479,41.54,3284,no,,,skip,bonding curve only 41.54%
 2026-12-11T20:30:44Z,2026-12-11T20:30:32Z,ASTRA,Yur87mUEzcrW3MH8ARUbMet7ZYrZSdki7txUuKZpump,soltracker,2.426,96.56,3047,no,3.046e-06,0,skip,"market cap $3,047 outside range"
+2026-12-11T20:50:35Z,2026-12-11T20:50:24Z,Milwaukee,EfTrdfCYteiDUhpvfx4AyN1rc4XAbRCU52oTg9Sbpump,jup_trend,10.53,,18709,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-11T20:50:35Z,2026-12-11T20:50:24Z,CALIGULA,AArgHYFLnKs7GMPXfSELm9Cg3HkE3vA2EaaZxBn2pump,jup_trend,20.98,,14675,yes,,,skip,already graduated
