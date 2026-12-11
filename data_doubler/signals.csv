@@ -5347,3 +5347,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T03:00:39Z,2026-12-11T03:00:26Z,COILSON,C7YjHvkPMMbWLV1pjBUBr1QFDSQfk4JY1XLdT75vpump,soltracker,14.94,81.63,10293,no,1.029e-05,0,skip,"market cap $10,293 outside range"
 2026-12-11T03:00:39Z,2026-12-11T03:00:26Z,Starknet,9HbpyrmChTsvoDYrU1QWjCEJUVtCmpQXRr8B2RQjpump,soltracker,5.94,77.12,8758,no,8.758e-06,0,skip,"market cap $8,758 outside range"
 2026-12-11T03:00:39Z,2026-12-11T03:00:26Z,Terp,EHeth4iYckutrHVeU1musQVUP8zqZgv1a8wVY4Dgpump,soltracker,1.873,72.14,8979,no,8.978e-06,0,skip,"market cap $8,979 outside range"
+2026-12-11T03:10:37Z,2026-12-11T03:10:27Z,BELIEVE,CPVFQw2sXnQ3w1H4vjXpkbGC6ZXY45FeZu3rHj3XSyui,jup_trend,6.468,,19517,yes,,,skip,already graduated
