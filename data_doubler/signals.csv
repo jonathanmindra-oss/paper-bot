@@ -5475,3 +5475,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T09:15:34Z,2026-12-11T09:15:23Z,PUNCH,9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc,jup_trend,8.761,,138187,yes,,,skip,already graduated
 2026-12-11T09:15:34Z,2026-12-11T09:15:23Z,BITPE,4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump,jup_trend,925.4,,1522872,yes,,,skip,already graduated
 2026-12-11T09:20:32Z,2026-12-11T09:20:22Z,桜,2FKUDNYxWdU52FFJbgguw1Ve21JSwdeiYiuHvDbUpump,jup_trend,4.558e+04,,7215,yes,,,skip,already graduated
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,ONE,H5YBXD9ucrWnuxfA18xymRLc46q8ncCVPagB2JZ2GstZ,soltracker,20.04,68.61,6447,no,,,skip,bonding curve only 68.61%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,SÉGUIN,H3qJ5fDvWXJT1yucqeff7hvtfU4F8BRPj59EobFmpump,soltracker,4.2,68.41,5914,no,,,skip,bonding curve only 68.41%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,AnimalsFund,4toEkDLRBz89ufAfL6kFSMJminpfUjU71aJeiNcopump,soltracker,1.917,67.75,6512,no,,,skip,bonding curve only 67.75%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,YAGI,BXkwQtUjRxxh8oXr4qSVzCFq25M6YYGjqwYGoFXApump,soltracker,11.47,62.41,4923,no,,,skip,bonding curve only 62.41%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,Ichikawa,Eayn5aRdish3yGhNyin3RYM6xQBzbmDbzfUcdciYpump,soltracker,14.07,46.57,4008,no,,,skip,bonding curve only 46.57%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,CALLOUTS,CE3RaPRqBnJN2D1ft3Hgqbvc2WsfpTPMfxvwJbr1CALL,soltracker,12.47,42.09,3392,no,,,skip,bonding curve only 42.09%
+2026-12-11T09:35:32Z,2026-12-11T09:35:19Z,GINNAN,GMuQjK3KLzdyZTn7fLS99vxD8YGfXeHhLzzb7Dcepump,jup_trend,4.635e+05,,18325,yes,,,skip,already graduated
