@@ -5349,3 +5349,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T03:00:39Z,2026-12-11T03:00:26Z,Terp,EHeth4iYckutrHVeU1musQVUP8zqZgv1a8wVY4Dgpump,soltracker,1.873,72.14,8979,no,8.978e-06,0,skip,"market cap $8,979 outside range"
 2026-12-11T03:10:37Z,2026-12-11T03:10:27Z,BELIEVE,CPVFQw2sXnQ3w1H4vjXpkbGC6ZXY45FeZu3rHj3XSyui,jup_trend,6.468,,19517,yes,,,skip,already graduated
 2026-12-11T03:20:34Z,2026-12-11T03:20:29Z,Sasha,7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh,jup_trend,14.8,,34672,yes,,,skip,already graduated
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,JokeBear,93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump,soltracker,27.2,89.48,14168,no,,,skip,coin is 27 min old
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,CUM,FeYS9LmPWSYk3tzx3JtRgSBfCL2zFcMGviTS1Exapump,soltracker,16.25,70.87,7100,no,,,skip,bonding curve only 70.87%
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,Sblock,FxhmQymsVmcgmUi4T2a1FviTQD29NqNQQRCLxVAQpump,soltracker,5.073,60.64,5333,no,,,skip,bonding curve only 60.64%
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,NOVA,G5Lhu1eMMSFahk1b6FQx7LESLLDu4L4DNyjN9LCypump,soltracker,4.906,56.91,4767,no,,,skip,bonding curve only 56.91%
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,BPC,7KgxFkJGtzgUDiUY7QdWNqapN9PqyxkD3LWbWJHHpump,soltracker,1.923,45.62,5939,no,,,skip,bonding curve only 45.62%
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,openface,E1bS3hpcb1hWptJYnnKxjcAekxN2UnBJPy3ircropump,soltracker,100.8,40.33,3278,no,,,skip,bonding curve only 40.33%
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,keith,jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump,soltracker,4.114,85.34,12090,no,1.209e-05,0,skip,"market cap $12,090 outside range"
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,SHRINCS,9Y8afP5gnMXmfsFxSMH8ekdJUbY6xJ8DpvsGVZhT5SCt,soltracker,5.264,79.97,17253,no,1.725e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T03:30:36Z,2026-12-11T03:30:27Z,quantmas,7ZgygKjFpacP6hg641PQR4fEBAfBsRCMdHonrk8Epump,soltracker,2.764,72.48,7498,no,7.498e-06,0,skip,"market cap $7,498 outside range"
