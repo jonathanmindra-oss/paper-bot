@@ -5674,3 +5674,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T18:20:38Z,2026-12-11T18:20:24Z,FOOLCOIN,4jan2rM7yWDemNP4UCMzn9uP1Z4UahAoXJjqQHZ2pump,soltracker,64.02,41.32,2856,no,,,skip,bonding curve only 41.32%
 2026-12-11T18:20:38Z,2026-12-11T18:20:24Z,MAX,27P4JZ1uq4KXwxTDVRX925LwusoptEGjXuPhMyUXpump,soltracker,3.567,89.05,16921,no,1.692e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T18:20:38Z,2026-12-11T18:20:24Z,Rent,6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump,soltracker,12.53,83.1,8819,no,8.819e-06,0,skip,"market cap $8,819 outside range"
+2026-12-11T18:45:33Z,2026-12-11T18:45:22Z,LESTER,5z3iCe53hUANTiG8Js8RjHNE2Arjik7L2CXLyr2rpump,jup_trend,1.091e+06,,93684,yes,,,skip,already graduated
