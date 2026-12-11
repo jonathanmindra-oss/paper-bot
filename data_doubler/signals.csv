@@ -5751,3 +5751,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T21:20:33Z,2026-12-11T21:20:22Z,METH,2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH,jup_trend,60.25,,31222,yes,,,skip,already graduated
 2026-12-11T21:25:32Z,2026-12-11T21:25:22Z,TA,Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU,jup_trend,8.917,,110539,yes,,,skip,already graduated
 2026-12-11T21:25:32Z,2026-12-11T21:25:22Z,DREAM,CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump,jup_trend,5.233,,42244,yes,,,skip,already graduated
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,ASTRA,97QHs2awBU287wuYrponHh2qixAhr4CxyarykUj3pump,soltracker,27.98,95.83,18554,no,,,skip,coin is 28 min old
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,OR,AgDz4AHZLYYg9EE5SUAWVYiL66C1uLqN8rA1a9m3pump,soltracker,86.89,85.73,12016,no,,,skip,coin is 87 min old
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,JAWISLAW,4qWL5KCXmBf4AwCDX6uB8ouHMUaixCKFiQo3RjYKpump,soltracker,24.83,80.23,9097,no,,,skip,coin is 25 min old
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,Tuktak,Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump,soltracker,26.08,71.81,7288,no,,,skip,bonding curve only 71.81%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,AIR,3VivgFt8LyVhZ2JKJ7KqSqpHQVhiKhMcwrvfjzEBpump,soltracker,1.138,64.85,4246,no,,,skip,bonding curve only 64.85%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,VStrangers,Cs3vDF4LmoXfC2zRCB5U2dt3ThLF2TX7pjQkHBzipump,soltracker,13.51,59.1,5506,no,,,skip,bonding curve only 59.1%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,TKNS,5x2sVj9KKyUnv7RpWBmvbwpqvqPokaH9mq53qeQYpump,soltracker,26.58,58.54,5043,no,,,skip,bonding curve only 58.54%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,CALYPSO,2L3MEDnmdG85Eq57ATqKZMapyz4Nm3HBWuDXYssETLnS,soltracker,13.99,51.08,3713,no,,,skip,bonding curve only 51.08%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,PIRATE,HsBK6TePqEGEoNKDYmUKYsX9ZmGsWsLRsqRQydPZX1Gs,soltracker,44.24,40.06,3194,no,,,skip,bonding curve only 40.06%
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,BABYTRUMP,Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump,jup_trend,5.822,,38290,yes,,,skip,already graduated
+2026-12-11T21:35:37Z,2026-12-11T21:35:25Z,DREAM,GJjHQAhHNVkmtZsGNhmFE6DJDrQr55EBeG4FXyjJpump,soltracker,14.38,80.96,11528,no,1.152e-05,0,skip,"market cap $11,528 outside range"
