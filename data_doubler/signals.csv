@@ -5519,3 +5519,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T11:40:34Z,2026-12-11T11:40:21Z,PANIC,EZ8BvzQa1R5PVvRr34maqd8XCHfowM3QuZQyqRvnPZzr,soltracker,29.5,44.94,3598,no,,,skip,bonding curve only 44.94%
 2026-12-11T11:40:34Z,2026-12-11T11:40:21Z,SI,Cxu1aRrk7jBk5nHSpt6y5XnyZ5ze71zDV3bya6PHpump,soltracker,949,42.25,6208,no,,,skip,bonding curve only 42.25%
 2026-12-11T11:40:34Z,2026-12-11T11:40:21Z,QPANIC,7gPnqupbdwCUyprSwLp1TkCeobsWBJ4TxN1wSMhjUpek,soltracker,0.7613,91.49,17457,no,,,skip,no DEX Screener price yet
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Ichikawa,XExUQxXzFywEQHuayJoVk3W8ttVR3voc2eLG9J6pump,soltracker,209.1,60.79,5283,no,,,skip,bonding curve only 60.79%
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Calypso,9kEF8uhoyW9srM4tQ4bTp3cpFKhM14st49fwa1FtUvRp,soltracker,7.062,58.46,9628,no,,,skip,bonding curve only 58.46%
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Grogus,9gQr3TPKxoQajhiUpgGVo6ckhw3fuHLYxatuy4jpump,soltracker,16.16,53.16,4364,no,,,skip,bonding curve only 53.16%
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Calypso,2fVpALKLmL3kfbFc1u3euN59Gj9duNRZKMvUa5WNpump,soltracker,7.195,44.05,3557,no,,,skip,bonding curve only 44.05%
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,Calypso,AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump,soltracker,4.422,83.68,10457,no,1.045e-05,0,skip,"market cap $10,457 outside range"
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,xQc,258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump,soltracker,15.79,80.11,19374,no,,,skip,no DEX Screener price yet
+2026-12-11T12:10:35Z,2026-12-11T12:10:22Z,QPANIC,TJqtFve3xZ1CQSRTJ5YPV1xYZPAeMc7sPdYFNgzQUv1,soltracker,1.638,73.03,7577,no,7.577e-06,0,skip,"market cap $7,577 outside range"
