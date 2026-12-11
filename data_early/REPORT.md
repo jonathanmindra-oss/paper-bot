@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-11 17:35 UTC. Fake money only.
+Updated 2026-12-11 17:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,13 +27,13 @@ Updated 2026-12-11 17:35 UTC. Fake money only.
 | 12-11 13:50 | LIMINAL | -$1.31 | stop loss (-59%) |
 | 12-11 17:00 | BfYb7sdw | +$2.17 | take profit (+110%) |
 
-**Alert scorecard** (6978 FOMO alerts logged, 144 bought; 2583 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (6983 FOMO alerts logged, 144 bought; 2583 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 6384 | -21% | -30% | 26% | +20% | -22% |
-| 6 hours | 6218 | -36% | -56% | 19% | -33% | -36% |
-| 24 hours | 5513 | -38% | -75% | 14% | -15% | -38% |
+| 1 hour | 6389 | -21% | -30% | 26% | +20% | -22% |
+| 6 hours | 6222 | -36% | -56% | 19% | -33% | -36% |
+| 24 hours | 5516 | -38% | -75% | 14% | -15% | -38% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -41,43 +41,43 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 2542 | -14% | -21% | 28% |
-| 1 hour | Not trending | 3838 | -26% | -41% | 24% |
-| 1 hour | Graduated | 4953 | -11% | -17% | 30% |
-| 1 hour | Still bonding | 1427 | -56% | -100% | 10% |
-| 6 hours | Trending | 2469 | -30% | -45% | 20% |
-| 6 hours | Not trending | 3745 | -40% | -64% | 18% |
-| 6 hours | Graduated | 4817 | -28% | -41% | 22% |
+| 1 hour | Trending | 2544 | -14% | -21% | 28% |
+| 1 hour | Not trending | 3841 | -26% | -41% | 24% |
+| 1 hour | Graduated | 4957 | -11% | -17% | 30% |
+| 1 hour | Still bonding | 1428 | -56% | -100% | 10% |
+| 6 hours | Trending | 2471 | -30% | -45% | 20% |
+| 6 hours | Not trending | 3747 | -40% | -64% | 18% |
+| 6 hours | Graduated | 4821 | -28% | -41% | 22% |
 | 6 hours | Still bonding | 1397 | -64% | -100% | 8% |
-| 24 hours | Trending | 2160 | -30% | -67% | 15% |
-| 24 hours | Not trending | 3349 | -43% | -79% | 13% |
-| 24 hours | Graduated | 4255 | -30% | -63% | 16% |
+| 24 hours | Trending | 2162 | -30% | -67% | 15% |
+| 24 hours | Not trending | 3350 | -43% | -79% | 13% |
+| 24 hours | Graduated | 4258 | -30% | -63% | 16% |
 | 24 hours | Still bonding | 1254 | -64% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 2402 | -10% | -17% | 32% |
-| 1 hour | Not copycat | 3982 | -28% | -41% | 22% |
-| 6 hours | Copycat | 2323 | -26% | -43% | 24% |
-| 6 hours | Not copycat | 3895 | -42% | -65% | 16% |
+| 1 hour | Copycat | 2404 | -10% | -17% | 32% |
+| 1 hour | Not copycat | 3985 | -28% | -41% | 22% |
+| 6 hours | Copycat | 2325 | -26% | -42% | 24% |
+| 6 hours | Not copycat | 3897 | -42% | -65% | 16% |
 | 24 hours | Copycat | 2036 | -23% | -69% | 15% |
-| 24 hours | Not copycat | 3477 | -47% | -78% | 14% |
+| 24 hours | Not copycat | 3480 | -47% | -78% | 14% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2583 | -19% | -32% | +653% | -67% | -42% | -86% |
-| skip: only … top traders still holding | 2161 | -40% | -65% | -53% | -79% | -48% | -87% |
-| skip: top traders already selling | 1952 | -24% | -41% | -41% | -68% | -50% | -82% |
+| skip: under … FOMO traders | 2583 | -19% | -32% | +652% | -67% | -42% | -86% |
+| skip: only … top traders still holding | 2162 | -40% | -65% | -53% | -79% | -48% | -87% |
+| skip: top traders already selling | 1955 | -24% | -41% | -41% | -68% | -50% | -82% |
 | skip: coin is … min old | 1220 | -5% | -9% | -15% | -25% | -19% | -51% |
 | skip: market cap $… outside range | 617 | -4% | -1% | -8% | -5% | -17% | -13% |
 | skip: liquidity only $… | 364 | -18% | -100% | -42% | -100% | -41% | -100% |
-| skip: top traders only bought $… | 247 | -20% | -5% | -21% | -7% | -27% | -27% |
+| skip: top traders only bought $… | 248 | -20% | -5% | -21% | -7% | -27% | -27% |
 | skip: no DEX Screener price yet | 184 | - | - | - | - | - | - |
-| skip: already holding it | 50 | +29% | -38% | -45% | -76% | +2% | -89% |
+| skip: already holding it | 50 | +30% | -36% | -45% | -76% | +2% | -89% |
 | skip: bought it recently | 17 | -11% | -34% | -53% | -63% | -71% | -85% |
 | skip: already up …% since the alert | 15 | -15% | -51% | -77% | -80% | -87% | -91% |
 | skip: big-name copycat (…) | 7 | -32% | -67% | -89% | -90% | -94% | -95% |
