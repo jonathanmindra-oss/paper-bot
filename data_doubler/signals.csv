@@ -5559,3 +5559,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T13:50:38Z,2026-12-11T13:50:26Z,CASASCIUS,9C22yYT65bLo5oDJem5BRgojPgxGZLttrextMSKNETCH,soltracker,2.935,80.2,20747,no,2.074e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-11T13:55:31Z,2026-12-11T13:55:20Z,Penguin,9xK2Cj2tKq1jzyjr6BtdqHxe2niTtshxF4Y7PTHMpump,jup_trend,4.645e+05,,18298,yes,,,skip,already graduated
 2026-12-11T14:10:36Z,2026-12-11T14:10:26Z,OTChy,B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump,jup_trend,4.944,,28193,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,TANGYUAN,hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump,soltracker,13.33,71.46,6799,no,,,skip,bonding curve only 71.46%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,Anthropic,E3iX6GevNfVBJW4ppCAoPyfN8geubLerAxDScRwspump,soltracker,19.35,70.89,7084,no,,,skip,bonding curve only 70.89%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,Plumber,B9JufCnEmu1kh9gSYpcxsZnuytStyddQD2fafvvRpump,soltracker,24.02,68.61,6598,no,,,skip,bonding curve only 68.61%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,EVOLUTION,6byj7sufGu2biTZNQBWQVGDipEH8C5ZiuNuM4c3epump,soltracker,24.33,65.94,6137,no,,,skip,bonding curve only 65.94%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,SOLPRINT,FPk6hLK4MWQ6WaSfBmhgno4eTKZUyrUP7Uok3UQdpump,soltracker,17.73,62.77,5556,no,,,skip,bonding curve only 62.77%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,Paul,98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump,soltracker,8.166,51.67,4378,no,,,skip,bonding curve only 51.67%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,MORPH,3zbLqVvspSXk8Lc4hQyQQEu2esgts6kcBqyyzqJrpump,soltracker,9.432,47.8,3943,no,,,skip,bonding curve only 47.8%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,MYRON,5cQyHEXGcyHPg2NMuCGBmTpZ2HcYQfN93dz7BYTHpump,soltracker,10.68,40.58,3290,no,,,skip,bonding curve only 40.58%
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,BEYHIVE,rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump,soltracker,7.219,96.85,17309,no,1.73e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,fomo,7tTvTsUZrhZF7re1rns5CRGypmpBwqr1n1Q8F9pxpump,soltracker,19.39,93.06,16568,no,1.656e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,puchi,28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump,soltracker,2.002,88.48,14933,no,1.493e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,Rentcoin,AnTZZxL9xUNTUc4LK3ofUR5BZt2gVsbm3jajzZ82pump,soltracker,6.719,81.23,8114,no,8.114e-06,0,skip,"market cap $8,114 outside range"
+2026-12-11T14:25:34Z,2026-12-11T14:25:21Z,MAVUNO,4hARyCooxN4cuemtpEDEPJ4bK4JnfiFPT4URNS4ypump,soltracker,17,73.19,5963,no,5.962e-06,0,skip,"market cap $5,963 outside range"
