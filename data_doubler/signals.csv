@@ -5650,3 +5650,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T17:10:36Z,2026-12-11T17:10:23Z,CATTO,ANJFywBY2Vp29mGQfVcAPiBAozsmsWqaotLJu28Zpump,soltracker,67.38,43.11,3606,no,,,skip,bonding curve only 43.11%
 2026-12-11T17:30:36Z,2026-12-11T17:30:26Z,Mog,7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump,jup_trend,24.35,,10622,yes,,,skip,already graduated
 2026-12-11T17:40:32Z,2026-12-11T17:40:22Z,RABBI,A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE,jup_trend,20.79,,6726,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,BALD BET,5ptb9p9bhEKTeAytYVHKhktyPYnUSidjX4zyQwJKpump,soltracker,164,95.36,2427,no,,,skip,coin is 164 min old
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,EZHUTHACHAN,277vrej6QbxQR8DsqUrNbwxxgq5jEAdZqmPsWHmnpump,soltracker,8.988,69.85,6771,no,,,skip,bonding curve only 69.85%
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,SpaceCenter,9SFiGvQ1i1zYEaGJiPpJyemjv6DhML4T8CfUhpRupump,soltracker,2.454,53.73,7464,no,,,skip,bonding curve only 53.73%
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,GENNY,2YF9CuiwaaFmuWxt4ZxPNXu7HGAX1gqJrvZer7anpump,soltracker,3.838,48.38,4949,no,,,skip,bonding curve only 48.38%
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,KINKO,6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump,soltracker,14,46.49,7162,no,,,skip,bonding curve only 46.49%
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,Bagworkoor,CsbF56if5cMJ6wStiK6p5JewZpMUXzrnpSUDqd6K2FM6,soltracker,11.2,45.67,3794,no,,,skip,bonding curve only 45.67%
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,High Poly,DcVeZfXFNfv5wk6JvYChtTPrgfaHuLyYCqGqkkypump,soltracker,12.63,85.01,11020,no,1.101e-05,0,skip,"market cap $11,020 outside range"
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,Sleepy,BBLbURJSLH44PnfWmrTiTWTHWDipytmaZ3D5gKzGpump,soltracker,1.4,81.98,10554,no,1.055e-05,0,skip,"market cap $10,554 outside range"
+2026-12-11T17:45:38Z,2026-12-11T17:45:25Z,FACEREVEAL,89aDi5At9kv6qwuptmbZK2YMV65LrPFxWimdFf26pump,soltracker,2.133,78.26,8787,no,8.786e-06,0,skip,"market cap $8,787 outside range"
