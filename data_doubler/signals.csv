@@ -5281,3 +5281,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T00:50:27Z,2026-12-11T00:50:19Z,alex,N7AKiauhGbfPs93ttLi4J1HYws9pVNJ61XERcBSpump,soltracker,1.344,72.29,4544,no,4.544e-06,0,skip,"market cap $4,544 outside range"
 2026-12-11T01:05:31Z,2026-12-11T01:05:19Z,MOONCAT,HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH,jup_trend,3.914,,101988,yes,,,skip,already graduated
 2026-12-11T01:05:31Z,2026-12-11T01:05:19Z,MOONCAT,G5gZzvvEy2XndZTwhGMh4BbMavfviMt15REivFXdpump,jup_trend,4.398,,82776,yes,,,skip,already graduated
+2026-12-11T01:15:33Z,2026-12-11T01:15:23Z,MOONCAT,M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH,jup_trend,11.94,,28150,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-11T01:15:33Z,2026-12-11T01:15:23Z,ABTC,Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump,jup_trend,2.941,,19720,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-11T01:15:33Z,2026-12-11T01:15:23Z,NOVA,6TuJwT1uRkHkKXaiP5SYkHnqUgbXsKSb17iJbDqypaid,jup_trend,1753,,13736,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
