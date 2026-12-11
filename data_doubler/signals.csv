@@ -5412,3 +5412,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,BTC,BTCFruJH4Y9jnLnwVNNujUZwUKd5xs8tB1fVQRHdHtCA,soltracker,6.273,47.31,7152,no,,,skip,bonding curve only 47.31%
 2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,Holodisc,4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump,soltracker,32.97,44.58,3586,no,,,skip,bonding curve only 44.58%
 2026-12-11T05:40:30Z,2026-12-11T05:40:23Z,AAAC,7TM7VvzH3k4FkpjPbCVvXGViap6AftSKyiy9gtFipump,jup_trend+soltracker,18.43,90.12,15759,no,1.575e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-11T06:05:26Z,2026-12-11T06:05:20Z,UP,4jDFbtrsxabp9abbapS9qnEsBHS3oyhWSjJhG55kpump,jup_trend,13.38,,32461,yes,,,skip,already graduated
