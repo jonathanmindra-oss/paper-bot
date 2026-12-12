@@ -6196,3 +6196,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T16:35:30Z,2026-12-12T16:35:17Z,WIKIPAD,wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB,soltracker,10.35,79.51,9011,no,9.01e-06,0,skip,"market cap $9,011 outside range"
 2026-12-12T16:35:30Z,2026-12-12T16:35:17Z,BOOLA,2idXG3mz6PJ5XdPgSWnkH9VWSC9xGjnRQZewmcBxkCAD,soltracker,1.153,72.04,10183,no,1.018e-05,0,skip,"market cap $10,183 outside range"
 2026-12-12T16:40:32Z,2026-12-12T16:40:22Z,BankPump,5cjvPEbb2ks9EKd1nyEogK5yvjFdLcdRobxtttPtpump,jup_trend,4.432,,16354,yes,,,skip,already graduated
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,quantom,F7ytnLFohkQquR1WpmwMsurQu75RHBoNiH9jQPLWpump,soltracker,26.24,93.26,4956,no,,,skip,coin is 26 min old
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,FRODO,AhToot5THfPPpy6id3YLCBni6UtSsLtTqR69u2nepump,soltracker,2.493,68.49,5427,no,,,skip,bonding curve only 68.49%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,Domino,8Qt1Bmrq77ptyVdu85873pfDzSq3XtFwVVXaYWvkpump,soltracker,4.626,58.36,3261,no,,,skip,bonding curve only 58.36%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,CATE,6nPT5cZJ4ffUTEGULmmD3tz13oFUYgG1web6RDw5pump,soltracker,12.14,53.76,4489,no,,,skip,bonding curve only 53.76%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,MEME,G7DndnxDvitkdTUZqMchKTogdybxfwLRK3wMmT9Ppump,soltracker,1.609,53.2,3595,no,,,skip,bonding curve only 53.2%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,RAGEPROMPT,AShuGx4XeDNja4hKx3emdQoXD2PfrzPiMbhFHnmWpump,soltracker,208.9,40.98,6252,no,,,skip,bonding curve only 40.98%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,CHKS,GwnueULw8xBWhXFmkpV9qY4X5wvZ6NNsf6qPvVVHpump,soltracker,5.443,40.95,3038,no,,,skip,bonding curve only 40.95%
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,KET,9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE,soltracker,17.65,91.66,15207,no,1.52e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,Tastebuds,4sBnepzmbBCXLZgthc3Bu4BudB3tqLRZ5h29wUbkFYL8,soltracker,0.6096,90.26,12390,no,,,skip,no DEX Screener price yet
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,FOMOCAT,CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump,soltracker,10.3,77.04,8371,no,8.371e-06,0,skip,"market cap $8,371 outside range"
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,TAOTAO,3QwWhFKpeA5YQEuEkVom5Xf4J26vT4bEBmvqZewCpump,soltracker,4.303,72.18,6132,no,6.132e-06,0,skip,"market cap $6,132 outside range"
+2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,Memecoin,8EHS9ZJsYRo4zG9bfsJJdXzwDEmqTauNTxYSW5wtNenR,soltracker,1.387,72.14,7311,no,7.31e-06,0,skip,"market cap $7,311 outside range"
