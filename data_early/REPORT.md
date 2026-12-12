@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 13:05 UTC. Fake money only.
+Updated 2026-12-12 13:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -31,7 +31,7 @@ Updated 2026-12-12 13:05 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 7032 | -22% | -30% | 25% | +16% | -23% |
+| 1 hour | 7036 | -22% | -30% | 25% | +16% | -23% |
 | 6 hours | 6888 | -37% | -55% | 19% | -31% | -37% |
 | 24 hours | 6253 | -41% | -75% | 13% | -19% | -42% |
 
@@ -42,9 +42,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 2771 | -14% | -20% | 28% |
-| 1 hour | Not trending | 4257 | -27% | -40% | 24% |
-| 1 hour | Graduated | 5469 | -12% | -17% | 30% |
-| 1 hour | Still bonding | 1559 | -57% | -100% | 10% |
+| 1 hour | Not trending | 4261 | -27% | -40% | 24% |
+| 1 hour | Graduated | 5470 | -12% | -17% | 30% |
+| 1 hour | Still bonding | 1562 | -57% | -100% | 10% |
 | 6 hours | Trending | 2732 | -31% | -46% | 20% |
 | 6 hours | Not trending | 4152 | -41% | -63% | 18% |
 | 6 hours | Graduated | 5368 | -29% | -41% | 22% |
@@ -58,8 +58,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 2548 | -11% | -17% | 31% |
-| 1 hour | Not copycat | 4484 | -28% | -41% | 22% |
+| 1 hour | Copycat | 2550 | -11% | -17% | 31% |
+| 1 hour | Not copycat | 4486 | -28% | -41% | 22% |
 | 6 hours | Copycat | 2526 | -26% | -40% | 23% |
 | 6 hours | Not copycat | 4362 | -43% | -66% | 16% |
 | 24 hours | Copycat | 2349 | -29% | -70% | 13% |
