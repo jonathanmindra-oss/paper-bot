@@ -6165,3 +6165,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T15:35:26Z,2026-12-12T15:35:22Z,Robloxrot,5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL,jup_trend,15.1,,50030,yes,,,skip,already graduated
 2026-12-12T15:55:28Z,2026-12-12T15:55:18Z,ZachXBT,syhWxaArmGTcCjjgSdWETzuTf9BXqfWWRsRtjibw2gB,jup_trend,1.318,,34174,yes,,,skip,already graduated
 2026-12-12T15:55:28Z,2026-12-12T15:55:18Z,ZachXBT,BLCu23AfETuxdL4eM9tkTQqXuX2DrGpWTdmPLLyepump,jup_trend,3.404e+05,,25419,yes,,,skip,already graduated
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,GPT6.3,CLGNZkt8j9wL2yzjQcHoUP6abMQSimTnDLyDzVsNpump,soltracker,21.31,95.85,19177,no,,,skip,coin is 21 min old
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,IVY,4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump,soltracker,47.54,72.34,7497,no,,,skip,coin is 48 min old
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,CHKS,JCo6oZ6m7baF13bvtrJY8RiQZ8RoUDxzZdQ8A15Lpump,soltracker,1.391,66.45,6378,no,,,skip,bonding curve only 66.45%
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,CALYPSO,Fxbrer7yTKXjUkdko98wnawk19qzxvmCiRc8C1B2pump,soltracker,2.757,53.5,4433,no,,,skip,bonding curve only 53.5%
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,CALYPSO,AL6wuU9gSiFtbY8sQ9Bf7u6tdwqvw9CZUQF2Y4aGpump,soltracker,2.074,51.83,4265,no,,,skip,bonding curve only 51.83%
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,ポッポ,8uFnJfLg6gshFS55qG5Gr2gFUaEgdk2BPgZrmEpBR8W,soltracker,72.69,50.76,4191,no,,,skip,bonding curve only 50.76%
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,GPT6.3,BYLsYRtaK5Rtawk5TZQJKwwRUGHucv1TkU6tcrEodJX8,soltracker,5.241,48.31,7188,no,,,skip,bonding curve only 48.31%
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,OUSD,ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB,jup_trend,3.382e+05,,209065396,yes,,,skip,already graduated
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,BLOX,BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox,jup_trend,16.56,,30604,yes,,,skip,already graduated
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,JARED,G4XMYTZb2Wc7HwLmV2cLJnQWS31dTaqQVz18ESnupump,soltracker,5.127,95.63,18629,no,1.862e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,CALYPSO,6hKo8yQ2vNDmxuzxBWjsQV6kHnJQGVyWsKwLc2JYpump,soltracker,1.744,92.45,14727,no,1.472e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,FAUCAT,AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo,soltracker,6.644,90.17,13776,no,1.377e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,SERBS,FYkXYnBhEAfrFvhsf1dxdQMgT1DvawZm8jY9Y4R6NqDv,soltracker,1.577,74.71,4971,no,4.971e-06,0,skip,"market cap $4,971 outside range"
+2026-12-12T16:00:39Z,2026-12-12T16:00:26Z,ZachXBT,GprCJGeZucVy2Wze4cJYWZreKQrqcjPFPVqudkbdpump,soltracker,5.61,73.89,7882,no,7.881e-06,0,skip,"market cap $7,882 outside range"
