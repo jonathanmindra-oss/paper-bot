@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 23:35 UTC. Fake money only.
+Updated 2026-12-12 23:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-12 23:35 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 3122 | -17% | -16% | 30% | -24% | -17% |
 | 6 hours | 3079 | -29% | -36% | 23% | -53% | -29% |
-| 24 hours | 2903 | -33% | -60% | 16% | -70% | -33% |
+| 24 hours | 2904 | -33% | -60% | 16% | -70% | -33% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,9 +45,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Not trending | 1749 | -32% | -38% | 23% |
 | 6 hours | Graduated | 2656 | -24% | -30% | 25% |
 | 6 hours | Still bonding | 420 | -64% | -100% | 11% |
-| 24 hours | Trending | 1252 | -29% | -58% | 17% |
+| 24 hours | Trending | 1253 | -29% | -58% | 17% |
 | 24 hours | Not trending | 1647 | -36% | -62% | 16% |
-| 24 hours | Graduated | 2500 | -30% | -55% | 18% |
+| 24 hours | Graduated | 2501 | -30% | -55% | 18% |
 | 24 hours | Still bonding | 400 | -55% | -100% | 9% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,7 +59,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Copycat | 767 | -22% | -32% | 22% |
 | 6 hours | Not copycat | 2312 | -32% | -39% | 23% |
 | 24 hours | Copycat | 743 | -32% | -58% | 11% |
-| 24 hours | Not copycat | 2160 | -34% | -62% | 18% |
+| 24 hours | Not copycat | 2161 | -34% | -62% | 18% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
