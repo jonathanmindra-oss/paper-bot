@@ -6378,3 +6378,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T22:50:33Z,2026-12-12T22:50:23Z,GNON,HeJUFDxfJSzYFUuHLxkMqCgytU31G6mjP4wKviwqpump,jup_trend,1.136e+06,,69852,yes,,,skip,already graduated
 2026-12-12T23:00:34Z,2026-12-12T23:00:28Z,NWB,J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump,jup_trend,3.676,,46331,yes,,,skip,already graduated
 2026-12-12T23:00:34Z,2026-12-12T23:00:28Z,NWB,J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump,jup_trend,4.006e+04,,38634,yes,,,skip,already graduated
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,Amber,CBRNZ2NrWJWM1iaeACWi8GaU7eMW3MA5dZ4dpN3bpump,soltracker,4.516,69.31,7188,no,,,skip,bonding curve only 69.31%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,MAKER,7RqQ5zi7gYXYL9oGETtbKVNXFy16axGVt46sKavepump,soltracker,9.816,61.08,5600,no,,,skip,bonding curve only 61.08%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,PS6SX2,H3Rh66Dfnu3w2TfsjMcRrH1yLpo8797H7dwqVtQ5pump,soltracker,28.13,56.23,5320,no,,,skip,bonding curve only 56.23%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,BUZZCOLA,8ei6kPEdGsULzZ3woB17HWHD3DDicZ7jxXftfuoQpump,soltracker,0.6825,49.75,4663,no,,,skip,bonding curve only 49.75%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,LOOP,3qaqDMDkum89Jnrgxq2WRTQavkyiEzaVJeLFKZRapump,soltracker,1.099,47.61,4060,no,,,skip,bonding curve only 47.61%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,replaced,8Y1z5GJMcJX4PKA1JsKuw1BCXVdWYmzD24KigxpTpump,soltracker,10.57,44.08,3552,no,,,skip,bonding curve only 44.08%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,Percy,Eg3rvDaRexnhbXqvHUhRQpJi5CjTvjpj2fjnzrdspump,soltracker,10.85,40.4,3264,no,,,skip,bonding curve only 40.4%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,NWB,4KEUdSgpBxGnPN7X5GNaeGqtUa1o66JiFMnoiAAYpump,soltracker,9.383,40.16,3514,no,,,skip,bonding curve only 40.16%
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,Cirg,DhqFrHqdbGHHXKsMM8CbWEKZxAF8d1kf1VsckdBjpump,jup_trend,6.433,,28024,yes,,,skip,already graduated
+2026-12-12T23:10:33Z,2026-12-12T23:10:20Z,CIRG,Ecm5iMBGRKWWnC6jnqGU9zEsxq8bFzezyKAiKmyCpump,soltracker,1.504,86.3,2470,no,2.47e-06,0,skip,"market cap $2,470 outside range"
