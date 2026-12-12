@@ -6032,3 +6032,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T09:15:24Z,2026-12-12T09:15:19Z,BTK,E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH,jup_trend,7.605,,44176,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T09:20:31Z,2026-12-12T09:20:20Z,WROON100,7QP7K91e4VXAUUHJNvPmyaa8FEXbvFZP9EBCuQB3pump,jup_trend,1.624e+05,,43757,yes,,,skip,already graduated
 2026-12-12T09:25:29Z,2026-12-12T09:25:19Z,ghosti,AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump,jup_trend,31.56,,22715,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,WSBULL,D5dKD46iUwKE2zeXxackzBHpCiAMZTNaqmTjG9Susboy,soltracker,26.66,94.23,17509,no,,,skip,coin is 27 min old
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,Papita,AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump,soltracker,5.101,65.02,5963,no,,,skip,bonding curve only 65.02%
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,Ginbato,7ZRA2LajkY2ef7zdKXLzR2Nj12p9mFGiSCfYvjGmpump,soltracker,3.417,54.43,4247,no,,,skip,bonding curve only 54.43%
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,DEFIB,2MVfVLgzYhusiKH9vLyb91vJ2vvugMWhxTK8ZGJRpump,soltracker,3.134,52.95,4554,no,,,skip,bonding curve only 52.95%
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,Speed,5W4VxVYY1tTjKgWeNBKUdCbSpLCU2BMB2ha6cm1ZhaR,soltracker,14.51,44.86,3607,no,,,skip,bonding curve only 44.86%
+2026-12-12T09:30:44Z,2026-12-12T09:30:32Z,POINTLESS,9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump,jup_trend+soltracker,9.38,84.83,22809,no,2.28e-05,0,skip,bet $0.08 is under the $2 minimum buy
