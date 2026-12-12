@@ -1,6 +1,6 @@
 # Coin tracker
 
-Updated 2026-12-12 17:20 UTC. Tracking only: no trades, real or paper.
+Updated 2026-12-12 17:25 UTC. Tracking only: no trades, real or paper.
 
 - Coins logged: 9595 (each once, at first sight)
 - Scam filter: 7057 pass, 2538 fail
