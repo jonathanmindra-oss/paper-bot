@@ -5882,3 +5882,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T02:15:24Z,2026-12-12T02:15:18Z,WARRIOR,7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump,jup_trend,4.202,,48936,yes,,,skip,already graduated
 2026-12-12T02:15:24Z,2026-12-12T02:15:18Z,QCAT,7LC97qZcY1xR4s5JBCvhNqWm2h7cNDDxmrRhLteNETCH,jup_trend,7.936,,16938,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T02:15:24Z,2026-12-12T02:15:18Z,ELON,2tZHiJ69cDKxNqVSSrZdGBgRyoB9DjrAkwvqHj1Lpump,jup_trend,4.769,,10886,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,SOMETHING,Axcx3tjc38ojSbB3dboakt9kwjR1xN5W412tze4bpump,soltracker,5.453,69.1,5149,no,,,skip,bonding curve only 69.1%
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,COUNCIL,J4Yzxvjmz8AKHiXTnXPMiyVRmtoHizcAe8kQZZg9pump,soltracker,11.84,50.24,7743,no,,,skip,bonding curve only 50.24%
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,Mansnail,CD9ZcqPDcBVFCKVqdAcrkGnFYRqM1obMmTDgEE8Rpump,soltracker,6.503,48.39,4367,no,,,skip,bonding curve only 48.39%
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,gpu unlock,3Sy5YS5RLqh1kiykQxh6JRwFiAXpZeHFr5rtcwxFpump,soltracker,2.587,43.96,3405,no,,,skip,bonding curve only 43.96%
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,Maura,3WuYjsoq7iBd9oEduo9gmEvvkm6JuHHsZDjBVna3pump,soltracker,17.19,43.44,6588,no,,,skip,bonding curve only 43.44%
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,SOMETHING,DcrNRMd3tVm1yxLD7FQWdyNYoCRD7abEDKNUKb7Hpump,soltracker,5.597,84.06,12663,no,1.266e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,PLM,5bXe2qN2KvkZKHRCJc2tFJUZ6ZLaPGmisLMpHV54pump,soltracker,2.664,80.8,9853,no,9.852e-06,0,skip,"market cap $9,853 outside range"
+2026-12-12T02:35:22Z,2026-12-12T02:35:15Z,SOMETHING,2bsnCHVDf8TVcMeMvByrrnjsXCDQefgGxP1GDB3Jpump,soltracker,2.43,73.63,8205,no,8.204e-06,0,skip,"market cap $8,205 outside range"
