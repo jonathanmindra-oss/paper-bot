@@ -5901,3 +5901,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T03:15:36Z,2026-12-12T03:15:26Z,ashvane,CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump,jup_trend,5.791,,54108,yes,,,skip,already graduated
 2026-12-12T03:20:32Z,2026-12-12T03:20:23Z,DOGEVAN,8RKcQhXVKKwNu6LhZJ41TJzxer7shsb9df77S4jrdoge,jup_trend,4.896e+05,,64920,yes,,,skip,already graduated
 2026-12-12T03:30:36Z,2026-12-12T03:30:25Z,Pedo,7nCdFsDH4bNhRBXYujXy1xGKhzC4RqcFShPDzzT9pump,jup_trend,7.433,,30646,yes,,,skip,already graduated
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,RIZZMAS,828unRAEdfSX1yh9a7AtwLUgjRATPtHGUuL7hTU2pump,soltracker,1.383,64.3,5293,no,,,skip,bonding curve only 64.3%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,拉夫劳咪,2AJrHbiLSASL6QhXEt8m6UTTqUyqxP4AV56NAFT1pump,soltracker,1.383,61.98,3533,no,,,skip,bonding curve only 61.98%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,BALLBIRB,H9k57DKrsRsna5KntoCn1W6Cnb671GJoVVZ5NnTopump,soltracker,2.367,57.05,4275,no,,,skip,bonding curve only 57.05%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,JEWDOLPH,Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump,soltracker,21.84,55.1,4624,no,,,skip,bonding curve only 55.1%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,MYRON,2AEgSDLxLnU2F3QZZtxHgnSU8duiPmrBL8iXqeFBpump,soltracker,22.99,54.59,4469,no,,,skip,bonding curve only 54.59%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,bob,HHkf1pxL4pmM94AT7vqWXDEt634qEnCMst1MAXdypump,soltracker,0.5336,51.56,1628,no,,,skip,bonding curve only 51.56%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,QOGE,2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump,soltracker,26.75,48.29,3881,no,,,skip,bonding curve only 48.29%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,PUNCH,Hr5puz3zADeynBg6jQTxtjuJ1DqZyen7sPbY53QSpump,soltracker,9.333,41.65,3329,no,,,skip,bonding curve only 41.65%
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,Gomer,VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump,soltracker,13.79,92.56,14182,no,1.418e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,moving,BqLZXeoJTuXdomgUFJnXdHzrLAfiqo3ZDcRnAc9Fpump,soltracker,0.5002,76.64,7561,no,,,skip,no DEX Screener price yet
