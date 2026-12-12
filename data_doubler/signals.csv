@@ -5871,3 +5871,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T01:45:33Z,2026-12-12T01:45:23Z,KEEGAN,BXJDjfdLMiyATCZvfzUjsRTvtfpYK11k4NVVadEVpump,jup_trend,5.642,,27792,yes,,,skip,already graduated
 2026-12-12T01:45:33Z,2026-12-12T01:45:23Z,CLAVICULAR,FtXfTfVax4cZFydNGVT7cpRE3Wua9uTf9iFuKnpdkSPd,jup_trend,8.542,,11100,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T01:50:23Z,2026-12-12T01:50:18Z,EMZMEQ,62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump,jup_trend,16.05,,37042,yes,,,skip,already graduated
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,FRIENDS,2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump,soltracker,152.3,85.45,12099,no,,,skip,coin is 152 min old
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,QULT,9DqfuYuvQCquz92srmQpQG9B2vxhc2VNRoTyLGkapump,soltracker,1.087,56.98,4413,no,,,skip,bonding curve only 56.98%
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,BENCHMAXX,5ARhwixkJ9kax5zZ1fYB4bbvPd4yiSgBNYugfg5Gpump,soltracker,8.12,45.03,3652,no,,,skip,bonding curve only 45.03%
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,RIPP,HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump,soltracker,11.94,84.1,11013,no,1.101e-05,0,skip,"market cap $11,013 outside range"
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,lpfarm,4Mhaxhh2xFUwrjTjZruvtUbBvG38v7CKanRbW3dSpump,soltracker,6.989,80.37,8778,no,8.777e-06,0,skip,"market cap $8,778 outside range"
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,KAIDEN,HczJ2gfNTHPXefHA6o51maCzotFHbnYHAcFARwEBpump,soltracker,12.64,74.35,7015,no,7.015e-06,0,skip,"market cap $7,015 outside range"
+2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,lpfarm,49xycGzzcpf3cnFMEPCJEdZsWpvACye91tuS6g7cpump,soltracker,2.889,72.25,5936,no,5.936e-06,0,skip,"market cap $5,936 outside range"
