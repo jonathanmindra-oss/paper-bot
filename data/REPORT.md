@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 09:55 UTC. Fake money only.
+Updated 2026-12-12 10:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-12 09:55 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 2995 | -17% | -16% | 30% | -24% | -17% |
+| 1 hour | 2996 | -17% | -16% | 30% | -24% | -17% |
 | 6 hours | 2954 | -30% | -37% | 22% | -53% | -30% |
 | 24 hours | 2653 | -32% | -60% | 17% | -70% | -32% |
 
@@ -38,9 +38,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 1283 | -12% | -16% | 29% |
-| 1 hour | Not trending | 1708 | -20% | -16% | 31% |
+| 1 hour | Not trending | 1709 | -20% | -16% | 30% |
 | 1 hour | Graduated | 2586 | -11% | -12% | 32% |
-| 1 hour | Still bonding | 406 | -57% | -100% | 15% |
+| 1 hour | Still bonding | 407 | -57% | -100% | 15% |
 | 6 hours | Trending | 1270 | -27% | -36% | 22% |
 | 6 hours | Not trending | 1680 | -32% | -39% | 22% |
 | 6 hours | Graduated | 2545 | -25% | -31% | 24% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 761 | -4% | -12% | 34% |
-| 1 hour | Not copycat | 2234 | -21% | -18% | 28% |
+| 1 hour | Not copycat | 2235 | -21% | -18% | 28% |
 | 6 hours | Copycat | 756 | -23% | -32% | 22% |
 | 6 hours | Not copycat | 2198 | -32% | -39% | 22% |
 | 24 hours | Copycat | 653 | -30% | -60% | 13% |
@@ -81,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.48 (-17.0%)
+- Buy and hold: $41.51 (-17.0%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
