@@ -6030,3 +6030,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,DOOMSDAY,hHEYsjEY5aFdGhyvwqDpcwWYVszUZk3HNX62irSpump,soltracker,580.1,40.05,6166,no,,,skip,bonding curve only 40.05%
 2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,Haaland,BHg2FCj1zbRPP35jNB1BgsL8nnngduyyJKy5H9NxTWZ,soltracker,16.13,91.05,15094,no,1.509e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T09:15:24Z,2026-12-12T09:15:19Z,BTK,E7fEidCc2aY9aBMmjSkN68zCEbbL3rYQQPNrP99KETCH,jup_trend,7.605,,44176,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T09:20:31Z,2026-12-12T09:20:20Z,WROON100,7QP7K91e4VXAUUHJNvPmyaa8FEXbvFZP9EBCuQB3pump,jup_trend,1.624e+05,,43757,yes,,,skip,already graduated
