@@ -6057,3 +6057,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T10:35:31Z,2026-12-12T10:35:18Z,Haaland,GtvRnBEuHJEmC7mfQAoUGg1rPGSAjvWLfexPeFQe9W5D,soltracker,3.354,61.04,5387,no,,,skip,bonding curve only 61.04%
 2026-12-12T10:35:31Z,2026-12-12T10:35:18Z,Serbia,FGaw8JcUfaZJTsRQhRQCHgPwXviASsQiWuPUqc1tV7xu,soltracker,1.204,59.6,5415,no,,,skip,bonding curve only 59.6%
 2026-12-12T10:50:32Z,2026-12-12T10:50:22Z,stranger,8oUVTJ6P9FmJwfGAXZT71hsbHSy76VYNT7zDFxLfpump,jup_trend,300.4,,77246,yes,,,skip,already graduated
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,JACK,8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack,soltracker,6.042,69.98,6954,no,,,skip,bonding curve only 69.98%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,金羊,28jQw8pnXvDfKAiSspyvz2xsu6MS561TMuc98x7Kpump,soltracker,31.74,63.74,5468,no,,,skip,bonding curve only 63.74%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,Speed,4ZwCPbLAuLv2AuWdzLCJuL8Fs9z9DP1Jo5rogmedMyHN,soltracker,4.542,59.99,5256,no,,,skip,bonding curve only 59.99%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,Bert,5jb2HQZYSeiz5zBefNaWbLFD4ahGEcirYLqcqkf8HMCX,soltracker,4.075,51.6,4466,no,,,skip,bonding curve only 51.6%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,Imani,GrhUuAJaGTHi59g9htkEFqW3qCdMwJq5MXCEcuGNy49m,soltracker,36.61,44.66,3609,no,,,skip,bonding curve only 44.66%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,GOATFACE,AJEaNiYxWNL757zyJgJgtaznZYjUsUrQKTj1x2vmpump,soltracker,9.042,43.77,3615,no,,,skip,bonding curve only 43.77%
+2026-12-12T11:10:33Z,2026-12-12T11:10:20Z,Bert,CJRThSFknR8MBZ4vJYTGqgGpn46A3g85PnoTXFeB7n5d,soltracker,4.85,86.25,13876,no,1.387e-05,0,skip,bet $0.08 is under the $2 minimum buy
