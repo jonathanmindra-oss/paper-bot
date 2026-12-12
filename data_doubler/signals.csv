@@ -6017,3 +6017,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,fomo,M7eYmXkdz9mMm5ehoH8xsZPbKdQnLySHU9hfsYppump,soltracker,16.82,92.27,16003,no,1.6e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,CATOSHI,75Cj3ABWFzjUozLiVpBFKGfQFtbGyyt41YK5z75Fanon,jup_trend+soltracker,7.167,85.13,21896,no,2.189e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,ezra,6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump,soltracker,6.05,73.63,8014,no,8.014e-06,0,skip,"market cap $8,014 outside range"
+2026-12-12T08:40:29Z,2026-12-12T08:40:19Z,Goblin,3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump,jup_trend,3.322e+05,,31806,yes,,,skip,already graduated
