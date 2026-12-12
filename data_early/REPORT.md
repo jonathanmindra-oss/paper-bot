@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 03:15 UTC. Fake money only.
+Updated 2026-12-12 03:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-12 03:15 UTC. Fake money only.
 | 12-12 02:15 | EMZMEQ | -$1.28 | stop loss (-63%) |
 | 12-12 03:05 | bnbxrpsolanatron | +$2.72 | take profit (+141%) |
 
-**Alert scorecard** (7416 FOMO alerts logged, 151 bought; 2689 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (7418 FOMO alerts logged, 151 bought; 2689 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 6786 | -22% | -30% | 25% | +17% | -22% |
-| 6 hours | 6574 | -37% | -55% | 19% | -30% | -37% |
+| 6 hours | 6577 | -37% | -55% | 19% | -30% | -37% |
 | 24 hours | 5924 | -39% | -75% | 14% | -19% | -40% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,10 +41,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 4089 | -27% | -40% | 24% |
 | 1 hour | Graduated | 5282 | -12% | -17% | 30% |
 | 1 hour | Still bonding | 1500 | -56% | -100% | 10% |
-| 6 hours | Trending | 2598 | -31% | -46% | 20% |
-| 6 hours | Not trending | 3972 | -40% | -63% | 18% |
-| 6 hours | Graduated | 5100 | -28% | -41% | 22% |
-| 6 hours | Still bonding | 1470 | -65% | -100% | 8% |
+| 6 hours | Trending | 2599 | -31% | -46% | 20% |
+| 6 hours | Not trending | 3974 | -40% | -63% | 18% |
+| 6 hours | Graduated | 5102 | -28% | -41% | 22% |
+| 6 hours | Still bonding | 1471 | -65% | -100% | 8% |
 | 24 hours | Trending | 2329 | -32% | -68% | 15% |
 | 24 hours | Not trending | 3591 | -44% | -79% | 13% |
 | 24 hours | Graduated | 4586 | -32% | -63% | 16% |
@@ -56,8 +56,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 2522 | -11% | -17% | 31% |
 | 1 hour | Not copycat | 4264 | -28% | -41% | 22% |
-| 6 hours | Copycat | 2478 | -26% | -40% | 23% |
-| 6 hours | Not copycat | 4096 | -43% | -66% | 16% |
+| 6 hours | Copycat | 2479 | -26% | -40% | 23% |
+| 6 hours | Not copycat | 4098 | -43% | -66% | 16% |
 | 24 hours | Copycat | 2160 | -26% | -69% | 14% |
 | 24 hours | Not copycat | 3764 | -47% | -79% | 14% |
 
@@ -72,11 +72,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | skip: market cap $… outside range | 668 | -4% | -1% | -9% | -7% | -17% | -13% |
 | skip: liquidity only $… | 386 | -21% | -100% | -44% | -100% | -44% | -100% |
 | skip: top traders only bought $… | 259 | -19% | -5% | -22% | -8% | -28% | -28% |
-| skip: no DEX Screener price yet | 216 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 217 | - | - | - | - | - | - |
 | skip: already holding it | 50 | +30% | -36% | -45% | -76% | +6% | -89% |
 | skip: bought it recently | 17 | -11% | -34% | -53% | -63% | -71% | -85% |
 | skip: already up …% since the alert | 16 | -20% | -58% | -77% | -80% | -88% | -92% |
-| skip: big-name copycat (…) | 7 | -32% | -67% | -89% | -90% | -86% | -95% |
+| skip: big-name copycat (…) | 8 | -32% | -67% | -89% | -90% | -86% | -95% |
 
 ## Coinbase trend rules
 
