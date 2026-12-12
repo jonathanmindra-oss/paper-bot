@@ -6223,3 +6223,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T17:55:27Z,2026-12-12T17:55:17Z,CRM,BoEsBwALPRL4e3T33B2G71iD4uWk8xL8wMGWNSrVpump,jup_trend,1.309,,54938,yes,,,skip,already graduated
 2026-12-12T18:00:30Z,2026-12-12T18:00:25Z,CRM,8yJ3k9B2zP594zM57AEDSUiYkwg5RuoCEfMZy7E6kSzF,jup_trend,5.216,,39437,yes,,,skip,already graduated
 2026-12-12T18:05:31Z,2026-12-12T18:05:21Z,GBH,ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump,jup_trend,6.632,,19352,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,SERBIA,ESmap9deS3ui78q8gsVTAGEPNTp5uHSPnFRoFy99pump,soltracker,25.58,80.16,9722,no,,,skip,coin is 26 min old
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,WHITE,FfYVwr3v5z6aXr6EJqcxRFZkpAhHmstAZ16D5pxpump,soltracker,9.647,60.6,5384,no,,,skip,bonding curve only 60.6%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,CWORK,E9q3T3vPMGBF5umynSm4zcxCJjDJdXE9xvE4f38CJGv5,soltracker,17.81,59.4,5063,no,,,skip,bonding curve only 59.4%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,Drip,6aKRoC3SaeDV8jbJUc1UWz69tzam8eUqSjsxXHiJqy4Y,soltracker,32.43,56.99,4835,no,,,skip,bonding curve only 56.99%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,Linda,FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9,soltracker,5.881,51.66,3966,no,,,skip,bonding curve only 51.66%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,nestegg,Bi6PCD3gDWMPJhTE4Rqs58g2tZFANLVBBVwCPavCpump,soltracker,6.247,50.5,4129,no,,,skip,bonding curve only 50.5%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,Pairchy,54QKPiWU9sprrGuwfXeyEW9BBL4LbYvhXeqsTuAupump,soltracker,0.664,47.56,6713,no,,,skip,bonding curve only 47.56%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,4,6c59kwowbq4JKLzFWtH2qnrGTAvwYaBkCrmKHc5Vpump,soltracker,1.814,45.16,5558,no,,,skip,bonding curve only 45.16%
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,CRAP,98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump,soltracker,5.722,91.34,15711,no,1.571e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,Krillion,8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs,soltracker,2.372,80.89,9423,no,9.422e-06,0,skip,"market cap $9,423 outside range"
+2026-12-12T18:10:34Z,2026-12-12T18:10:21Z,DROUGHT,FeQH3ijmk2wsyu1Fh8AEruzcFPV1cztPHqxfpvd7pump,soltracker,0.714,74.17,6616,no,,,skip,no DEX Screener price yet
