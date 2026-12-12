@@ -6006,3 +6006,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T08:15:33Z,2026-12-12T08:15:22Z,BROK,2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH,jup_trend,7.181,,84496,yes,,,skip,already graduated
 2026-12-12T08:15:33Z,2026-12-12T08:15:22Z,BROK,2BDq4AaQHqNZ9oTDwqcNwVVvXDLX5MDtCNVqYyNbpump,jup_trend,19.83,,8985,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T08:20:31Z,2026-12-12T08:20:20Z,YAJUCOIN,BRrc4qh3t1wpE97FETgea1DEefu8A95Cu3g9vcN5pump,jup_trend,4.913e+05,,73129,yes,,,skip,already graduated
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,EZRA,Fg6UzMhC9FQkPZijnBScDHLQMNgM4vPoDJkvpem32SNa,soltracker,55.14,73.89,5585,no,,,skip,coin is 55 min old
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,BROK,AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump,soltracker,29.58,71.03,7111,no,,,skip,bonding curve only 71.03%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,bc1r,bc1rHjuT2ppdJLgjJE161fkKuxvyYvyJwZ7p5EU1Gif,soltracker,2.939,69.12,6400,no,,,skip,bonding curve only 69.12%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,SIPHON,HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN,soltracker,8.472,61.05,5363,no,,,skip,bonding curve only 61.05%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,Starknet,4dpF2jHrKZ9a8FmD4BzrU5C8xdvADzuwrFUGwhbfpump,soltracker,8.956,59.96,5259,no,,,skip,bonding curve only 59.96%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,MM,134NysXKAuGWpAQ1KGxuSGvSSY63DkNcA4yzSRp7pump,soltracker,16.71,55.25,4625,no,,,skip,bonding curve only 55.25%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,NEARMATE,AgvcMGXEVg199FtSneRTomFP81Cr5ac2DwChCBM9pump,soltracker,4.856,54.12,4496,no,,,skip,bonding curve only 54.12%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,ezra,88L165j1YgVxLMThEyZ5eRqxZJu4dKyHwx34Hdvspump,soltracker,4.789,41.69,2597,no,,,skip,bonding curve only 41.69%
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,fomo,M7eYmXkdz9mMm5ehoH8xsZPbKdQnLySHU9hfsYppump,soltracker,16.82,92.27,16003,no,1.6e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,CATOSHI,75Cj3ABWFzjUozLiVpBFKGfQFtbGyyt41YK5z75Fanon,jup_trend+soltracker,7.167,85.13,21896,no,2.189e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T08:25:33Z,2026-12-12T08:25:20Z,ezra,6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump,soltracker,6.05,73.63,8014,no,8.014e-06,0,skip,"market cap $8,014 outside range"
