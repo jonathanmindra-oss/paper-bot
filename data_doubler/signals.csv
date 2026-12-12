@@ -6132,3 +6132,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T14:20:37Z,2026-12-12T14:20:25Z,EGOD,2BkyaFW9seGJhckWkix5H171KY8T49g2tYQcr3VKpump,soltracker,8.42,40.35,6335,no,,,skip,bonding curve only 40.35%
 2026-12-12T14:20:37Z,2026-12-12T14:20:25Z,S&P 500,FUKVnLQnbaYqUj3yhdVLr2J6PcgMkbHiDQLLqkPjrg3K,jup_trend,1.35e+05,,15738,yes,,,skip,already graduated
 2026-12-12T14:20:37Z,2026-12-12T14:20:25Z,0Block,DSjwuGusQD9T1LgAhMapf4Hhx84gs8WC7ne7PRJAxpRX,soltracker,4.278,76.15,8084,no,8.083e-06,0,skip,"market cap $8,084 outside range"
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,NOSWAPS,Y7kHJcoi8k35The1Wg67KPUzNy4atgJHdHSfPtcpump,soltracker,4.535,62.27,6214,no,,,skip,bonding curve only 62.27%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,Quantleak,7SNV2WUt3n3WJpKyq2eCBVjPhh64ogXHTncEojK1pump,soltracker,57.33,61.95,5534,no,,,skip,bonding curve only 61.95%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,FALQ,57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump,soltracker,16.42,61.39,5460,no,,,skip,bonding curve only 61.39%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,WSOP,8FqMj3o3rcfwpM4heTbSGv91x8EE6jFM3hrQQiKQpump,soltracker,7.268,59.62,5204,no,,,skip,bonding curve only 59.62%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,CALYPSO,2MTG4SwT3Jv5LtHF1mhnQEp1JscmfmopQcMyd8tWpump,soltracker,4.735,54.12,4502,no,,,skip,bonding curve only 54.12%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,Motion,8vTCD5hzB4AVD4KEyC4miCpbijG7ahKQtZP7YTBwfyRi,soltracker,0.8014,50.84,3655,no,,,skip,bonding curve only 50.84%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,1,6hPuwRtu5dE3K68vyVVvCuEXXS7zGdR6ZK7ve2GZpump,soltracker,0.8514,50.77,4038,no,,,skip,bonding curve only 50.77%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,SOMETHING,EsfS5uRDMFBmboDUspYKvvSyyj1nBXFMgoc4zr94pump,soltracker,23.28,44,3565,no,,,skip,bonding curve only 44%
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,CALYPSO,EDWe4Vs7FETYu2GQaZNyYdZQ14nT2EoWjsugAG1Gpump,soltracker,3.405,95.01,18400,no,1.839e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,Forecast,39QsHquWReA5neC36FdnNWXpKa5VA9Vt1AUpcgLypWTW,soltracker,16.54,91.48,15286,no,1.528e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,MotionCoin,5KzZ6yLUNFtkyRNdHnnjYuP12PhsoqjczxYqs2hNJvBK,soltracker,2.439,86.15,12161,no,1.216e-05,0,skip,"market cap $12,161 outside range"
+2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,WSOP,BrQzSdDPxpSEiFrQseKWG2hCU9228q3VpsJGURfmpump,soltracker,14.46,72.97,7649,no,7.648e-06,0,skip,"market cap $7,649 outside range"
