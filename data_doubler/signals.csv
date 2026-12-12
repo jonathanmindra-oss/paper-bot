@@ -6337,3 +6337,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T21:25:28Z,2026-12-12T21:25:20Z,CYBERCAT,2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump,soltracker,0.5527,79.1,12600,no,,,skip,no DEX Screener price yet
 2026-12-12T21:25:28Z,2026-12-12T21:25:20Z,wifmas,7VGd7DGpttuToHNFhsgzQ9mxaATbnCMSL6EayUAppump,soltracker,4.51,77.26,9736,no,9.736e-06,0,skip,"market cap $9,736 outside range"
 2026-12-12T21:30:34Z,2026-12-12T21:30:23Z,SHARTCOIN,2PauPKwZ9f9hHA8gfei8iwaAeb5Uc4fuMExAuZbEa6W4,jup_trend,3.228,,21273,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T21:45:31Z,2026-12-12T21:45:20Z,CONCENTRIC,AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump,jup_trend,11.97,,43821,yes,,,skip,already graduated
