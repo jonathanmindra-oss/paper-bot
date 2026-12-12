@@ -1,26 +1,25 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 19:45 UTC. Fake money only.
+Updated 2026-12-12 19:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $37.44 (-62.6%) = cash $31.52 + open coins $5.92 (started $100.00)
-- Closed trades: 157 | wins 41 | open 2
-- Profit: -$64.17 | average win +$4.68 | average loss -$2.21
-- Profit without the single best trade: -$76.81
-- How trades ended: stop loss 115, take profit 40, time limit 2
+- Account value: $37.05 (-63.0%) = cash $35.64 + open coins $1.41 (started $100.00)
+- Closed trades: 158 | wins 42 | open 1
+- Profit: -$62.10 | average win +$4.62 | average loss -$2.21
+- Profit without the single best trade: -$74.74
+- How trades ended: stop loss 115, take profit 41, time limit 2
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| BRUCE | 12-12 03:35 | $2.05 | +94% |
-| BINARY | 12-12 19:25 | $2.26 | -13% |
+| BINARY | 12-12 19:25 | $2.26 | -37% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-11 23:20 | HASHCOVER | -$1.35 | stop loss (-62%) |
 | 12-12 01:30 | SMH | -$1.90 | stop loss (-91%) |
 | 12-12 02:15 | EMZMEQ | -$1.28 | stop loss (-63%) |
 | 12-12 03:05 | bnbxrpsolanatron | +$2.72 | take profit (+141%) |
+| 12-12 19:50 | BRUCE | +$2.07 | take profit (+105%) |
 | 12-12 09:40 | SCORCH | -$1.65 | stop loss (-80%) |
 | 12-12 16:10 | FAUCAT | +$2.63 | take profit (+136%) |
 | 12-12 18:30 | Krillion | +$2.07 | take profit (+102%) |
@@ -28,11 +27,11 @@ Updated 2026-12-12 19:45 UTC. Fake money only.
 | 12-12 19:25 | BLOXPAY | +$2.11 | take profit (+103%) |
 | 12-12 19:45 | Reservoir | -$1.83 | stop loss (-80%) |
 
-**Alert scorecard** (7930 FOMO alerts logged, 159 bought; 2942 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (7933 FOMO alerts logged, 159 bought; 2943 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 7191 | -22% | -30% | 25% | +18% | -23% |
+| 1 hour | 7194 | -22% | -30% | 25% | +18% | -23% |
 | 6 hours | 7061 | -37% | -56% | 19% | -31% | -37% |
 | 24 hours | 6529 | -42% | -75% | 13% | -19% | -42% |
 
@@ -43,9 +42,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 2843 | -14% | -20% | 28% |
-| 1 hour | Not trending | 4344 | -28% | -41% | 24% |
-| 1 hour | Graduated | 5599 | -12% | -18% | 30% |
-| 1 hour | Still bonding | 1588 | -58% | -100% | 10% |
+| 1 hour | Not trending | 4347 | -28% | -40% | 24% |
+| 1 hour | Graduated | 5601 | -12% | -18% | 30% |
+| 1 hour | Still bonding | 1589 | -57% | -100% | 10% |
 | 6 hours | Trending | 2784 | -31% | -45% | 20% |
 | 6 hours | Not trending | 4273 | -41% | -64% | 18% |
 | 6 hours | Graduated | 5490 | -28% | -41% | 22% |
@@ -59,8 +58,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 2582 | -11% | -17% | 31% |
-| 1 hour | Not copycat | 4609 | -28% | -40% | 22% |
+| 1 hour | Copycat | 2584 | -11% | -17% | 31% |
+| 1 hour | Not copycat | 4610 | -28% | -40% | 22% |
 | 6 hours | Copycat | 2556 | -26% | -40% | 23% |
 | 6 hours | Not copycat | 4505 | -43% | -66% | 17% |
 | 24 hours | Copycat | 2454 | -30% | -69% | 12% |
@@ -70,14 +69,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2942 | -19% | -33% | +575% | -68% | -46% | -85% |
+| skip: under … FOMO traders | 2943 | -19% | -33% | +575% | -68% | -46% | -85% |
 | skip: only … top traders still holding | 2474 | -40% | -64% | -54% | -79% | -51% | -87% |
-| skip: top traders already selling | 2204 | -25% | -41% | -42% | -69% | -53% | -82% |
-| skip: coin is … min old | 1349 | -4% | -9% | -15% | -24% | -24% | -53% |
+| skip: top traders already selling | 2205 | -25% | -41% | -42% | -69% | -53% | -82% |
+| skip: coin is … min old | 1350 | -4% | -9% | -15% | -24% | -24% | -53% |
 | skip: market cap $… outside range | 708 | -4% | -1% | -9% | -7% | -19% | -17% |
 | skip: liquidity only $… | 405 | -24% | -100% | -46% | -100% | -48% | -100% |
 | skip: top traders only bought $… | 279 | -21% | -6% | -23% | -10% | -29% | -32% |
-| skip: no DEX Screener price yet | 259 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 260 | - | - | - | - | - | - |
 | skip: already holding it | 52 | +30% | -34% | -43% | -75% | +5% | -89% |
 | skip: bought it recently | 17 | -11% | -34% | -53% | -63% | -71% | -85% |
 | skip: already up …% since the alert | 16 | -20% | -58% | -78% | -84% | -88% | -92% |
