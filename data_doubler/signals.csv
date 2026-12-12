@@ -6208,3 +6208,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,FOMOCAT,CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump,soltracker,10.3,77.04,8371,no,8.371e-06,0,skip,"market cap $8,371 outside range"
 2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,TAOTAO,3QwWhFKpeA5YQEuEkVom5Xf4J26vT4bEBmvqZewCpump,soltracker,4.303,72.18,6132,no,6.132e-06,0,skip,"market cap $6,132 outside range"
 2026-12-12T17:05:32Z,2026-12-12T17:05:19Z,Memecoin,8EHS9ZJsYRo4zG9bfsJJdXzwDEmqTauNTxYSW5wtNenR,soltracker,1.387,72.14,7311,no,7.31e-06,0,skip,"market cap $7,311 outside range"
+2026-12-12T17:20:27Z,2026-12-12T17:20:22Z,Godball,AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump,jup_trend,12.73,,19864,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T17:20:27Z,2026-12-12T17:20:22Z,HERTZLINE,BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump,jup_trend,6.831,,13893,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
