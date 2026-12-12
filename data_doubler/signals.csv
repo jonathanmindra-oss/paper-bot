@@ -6073,3 +6073,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T11:55:27Z,2026-12-12T11:55:17Z,GOATFACE,6kyCj4XaAP9wdPuhUips9nE45Zr4nH9Zii4Guj2Gpump,jup_trend,1.057e+06,,17866,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T12:00:39Z,2026-12-12T12:00:28Z,SATOSHI,4tNESEoC4D8jsYSLHBHqUMD2t5tpbo3jpvRcXgq4ETCH,jup_trend,7.936,,20115,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T12:10:21Z,2026-12-12T12:10:16Z,Satoshi,2EerQewif8NQoR33Gto36vjRUsz1ntLdL8xvFu3LswWk,jup_trend,17.66,,10761,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,moving,B5jzmY8K2Janw8EmVqiH12Heqp9ssnsgTrNxTQBepump,soltracker,3.228,60.84,5091,no,,,skip,bonding curve only 60.84%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,Leap,BYow1MmMU534we5fdBMunSJ4wpap6udDdw9d1vWJpump,soltracker,7.762,60.26,5270,no,,,skip,bonding curve only 60.26%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,CALLPOOL,9FHhiLiC9xYMJzKk5J2joFMBtR9LXxWt2pAVevHPpump,soltracker,1.262,57.05,6336,no,,,skip,bonding curve only 57.05%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,MCM,EZqirvaEgfFS1zCnaJBHfR4mHUNP61TYoSJQNmHKpump,soltracker,1012,53.79,8408,no,,,skip,bonding curve only 53.79%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,corvin,5uyh492rTtvRZcm5qdhxJCSS6eF9ZGYXxoS9RCjkpump,soltracker,6.245,52.5,10260,no,,,skip,bonding curve only 52.5%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,bro,6edE89pNAixbejKJ1WpBxGTmj7J4s46FbZkVM2Y4pump,soltracker,25.58,52.04,8233,no,,,skip,bonding curve only 52.04%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,Doakes,94zJr65M8rC5viopNgbM7fv7epyeWHprruSf46NDpump,soltracker,5.928,45.77,3713,no,,,skip,bonding curve only 45.77%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,SAT,CMbZCz9PfMffnL9QCYpTECP7gc2zX2bXuVSbgicJETCH,soltracker,8.262,40.54,5810,no,,,skip,bonding curve only 40.54%
+2026-12-12T12:15:37Z,2026-12-12T12:15:25Z,PAUSEBIRD,vsCiNVaD5JkrXdgaJC3XHd5dyGyUw3c9DMHJsBBpump,soltracker,0.5618,91.78,15341,no,,,skip,no DEX Screener price yet
