@@ -6020,3 +6020,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T08:40:29Z,2026-12-12T08:40:19Z,Goblin,3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump,jup_trend,3.322e+05,,31806,yes,,,skip,already graduated
 2026-12-12T08:45:35Z,2026-12-12T08:45:24Z,GOAT,34z2ttEEvLrQKssdTWBJomrht7uQXdieHiGCucXHpump,jup_trend,7.194,,30129,yes,,,skip,already graduated
 2026-12-12T08:45:35Z,2026-12-12T08:45:24Z,GOAT,9ndaAdmcQwHCJhezhZH2fNbTm9DjsT3PiEod9j2UETCH,jup_trend,6.744,,12395,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,Inuposter,2FPN3xfjdx9ubRuW8fEKNYdhZ8qiSxXTaQnv67a1pump,soltracker,2.095,70.26,7596,no,,,skip,bonding curve only 70.26%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,GOAT,JSVzqFwusHWsPpobiX8CpoLtJ8KLfeQ1C7tiDPopump,jup_trend+soltracker,24.16,65.52,11574,no,,,skip,bonding curve only 65.52%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,HOU,FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump,soltracker,42.81,64.74,6049,no,,,skip,bonding curve only 64.74%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,COT,Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump,soltracker,8.328,51.28,4179,no,,,skip,bonding curve only 51.28%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,BLACKRAIN,79Rw2AVKyoJTZrz448tbBqjAniydKrWv9xRCpAuWpump,soltracker,344.2,49.26,3993,no,,,skip,bonding curve only 49.26%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,Perception,82pz3gHn4RCH7P9YSqEkuq1UfgiJio2vqSKYWcnGpump,soltracker,21.13,43.35,3461,no,,,skip,bonding curve only 43.35%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,CATINU,DaFiqtmbLo2ocbDv8wQUp11B8r6V5ukSdnQCWUNhpump,soltracker,1.262,42.45,3180,no,,,skip,bonding curve only 42.45%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,DOOMSDAY,hHEYsjEY5aFdGhyvwqDpcwWYVszUZk3HNX62irSpump,soltracker,580.1,40.05,6166,no,,,skip,bonding curve only 40.05%
+2026-12-12T09:00:32Z,2026-12-12T09:00:25Z,Haaland,BHg2FCj1zbRPP35jNB1BgsL8nnngduyyJKy5H9NxTWZ,soltracker,16.13,91.05,15094,no,1.509e-05,0,skip,bet $0.08 is under the $2 minimum buy
