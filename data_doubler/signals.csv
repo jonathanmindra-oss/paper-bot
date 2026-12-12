@@ -5911,3 +5911,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,PUNCH,Hr5puz3zADeynBg6jQTxtjuJ1DqZyen7sPbY53QSpump,soltracker,9.333,41.65,3329,no,,,skip,bonding curve only 41.65%
 2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,Gomer,VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump,soltracker,13.79,92.56,14182,no,1.418e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,moving,BqLZXeoJTuXdomgUFJnXdHzrLAfiqo3ZDcRnAc9Fpump,soltracker,0.5002,76.64,7561,no,,,skip,no DEX Screener price yet
+2026-12-12T03:50:33Z,2026-12-12T03:50:22Z,LIFT,5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz,jup_trend,12.1,,21466,yes,,,skip,already graduated
