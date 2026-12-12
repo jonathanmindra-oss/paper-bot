@@ -6222,3 +6222,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T17:40:26Z,2026-12-12T17:40:18Z,Pob,FZ2ia7KyQ4WpehhkF6mpuh1x8vVTdKh4PPb9st4tJsp,soltracker,8.918,78.44,14169,no,1.416e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T17:55:27Z,2026-12-12T17:55:17Z,CRM,BoEsBwALPRL4e3T33B2G71iD4uWk8xL8wMGWNSrVpump,jup_trend,1.309,,54938,yes,,,skip,already graduated
 2026-12-12T18:00:30Z,2026-12-12T18:00:25Z,CRM,8yJ3k9B2zP594zM57AEDSUiYkwg5RuoCEfMZy7E6kSzF,jup_trend,5.216,,39437,yes,,,skip,already graduated
+2026-12-12T18:05:31Z,2026-12-12T18:05:21Z,GBH,ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump,jup_trend,6.632,,19352,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
