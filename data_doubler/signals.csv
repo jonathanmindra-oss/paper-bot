@@ -6358,3 +6358,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T22:00:44Z,2026-12-12T22:00:32Z,DevilGates,6gHY8eHuJTr7rtSd4sTvNanM8eu1bS2yD2qZDpYwpump,soltracker,12.11,96.58,19675,no,1.967e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T22:00:44Z,2026-12-12T22:00:32Z,DOGEMINER,HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump,soltracker,4.91,81.05,19099,no,1.909e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T22:00:44Z,2026-12-12T22:00:32Z,CONCENTRIC,7wYKCx7Yi83X2KgYnkhDegQM2aXMFCXkbAX1uSV2vd62,soltracker,19.84,78.33,9224,no,9.223e-06,0,skip,"market cap $9,224 outside range"
+2026-12-12T22:15:34Z,2026-12-12T22:15:23Z,Bank,2jCt3hj9vd7YpV7Sr3VA5nk3tdSpJtZezeoJXW4Xpump,jup_trend,2.954e+05,,9379,yes,,,skip,already graduated
