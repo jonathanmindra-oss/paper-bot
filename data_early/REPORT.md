@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-12 11:00 UTC. Fake money only.
+Updated 2026-12-12 11:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $33.55 (-66.4%) = cash $30.52 + open coins $3.03 (started $100.00)
+- Account value: $33.48 (-66.5%) = cash $30.52 + open coins $2.96 (started $100.00)
 - Closed trades: 152 | wins 38 | open 1
 - Profit: -$67.43 | average win +$4.87 | average loss -$2.21
 - Profit without the single best trade: -$80.07
@@ -12,7 +12,7 @@ Updated 2026-12-12 11:00 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| BRUCE | 12-12 03:35 | $2.05 | +48% |
+| BRUCE | 12-12 03:35 | $2.05 | +45% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-12 11:00 UTC. Fake money only.
 | 12-12 03:05 | bnbxrpsolanatron | +$2.72 | take profit (+141%) |
 | 12-12 09:40 | SCORCH | -$1.65 | stop loss (-80%) |
 
-**Alert scorecard** (7675 FOMO alerts logged, 153 bought; 2824 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (7676 FOMO alerts logged, 153 bought; 2824 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 2824 | -19% | -33% | +601% | -68% | -45% | -85% |
-| skip: only … top traders still holding | 2389 | -40% | -64% | -54% | -79% | -50% | -87% |
+| skip: only … top traders still holding | 2390 | -40% | -64% | -54% | -79% | -50% | -87% |
 | skip: top traders already selling | 2149 | -25% | -41% | -43% | -69% | -53% | -82% |
 | skip: coin is … min old | 1300 | -4% | -8% | -16% | -25% | -23% | -53% |
 | skip: market cap $… outside range | 679 | -4% | -2% | -10% | -7% | -19% | -15% |
