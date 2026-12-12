@@ -5953,3 +5953,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T05:45:33Z,2026-12-12T05:45:21Z,AMC,Hhyyw6WLsDPzxfSVohAW7TL88p7DJCv75eU2Bb8hBVxg,soltracker,2.498,95.53,19347,no,1.934e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-12T05:45:33Z,2026-12-12T05:45:21Z,SuperFactory,FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump,soltracker,19.38,76.41,19771,no,,,skip,no DEX Screener price yet
 2026-12-12T05:45:33Z,2026-12-12T05:45:21Z,BAILEY,BVU57zsdDtFJWpD3XVj4AWWtnR6ZzPEwYYwoQLWxpump,soltracker,4.031,75.17,8120,no,8.12e-06,0,skip,"market cap $8,120 outside range"
+2026-12-12T06:00:39Z,2026-12-12T06:00:29Z,ADAM,97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH,jup_trend,68.39,,147736,yes,,,skip,already graduated
