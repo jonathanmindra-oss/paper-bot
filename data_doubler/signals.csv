@@ -5913,3 +5913,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T03:40:36Z,2026-12-12T03:40:23Z,moving,BqLZXeoJTuXdomgUFJnXdHzrLAfiqo3ZDcRnAc9Fpump,soltracker,0.5002,76.64,7561,no,,,skip,no DEX Screener price yet
 2026-12-12T03:50:33Z,2026-12-12T03:50:22Z,LIFT,5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz,jup_trend,12.1,,21466,yes,,,skip,already graduated
 2026-12-12T04:05:29Z,2026-12-12T04:05:19Z,ASTRA,52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump,jup_trend,48.5,,111133,yes,,,skip,already graduated
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,PUMPCAT,2iQUdwhgR2r4fWZgVNkSsZ3Wjb1JRwYZoGnyC8oqpump,soltracker,19.32,70.38,7159,no,,,skip,bonding curve only 70.38%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,OS,6Cc7ng1Gv4UDgd2CHg6PWMsHHQBpfWKHFCzLfEnWb63J,soltracker,20.37,67.34,6540,no,,,skip,bonding curve only 67.34%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,ignite,FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7,soltracker,10.13,62.02,11340,no,,,skip,bonding curve only 62.02%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,Tutu,4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump,soltracker,2.052,61.68,5827,no,,,skip,bonding curve only 61.68%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,HANDVIDIA,5KgNUmSRbWZv47mw1ZfqcHsqex2uYU6LX9AcZBiZpump,soltracker,14.23,54.99,4649,no,,,skip,bonding curve only 54.99%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,ASTRA,BCwbantRvG93M6vbS69YqPQFeaz9pEnVfzRWu2vBvqns,soltracker,7.902,54.47,6384,no,,,skip,bonding curve only 54.47%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,STARLINKFINDR,Apk4cBQzgV38wWbNzZBUEiiobPLXauCHNmHTAxpCpump,soltracker,9.935,47.52,2493,no,,,skip,bonding curve only 47.52%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,Smirkcat,64hzTwQW7NvfUZZ6cpMEgHK2AfvFfNdJxdJtXsEwpump,soltracker,8.268,45.79,4253,no,,,skip,bonding curve only 45.79%
+2026-12-12T04:15:32Z,2026-12-12T04:15:19Z,ASTRA,FqKwKdTUn613LxopWB286vfdz2XrhQCvEnDATNKPpump,jup_trend,2.902,,36917,yes,,,skip,already graduated
