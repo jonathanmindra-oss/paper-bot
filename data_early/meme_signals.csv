@@ -10090,7 +10090,7 @@ ev_18b28f78da4e02b7,2026-12-12T02:36:44Z,2026-12-12T02:40:23Z,bnbxrpsolanatron,9
 ev_77a3c95c9b3f8e4c,2026-12-12T02:41:40Z,2026-12-12T02:45:21Z,xQc,258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump,jxnwa,4,3,5334,1657,0,,,,skip: no DEX Screener price yet,,,,yes,yes,695,yes
 ev_d2239c8325e5d52e,2026-12-12T02:48:42Z,2026-12-12T02:50:18Z,TRUMP,X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump,,8,6,4463,1660,0,4.394e-05,13072,43948,skip: under 1 FOMO traders,1.404e-06,,,no,yes,2,no
 ev_0fc014d976fd95ba,2026-12-12T02:50:40Z,2026-12-12T02:55:14Z,xQc,258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump,jxnwa,3,2,5515,1076,0,,,,skip: no DEX Screener price yet,,,,yes,yes,704,yes
-ev_c2d17d2b8363daa6,2026-12-12T02:49:57Z,2026-12-12T02:55:14Z,Dunesday,DYHLASz36ZcWs6M5kuDp1EGk6wzEjhe5SUmCP87zpump,,2,2,86,0,38142,3.992e-05,20893,38142,skip: under 1 FOMO traders,,,,yes,yes,48611,no
+ev_c2d17d2b8363daa6,2026-12-12T02:49:57Z,2026-12-12T02:55:14Z,Dunesday,DYHLASz36ZcWs6M5kuDp1EGk6wzEjhe5SUmCP87zpump,,2,2,86,0,38142,3.992e-05,20893,38142,skip: under 1 FOMO traders,3.818e-05,,,yes,yes,48611,no
 ev_04204165ba621290,2026-12-12T02:57:26Z,2026-12-12T03:00:23Z,xQc,8yyGtdTYbm3mS4GLkNU6c1vo6LU9mwVChoru29yG7GS4,SmooveOff BasedShillBH,4,2,2186,773,13160,,,,skip: no DEX Screener price yet,,,,no,no,,yes
 ev_b492bff5b7387f5a,2026-12-12T02:58:01Z,2026-12-12T03:00:23Z,Hamunigiri,8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS,homohomo364364 gunso,3,3,518,0,16871,1.785e-05,0,17851,skip: liquidity only $0,,,,no,no,,no
 ev_2b6614b6d5ccb009,2026-12-12T02:59:00Z,2026-12-12T03:00:23Z,MERKLE,HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB,ghostonchain33 DumbChalkEater ALPHATRAZ zach13,2,2,5308,486,80359,8.168e-05,18747,81686,skip: coin is 1252 min old,,,,yes,yes,1251,no
@@ -10135,3 +10135,6 @@ ev_9f88c4ab6a83d69d,2026-12-12T03:45:52Z,2026-12-12T03:50:19Z,Fog,8WRCvMdRda9mgD
 ev_b9fde5a0369ddf04,2026-12-12T03:46:16Z,2026-12-12T03:50:19Z,doge64,rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump,SuperSaiyanMode,7,4,10945,7687,104214,8.88e-05,19039,88472,skip: top traders already selling,,,,yes,yes,35,no
 ev_90940b81a68e227b,2026-12-12T03:48:26Z,2026-12-12T03:50:19Z,Up,3U6ubodURewpPm6suvX5sEZXucoA7W4h3w2b6oKqpump,,2,1,124,722,27662,2.885e-05,11137,28817,skip: under 1 FOMO traders,,,,no,yes,509,yes
 ev_3d8689b17d0d1353,2026-12-12T03:49:12Z,2026-12-12T03:50:19Z,LIFT,5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz,,7,3,5562,2648,20149,2.316e-05,10533,23162,skip: under 1 FOMO traders,,,,yes,yes,8,no
+ev_a7ce78a8bcee8dcb,2026-12-12T03:51:25Z,2026-12-12T03:55:16Z,TA,Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU,SmooveOff,5,5,5610,144,480894,0.0004782,52488,478220,skip: coin is 399 min old,,,,no,yes,395,no
+ev_8acc66a022a84d69,2026-12-12T03:52:56Z,2026-12-12T03:55:16Z,ASTRA,52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump,Jebbapluv,7,5,2716,1017,30150,,,,skip: no DEX Screener price yet,,,,no,no,,no
+ev_65dcedb60cfd1ae7,2026-12-12T03:50:39Z,2026-12-12T03:55:16Z,Fog,8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW,,4,2,2780,1431,28487,2.71e-05,9750,27106,skip: under 1 FOMO traders,,,,no,yes,-2,no
