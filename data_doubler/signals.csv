@@ -5878,3 +5878,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,lpfarm,4Mhaxhh2xFUwrjTjZruvtUbBvG38v7CKanRbW3dSpump,soltracker,6.989,80.37,8778,no,8.777e-06,0,skip,"market cap $8,778 outside range"
 2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,KAIDEN,HczJ2gfNTHPXefHA6o51maCzotFHbnYHAcFARwEBpump,soltracker,12.64,74.35,7015,no,7.015e-06,0,skip,"market cap $7,015 outside range"
 2026-12-12T02:00:40Z,2026-12-12T02:00:27Z,lpfarm,49xycGzzcpf3cnFMEPCJEdZsWpvACye91tuS6g7cpump,soltracker,2.889,72.25,5936,no,5.936e-06,0,skip,"market cap $5,936 outside range"
+2026-12-12T02:10:31Z,2026-12-12T02:10:21Z,bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins,9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V,jup_trend,13.85,,23120,yes,,,skip,already graduated
