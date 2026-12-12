@@ -6162,3 +6162,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T15:30:37Z,2026-12-12T15:30:25Z,Moe,3Nz4WCfBsporJBaxKxULDARMxu5iHCxutXjypz7Epump,soltracker,9.202,91.12,13111,no,,,skip,no DEX Screener price yet
 2026-12-12T15:30:37Z,2026-12-12T15:30:25Z,SANDLÖPARE,DxLuZoiQuJUWE375jp2Ty1RPFUihZRhfhwAawtSH15P3,soltracker,7.133,81.5,12083,no,1.208e-05,0,skip,"market cap $12,083 outside range"
 2026-12-12T15:30:37Z,2026-12-12T15:30:25Z,UCA,92rrFgiKBGyUdDXvJrDGfifLUne5F5yPxMApWDcfUS7p,soltracker,12.87,77.44,14209,no,,,skip,no DEX Screener price yet
+2026-12-12T15:35:26Z,2026-12-12T15:35:22Z,Robloxrot,5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL,jup_trend,15.1,,50030,yes,,,skip,already graduated
