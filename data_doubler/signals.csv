@@ -6145,3 +6145,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,MotionCoin,5KzZ6yLUNFtkyRNdHnnjYuP12PhsoqjczxYqs2hNJvBK,soltracker,2.439,86.15,12161,no,1.216e-05,0,skip,"market cap $12,161 outside range"
 2026-12-12T14:55:35Z,2026-12-12T14:55:22Z,WSOP,BrQzSdDPxpSEiFrQseKWG2hCU9228q3VpsJGURfmpump,soltracker,14.46,72.97,7649,no,7.648e-06,0,skip,"market cap $7,649 outside range"
 2026-12-12T15:05:29Z,2026-12-12T15:05:19Z,BLOXIOM,Ado8FBpa68yFYGBGNftJ45XSrHANUdBtcEbXWsoopump,jup_trend,42.49,,17590,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T15:15:28Z,2026-12-12T15:15:23Z,BLOXIOM,Er2vWHprtVv1UCtueDFqqzk5FbiyahH4sY9jwxnLpump,jup_trend,14.14,,53172,yes,,,skip,already graduated
+2026-12-12T15:15:28Z,2026-12-12T15:15:23Z,ROBUX,5rUD62W87fwBTjxkGNTG5j1m6ZyFkYPicYHMYsZ1RBLX,jup_trend,8.026,,23669,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
