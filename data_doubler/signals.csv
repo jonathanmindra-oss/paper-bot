@@ -6147,3 +6147,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-12T15:05:29Z,2026-12-12T15:05:19Z,BLOXIOM,Ado8FBpa68yFYGBGNftJ45XSrHANUdBtcEbXWsoopump,jup_trend,42.49,,17590,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-12T15:15:28Z,2026-12-12T15:15:23Z,BLOXIOM,Er2vWHprtVv1UCtueDFqqzk5FbiyahH4sY9jwxnLpump,jup_trend,14.14,,53172,yes,,,skip,already graduated
 2026-12-12T15:15:28Z,2026-12-12T15:15:23Z,ROBUX,5rUD62W87fwBTjxkGNTG5j1m6ZyFkYPicYHMYsZ1RBLX,jup_trend,8.026,,23669,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-12T15:20:32Z,2026-12-12T15:20:21Z,NOOB,7goMm2ZcfAcxQ8NiA8MbgmH1bjKA7smzWB4LCGcZvrYZ,jup_trend,1.35e+05,,7618,yes,,,skip,already graduated
