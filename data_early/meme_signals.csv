@@ -10560,7 +10560,7 @@ ev_20a16425c72bc687,2026-12-12T12:56:33Z,2026-12-12T13:00:24Z,Poppy,6SjiDj8z9BrM
 ev_23c34c2dcd8507ec,2026-12-12T12:59:39Z,2026-12-12T13:00:24Z,BSP,DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump,,4,2,4913,6283,33635,3.195e-05,10940,31958,skip: under 1 FOMO traders,2.323e-05,,,yes,yes,23,no
 ev_10a99b8f1b5dfe0c,2026-12-12T13:11:20Z,2026-12-12T13:15:14Z,WIPEOUT,EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump,firebrigadier,3,2,2062,1345,26027,2.718e-05,9738,27134,skip: top traders already selling,1.89e-06,,,no,yes,1,no
 ev_a9b2af222c81a7de,2026-12-12T13:12:43Z,2026-12-12T13:15:14Z,BSP,DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump,,4,0,5151,7090,22657,2.334e-05,9011,23344,skip: under 1 FOMO traders,1.779e-05,,,yes,yes,36,no
-ev_d13d0f261cd7ad87,2026-12-12T13:24:09Z,2026-12-12T13:25:13Z,WIPEOUT,EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump,firebrigadier,3,2,3550,3144,24295,2.436e-05,9079,24318,skip: top traders already selling,,,,no,yes,14,no
+ev_d13d0f261cd7ad87,2026-12-12T13:24:09Z,2026-12-12T13:25:13Z,WIPEOUT,EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump,firebrigadier,3,2,3550,3144,24295,2.436e-05,9079,24318,skip: top traders already selling,1.716e-06,,,no,yes,14,no
 ev_183cc71de3376c9f,2026-12-12T13:32:16Z,2026-12-12T13:35:12Z,BSP,DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump,,3,0,2975,3912,19784,2.015e-05,8288,20156,skip: under 1 FOMO traders,,,,no,yes,56,no
 ev_963612a854fbbc90,2026-12-12T13:33:03Z,2026-12-12T13:35:12Z,HEPE,BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump,,2,2,3981,3462,28965,2.666e-05,9871,26665,skip: under 1 FOMO traders,,,,no,yes,8,no
 ev_18f4ce13c4485c06,2026-12-12T13:38:44Z,2026-12-12T13:40:17Z,WIPEOUT,EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump,firebrigadier,3,2,4107,3562,10522,8.576e-06,4969,8561,skip: top traders already selling,,,,no,yes,28,no
@@ -10587,3 +10587,7 @@ ev_8b2e4d82c86f6def,2026-12-12T14:13:40Z,2026-12-12T14:15:17Z,BSP,DtJumTYXnViQPv
 ev_04e78ebff74e5264,2026-12-12T14:13:47Z,2026-12-12T14:15:17Z,Moe,7nA3uPmhML3mpaMLARtNCLDF15NyAExeW8SP2f14K1Kj,firebrigadier,5,3,2918,2216,17000,1.12e-05,0,11209,skip: top traders already selling,,,,no,no,,yes
 ev_50738d5a5c612a59,2026-12-12T14:13:11Z,2026-12-12T14:15:17Z,モエ,7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk,,8,3,19893,15144,115472,0.0001116,23042,111411,skip: under 1 FOMO traders,,,,yes,yes,15,no
 ev_3dd1d8f621f9d4a0,2026-12-12T14:18:07Z,2026-12-12T14:20:22Z,Moe,AEtWwKRUfvgyMVDWLvNYgeTiVAC1YfRujmyssrG6pump,,7,3,12935,8628,60682,6.366e-05,21455,63617,skip: under 1 FOMO traders,,,,yes,yes,429094,yes
+ev_5cfbd156c4563880,2026-12-12T14:18:38Z,2026-12-12T14:25:16Z,scat,5EpUkeRekk1uzWKoJz9fyYYA3Vwt6bTtdRNpVtkMpump,RedCorvette wabs,2,1,771,108,17217,1.796e-05,7989,17009,skip: only 1 top traders still holding,,,,no,yes,36828,yes
+ev_c6b4fe080d053eaf,2026-12-12T14:19:44Z,2026-12-12T14:25:16Z,Moe-chan,7x4QEfAMo4rxMNbRUxC9jS36Hnmgp5Yh5Rm3pNCDpump,Doziaz,2,2,1072,375,8644,5.529e-06,5153,5520,"skip: market cap $5,520 outside range",,,,no,yes,390288,no
+ev_156d5f75bd6f91c9,2026-12-12T14:19:57Z,2026-12-12T14:25:16Z,モエ,7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk,,8,2,21493,23768,80165,7.632e-05,17846,76196,skip: under 1 FOMO traders,,,,yes,yes,22,no
+ev_f53dca98a318e149,2026-12-12T14:24:05Z,2026-12-12T14:25:16Z,Moe,AEtWwKRUfvgyMVDWLvNYgeTiVAC1YfRujmyssrG6pump,,7,4,16244,11150,65769,6.479e-05,21285,64748,skip: under 1 FOMO traders,,,,yes,yes,429100,yes
