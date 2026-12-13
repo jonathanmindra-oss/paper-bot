@@ -6852,3 +6852,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T19:05:32Z,2026-12-13T19:05:19Z,CYLO,BApBgXQjZYnU6afDugk7rMwNDnPF7UwBqbEAUqATpump,soltracker,4.679,95.64,18463,no,1.846e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-13T19:20:32Z,2026-12-13T19:20:21Z,ZERGING,9fbqzLYyXwNRtX5CjUwd8WVTRfumNfoNhm3NxZDMGfQt,jup_trend,26.82,,48308,yes,,,skip,already graduated
 2026-12-13T19:20:32Z,2026-12-13T19:20:21Z,UGR,abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump,jup_trend,682.5,,731986064,yes,,,skip,already graduated
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,Charizard,EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump,jup_trend+soltracker,70.34,95.28,13464,no,,,skip,coin is 70 min old
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,Pubkey,9X9X2sKR9hSfEm1bnFBvu2NkTSmA3EdK1stzALr6pump,soltracker,28.69,80.88,9898,no,,,skip,coin is 29 min old
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,TOWNS,GV8xxv11mpCyBXKjRXYvWTqX984PgmhzDBtgXToLtown,soltracker,27.39,78.41,8704,no,,,skip,coin is 27 min old
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,XQC,2yZPhLJbWk3kCXxrPtXQcuJbwTbK7nd1zV4RSHa1pump,soltracker,21.37,65.7,7315,no,,,skip,bonding curve only 65.7%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,Kaiden,EiEQzWm51WbnXwK14k8dUbcuTf7pJ9Wii4LAhaanpump,soltracker,313,60.64,5074,no,,,skip,bonding curve only 60.64%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,PENGUIN,AVtWQKaYz7afh5gUvA47iEyGXg8VsAYcNyxyeKQVpump,soltracker,55.35,53.36,4320,no,,,skip,bonding curve only 53.36%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,cutecat,7NjeEgLVSvHcPPMQAMPXT38cs8ckgMgBtEvgcLeKpump,soltracker,5.567,51.42,13781,no,,,skip,bonding curve only 51.42%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,fruitbuns,2Jv5cW1rkvapwMDwioXB231gvibKc3FJT3kgHAripump,soltracker,195.3,44.04,1096,no,,,skip,bonding curve only 44.04%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,SWARM,7FHrZ7efT4MAC9gvouL82G6w82hnCmJR2zE5EUGZpump,soltracker,170,41.75,2520,no,,,skip,bonding curve only 41.75%
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,cutecat,AQc26wdxPKY99n56dEf8qj7TBs3eSzgG6YDAibcXpump,soltracker,4.484,87.54,5895,no,,,skip,no DEX Screener price yet
+2026-12-13T19:40:35Z,2026-12-13T19:40:22Z,Network,HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump,soltracker,3.694,79.64,8173,no,8.173e-06,0,skip,"market cap $8,173 outside range"
