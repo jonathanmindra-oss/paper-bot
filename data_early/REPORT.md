@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-13 05:05 UTC. Fake money only.
+Updated 2026-12-13 05:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $32.21 (-67.8%) = cash $30.04 + open coins $2.17 (started $100.00)
+- Account value: $33.00 (-67.0%) = cash $30.04 + open coins $2.96 (started $100.00)
 - Closed trades: 163 | wins 42 | open 1
 - Profit: -$67.96 | average win +$4.62 | average loss -$2.16
 - Profit without the single best trade: -$80.60
@@ -12,7 +12,7 @@ Updated 2026-12-13 05:05 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| Floor | 12-13 02:40 | $2.00 | +9% |
+| Floor | 12-13 02:40 | $2.00 | +49% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
