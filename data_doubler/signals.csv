@@ -6427,3 +6427,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T00:30:36Z,2026-12-13T00:30:26Z,STUART,62aeaPuMWy7qzrZDsDU3bmE1fm47XQymhgbyA7f5pump,jup_trend,5.54,,35547,yes,,,skip,already graduated
 2026-12-13T00:30:36Z,2026-12-13T00:30:26Z,BIDEN2028,6WCJ1ePVb5tkAppnDQ3DpE8FjYdYbGrqUXyGdEcUeb4o,jup_trend,22.36,,17415,yes,,,skip,already graduated
 2026-12-13T00:35:30Z,2026-12-13T00:35:20Z,NERVOUS,CBemTjqFRoAW7LQRq8V2ckvcjfzY8j7Efgfxdfcapump,jup_trend,14.51,,19073,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,TRIBUTES,GsJ8AkpNQqbZWZvvnLrmrL9TA8F6QE6pxJC47MCHpump,soltracker,20.84,68.66,6902,no,,,skip,bonding curve only 68.66%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,SNOWSLIDE,QdgcEoDLDrVdFTxuZ1Tg1VwD3Uzkmzb8BNT5DMPpump,soltracker,1.512,62.99,3833,no,,,skip,bonding curve only 62.99%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,RCAT,4eSbfotdsEW6wbkewF8Cj37hDtd3aiyEdT82PH7LZUrz,soltracker,48.08,57.39,4426,no,,,skip,bonding curve only 57.39%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,DEFI,4TJYBw9cqYUjBfkQyM97AKGNvvG95U8RyqUvoq26pump,soltracker,6.562,56.84,8806,no,,,skip,bonding curve only 56.84%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,LCATS,41FuPuiJDCaMehYU2vN11uiXq5LfcDnzadokJiLdpump,soltracker,23.51,53.54,4416,no,,,skip,bonding curve only 53.54%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,RETURN,ES4DZdgDKibi7RKNrDpqvzkyfJUf8q1LaKAK2aPfqRPp,soltracker,43.48,52.48,4112,no,,,skip,bonding curve only 52.48%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,TEMPO,2FZ2CXshyT255xN84DNsv2gCZBfmd8dHK1zZSJ3Tpump,soltracker,0.4287,51.1,3933,no,,,skip,bonding curve only 51.1%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,Stuart,9fHs9QZnRF18q8TGXnmserbGso3zUh6YPcJqErmHv8S2,soltracker,18.76,46.59,3735,no,,,skip,bonding curve only 46.59%
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,crack,G6ZV1R8CmvhY3oz38KLxckAccFtnbFMcmjNwbgJNpump,jup_trend,5.162,,70495,yes,,,skip,already graduated
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,hac,7hSJ6FjCTcyUWM5nLSqrYagTpHhYN7dCSNV1vwAFpump,soltracker,4.482,91.41,10422,no,1.042e-05,0,skip,"market cap $10,422 outside range"
+2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,NERVOUS,ANr1ChecSsWDZNobRDgfiVxeg8d3isWguAAQKvXTpump,soltracker,19.98,82.07,8334,no,8.333e-06,0,skip,"market cap $8,334 outside range"
