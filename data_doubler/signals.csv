@@ -6567,3 +6567,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T06:10:26Z,2026-12-13T06:10:18Z,DEGEN,8wNRCHvkA2TTxjkemFpZpjRjKVhwnaZujwG8iyqspump,soltracker,7.64,40.37,3259,no,,,skip,bonding curve only 40.37%
 2026-12-13T06:10:26Z,2026-12-13T06:10:18Z,fablemakers,FAmqa9a8wR22sTBzsrmgGahdoC9Vyc51myJnzJcEpump,soltracker,3.75,95.75,16195,no,1.619e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-13T06:40:22Z,2026-12-13T06:40:17Z,ZKOIN,6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump,jup_trend,73.51,,47546,yes,,,skip,already graduated
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,Trenchmas,3zy9nUyhbMqz8UKi3mFZzBHyGomqtRLgpameutRvpump,soltracker,13.59,70.83,7196,no,,,skip,bonding curve only 70.83%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,SQUAD,WtFq5byVbY6LMKznj7jXyZ4xchH2Vk9Gd6kmWqepump,soltracker,6.541,70.56,6675,no,,,skip,bonding curve only 70.56%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,Core,CnmSFB6brgTK1R7kBKkW7Nao8czHEn6evbi3UvmMpump,soltracker,10.41,69.75,6996,no,,,skip,bonding curve only 69.75%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,Nana,B85RaNFewTppwJVauf9KxFtgDmYrYTUjzUk9QS9qpump,soltracker,7.391,67.73,7165,no,,,skip,bonding curve only 67.73%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,VAULT,5z2vVHE7BnhVquqqGHvPba9GVrvpnBuLvmDv5bEupump,soltracker,5.208,66.33,5684,no,,,skip,bonding curve only 66.33%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,Ondo,4HHz9NKGUX6ExwgYuCKtSiTS9BVnYj1pdoTGDo9rpump,soltracker,7.374,60.2,5267,no,,,skip,bonding curve only 60.2%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,CALYPSO,GTa2DrMM6xMrq2dbHf3vNWqgCwyxZidJPqdNrHEzpump,soltracker,0.3414,55.23,4681,no,,,skip,bonding curve only 55.23%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,SEND,ENk5DskeJQzR9aEqRFbajVRAagtniPtonAVeFi7Upump,soltracker,0.7914,51.31,3469,no,,,skip,bonding curve only 51.31%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,zkcoin,CAd44qBQX7x84WcZ7KGmBU5Nj2PqPpqvUKYE3bzXpump,soltracker,1.408,44.39,4172,no,,,skip,bonding curve only 44.39%
+2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,VOLUMIZER,2GN5keSaMBYqbPdkhogjgvBJjzomakjKB7PQgfc4pump,soltracker,64.46,41.79,3400,no,,,skip,bonding curve only 41.79%
