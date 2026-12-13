@@ -6921,3 +6921,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T21:50:37Z,2026-12-13T21:50:24Z,PLAYERPAD,CAQ7YWBb7aHM3h6xV2ZQr1aQx4soxFkcass8B8fnpump,soltracker,5.677,75.36,7081,no,7.08e-06,0,skip,"market cap $7,081 outside range"
 2026-12-13T21:50:37Z,2026-12-13T21:50:24Z,PAIRCHY,Gvx2hKTLzKVUQRJNn2rM524HE4mJ2GXvLQpypYDWETCH,soltracker,2.294,73.02,10859,no,1.085e-05,0,skip,"market cap $10,859 outside range"
 2026-12-13T22:20:33Z,2026-12-13T22:20:22Z,FLOATER,6pjRwzGg2QS1VSf6Z4TQZwyMxUysrUajkRmbbQ89P6KG,jup_trend,6.623e+04,,12808,yes,,,skip,already graduated
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,Tredina,DXLDeiKCegZK3JC7p7Y9MUvtcXJPzBvN2eGkicWo9Dkf,soltracker,1435,71.96,5360,no,,,skip,bonding curve only 71.96%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,wuf,EFMCQGuT7uMLVjwDwUkUbeL7rTLZCLYmhk1UtjTUpump,soltracker,12.29,66.45,6560,no,,,skip,bonding curve only 66.45%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,XBOX,2TsLpVnFWAWnPt9XkoqqFomS6CSFPrsj3oXeeRdfpump,soltracker,4.121,64.84,6229,no,,,skip,bonding curve only 64.84%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,ZEREBLAST,85hiUG71tny6AWXdjmJRdcT3ZRFKBNQ12XE49QTbpump,soltracker,26.52,62.4,5056,no,,,skip,bonding curve only 62.4%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,NOCAP,4fEaX3jEVbkAhKeFGcQsdqazgm69jcoT7gNJ8Yatpump,soltracker,10.74,58.21,5930,no,,,skip,bonding curve only 58.21%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,RAIL,5NxvwjEVQRU892wN87yNL6bBpXYHtHN84ubwj8raraiL,soltracker,0.5372,58.08,4917,no,,,skip,bonding curve only 58.08%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,Mavuno,5ds1ciJ5TzQh7bq6CwnAyLpFgcNKiJzNpZuFgGZipump,soltracker,217.3,47.28,4258,no,,,skip,bonding curve only 47.28%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,DOMAINCOIN,HgrPzKgq6Eut5sMzLL35Vd5UEx9fBXmsWxE4Qm1NETCH,soltracker,6.654,46.4,4905,no,,,skip,bonding curve only 46.4%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,LUDDITES,DJ3pYRt6SnycGVSKHVbdjRFc6kCgzNc8Ynm9ji2ipump,soltracker,1.171,45.65,7091,no,,,skip,bonding curve only 45.65%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,ram,DWDYxJGeTkUGBoZ1fxzsPWBBSAKjFWQ2ZcUKMCdGpump,soltracker,10.64,43.82,6740,no,,,skip,bonding curve only 43.82%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,ATHENA,4CaXCrkgBYuRW3N3zVkho9nJNCthshiScwyya9mpYY9y,soltracker,28.27,40.88,4583,no,,,skip,bonding curve only 40.88%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,Luddites,GU2tQLijUfsFUkL7wrBETy8Veha8UZaYg2e99iGQpump,soltracker,0.7039,40.57,5074,no,,,skip,bonding curve only 40.57%
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,Susanito,F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump,soltracker,10.31,88.49,12189,no,1.218e-05,0,skip,"market cap $12,189 outside range"
+2026-12-13T22:25:33Z,2026-12-13T22:25:20Z,QTAP,8bK4c9ooWtCKjewTqu2jx947MiC9z1kb9YeHQEEhpump,soltracker,2.078,72.21,8699,no,8.698e-06,0,skip,"market cap $8,699 outside range"
