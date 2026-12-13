@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-13 03:20 UTC. Fake money only.
+Updated 2026-12-13 03:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $32.08 (-67.9%) = cash $30.04 + open coins $2.04 (started $100.00)
+- Account value: $31.83 (-68.2%) = cash $30.04 + open coins $1.79 (started $100.00)
 - Closed trades: 163 | wins 42 | open 1
 - Profit: -$67.96 | average win +$4.62 | average loss -$2.16
 - Profit without the single best trade: -$80.60
@@ -12,7 +12,7 @@ Updated 2026-12-13 03:20 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| Floor | 12-13 02:40 | $2.00 | +3% |
+| Floor | 12-13 02:40 | $2.00 | -10% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-13 03:20 UTC. Fake money only.
 | 12-12 23:30 | NWB | -$1.17 | stop loss (-56%) |
 | 12-13 02:35 | Bankpocalypse | -$1.09 | stop loss (-53%) |
 
-**Alert scorecard** (8176 FOMO alerts logged, 164 bought; 3072 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8177 FOMO alerts logged, 164 bought; 3072 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 3072 | -18% | -33% | +547% | -67% | -46% | -85% |
 | skip: only … top traders still holding | 2541 | -40% | -63% | -54% | -79% | -52% | -87% |
-| skip: top traders already selling | 2268 | -26% | -41% | -42% | -69% | -54% | -82% |
+| skip: top traders already selling | 2269 | -26% | -41% | -42% | -69% | -54% | -82% |
 | skip: coin is … min old | 1383 | -4% | -9% | -16% | -25% | -24% | -52% |
 | skip: market cap $… outside range | 738 | -4% | -1% | -10% | -6% | -19% | -17% |
 | skip: liquidity only $… | 413 | -25% | -100% | -46% | -100% | -48% | -100% |
