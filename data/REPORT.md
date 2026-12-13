@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-13 00:55 UTC. Fake money only.
+Updated 2026-12-13 01:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-13 00:55 UTC. Fake money only.
 | 12-10 00:50 | RUNES | -$3.85 | stop loss (-44%) |
 | 12-10 15:40 | LHASO | -$4.07 | stop loss (-52%) |
 
-**Alert scorecard** (3400 FOMO alerts logged, 15 bought; 1905 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (3402 FOMO alerts logged, 15 bought; 1907 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 3125 | -17% | -16% | 30% | -24% | -17% |
-| 6 hours | 3093 | -29% | -36% | 23% | -53% | -29% |
-| 24 hours | 2926 | -33% | -60% | 16% | -70% | -33% |
+| 6 hours | 3095 | -29% | -36% | 23% | -53% | -29% |
+| 24 hours | 2929 | -33% | -60% | 16% | -70% | -33% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -42,12 +42,12 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Graduated | 2696 | -10% | -12% | 32% |
 | 1 hour | Still bonding | 426 | -58% | -100% | 15% |
 | 6 hours | Trending | 1333 | -26% | -34% | 22% |
-| 6 hours | Not trending | 1756 | -32% | -38% | 23% |
-| 6 hours | Graduated | 2668 | -24% | -30% | 25% |
+| 6 hours | Not trending | 1758 | -32% | -38% | 23% |
+| 6 hours | Graduated | 2670 | -24% | -30% | 25% |
 | 6 hours | Still bonding | 422 | -64% | -100% | 11% |
-| 24 hours | Trending | 1261 | -29% | -57% | 17% |
-| 24 hours | Not trending | 1661 | -37% | -62% | 16% |
-| 24 hours | Graduated | 2520 | -30% | -55% | 18% |
+| 24 hours | Trending | 1262 | -29% | -57% | 17% |
+| 24 hours | Not trending | 1663 | -37% | -62% | 16% |
+| 24 hours | Graduated | 2523 | -30% | -55% | 18% |
 | 24 hours | Still bonding | 403 | -55% | -100% | 9% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -57,17 +57,17 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Copycat | 775 | -4% | -12% | 34% |
 | 1 hour | Not copycat | 2350 | -21% | -18% | 29% |
 | 6 hours | Copycat | 770 | -22% | -32% | 22% |
-| 6 hours | Not copycat | 2323 | -32% | -39% | 23% |
-| 24 hours | Copycat | 747 | -32% | -58% | 11% |
-| 24 hours | Not copycat | 2179 | -34% | -61% | 18% |
+| 6 hours | Not copycat | 2325 | -32% | -39% | 23% |
+| 24 hours | Copycat | 748 | -32% | -58% | 11% |
+| 24 hours | Not copycat | 2181 | -34% | -61% | 18% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 1905 | -10% | -13% | -21% | -34% | -41% | -66% |
-| skip: top traders already selling | 840 | -21% | -29% | -41% | -61% | -51% | -78% |
-| skip: only … top traders still holding | 775 | -32% | -42% | -41% | -67% | -42% | -81% |
+| skip: under … FOMO traders | 1907 | -10% | -13% | -21% | -34% | -41% | -66% |
+| skip: top traders already selling | 841 | -21% | -29% | -41% | -61% | -51% | -78% |
+| skip: only … top traders still holding | 776 | -32% | -42% | -41% | -67% | -42% | -81% |
 | skip: coin is … min old | 566 | -2% | -6% | -9% | -16% | -14% | -46% |
 | skip: liquidity only $… | 539 | -19% | -37% | -39% | -59% | -32% | -72% |
 | skip: market cap $… outside range | 414 | -2% | -1% | -5% | -3% | -16% | -12% |
