@@ -6578,3 +6578,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,zkcoin,CAd44qBQX7x84WcZ7KGmBU5Nj2PqPpqvUKYE3bzXpump,soltracker,1.408,44.39,4172,no,,,skip,bonding curve only 44.39%
 2026-12-13T06:45:35Z,2026-12-13T06:45:22Z,VOLUMIZER,2GN5keSaMBYqbPdkhogjgvBJjzomakjKB7PQgfc4pump,soltracker,64.46,41.79,3400,no,,,skip,bonding curve only 41.79%
 2026-12-13T06:50:35Z,2026-12-13T06:50:25Z,ai18z,eKJLLykfh1ZMAA9NuqLAiyhYH2ki5npWLXro2tYd18z,jup_trend,1941,,34370,yes,,,skip,already graduated
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,ZKOIN,5cTMz9DNF9374trCT1ctN1zAvYN4e8eRXUG6iCsXpump,soltracker,12.63,69.69,7180,no,,,skip,bonding curve only 69.69%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,TOTEM,9FLFcffDLfCo5hTSGh1P9rdq9JCg8MShvqneuwcKpump,soltracker,2.594,63.1,6119,no,,,skip,bonding curve only 63.1%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,Ondo,Av94u5D1mqfhyYMZKJTzPCXUhCZXovHjbEuEHFyXpump,soltracker,3.078,59.28,5147,no,,,skip,bonding curve only 59.28%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,ZKCOIN,Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump,soltracker,10.26,58.02,4810,no,,,skip,bonding curve only 58.02%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,qLock,9hhfyp1g3MSL6Lq5WMcLTNftDn4JdDS3cVJvy9Ripump,soltracker,1.111,47.07,3799,no,,,skip,bonding curve only 47.07%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,PQC,4xDSjhLBY4xJPuY3hJTz3hVZRApBj9E13YKqp1m6pump,soltracker,144.8,43.77,3528,no,,,skip,bonding curve only 43.77%
+2026-12-13T07:15:40Z,2026-12-13T07:15:27Z,ZKOIN,3fDRdUuRXRArzQN56yRRpvWjWmubxXWbUnVf7PvRpump,soltracker,1.101,85.94,4232,no,4.232e-06,0,skip,"market cap $4,232 outside range"
