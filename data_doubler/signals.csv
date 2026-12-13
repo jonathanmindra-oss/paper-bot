@@ -6514,3 +6514,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T03:25:23Z,2026-12-13T03:25:18Z,Started,t9bFJnG9QvzYUomRuef8239ezZczLteb4fUQ4B3pump,jup_trend,9.454e+05,,14219,yes,,,skip,already graduated
 2026-12-13T03:30:36Z,2026-12-13T03:30:26Z,TB,7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump,jup_trend,2.859,,13818,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-13T03:45:24Z,2026-12-13T03:45:18Z,WCR,7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump,jup_trend,13.54,,15480,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,BLOX,6nnv2Q6d5P3J4GLS74JW7r3CoA939w2qgMZZSyGCbLox,soltracker,2.317,71.32,7161,no,,,skip,bonding curve only 71.32%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,KIT,3xFQfjmLNV7T1ogTsc6Z5GsZbJb6MEqpjqyME4xEhKzV,soltracker,22.53,65.24,6077,no,,,skip,bonding curve only 65.24%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,WSOP,2qs7YcBemJhRdyP4rLTkXPoT3va4kAqTnDHM34j7pump,soltracker,0.7167,59.83,5118,no,,,skip,bonding curve only 59.83%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,MetaMask,G6CjH5xvtocqMpXxakdMV8Md3WgBJt97NdcXELYmArAs,soltracker,4.15,59.44,5125,no,,,skip,bonding curve only 59.44%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,q-chain,7yU34rL4fbgkGcjPdWbUoCEwSg6zEzRGt1bxzRYopump,soltracker,1.2,48.52,3651,no,,,skip,bonding curve only 48.52%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,tit,M43wufCcyHBUDccqvwiz6SbxCP7hdABXk1H7KxBpump,soltracker,39.05,47.14,3758,no,,,skip,bonding curve only 47.14%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,motioncat,FzEdfsKLuzZQQsoz3Y7JEu6ufKqkGQEtJVHfrxNmRRZu,soltracker,1.85,42.8,3669,no,,,skip,bonding curve only 42.8%
+2026-12-13T03:50:34Z,2026-12-13T03:50:21Z,dorse,FpoJhR89FFLCsN97cEhFiCjVm75syARbRAXPABEypump,soltracker,8.19,93.32,17358,no,1.735e-05,0,skip,bet $0.08 is under the $2 minimum buy
