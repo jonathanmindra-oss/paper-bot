@@ -6647,3 +6647,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T10:30:30Z,2026-12-13T10:30:22Z,Omochi,FmL67JP219UfidvRAREGq91XVRvxd7sAnznoHbdbpump,soltracker,4.393,43.28,3914,no,,,skip,bonding curve only 43.28%
 2026-12-13T10:30:30Z,2026-12-13T10:30:22Z,PRINTER,5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump,jup_trend,22.76,,43793,yes,,,skip,already graduated
 2026-12-13T10:30:30Z,2026-12-13T10:30:22Z,AMC,4vLATMF9YxCrrcGqhV3s43NHjC25zCEt9cyCXEeMpump,soltracker,16.78,77.34,11781,no,1.178e-05,0,skip,"market cap $11,781 outside range"
+2026-12-13T10:40:27Z,2026-12-13T10:40:21Z,LAURA,HBHtKacqVeVBdanKggya158o49dwbktqosq9ezEhpump,jup_trend,8749,,9950,yes,,,skip,already graduated
