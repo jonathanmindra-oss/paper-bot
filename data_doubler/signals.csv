@@ -6732,3 +6732,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T14:50:37Z,2026-12-13T14:50:25Z,Envision,op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump,soltracker,11.05,85.09,10384,no,1.038e-05,0,skip,"market cap $10,384 outside range"
 2026-12-13T15:10:30Z,2026-12-13T15:10:20Z,deFLOP,krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop,jup_trend,1296,,40760,yes,,,skip,already graduated
 2026-12-13T15:15:32Z,2026-12-13T15:15:22Z,GARDEN,Grdn7iUTpmKmhaGRtvDf4sJzccE3Xg54R5HMFpbnmeta,jup_trend,1.145e+04,,398126,yes,,,skip,already graduated
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,Trencher,3WJ6CpNTfMvVrMMYQqpAv89TXQpSMhxRbkuUGteDpump,soltracker,3.431,61.43,9537,no,,,skip,bonding curve only 61.43%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,oof,AxjES3Yv3CotH5BdK1HAQZCe7uGPPyUVnFZXM2Vepump,soltracker,0.4645,61.24,5779,no,,,skip,bonding curve only 61.24%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,momentum,7CHyWTUgyvmh52ePJAnWVKXurNFUxm34uxX7P3uGpump,soltracker,7.931,59.45,5214,no,,,skip,bonding curve only 59.45%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,Starknet,ymgGfuh5VRURVamuBjQioGP1v1AGEBckMZuvPCppump,soltracker,31.7,52.76,4336,no,,,skip,bonding curve only 52.76%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,SMFWORKS,EqaMnxodnAeuyQ7pdbDGBv52dStnKtTSDWiFsUyFpump,soltracker,20.57,52.64,4399,no,,,skip,bonding curve only 52.64%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,Ondo,EnuZshLkPv76xcj7K2B3ZrZP35h4zhjNTPa6XGqxpump,soltracker,17.22,51.46,4195,no,,,skip,bonding curve only 51.46%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,python,BA6rz9mD8EA21tuMRAmVu7d25NcauUGBFE4rWCNs9jjn,soltracker,4.047,50.92,5508,no,,,skip,bonding curve only 50.92%
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,MetaMask,J8BhMr5kWTMgiSKU7B95Hm9NPYHShHF7sMaq54i7hANx,soltracker,15.39,94.2,17472,no,1.747e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,TwoVids,Hrr8n3FGLrkeu6eB3uGR7r2x1A1TK1e4obutW5tKpump,soltracker,4.219,90.75,14778,no,1.477e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,TWOVIDS,FXYvgHhqe1Qseir3pR8pEad6qPD6nX9EXA6kvsCNpump,soltracker,5.853,84.64,9865,no,9.865e-06,0,skip,"market cap $9,865 outside range"
+2026-12-13T15:25:30Z,2026-12-13T15:25:17Z,PuPPy,4mDDiEMM54jnGEVYSNwXpQAWSukFU9djKAvZQ8Jbpump,soltracker,1.436,81.35,7883,no,7.883e-06,0,skip,"market cap $7,883 outside range"
