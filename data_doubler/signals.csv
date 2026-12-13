@@ -6439,3 +6439,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,hac,7hSJ6FjCTcyUWM5nLSqrYagTpHhYN7dCSNV1vwAFpump,soltracker,4.482,91.41,10422,no,1.042e-05,0,skip,"market cap $10,422 outside range"
 2026-12-13T00:40:34Z,2026-12-13T00:40:21Z,NERVOUS,ANr1ChecSsWDZNobRDgfiVxeg8d3isWguAAQKvXTpump,soltracker,19.98,82.07,8334,no,8.333e-06,0,skip,"market cap $8,334 outside range"
 2026-12-13T00:45:33Z,2026-12-13T00:45:21Z,refund,2hnADNoQMEjPDCHn2MDYNrVofV5K5TGPLAxXgNXcpump,jup_trend,23.36,,45931,yes,,,skip,already graduated
+2026-12-13T00:50:32Z,2026-12-13T00:50:21Z,Ł,9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump,jup_trend,116.5,,801549,yes,,,skip,already graduated
+2026-12-13T00:50:32Z,2026-12-13T00:50:21Z,Bankpocalypse,G7UWByhU2TXoZXb54PyaqnziDWfT5MRGrzA4Yy8Wpump,jup_trend,1236,,40209,yes,,,skip,already graduated
