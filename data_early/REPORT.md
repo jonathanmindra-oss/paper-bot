@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-13 19:30 UTC. Fake money only.
+Updated 2026-12-13 19:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-13 19:30 UTC. Fake money only.
 | 12-13 14:20 | FUCKOFF | -$1.29 | stop loss (-64%) |
 | 12-13 13:50 | PUMEGLE | -$1.02 | stop loss (-50%) |
 
-**Alert scorecard** (8621 FOMO alerts logged, 169 bought; 3241 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8623 FOMO alerts logged, 169 bought; 3242 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,11 +65,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 3241 | -18% | -33% | +514% | -68% | -44% | -85% |
+| skip: under … FOMO traders | 3242 | -18% | -33% | +514% | -68% | -44% | -85% |
 | skip: only … top traders still holding | 2680 | -40% | -63% | -54% | -79% | -53% | -87% |
-| skip: top traders already selling | 2369 | -24% | -41% | -43% | -69% | -54% | -82% |
+| skip: top traders already selling | 2370 | -24% | -41% | -43% | -69% | -54% | -82% |
 | skip: coin is … min old | 1467 | -4% | -9% | -17% | -26% | -24% | -52% |
-| skip: market cap $… outside range | 770 | -4% | -1% | -10% | -6% | -20% | -18% |
+| skip: market cap $… outside range | 771 | -4% | -1% | -10% | -6% | -20% | -18% |
 | skip: liquidity only $… | 447 | -28% | -100% | -48% | -100% | -50% | -100% |
 | skip: no DEX Screener price yet | 312 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 303 | -22% | -6% | -24% | -10% | -30% | -34% |
