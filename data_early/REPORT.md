@@ -1,23 +1,21 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-13 13:45 UTC. Fake money only.
+Updated 2026-12-13 13:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $31.86 (-68.1%) = cash $27.28 + open coins $4.58 (started $100.00)
-- Closed trades: 167 | wins 43 | open 2
-- Profit: -$68.72 | average win +$4.57 | average loss -$2.14
-- Profit without the single best trade: -$81.36
-- How trades ended: stop loss 123, take profit 42, time limit 2
+- Account value: $31.25 (-68.8%) = cash $28.26 + open coins $2.99 (started $100.00)
+- Closed trades: 168 | wins 43 | open 1
+- Profit: -$69.74 | average win +$4.57 | average loss -$2.13
+- Profit without the single best trade: -$82.38
+- How trades ended: stop loss 124, take profit 42, time limit 2
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| FUCKOFF | 12-13 13:10 | $2.00 | +59% |
-| PUMEGLE | 12-13 13:35 | $2.00 | -29% |
+| FUCKOFF | 12-13 13:10 | $2.00 | +50% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-12 20:25 | BINARY | -$1.26 | stop loss (-55%) |
 | 12-12 19:45 | Reservoir | -$1.83 | stop loss (-80%) |
 | 12-12 22:55 | GAS | -$1.36 | stop loss (-61%) |
 | 12-12 22:35 | AUAI | -$0.98 | stop loss (-43%) |
@@ -27,8 +25,9 @@ Updated 2026-12-13 13:45 UTC. Fake money only.
 | 12-13 10:40 | Linda | -$0.87 | stop loss (-42%) |
 | 12-13 10:50 | BOUNCER | +$2.68 | take profit (+139%) |
 | 12-13 12:50 | STAY | -$1.73 | stop loss (-86%) |
+| 12-13 13:50 | PUMEGLE | -$1.02 | stop loss (-50%) |
 
-**Alert scorecard** (8399 FOMO alerts logged, 169 bought; 3153 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8402 FOMO alerts logged, 169 bought; 3153 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -71,10 +70,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 3153 | -18% | -33% | +520% | -68% | -44% | -85% |
-| skip: only … top traders still holding | 2606 | -41% | -64% | -54% | -79% | -52% | -86% |
+| skip: only … top traders still holding | 2608 | -41% | -64% | -54% | -79% | -52% | -86% |
 | skip: top traders already selling | 2320 | -25% | -41% | -43% | -69% | -54% | -82% |
 | skip: coin is … min old | 1418 | -4% | -9% | -17% | -26% | -23% | -51% |
-| skip: market cap $… outside range | 751 | -4% | -1% | -10% | -6% | -19% | -17% |
+| skip: market cap $… outside range | 752 | -4% | -1% | -10% | -6% | -19% | -17% |
 | skip: liquidity only $… | 435 | -26% | -100% | -47% | -100% | -49% | -100% |
 | skip: no DEX Screener price yet | 298 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 298 | -21% | -5% | -23% | -10% | -30% | -32% |
