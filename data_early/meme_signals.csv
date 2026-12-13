@@ -11113,8 +11113,8 @@ ev_a209e99eddb43922,2026-12-13T00:18:55Z,2026-12-13T00:20:17Z,buddy,CxZgXrHgTgTC
 ev_ce7008a2775d04ab,2026-12-13T00:19:18Z,2026-12-13T00:20:17Z,RAGEPROMPT,AShuGx4XeDNja4hKx3emdQoXD2PfrzPiMbhFHnmWpump,bystevenr hiddeonbundle,2,2,2962,170,0,,,,skip: no DEX Screener price yet,,,,yes,yes,346,yes
 ev_11030dee4f0989c3,2026-12-13T00:16:33Z,2026-12-13T00:20:17Z,CTO,Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d,,9,2,8394,7438,39223,4.849e-05,14533,48496,skip: under 1 FOMO traders,7.467e-06,,,yes,yes,8,no
 ev_237fd9ad97ca26b3,2026-12-13T00:22:31Z,2026-12-13T00:25:13Z,BANK,dStxTwP88eJNCD2BB3axCAFgpsUC9qjnXJ3CwdhEpT7,vvs000,2,2,1296,119,28670,2.714e-05,0,27142,skip: liquidity only $0,,,,no,no,,no
-ev_8e60a9462d7f261b,2026-12-13T00:19:01Z,2026-12-13T00:25:13Z,RETURN,DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9,,11,3,9226,6059,20015,3.055e-05,10293,30518,skip: under 1 FOMO traders,,,,no,yes,24,no
-ev_8c225a63cd643973,2026-12-13T00:20:46Z,2026-12-13T00:25:13Z,CTO,Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d,,9,2,8624,9438,60271,4.308e-05,12957,43087,skip: under 1 FOMO traders,,,,yes,yes,12,no
+ev_8e60a9462d7f261b,2026-12-13T00:19:01Z,2026-12-13T00:25:13Z,RETURN,DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9,,11,3,9226,6059,20015,3.055e-05,10293,30518,skip: under 1 FOMO traders,9.674e-05,,,no,yes,24,no
+ev_8c225a63cd643973,2026-12-13T00:20:46Z,2026-12-13T00:25:13Z,CTO,Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d,,9,2,8624,9438,60271,4.308e-05,12957,43087,skip: under 1 FOMO traders,6.253e-06,,,yes,yes,12,no
 ev_b443992816442544,2026-12-13T00:24:31Z,2026-12-13T00:30:21Z,METH,2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH,bystevenr BoredRichEgret,2,1,9736,5139,93795,8.287e-05,19835,82873,skip: only 1 top traders still holding,,,,yes,yes,1671,no
 ev_89dd9a1c190c5ce2,2026-12-13T00:25:55Z,2026-12-13T00:30:21Z,H1doUrYG,H1doUrYGTxSTYxezGsdV8yRbf1o731G5QTsTv2cgpump,hihi33,5,3,3390,1292,14842,1.716e-05,0,17169,skip: liquidity only $0,,,,no,no,,no
 ev_0e7a82ad38af7455,2026-12-13T00:26:41Z,2026-12-13T00:30:21Z,BIDEN2028,6WCJ1ePVb5tkAppnDQ3DpE8FjYdYbGrqUXyGdEcUeb4o,RedCorvette,6,2,1873,1141,25846,1.85e-05,7697,18507,skip: top traders already selling,,,,yes,yes,-1,no
@@ -11166,3 +11166,5 @@ ev_a9382359dd0416e2,2026-12-13T01:09:35Z,2026-12-13T01:15:17Z,Krillion,8V62jmYaD
 ev_35221fce9d5bd6a1,2026-12-13T01:13:10Z,2026-12-13T01:15:17Z,BTC,Ej44cAsoCKT7jRuHakBG41zmGh895d1f1X3pPZhyTxh7,tontheneko,2,1,1157,457,0,,,,skip: only 1 top traders still holding,,,,no,no,,no
 ev_0890bca51a961b9a,2026-12-13T01:13:38Z,2026-12-13T01:15:17Z,BTC,2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk,tontheneko,2,0,2662,1948,0,,,,skip: only 0 top traders still holding,,,,no,yes,-0,yes
 ev_e0a4abbf32eaa579,2026-12-13T01:16:11Z,2026-12-13T01:20:18Z,Krillion,8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs,alterig,2,2,1700,164,83293,8.559e-05,19472,85599,skip: coin is 428 min old,,,,no,yes,424,yes
+ev_34090e756a313926,2026-12-13T01:19:39Z,2026-12-13T01:25:15Z,Stuart,BzGUSrybDznh77HVbfUNfqZbD4PzafGZ44VbzbbPpump,sash_solami,2,2,551,283,4308,4.536e-06,0,4537,skip: top traders already selling,,,,no,no,,no
+ev_5ef74ad8680154a3,2026-12-13T01:21:13Z,2026-12-13T01:25:15Z,CONCENTRIC,AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump,Kaaox remusofmars,4,2,8232,7808,138480,0.0001324,25121,132238,skip: top traders already selling,,,,no,yes,218,yes
