@@ -7401,3 +7401,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T18:25:33Z,2026-12-14T18:25:20Z,DORAL G20,Ag4aHcW44W4gNFtyT8kKQhDH4vnZLYq7hAfAuF25pump,soltracker,15.93,96.3,19097,no,1.909e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T18:25:33Z,2026-12-14T18:25:20Z,Inscrybe,CePvqPXPxBfJfd9SApopVzW86AAovLE4ANUwJtotpump,soltracker,5.828,86.78,11460,no,1.145e-05,0,skip,"market cap $11,460 outside range"
 2026-12-14T18:40:31Z,2026-12-14T18:40:21Z,ZZZZ,9AbbcnExvyN9GT7pzhxKbx77ZDn3CEsfxKu3hjXHETCH,jup_trend,9.016,,32124,yes,,,skip,already graduated
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,Adele,AMweygLGshff6dqdhXXbUcZCqBjQD9Z4vm1nMPQ4oXrF,soltracker,137.5,75.44,8153,no,,,skip,coin is 137 min old
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,SATOSHI,ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH,soltracker,4.131,66.74,12108,no,,,skip,bonding curve only 66.74%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,STACKY,6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump,soltracker,13.09,57.04,4797,no,,,skip,bonding curve only 57.04%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,Tama,81CG2cfBtSM1nvVZC3WuCncSbcSVnWAiu7xZC2rei8gN,soltracker,17.04,52.79,4217,no,,,skip,bonding curve only 52.79%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,SMY,CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq,soltracker,15.14,52.57,8189,no,,,skip,bonding curve only 52.57%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,NOTFORSCALE,2L8rTh9rcEJihwWwx68GuvUEFjrLr1AajCHP4GnPpump,soltracker,76.58,49.81,4028,no,,,skip,bonding curve only 49.81%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,SKYLINE,CEmg37xhbbkECFUCVPwRSrHxDfrzaUYBawgHuGR7pump,soltracker,110.3,46.15,3706,no,,,skip,bonding curve only 46.15%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,QUICK,DiDc4oHRAczDqwTSh61MAURf9GLPJTVB82fhaRC1pump,soltracker,17.09,41.45,3273,no,,,skip,bonding curve only 41.45%
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,NOAH,3PfMhyS8MNMMzk79WWvrj8bkeZtt9npAKHPn3rqZrxWr,jup_trend,16.46,,33394,yes,,,skip,already graduated
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,HOMELESS,r86FxNyR9KY1Cry7XEw2ZUAQHZpRDpg3GGd7h5Npump,soltracker,7.571,82.05,8839,no,8.838e-06,0,skip,"market cap $8,839 outside range"
+2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,Glorp,CnuJX4ZsMvyXeQ8epjBWZoTSjqbPEmf5gTBN3ZbApump,soltracker,16.82,74.56,9121,no,9.121e-06,0,skip,"market cap $9,121 outside range"
