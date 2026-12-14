@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-14 23:05 UTC. Fake money only.
+Updated 2026-12-14 23:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-14 23:05 UTC. Fake money only.
 | 12-14 18:55 | CBK | -$1.73 | stop loss (-66%) |
 | 12-14 21:55 | PQC | -$1.88 | stop loss (-75%) |
 
-**Alert scorecard** (9757 FOMO alerts logged, 189 bought; 3633 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (9761 FOMO alerts logged, 189 bought; 3635 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,13 +65,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 3633 | -19% | -31% | +456% | -67% | -44% | -84% |
-| skip: only … top traders still holding | 2938 | -42% | -65% | -52% | -80% | -52% | -86% |
-| skip: top traders already selling | 2713 | -25% | -41% | -43% | -69% | +1323% | -82% |
-| skip: coin is … min old | 1669 | -4% | -9% | -16% | -26% | -26% | -53% |
+| skip: under … FOMO traders | 3635 | -19% | -31% | +456% | -67% | -44% | -84% |
+| skip: only … top traders still holding | 2939 | -42% | -65% | -52% | -80% | -52% | -86% |
+| skip: top traders already selling | 2714 | -25% | -41% | -43% | -69% | +1323% | -82% |
+| skip: coin is … min old | 1670 | -4% | -9% | -16% | -26% | -26% | -53% |
 | skip: market cap $… outside range | 871 | -4% | -1% | -9% | -5% | -12% | -17% |
 | skip: liquidity only $… | 504 | -33% | -100% | -53% | -100% | -53% | -100% |
-| skip: no DEX Screener price yet | 419 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 420 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 338 | -21% | -6% | -22% | -10% | -30% | -32% |
 | skip: already holding it | 68 | +13% | -32% | -49% | -72% | -6% | -89% |
 | skip: already up …% since the alert | 20 | -12% | -44% | -75% | -84% | -90% | -94% |
