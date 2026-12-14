@@ -7132,3 +7132,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T07:00:38Z,2026-12-14T07:00:31Z,SPCX6900,4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump,soltracker,19.85,87.5,14782,no,1.478e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T07:00:38Z,2026-12-14T07:00:31Z,ATH,E75inko1p5vFpc2iQLrwRryRNm5qy5FiVx395uQrpump,soltracker,10.43,74.16,7425,no,7.424e-06,0,skip,"market cap $7,425 outside range"
 2026-12-14T07:30:36Z,2026-12-14T07:30:26Z,FEELESS,7HaEjhEbuwvtFmXMQCPAFzUDztnGkRkA3GLpapTYf2Ti,jup_trend,2959,,118249,yes,,,skip,already graduated
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,YiQun,CKc41iQARGGiEENrpzK3jNGYHwzduwPaAS3wa53Yp6KT,soltracker,4.181,60.56,4439,no,,,skip,bonding curve only 60.56%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,PACTX,4haqnsB5EcdwzzMSETN1pvpXJcTakn21sUcNXGbcpump,soltracker,4.264,56.9,5467,no,,,skip,bonding curve only 56.9%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,BRG,A2DedTcbYHdkHmKtKyQPcxhvnnwjEGBEMTsSEyEBpump,soltracker,1189,52.03,4336,no,,,skip,bonding curve only 52.03%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,nullp0int,HirHXGoevZheY989BuHzkKyZuxsjy5cu4a6PF2Jspump,soltracker,1.598,45.59,4207,no,,,skip,bonding curve only 45.59%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,コユリ,M5KiRQjje4boJFZT3hwybeymdKbgibEtc7zVAwLpump,soltracker,80.06,44.85,2426,no,,,skip,bonding curve only 44.85%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,TetsuoPad,GrvE73eNQcaHUkR8FdbT7zQ698Mkmc6srBKRVGMYpump,soltracker,11.15,42.27,3350,no,,,skip,bonding curve only 42.27%
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,monkey,8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump,soltracker,13.72,93.29,15244,no,1.524e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,NostrFace,GAuLs9ZYkCRv9rJ6y4aASqNdKXtAaVX1NWuASEFQpump,soltracker,15.95,77.36,6172,no,6.171e-06,0,skip,"market cap $6,172 outside range"
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,AVA,5PHg7DwwyPgMc4x8kWnvfLmyy5RFDY1DBDMzqQVMQG1D,soltracker,16.37,73.81,7760,no,7.76e-06,0,skip,"market cap $7,760 outside range"
+2026-12-14T07:35:31Z,2026-12-14T07:35:18Z,CHIRIN,23rtEWUZyHLwCx1esdqrYrQw6H1vQr6j28CV61inpump,soltracker,16.95,72.41,7475,no,7.475e-06,0,skip,"market cap $7,475 outside range"
