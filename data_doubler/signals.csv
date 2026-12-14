@@ -7400,3 +7400,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T18:25:33Z,2026-12-14T18:25:20Z,cock,7QWUKRLjdd8dagr6TbCh2s3E1XCvXKsx1g3EPgjGpump,jup_trend,6.975,,47599,yes,,,skip,already graduated
 2026-12-14T18:25:33Z,2026-12-14T18:25:20Z,DORAL G20,Ag4aHcW44W4gNFtyT8kKQhDH4vnZLYq7hAfAuF25pump,soltracker,15.93,96.3,19097,no,1.909e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T18:25:33Z,2026-12-14T18:25:20Z,Inscrybe,CePvqPXPxBfJfd9SApopVzW86AAovLE4ANUwJtotpump,soltracker,5.828,86.78,11460,no,1.145e-05,0,skip,"market cap $11,460 outside range"
+2026-12-14T18:40:31Z,2026-12-14T18:40:21Z,ZZZZ,9AbbcnExvyN9GT7pzhxKbx77ZDn3CEsfxKu3hjXHETCH,jup_trend,9.016,,32124,yes,,,skip,already graduated
