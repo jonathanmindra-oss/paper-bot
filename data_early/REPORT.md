@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-14 12:05 UTC. Fake money only.
+Updated 2026-12-14 12:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-14 12:05 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 8408 | -23% | -30% | 26% | +11% | -24% |
 | 6 hours | 8250 | -37% | -56% | 19% | -32% | -37% |
-| 24 hours | 7570 | -43% | -75% | 13% | -22% | -43% |
+| 24 hours | 7572 | -43% | -75% | 13% | -22% | -43% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -46,8 +46,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Graduated | 6324 | -28% | -41% | 22% |
 | 6 hours | Still bonding | 1922 | -64% | -100% | 8% |
 | 24 hours | Trending | 3018 | -38% | -69% | 14% |
-| 24 hours | Not trending | 4548 | -46% | -79% | 12% |
-| 24 hours | Graduated | 5905 | -35% | -65% | 15% |
+| 24 hours | Not trending | 4550 | -46% | -79% | 12% |
+| 24 hours | Graduated | 5907 | -35% | -65% | 15% |
 | 24 hours | Still bonding | 1661 | -70% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,7 +59,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 2919 | -27% | -41% | 23% |
 | 6 hours | Not copycat | 5331 | -42% | -66% | 17% |
 | 24 hours | Copycat | 2713 | -31% | -70% | 12% |
-| 24 hours | Not copycat | 4857 | -49% | -78% | 14% |
+| 24 hours | Not copycat | 4859 | -49% | -78% | 14% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
