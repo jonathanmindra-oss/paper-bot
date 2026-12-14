@@ -7322,3 +7322,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Meatbag,HkJBStfS44XoV9sioAGNvR24J3T8UJcfySpARpq7B5wN,soltracker,7.772,40.24,6204,no,,,skip,bonding curve only 40.24%
 2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Bobcoin,BG9JzUixbVqwBgtgTWtdDaJgK1wUTnCESZkHskLbZjNg,jup_trend,1.194e+05,,8926,yes,,,skip,already graduated
 2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,course,GYYZYJ9uJXvyx2P7gaEQSxmSrBBhexVdDjFbRNDUpump,soltracker,1.24,78.01,5825,no,5.824e-06,0,skip,"market cap $5,825 outside range"
+2026-12-14T16:20:32Z,2026-12-14T16:20:27Z,Node²,CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node,jup_trend,82.07,,28386,yes,,,skip,already graduated
