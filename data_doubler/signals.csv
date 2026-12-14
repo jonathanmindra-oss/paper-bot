@@ -7412,3 +7412,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,NOAH,3PfMhyS8MNMMzk79WWvrj8bkeZtt9npAKHPn3rqZrxWr,jup_trend,16.46,,33394,yes,,,skip,already graduated
 2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,HOMELESS,r86FxNyR9KY1Cry7XEw2ZUAQHZpRDpg3GGd7h5Npump,soltracker,7.571,82.05,8839,no,8.838e-06,0,skip,"market cap $8,839 outside range"
 2026-12-14T18:55:30Z,2026-12-14T18:55:21Z,Glorp,CnuJX4ZsMvyXeQ8epjBWZoTSjqbPEmf5gTBN3ZbApump,soltracker,16.82,74.56,9121,no,9.121e-06,0,skip,"market cap $9,121 outside range"
+2026-12-14T19:00:41Z,2026-12-14T19:00:30Z,BOX,CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc,jup_trend,104.6,,210279,yes,,,skip,already graduated
