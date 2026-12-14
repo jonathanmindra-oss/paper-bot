@@ -7201,3 +7201,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,QLK,6NXFcNqVMKoLEMH8Wxu6Z4mQPKt3dxa8rcjeB1PUpump,soltracker,5.787,41.07,3715,no,,,skip,bonding curve only 41.07%
 2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,Sophie,2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump,soltracker,9.427,89.69,14742,no,1.474e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,BOWIE,2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump,soltracker,14.69,74.45,7866,no,7.865e-06,0,skip,"market cap $7,866 outside range"
+2026-12-14T10:40:25Z,2026-12-14T10:40:19Z,POPVAX,7TmeeJxBF3PFsbgzuy23XpWJzQsqVXjvgLTb8S2zpump,jup_trend,4.662e+04,,4659,yes,,,skip,already graduated
