@@ -7221,3 +7221,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T11:15:42Z,2026-12-14T11:15:29Z,LIQBALL,CqXDG9P62cDuff3ajzZvUfnvSUXUYsRxysdLLScepump,soltracker,2.325,48.59,3814,no,,,skip,bonding curve only 48.59%
 2026-12-14T11:15:42Z,2026-12-14T11:15:29Z,SI,HTjZGtCoSZSyVvHM8tcMnraFug2ExPqqba3DH7tFpump,soltracker,49.33,41.11,3331,no,,,skip,bonding curve only 41.11%
 2026-12-14T11:15:42Z,2026-12-14T11:15:29Z,Nova,CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump,soltracker,12.37,77.92,8755,no,8.754e-06,0,skip,"market cap $8,755 outside range"
+2026-12-14T11:30:28Z,2026-12-14T11:30:22Z,IRYNA,2LsescRjhcxoUwEQLpcsd3Gh6AHUyqEHANDakkoSpump,jup_trend,6.682e+05,,28578,yes,,,skip,already graduated
