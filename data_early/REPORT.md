@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-14 20:50 UTC. Fake money only.
+Updated 2026-12-14 20:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-14 20:50 UTC. Fake money only.
 | 12-14 17:20 | OCAT | +$6.41 | take profit (+297%) |
 | 12-14 18:55 | CBK | -$1.73 | stop loss (-66%) |
 
-**Alert scorecard** (9673 FOMO alerts logged, 188 bought; 3597 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (9678 FOMO alerts logged, 188 bought; 3597 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 8661 | -23% | -30% | 26% | +11% | -24% |
-| 6 hours | 8489 | -37% | -56% | 19% | -33% | -37% |
+| 1 hour | 8664 | -23% | -30% | 26% | +11% | -24% |
+| 6 hours | 8496 | -37% | -56% | 19% | -33% | -37% |
 | 24 hours | 7870 | +354% | -74% | 13% | -24% | +362% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -38,12 +38,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 3390 | -14% | -19% | 29% |
-| 1 hour | Not trending | 5262 | -29% | -41% | 23% |
-| 1 hour | Graduated | 6639 | -12% | -17% | 30% |
+| 1 hour | Not trending | 5265 | -29% | -41% | 23% |
+| 1 hour | Graduated | 6642 | -12% | -17% | 30% |
 | 1 hour | Still bonding | 2018 | -60% | -100% | 10% |
-| 6 hours | Trending | 3313 | -31% | -44% | 20% |
-| 6 hours | Not trending | 5172 | -41% | -65% | 18% |
-| 6 hours | Graduated | 6498 | -29% | -41% | 22% |
+| 6 hours | Trending | 3316 | -31% | -44% | 20% |
+| 6 hours | Not trending | 5176 | -41% | -65% | 18% |
+| 6 hours | Graduated | 6505 | -29% | -41% | 22% |
 | 6 hours | Still bonding | 1987 | -65% | -100% | 8% |
 | 24 hours | Trending | 3136 | -38% | -69% | 14% |
 | 24 hours | Not trending | 4730 | +614% | -78% | 13% |
@@ -55,9 +55,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 3042 | -12% | -17% | 31% |
-| 1 hour | Not copycat | 5619 | -30% | -40% | 23% |
-| 6 hours | Copycat | 2998 | -28% | -42% | 22% |
-| 6 hours | Not copycat | 5491 | -42% | -66% | 17% |
+| 1 hour | Not copycat | 5622 | -30% | -40% | 23% |
+| 6 hours | Copycat | 3001 | -28% | -42% | 22% |
+| 6 hours | Not copycat | 5495 | -42% | -66% | 17% |
 | 24 hours | Copycat | 2791 | -31% | -69% | 12% |
 | 24 hours | Not copycat | 5079 | +565% | -78% | 14% |
 
@@ -67,11 +67,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 3597 | -18% | -31% | +465% | -67% | -44% | -85% |
 | skip: only … top traders still holding | 2926 | -42% | -65% | -52% | -80% | -52% | -86% |
-| skip: top traders already selling | 2701 | -25% | -41% | -43% | -69% | +1352% | -82% |
-| skip: coin is … min old | 1643 | -4% | -9% | -16% | -26% | -26% | -53% |
+| skip: top traders already selling | 2702 | -25% | -41% | -43% | -69% | +1352% | -82% |
+| skip: coin is … min old | 1644 | -4% | -9% | -16% | -26% | -26% | -53% |
 | skip: market cap $… outside range | 858 | -4% | -1% | -10% | -6% | -12% | -17% |
 | skip: liquidity only $… | 503 | -34% | -100% | -53% | -100% | -52% | -100% |
-| skip: no DEX Screener price yet | 403 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 406 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 335 | -21% | -6% | -22% | -9% | -31% | -33% |
 | skip: already holding it | 68 | +13% | -32% | -48% | -71% | -6% | -89% |
 | skip: already up …% since the alert | 20 | -12% | -44% | -75% | -84% | -90% | -94% |
