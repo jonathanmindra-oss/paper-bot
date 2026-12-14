@@ -7435,3 +7435,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T19:25:33Z,2026-12-14T19:25:21Z,ML-DSA-44,4DBnCLrayKhe5Kb3H5cLMiVj1P4qe8JTRPjjgWqBpump,soltracker,13.6,81.92,10616,no,1.061e-05,0,skip,"market cap $10,616 outside range"
 2026-12-14T19:30:36Z,2026-12-14T19:30:25Z,RSGold,5hYhzJkHTuYfVu3wM3wbu9cDbpUJVsEPPS4BZ7RPipS6,jup_trend,42.74,,24777,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-14T19:40:32Z,2026-12-14T19:40:22Z,crack,98mKMwjutQqiyUqjLQd5MWCXwfPoWfnjhsUs2tkupump,jup_trend,8.213,,31954,yes,,,skip,already graduated
+2026-12-14T19:55:30Z,2026-12-14T19:55:20Z,Cooperinu,4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump,jup_trend,9.005,,62847,yes,,,skip,already graduated
