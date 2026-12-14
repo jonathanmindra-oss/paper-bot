@@ -7222,3 +7222,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T11:15:42Z,2026-12-14T11:15:29Z,SI,HTjZGtCoSZSyVvHM8tcMnraFug2ExPqqba3DH7tFpump,soltracker,49.33,41.11,3331,no,,,skip,bonding curve only 41.11%
 2026-12-14T11:15:42Z,2026-12-14T11:15:29Z,Nova,CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump,soltracker,12.37,77.92,8755,no,8.754e-06,0,skip,"market cap $8,755 outside range"
 2026-12-14T11:30:28Z,2026-12-14T11:30:22Z,IRYNA,2LsescRjhcxoUwEQLpcsd3Gh6AHUyqEHANDakkoSpump,jup_trend,6.682e+05,,28578,yes,,,skip,already graduated
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,BLAZAR,CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump,soltracker,4.651,65.86,6061,no,,,skip,bonding curve only 65.86%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,zazu,75UScrmu54SnKHipbghPPxTA798SHiSTCdzjBkTD6b74,soltracker,1.334,56.01,5052,no,,,skip,bonding curve only 56.01%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,FOLIO,7MGeRbXFH2hDjtELVPJxGhwPnSk73g5PZUdWYscRpump,soltracker,0.6838,55.68,4608,no,,,skip,bonding curve only 55.68%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,FEEL,F3P2n3EVmxN1thgywMoXHDXJMRj81pNHgJdkDN8opump,soltracker,41.37,53.98,4340,no,,,skip,bonding curve only 53.98%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,N S,47bezfZdr87Ez1cMh5jgYdvoq9VGXKV2CDCmWm79pump,soltracker,29.95,50.37,4066,no,,,skip,bonding curve only 50.37%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,OpenGuy,FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump,soltracker,42.12,41.03,3106,no,,,skip,bonding curve only 41.03%
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,fomo,2axkjnJsmEwhJ9RCrF8BWgfW8Wtve4Dbm5z9poLYEmc4,soltracker,1.147,96.46,4474,no,4.474e-06,0,skip,"market cap $4,474 outside range"
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,ACT:C,4pnabaYC6izwBnFX3fEoMFF7rkPVWKj34mQc44Acpump,soltracker,3.047,94.52,20314,no,2.031e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-14T11:50:26Z,2026-12-14T11:50:18Z,HACKCOIN,CyMptEHw1iqbsTBaVS6cipAbNkeKQ5j15ZAq2bLWWtpE,soltracker,9.013,79.93,7499,no,7.498e-06,0,skip,"market cap $7,499 outside range"
