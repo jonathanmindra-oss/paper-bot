@@ -7311,3 +7311,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T15:45:35Z,2026-12-14T15:45:24Z,Steve,Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe,jup_trend,2493,,89374,yes,,,skip,already graduated
 2026-12-14T15:50:33Z,2026-12-14T15:50:22Z,BUNKER,G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump,jup_trend,0.8292,,14953,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-14T16:10:31Z,2026-12-14T16:10:21Z,Bobcoin,LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump,jup_trend,700.1,,12097,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Oracle,V64XJaJNNEobPdqqD7pGh9FkMouRYmtYH9Gdbdfpump,soltracker,44.39,68.37,7192,no,,,skip,bonding curve only 68.37%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,MALMI,J9reYTrByC99mFdq7GNfFANYMdBN888vRAUKWth1pump,soltracker,1.738,63.67,5749,no,,,skip,bonding curve only 63.67%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,TREZUR,ASJnwv72bMVFm569GRCnBQeQQcSuvmbRdnQ6z48xpump,soltracker,9.322,62.62,4236,no,,,skip,bonding curve only 62.62%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,PICO,28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump,soltracker,6.305,61.47,5263,no,,,skip,bonding curve only 61.47%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,HUH,FVGLQtpKrHjvt65T9mPo7CmE7D2zj12cprn1umEZJ5Cc,soltracker,79.44,60.4,5360,no,,,skip,bonding curve only 60.4%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,HUE,CvmxAAuaGrMNQboFMeHgyCenPHJhUxQkUfKx4PH4ouDd,soltracker,24.92,52.15,6978,no,,,skip,bonding curve only 52.15%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Anxiety,2XrTWyqWenuyWgBexp8ksPSZFHVxK1VcpLVkEy4Vpump,soltracker,6.722,46.54,3727,no,,,skip,bonding curve only 46.54%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,ASTRA,EwwovAPpc48cBfFaEfqvyqfktgHeVCUN5SJz27bhpump,soltracker,9.988,45.68,3671,no,,,skip,bonding curve only 45.68%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Meatbag,HkJBStfS44XoV9sioAGNvR24J3T8UJcfySpARpq7B5wN,soltracker,7.772,40.24,6204,no,,,skip,bonding curve only 40.24%
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,Bobcoin,BG9JzUixbVqwBgtgTWtdDaJgK1wUTnCESZkHskLbZjNg,jup_trend,1.194e+05,,8926,yes,,,skip,already graduated
+2026-12-14T16:15:39Z,2026-12-14T16:15:25Z,course,GYYZYJ9uJXvyx2P7gaEQSxmSrBBhexVdDjFbRNDUpump,soltracker,1.24,78.01,5825,no,5.824e-06,0,skip,"market cap $5,825 outside range"
