@@ -12187,3 +12187,10 @@ ev_82a50b08d3d5ac93,2026-12-14T00:21:20Z,2026-12-14T00:25:19Z,TWITCH,rbzFXtaoyZZ
 ev_c15186dd01e50c07,2026-12-14T00:21:29Z,2026-12-14T00:25:19Z,WOT,56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump,zoryvek,4,3,9230,8805,38157,3.739e-05,11807,37395,skip: top traders already selling,,,,no,no,,no
 ev_1d128995351d98e1,2026-12-14T00:22:29Z,2026-12-14T00:25:19Z,PSI,FztFzCJeEW3kn7TULSXyGSvHiyYBbBrmPWFqYzYBpump,Hisenberg_labs,3,1,852,521,4035,4.018e-06,0,4018,skip: only 1 top traders still holding,,,,no,no,,no
 ev_a9f764640830fdab,2026-12-14T00:22:18Z,2026-12-14T00:25:19Z,BROK,AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump,,4,2,3249,3671,24068,2.416e-05,11090,24124,skip: under 1 FOMO traders,,,,no,yes,232,yes
+ev_d7a7a4b722082c81,2026-12-14T00:23:12Z,2026-12-14T00:30:20Z,PSI,FztFzCJeEW3kn7TULSXyGSvHiyYBbBrmPWFqYzYBpump,Hisenberg_labs,3,1,858,759,2255,2.132e-06,0,2133,skip: only 1 top traders still holding,,,,no,no,,no
+ev_0cea9f94d317dec9,2026-12-14T00:23:30Z,2026-12-14T00:30:20Z,BCAT,AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH,ApBagz,2,1,595,135,0,,,,skip: only 1 top traders still holding,,,,yes,yes,200,no
+ev_82b56a69cbd979d5,2026-12-14T00:23:34Z,2026-12-14T00:30:20Z,BROK,AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump,us3rname,3,2,2171,798,29294,3.087e-05,12854,30817,skip: coin is 240 min old,,,,no,yes,233,yes
+ev_63bd0fd14ac250c4,2026-12-14T00:24:23Z,2026-12-14T00:30:20Z,REFLEX,2PwDyX5piSmw1vCzwbUDJYebGWN8DGqxFkQwh8xBQNzf,Hisenberg_labs,10,2,10086,7153,25598,2.35e-05,10841,23474,skip: top traders already selling,,,,no,no,,no
+ev_2ba37168d8b01994,2026-12-14T00:25:22Z,2026-12-14T00:30:20Z,Punch,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,ASH1ERz,2,2,1700,0,2471975,0.002475,349093,2474383,"skip: market cap $2,474,383 outside range",,,,yes,yes,448764,yes
+ev_958d4bdb81583897,2026-12-14T00:27:55Z,2026-12-14T00:30:20Z,ZERGING,9fbqzLYyXwNRtX5CjUwd8WVTRfumNfoNhm3NxZDMGfQt,jxnwa,7,2,9782,4299,0,,,,skip: no DEX Screener price yet,,,,yes,yes,328,yes
+ev_871a2a3708cb11c4,2026-12-14T00:29:12Z,2026-12-14T00:30:20Z,WOT,56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump,zoryvek,3,1,10497,9248,36101,4.899e-05,13744,48999,skip: only 1 top traders still holding,,,,no,no,,no
