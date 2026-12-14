@@ -7190,3 +7190,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T09:40:34Z,2026-12-14T09:40:22Z,D00MNET,HkDDzXNJGN5ARjnayE7QkkWP7uPY7MKxUZNNStBjpump,soltracker,8.749,75.64,8871,no,8.87e-06,0,skip,"market cap $8,871 outside range"
 2026-12-14T10:05:29Z,2026-12-14T10:05:19Z,CHROME,EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump,jup_trend,3.522,,39503,yes,,,skip,already graduated
 2026-12-14T10:05:29Z,2026-12-14T10:05:19Z,ETCHAN,54MZd5KnXstiiau4c6hBsQpFLENU788fyqUaoDQEpump,jup_trend,13.44,,12837,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,TikTok US,EN3WyZaQtLT8mhSLDksJYS7RyCBgb4vkhNZQYDrhHDwV,soltracker,8.603,96.93,31574,yes,,,skip,already graduated
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,MERRYNITE,BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump,soltracker,1.953,69.27,6887,no,,,skip,bonding curve only 69.27%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,Neo,HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf,soltracker,4.27,67.68,6035,no,,,skip,bonding curve only 67.68%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,NanoDisco,BT6fqg6JLh3UKS1pvz2r9MsNSKpmna3Uvhd7m26zTwtp,soltracker,24.64,62.02,5469,no,,,skip,bonding curve only 62.02%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,cookalong,9Uup1Q51c5YAupm1V7ebavqVCU2LDEGqY6qnXNjZpump,soltracker,23.42,56.65,4747,no,,,skip,bonding curve only 56.65%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,SARU,GG2ApuSP6dhUGH4tJETABMuzgb7VvvPRfkWrXRWfpump,soltracker,0.5202,56.54,5170,no,,,skip,bonding curve only 56.54%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,STUDSPAD,L6dVCHzEPPZLzNipSSUpak1iJDuWRWZq5vqvxSUXQn2,soltracker,48.14,51.33,4156,no,,,skip,bonding curve only 51.33%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,cookalong,8JRGRKFYERVGJk5LGdSqpCcvk6jeAzfQeYKhFR9Apump,soltracker,5.27,45.53,3628,no,,,skip,bonding curve only 45.53%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,QLK,6NXFcNqVMKoLEMH8Wxu6Z4mQPKt3dxa8rcjeB1PUpump,soltracker,5.787,41.07,3715,no,,,skip,bonding curve only 41.07%
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,Sophie,2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump,soltracker,9.427,89.69,14742,no,1.474e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-14T10:10:38Z,2026-12-14T10:10:25Z,BOWIE,2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump,soltracker,14.69,74.45,7866,no,7.865e-06,0,skip,"market cap $7,866 outside range"
