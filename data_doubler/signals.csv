@@ -7067,3 +7067,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T03:15:39Z,2026-12-14T03:15:27Z,WEIGHTS,EcmNFJfrEMP3Jwy7PL3CSGeFNDmtwEaMUY1oGa96pump,soltracker,0.887,58.11,3262,no,,,skip,bonding curve only 58.11%
 2026-12-14T03:15:39Z,2026-12-14T03:15:27Z,QRL,7KJ6d5xHfuyG4Y95fgDbWG3FmjhLrJoHG3eDJ18Cpump,soltracker,9.131,95.18,18397,no,1.839e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T03:15:39Z,2026-12-14T03:15:27Z,WEIGHTS,2q1HbzPA7GHK9gGzU6DW6wHfG6Rrtc5Dt3TiHa5Vpump,soltracker,7.014,72.25,6686,no,6.686e-06,0,skip,"market cap $6,686 outside range"
+2026-12-14T03:35:28Z,2026-12-14T03:35:18Z,BABYALON,83YDixWQqhQvKSpzeYvjrzeVAKyYwaCaJCRXzN2Hpump,jup_trend,1.322e+05,,37061,yes,,,skip,already graduated
