@@ -7039,3 +7039,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T01:40:34Z,2026-12-14T01:40:22Z,FOMO,HLDQbPDN9V9L2YAAHcftRFc1YyWboZVP2nd3G9qxpump,soltracker,50.88,40.22,3423,no,,,skip,bonding curve only 40.22%
 2026-12-14T01:40:34Z,2026-12-14T01:40:22Z,SUPPORT,CJsEnLmh1kNqx7gDXp1egDH5oqmQu3xMgxJQg16apump,soltracker,14.36,78.84,8555,no,8.554e-06,0,skip,"market cap $8,555 outside range"
 2026-12-14T01:55:29Z,2026-12-14T01:55:19Z,MIM,FHY3FWRCyCa1n9uiP5Z2KgYshnhjoJzTRsda2EFWpump,jup_trend,1.371e+05,,23652,yes,,,skip,already graduated
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,BDOG,6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL,soltracker,40.87,84.33,16780,no,,,skip,coin is 41 min old
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,BTCCHAN,7TRwQy5ezwhWWUCn7vL3wXLhfaCDdNn8dwc2xrpuLPuX,soltracker,31.07,70.55,13839,no,,,skip,bonding curve only 70.55%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,BANANA,94wh7ir1M5WVTvfk52tt92DtTQsDHnjSFMdw9YXBpump,soltracker,23.75,67.29,6571,no,,,skip,bonding curve only 67.29%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,QRYPTA,6GxX3m8pVBueScTFYE84z9PaqhpLcNvSr3qnKp9bnHxL,soltracker,0.355,65.78,6039,no,,,skip,bonding curve only 65.78%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,MCS,5GjLbjupN2xLHTUR8oeVcPuNdPXFHqT8Zk5eDHd1DYE6,soltracker,0.8884,62.81,5540,no,,,skip,bonding curve only 62.81%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,BITGOLD,5agNBWVbG4ENruAvFYedDS6wjugZ5bexFt8uXxZbF5pe,soltracker,12,59.54,11025,no,,,skip,bonding curve only 59.54%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,MCS,3LYPTbpeSj5gJJdDWZURZCNLqJ5DHGHBGim9ZwuzBGqj,soltracker,0.6884,55.4,8691,no,,,skip,bonding curve only 55.4%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,Marshmallow,3vY3XjV9FbyGbMMTJToVrVt7c1JMHz1uu2WF7417pump,soltracker,9.488,55.21,9334,no,,,skip,bonding curve only 55.21%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,HOE,G7dTpXw7wbsSVXK9vtnX9orP23aQbAwp8dHRp5c9pump,soltracker,2.238,48.91,6167,no,,,skip,bonding curve only 48.91%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,illusion,4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump,soltracker,58.42,45.01,6300,no,,,skip,bonding curve only 45.01%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,PT708,3QsdPFk7CL7EgPSarAYYBZ9BgUYYM1btwfCpaDcnpump,soltracker,20.95,43.05,2332,no,,,skip,bonding curve only 43.05%
+2026-12-14T02:10:31Z,2026-12-14T02:10:24Z,Marshmellow,56hPj9tSyfCK4cvA85nSAUkTiyThoRP6n6EYMqnHRoZv,soltracker,7.082,75.12,14246,no,1.424e-05,0,skip,bet $0.08 is under the $2 minimum buy
