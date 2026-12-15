@@ -7669,3 +7669,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T03:00:38Z,2026-12-15T03:00:31Z,MIND,41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump,soltracker,10.6,89.99,12556,no,1.255e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-15T03:00:38Z,2026-12-15T03:00:31Z,ELDENFLY,8UUwGeSBBUyPZgHh1va57NW2SjKyCDYD79RheXkQ3AFY,soltracker,4.967,72.17,6582,no,6.582e-06,0,skip,"market cap $6,582 outside range"
 2026-12-15T03:25:24Z,2026-12-15T03:25:18Z,Vibecoin,Dzhuq3dXNkEaAhdPuRX1rkEgpFB2wbit4BcGDQT7qmcN,jup_trend,35.96,,26010,yes,,,skip,already graduated
+2026-12-15T03:30:29Z,2026-12-15T03:30:23Z,DeFlock,FaL1PFQhNo4JAGaQKSnKurWeNtpexqEAduQjR4H6pump,jup_trend,2.371e+05,,54009,yes,,,skip,already graduated
