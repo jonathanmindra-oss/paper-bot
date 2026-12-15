@@ -7783,3 +7783,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,ETCHPAID,ETcHpNcMh81BdBiw7bCWpDAP9iJmVP1tjztPvfbmUYcX,soltracker,21.27,44.19,6798,no,,,skip,bonding curve only 44.19%
 2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,SNOWHEEL,5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump,soltracker,12.21,91.96,13758,no,1.375e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-15T09:05:32Z,2026-12-15T09:05:21Z,blast,G31phqbnE18ez5FrnAK2KASVfpZ2999PBhiWbGvepump,jup_trend,1.014e+05,,33067,yes,,,skip,already graduated
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Ballchy,AqGFuV3piztdWQ6e4vN2wpLGLDzqT6pmpzj7Gc9upump,soltracker,24.14,72.82,7170,no,,,skip,coin is 24 min old
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Baum,YFFU1foL31jKd38GdNBozxHRTjM4SsMc4MtQsPwpump,soltracker,48.46,64.02,5658,no,,,skip,bonding curve only 64.02%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Tracebit,4WX3qgkKz2bidDaJ1ja1FRwMfZykaCk1QTkP77CiPXf8,soltracker,2.805,53.89,4269,no,,,skip,bonding curve only 53.89%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,edgekit,3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump,soltracker,1.972,53.34,6151,no,,,skip,bonding curve only 53.34%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,WALK,2WccN5gdN8n9tNgLLvh3E8H1r9pqZVBWHnqCwujjpump,soltracker,46.72,52.86,3720,no,,,skip,bonding curve only 52.86%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Meowing,9nR5PB8bC6hiAaZCBKjSwJDU6wPZgVeNZdpjBDg8pump,soltracker,80.91,48.23,3756,no,,,skip,bonding curve only 48.23%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,MARTIN,Dk8bkEaGguayGfroWNYeTmH7gd5oDDefpTMeCsjwpgWa,soltracker,100.3,47.5,3191,no,,,skip,bonding curve only 47.5%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,NANT,4Wr37sfXNs3yAsMyUWTDPnosFMrDkZYv5AJRtSQ2WwMi,soltracker,32.89,45.95,6916,no,,,skip,bonding curve only 45.95%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Anthropic,6w3vscZGkaBAJj785aiXUsKQdoih6g1TnEzbbzX1pump,soltracker,7.022,44.48,3445,no,,,skip,bonding curve only 44.48%
+2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,EUROBIRDS,CSuXyWNhxNQBbYGhEx4yUxVuF7PjrqiFeKx5Xi6nY4aF,soltracker,2.02,72.49,2896,no,2.896e-06,0,skip,"market cap $2,896 outside range"
