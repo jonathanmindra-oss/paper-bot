@@ -8134,3 +8134,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T22:10:34Z,2026-12-15T22:10:21Z,EVILFRED,DSqWC24bBnnNM2KVCQtHtHCuBUDKfwTjGjCe3q69pump,soltracker,0.8144,77.2,8692,no,8.692e-06,0,skip,"market cap $8,692 outside range"
 2026-12-15T22:10:34Z,2026-12-15T22:10:21Z,Beagly,4kpcytPdxbCW2cizix8vvCVGhDZHCwhVhGsG3EZ5pump,soltracker,4.181,74.28,7070,no,7.07e-06,0,skip,"market cap $7,070 outside range"
 2026-12-15T22:20:32Z,2026-12-15T22:20:21Z,fork,BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump,jup_trend,14.81,,63880,yes,,,skip,already graduated
+2026-12-15T22:25:31Z,2026-12-15T22:25:21Z,fobo,5CUBoj8RoiZEJWEyb2mocKvAFdx6mXPwBPHj8ifppump,jup_trend,1.133e+06,,37677,yes,,,skip,already graduated
