@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-15 19:20 UTC. Fake money only.
+Updated 2026-12-15 19:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $68.64 (-31.4%) = cash $63.05 + open coins $5.59 (started $100.00)
+- Account value: $68.92 (-31.1%) = cash $63.05 + open coins $5.87 (started $100.00)
 - Closed trades: 16 | wins 2 | open 1
 - Profit: -$29.95 | average win +$16.61 | average loss -$4.51
 - Profit without the single best trade: -$54.40
@@ -12,7 +12,7 @@ Updated 2026-12-15 19:20 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| ISO | 12-15 17:30 | $7.00 | -20% |
+| ISO | 12-15 17:30 | $7.00 | -16% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $40.01 (-20.0%)
+- Buy and hold: $40.16 (-19.7%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
