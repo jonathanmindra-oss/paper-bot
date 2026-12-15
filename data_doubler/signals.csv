@@ -7875,3 +7875,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Son,8PCNa3bfNECRwZ44ikSugpDwd5MJiDQr6XTRDWAgpump,soltracker,82.01,47.92,3768,no,,,skip,bonding curve only 47.92%
 2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,SideWally,4fCkxqcVGEzU2GJ2osn2u6R84YWgbST4XDPTaNPdpump,soltracker,4.12,44.43,3748,no,,,skip,bonding curve only 44.43%
 2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Dogimus,Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD,soltracker,1.707,78.48,6810,no,6.809e-06,0,skip,"market cap $6,810 outside range"
+2026-12-15T13:50:29Z,2026-12-15T13:50:24Z,BITCAT,2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH,jup_trend,4.932,,34034,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-15T13:50:29Z,2026-12-15T13:50:24Z,BITCAT,AbRGssUuyjuj1AUCQsyYwzroTRrfDd9iExHwNix3ETCH,jup_trend,4.882,,26716,yes,,,skip,already graduated
+2026-12-15T13:50:29Z,2026-12-15T13:50:24Z,ALL,GKHgTd6tqvycgG3mqcZraSZDFR32hXhRgo6sZQtudMsC,jup_trend,1.121e+06,,246937,yes,,,skip,already graduated
