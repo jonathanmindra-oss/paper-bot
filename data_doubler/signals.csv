@@ -8096,3 +8096,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T21:00:39Z,2026-12-15T21:00:31Z,GameBase,2ZFdWsPga7RfHtL7w4iJkiNP1kjZokNaJYBB7f9Upump,soltracker,12.86,75.12,7555,no,7.555e-06,0,skip,"market cap $7,555 outside range"
 2026-12-15T21:05:30Z,2026-12-15T21:05:20Z,MIND,B4mZYEhe19Q3BsFB8ukG7sf8f3AKcA6CoRp7pPDBUray,jup_trend,2547,,26457,yes,,,skip,already graduated
 2026-12-15T21:05:30Z,2026-12-15T21:05:20Z,Tuzki,Fd2UyMoRrP4McB2f5SUHuhC1oHrMFrjoLi8iSE3Fpump,jup_trend,5166,,54888,yes,,,skip,already graduated
+2026-12-15T21:10:31Z,2026-12-15T21:10:25Z,ODALL,BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR,jup_trend,5.029,,585026,yes,,,skip,already graduated
