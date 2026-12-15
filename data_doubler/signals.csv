@@ -7901,3 +7901,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T14:25:36Z,2026-12-15T14:25:24Z,Claude AI,HgDKRM4i4oSD6J4ZiqsmesegTFyx4GjKt1SzXKeQgGSN,soltracker,12.81,97.95,20646,no,2.064e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-15T14:25:36Z,2026-12-15T14:25:24Z,Decepticon,ApVfUdGdZtjnQmRYzU8f2HHqsQt3G2yn7cfa4zJK6J5Y,soltracker,3.408,75.63,8332,no,8.332e-06,0,skip,"market cap $8,332 outside range"
 2026-12-15T14:50:39Z,2026-12-15T14:50:29Z,Tommie,3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump,jup_trend,22.22,,16035,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-15T14:55:30Z,2026-12-15T14:55:20Z,Decepticon,C6m1AzxBCeaAiM2gsygiRH9rtAGbz3D3CMVNqiWJpump,jup_trend,3.505e+05,,24514,yes,,,skip,already graduated
