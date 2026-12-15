@@ -35,11 +35,33 @@
    "reasons": [
     "bundlers hold 11.9% of supply (over 5%)"
    ]
+  },
+  "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm": {
+   "bundler_pct": "2.89",
+   "buys": "103",
+   "unique_buyers": "47",
+   "unique_ratio": "0.456",
+   "buy_cv": "3.21",
+   "same_size_share": "0.0594",
+   "dev_wallet": "4j23AxhVYhjx1kmFdTgu4XsojcqqE9uwct6ecr2wcXdR",
+   "dev_coins": "0",
+   "dev_rugs": "0",
+   "sniper_pct": "0",
+   "insider_pct": "0",
+   "t": "2026-12-15T17:50:20Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
   "9NbJTi8fBJkwU3nset4vBFuK6W2xBfuxo5FQXKpuyT5j": {
    "t": "2026-12-15T13:10:21Z",
+   "coins": 0,
+   "rugs": 0
+  },
+  "4j23AxhVYhjx1kmFdTgu4XsojcqqE9uwct6ecr2wcXdR": {
+   "t": "2026-12-15T17:50:20Z",
    "coins": 0,
    "rugs": 0
   }
@@ -96,6 +118,18 @@
     "launch_price": "1.43104e-05",
     "price_2m": "6.01781e-05",
     "one_candle_share": "0.577"
+   }
+  },
+  "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm|3.54e-05|2026-12-15T17:50:20Z": {
+   "t": "2026-12-15T17:50:20Z",
+   "hits": [],
+   "notes": [
+    "one_candle: not above launch price, not judged"
+   ],
+   "fields": {
+    "launch_utc": "2026-12-14T02:14:19Z",
+    "launch_pool": "pumpfun:2kU2fUSriua8H4WddEaCFfdmi39DGNJCJyE26jgsJCKc",
+    "launch_price": "2.87701e-06"
    }
   }
  }
