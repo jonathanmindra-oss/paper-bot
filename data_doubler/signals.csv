@@ -7865,3 +7865,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T12:50:35Z,2026-12-15T12:50:22Z,NVIDIA,GtvXyXzXk3uXm6GzJ8MsxB75dR6WGgRKQveEpiRVkYHi,soltracker,2.654,95.44,18480,no,1.847e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-15T12:50:35Z,2026-12-15T12:50:22Z,SLORK,77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump,soltracker,5.471,75.76,8263,no,8.263e-06,0,skip,"market cap $8,263 outside range"
 2026-12-15T12:55:21Z,2026-12-15T12:55:15Z,KESTREL,KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw,jup_trend,660.3,,35405,yes,,,skip,already graduated
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,LP,3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump,soltracker,29.19,82.53,10066,no,,,skip,coin is 29 min old
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Dogimus,Eyo6EciBnBvQtvdsB1Z7uRDvTw5SipA7RvWudd94pump,soltracker,2.57,67.78,5483,no,,,skip,bonding curve only 67.78%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,SEND,8JF2yy8ifsjJaFGStsgeRi7eW87SasP8Agc3M9AHaHEe,soltracker,10.81,66.86,6186,no,,,skip,bonding curve only 66.86%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,PUMPBLOX,E8weBgRTZoAzmreCUHdXhZ2t2zBtcHgsJ4zsLnm3pump,soltracker,14.27,66.4,11829,no,,,skip,bonding curve only 66.4%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Dogimus,DyfYx8128jjZSm8gSwQjVQqXY216gMdYJ3jA8ZnG6B5G,soltracker,2.47,62.39,10485,no,,,skip,bonding curve only 62.39%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Mani,2v2QrFNH9bTbgwuJvXge1TH71SEgARDnnMDaiENXpump,soltracker,9.837,60.67,5016,no,,,skip,bonding curve only 60.67%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,TEN,A1ykrXnVUCSVrafctVT1NdMB1gz4MXNYg6rkFF8Rpump,soltracker,15.42,50.15,3855,no,,,skip,bonding curve only 50.15%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Son,8PCNa3bfNECRwZ44ikSugpDwd5MJiDQr6XTRDWAgpump,soltracker,82.01,47.92,3768,no,,,skip,bonding curve only 47.92%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,SideWally,4fCkxqcVGEzU2GJ2osn2u6R84YWgbST4XDPTaNPdpump,soltracker,4.12,44.43,3748,no,,,skip,bonding curve only 44.43%
+2026-12-15T13:25:27Z,2026-12-15T13:25:18Z,Dogimus,Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD,soltracker,1.707,78.48,6810,no,6.809e-06,0,skip,"market cap $6,810 outside range"
