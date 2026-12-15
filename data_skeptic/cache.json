@@ -16,11 +16,33 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": {
+   "bundler_pct": "1.71",
+   "buys": "141",
+   "unique_buyers": "102",
+   "unique_ratio": "0.723",
+   "buy_cv": "2.01",
+   "same_size_share": "0.0567",
+   "dev_wallet": "9NbJTi8fBJkwU3nset4vBFuK6W2xBfuxo5FQXKpuyT5j",
+   "dev_coins": "0",
+   "dev_rugs": "0",
+   "sniper_pct": "0",
+   "insider_pct": "0",
+   "t": "2026-12-15T13:10:21Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
   "Bj6VwfMh8ShAiZtceQLzuP8kD8DqYMYWH2Q1EyuexKBy": {
    "t": "2026-12-15T10:05:17Z",
+   "coins": 0,
+   "rugs": 0
+  },
+  "9NbJTi8fBJkwU3nset4vBFuK6W2xBfuxo5FQXKpuyT5j": {
+   "t": "2026-12-15T13:10:21Z",
    "coins": 0,
    "rugs": 0
   }
@@ -36,6 +58,18 @@
     "launch_price": "2.19361e-06",
     "price_2m": "5.89876e-06",
     "one_candle_share": "0.130"
+   }
+  },
+  "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw|6.795e-05|2026-12-15T13:10:21Z": {
+   "t": "2026-12-15T13:10:21Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-15T01:55:05Z",
+    "launch_pool": "raydium-launchlab:F5DvAeWpeR4eatdU9daPwcRTg3KTapP6wFkU1gJ2XTiX",
+    "launch_price": "2.80235e-06",
+    "price_2m": "6.99511e-06",
+    "one_candle_share": "0.064"
    }
   }
  }
