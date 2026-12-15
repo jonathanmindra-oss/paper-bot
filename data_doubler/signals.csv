@@ -7583,3 +7583,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-14T23:50:38Z,2026-12-14T23:50:24Z,SKYDIVE,4BDS1oRBqGA5b6mL3HKzMpHna6mYKFXSBs9mmVBXpump,soltracker,5.949,97.23,19585,no,1.958e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-14T23:50:38Z,2026-12-14T23:50:24Z,rayray,3sU4JXz62GUgrFD42qwdCZdYAWTxPc3xWedp99btpump,soltracker,1.299,72.45,5168,no,5.167e-06,0,skip,"market cap $5,168 outside range"
 2026-12-15T00:00:43Z,2026-12-15T00:00:30Z,Mmx,CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump,jup_trend,5.946,,35462,yes,,,skip,already graduated
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Daxter,EJwkAKZsRhVn7RYRuYk3PhRV4XHtbaJbW1HLEpnppump,soltracker,10.8,96.5,18024,yes,,,skip,already graduated
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Pulse,DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump,soltracker,32.92,87.07,12512,no,,,skip,coin is 33 min old
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,WRONGSEM,GPbSDeQAiAuhBTMVzHdt8ckWqrCFqPWYPzVuaGXgpump,soltracker,11.33,70.33,6853,no,,,skip,bonding curve only 70.33%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Bill,4B1GBy67NACUezxnh1SviZqHUbch53dBQshSJi9apump,soltracker,4.183,64.44,4078,no,,,skip,bonding curve only 64.44%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Spiderman,Y4AVqJnhD7cFV8YhfrRThQcwJqAvRp5ExFnZi1jpump,soltracker,49.33,50.02,3952,no,,,skip,bonding curve only 50.02%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Purdy,2TyFq4TnQAAbyem9ApTsXibE9s1jPumGpQ8cSpG6pump,soltracker,11.92,46.77,2485,no,,,skip,bonding curve only 46.77%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,HINDSIGHT,GPyffd2mLvQNsZzzNjkfsRDkRVWpaoP7DxVmGYDZTFm8,soltracker,6.633,45.96,3261,no,,,skip,bonding curve only 45.96%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Atel,GMXajSxjTXxgHDLwXAp2QysjtrwbRReVS9hGnFJ6pump,soltracker,125.6,42.66,3284,no,,,skip,bonding curve only 42.66%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,ALLEN,2Tv5Thjm2rqnkf3xVMipDum95wNkLw3n8vM1qWrTpump,soltracker,15.32,41.87,3388,no,,,skip,bonding curve only 41.87%
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,WICK,CUNUmogxTpJyXDZhXdrhpWVRQ5cgDRfUvQiLaP4Ppump,soltracker,2.688,78.5,8459,no,8.459e-06,0,skip,"market cap $8,459 outside range"
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,settle,sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump,soltracker,5.071,76.64,8283,no,8.282e-06,0,skip,"market cap $8,283 outside range"
+2026-12-15T00:20:40Z,2026-12-15T00:20:24Z,Lattice,EBYRaZpb4PPUpawFPcZBY1dGeK2eiGBoNLHYKfN7Sbzd,soltracker,5.954,75.88,8071,no,8.071e-06,0,skip,"market cap $8,071 outside range"
