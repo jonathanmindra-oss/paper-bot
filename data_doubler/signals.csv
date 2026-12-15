@@ -8079,3 +8079,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T20:35:32Z,2026-12-15T20:35:21Z,LeBrain,CBhuYzoXmaFHiRxLWjiJCVTCVHBrQGmCfAfrY5ELpump,jup_trend,3.654e+05,,23077,yes,,,skip,already graduated
 2026-12-15T20:40:34Z,2026-12-15T20:40:23Z,EVE42,DHdcWx1bfp65c9sER73aeJNwwQrdYCQ53iPhWPAxETCH,jup_trend,184.6,,24095,yes,,,skip,already graduated
 2026-12-15T20:40:34Z,2026-12-15T20:40:23Z,VADER,2VQjP5VaxExyMBC4nC811hyPzRiyEUnurJv7wMnMBAGS,jup_trend,5.585e+04,,27905,yes,,,skip,already graduated
+2026-12-15T20:45:34Z,2026-12-15T20:45:23Z,Anthropig,12uHvNmMiAHa9b4J4Bv2dDb42vcmj2R3CP4WTu2Fpump,jup_trend,5.265,,27163,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
