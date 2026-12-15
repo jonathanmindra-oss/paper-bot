@@ -7771,3 +7771,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T08:25:25Z,2026-12-15T08:25:18Z,ASTRA,H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA,soltracker,19.45,90.61,13899,no,1.389e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-15T08:25:25Z,2026-12-15T08:25:18Z,auto,8HtGp48zK8mZK6hz1P989FPDzczv8Eud1TBftF45pump,soltracker,13.48,74.21,6907,no,6.906e-06,0,skip,"market cap $6,907 outside range"
 2026-12-15T08:30:29Z,2026-12-15T08:30:24Z,NOMU,NomuBwKJEvJ8d4dsaq7NZoHaXWXzKcfke1c7Y8ruFYL,jup_trend,6.132e+05,,1501155,yes,,,skip,already graduated
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,amoeba,BKuMzesjkdouNFCxCLc9ud6hwcE8otigz5HvNZ13pump,soltracker,2.734,68.16,7136,no,,,skip,bonding curve only 68.16%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,ECAT,BziDsa6AHC4gXu2Qxm9srP2fUxSLk6DQpNaUgxxqhj5P,soltracker,23.92,66.03,5871,no,,,skip,bonding curve only 66.03%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,LEANR,J1ZcENSnYPGTPE7tWSpbryHuYhG6uy8n4JmwB1Lpump,soltracker,0.6349,65.14,5670,no,,,skip,bonding curve only 65.14%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,CLANKER,7EUrQmRjzDDVmvgnZrzhHkYUiUMMjb9FoVreeU2Wpump,soltracker,805.3,63.98,5628,no,,,skip,bonding curve only 63.98%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,WALK,2P4NE5C36awdpRVrPToBSxacxbwNRtv3myC4ggDSpump,soltracker,12.44,60.43,5042,no,,,skip,bonding curve only 60.43%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,Martin,9U4fqaTZRXABnGCkHeKjMBjYmAzZbavQYWPDoFympump,soltracker,1.001,60.3,5170,no,,,skip,bonding curve only 60.3%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,PEPEMAN,AvKJDxzshtJcb3oaXp6NUmN1qvgWQUq4LQhewB7ipump,soltracker,9.251,59.46,4973,no,,,skip,bonding curve only 59.46%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,NANT,3Yd14bvBdNBb2HdfNKAagjUFVPsNwFvHvKxubBgUDgN5,soltracker,56.64,58.95,4862,no,,,skip,bonding curve only 58.95%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,CHAT,FTP6BjudLGwWhNdxrk2MxWkqmQDcmSzxNMLt4b1Wpump,soltracker,5.018,44.8,2773,no,,,skip,bonding curve only 44.8%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,ETCHPAID,ETcHpNcMh81BdBiw7bCWpDAP9iJmVP1tjztPvfbmUYcX,soltracker,21.27,44.19,6798,no,,,skip,bonding curve only 44.19%
+2026-12-15T09:00:34Z,2026-12-15T09:00:26Z,SNOWHEEL,5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump,soltracker,12.21,91.96,13758,no,1.375e-05,0,skip,bet $0.08 is under the $2 minimum buy
