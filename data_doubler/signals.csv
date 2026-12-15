@@ -8075,3 +8075,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T20:30:36Z,2026-12-15T20:30:28Z,ODALL,BB2zevYPyfTwgFxNaW62Gz7u6o57TC3DvSqdssX4iixf,jup_trend,2.046,,45094,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-15T20:30:36Z,2026-12-15T20:30:28Z,VADER,2yxsk9XK68khoDzFbZrPMeFKwM324WQju7GM5Ws5pump,soltracker,10.59,83.04,14178,no,,,skip,no DEX Screener price yet
 2026-12-15T20:30:36Z,2026-12-15T20:30:28Z,ORDBRANCH,Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump,soltracker,0.6264,78.06,9491,no,9.49e-06,0,skip,"market cap $9,491 outside range"
+2026-12-15T20:35:32Z,2026-12-15T20:35:21Z,son,4UaMimRxbL3fRemehteyBNYDyCbHsA5aUR8U4UxWFhYx,jup_trend,2765,,36500,yes,,,skip,already graduated
+2026-12-15T20:35:32Z,2026-12-15T20:35:21Z,LeBrain,CBhuYzoXmaFHiRxLWjiJCVTCVHBrQGmCfAfrY5ELpump,jup_trend,3.654e+05,,23077,yes,,,skip,already graduated
