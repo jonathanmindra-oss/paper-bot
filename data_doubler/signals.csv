@@ -7722,3 +7722,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T06:05:30Z,2026-12-15T06:05:20Z,POKEX,8ZyRyAtTuELWcv3m7HULF4fPs91qf1GiMjCYYpkHETCH,jup_trend,19.42,,11023,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-15T06:10:33Z,2026-12-15T06:10:23Z,HODLER,8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump,jup_trend,5.163e+04,,11840183,yes,,,skip,already graduated
 2026-12-15T06:10:33Z,2026-12-15T06:10:23Z,MEOWI,Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump,jup_trend,2.661e+04,,61759,yes,,,skip,already graduated
+2026-12-15T06:15:40Z,2026-12-15T06:15:27Z,3AN1,J7DTSbHvoyEFdmPzd4PLDTLs5o8dJoRx9Nf33XUTpump,soltracker,26.93,84.24,10792,no,,,skip,coin is 27 min old
+2026-12-15T06:15:40Z,2026-12-15T06:15:27Z,BETA,F8ruz2C3cdrJyN1HJaXNko2R2YdebZrCwfB11dmppump,soltracker,1.659,51.86,3497,no,,,skip,bonding curve only 51.86%
+2026-12-15T06:15:40Z,2026-12-15T06:15:27Z,Runeball,8TgDvmfavphAm6Qsh3rDSVbfK1LzRVBVwhbWTkTFqqyL,soltracker,7.692,42.21,6400,no,,,skip,bonding curve only 42.21%
+2026-12-15T06:15:40Z,2026-12-15T06:15:27Z,NETANYAHU,FtTZJYMMoQHFpUaDSFph1xLryWq12wSPT5cy8sBGpump,jup_trend,4.325e+05,,19914,yes,,,skip,already graduated
+2026-12-15T06:15:40Z,2026-12-15T06:15:27Z,STEVE,3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW,soltracker,3.228,94.59,13163,no,1.316e-05,0,skip,bet $0.08 is under the $2 minimum buy
