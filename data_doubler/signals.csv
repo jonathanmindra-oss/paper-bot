@@ -7670,3 +7670,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T03:00:38Z,2026-12-15T03:00:31Z,ELDENFLY,8UUwGeSBBUyPZgHh1va57NW2SjKyCDYD79RheXkQ3AFY,soltracker,4.967,72.17,6582,no,6.582e-06,0,skip,"market cap $6,582 outside range"
 2026-12-15T03:25:24Z,2026-12-15T03:25:18Z,Vibecoin,Dzhuq3dXNkEaAhdPuRX1rkEgpFB2wbit4BcGDQT7qmcN,jup_trend,35.96,,26010,yes,,,skip,already graduated
 2026-12-15T03:30:29Z,2026-12-15T03:30:23Z,DeFlock,FaL1PFQhNo4JAGaQKSnKurWeNtpexqEAduQjR4H6pump,jup_trend,2.371e+05,,54009,yes,,,skip,already graduated
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,LOL,F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump,soltracker,9.289,71.16,6974,no,,,skip,bonding curve only 71.16%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,eenu,Hhp7GzHkFTppgejz9yGkcezR9xjZTmt8gxfLSjcmgVvm,soltracker,40.29,62.84,1759,no,,,skip,bonding curve only 62.84%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,Credibly,HCLRFwijEEKGNkpGAw8RUditYNSKN5q1p45eczHupump,soltracker,2.372,59.43,4929,no,,,skip,bonding curve only 59.43%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,GOAL,7vNohHeSfGVbwN4J1JSbnJXeDykjKHh2idtpE9ocpump,soltracker,0.5391,57.31,4725,no,,,skip,bonding curve only 57.31%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,QBOSS,EtHmGqQ7gUWp37KyPvVJXhSZSKehJLCcV4UAKWRLpump,soltracker,27.21,54.29,3064,no,,,skip,bonding curve only 54.29%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,1,FV2p6q14JjNzy1zoH7KtVYsst3riwrqXZPtQPcTmjrJT,soltracker,1.156,48.09,3313,no,,,skip,bonding curve only 48.09%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,SPIDERMAN,BqcH9mui41T2Kmmkjix2k4wetVc5e1sTR2p21CJYpump,soltracker,176.9,43.31,3313,no,,,skip,bonding curve only 43.31%
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,DOLLAR,FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump,jup_trend,10.69,,60604,yes,,,skip,already graduated
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,PROVERS,AxU3NYmUpDtxqLS1N4YgevNP1Shecm3nKghkwX6Spump,soltracker,2.706,80.85,8418,no,8.418e-06,0,skip,"market cap $8,418 outside range"
+2026-12-15T03:35:29Z,2026-12-15T03:35:20Z,RUNESHARE,DdYobJgS5u7CvMVYSsKSW5QSncnuR5vfUWFZa5UaD2jZ,soltracker,19.22,74.59,7603,no,7.602e-06,0,skip,"market cap $7,603 outside range"
