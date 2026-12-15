@@ -7794,3 +7794,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,Anthropic,6w3vscZGkaBAJj785aiXUsKQdoih6g1TnEzbbzX1pump,soltracker,7.022,44.48,3445,no,,,skip,bonding curve only 44.48%
 2026-12-15T09:30:41Z,2026-12-15T09:30:28Z,EUROBIRDS,CSuXyWNhxNQBbYGhEx4yUxVuF7PjrqiFeKx5Xi6nY4aF,soltracker,2.02,72.49,2896,no,2.896e-06,0,skip,"market cap $2,896 outside range"
 2026-12-15T09:50:21Z,2026-12-15T09:50:16Z,EIDEN,4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump,jup_trend,11.63,,36203,yes,,,skip,already graduated
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,RIPS,Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips,soltracker,20.47,79.85,9630,no,,,skip,coin is 20 min old
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,SCRONTY,4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH,soltracker,23.64,77.22,16882,no,,,skip,coin is 24 min old
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,max,9t4dNVUykSr9HLcHvkQ5u4P6xBs59Xw2covY2Ys7pump,soltracker,7.575,70.42,7056,no,,,skip,bonding curve only 70.42%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,Masi,EgiLLEhyL15eSGhmsaVUkuGcvHCWt4P7MaCAfe8Spump,soltracker,93.12,70.04,6648,no,,,skip,bonding curve only 70.04%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,DRIPR,5w3Xgbb91GfpWmTdJ5hX4ecF4sxoJMED7v4yoRLjpump,soltracker,6.075,59.65,5098,no,,,skip,bonding curve only 59.65%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,something,4amEghrEvNQdsaSzbRNLTDig2BuDjcGRsak5WgA9pump,soltracker,10.55,58.28,5222,no,,,skip,bonding curve only 58.28%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,MSANTA,CeWJDS4WV4HVHAE3nSZGvnN56NFm4rGSeEodzg7ppump,soltracker,26.49,47.02,3638,no,,,skip,bonding curve only 47.02%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,Minepad,3mjh48UP5ERCYi8p2PJbWnD3yfwWG8stji2uAMZKpump,soltracker,776,44.86,3509,no,,,skip,bonding curve only 44.86%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,WHEEL,kjz1jdXtJorfZ8fBT383pPB8w6ZnzgxfHEid3MXpump,soltracker,1.842,40.81,3437,no,,,skip,bonding curve only 40.81%
+2026-12-15T10:05:29Z,2026-12-15T10:05:21Z,ChatGPT,D71s3konzJ3XLXDQYSDZ4JjyzRnvPBdteATUBDcTsNSW,soltracker,10.82,95.27,17712,no,1.771e-05,0,skip,bet $0.08 is under the $2 minimum buy
