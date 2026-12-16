@@ -8453,3 +8453,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,Pokémon,5yAoDHwF67QEb7LVQhjBqmbQz3YFgx9CHaabE5miq4GW,soltracker,13.91,96.4,18691,no,1.869e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,SALARY,DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump,soltracker,0.9156,87.54,10114,no,,,skip,no DEX Screener price yet
 2026-12-16T12:20:35Z,2026-12-16T12:20:24Z,TDCCP,Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD,jup_trend,9.567e+05,,10559578,yes,,,skip,already graduated
+2026-12-16T12:25:32Z,2026-12-16T12:25:21Z,SON,Hnv13n2QUnaZm4a54o96Nx6e9Ysr2t3qB3CVauD8pump,jup_trend,5.679e+05,,14973,yes,,,skip,already graduated
