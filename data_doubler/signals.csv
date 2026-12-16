@@ -8270,3 +8270,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T02:20:36Z,2026-12-16T02:20:23Z,DOGEMAS,7nhmgf8krv2UE5RjhmuVV8scqRBbQzAem5o4Hq7vpump,soltracker,13.11,87.73,12266,no,1.226e-05,0,skip,"market cap $12,266 outside range"
 2026-12-16T02:30:38Z,2026-12-16T02:30:25Z,Capy,4pHoYSbvb1VcFPVGgDh7H9ewe5gwhYLAeneo4qhMpump,jup_trend,5.102,,19233,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-16T02:45:25Z,2026-12-16T02:45:19Z,co1n,3DYQeGqXhntfCtxn7dFdfvYidjvQxnLEfQCoF4Zypump,jup_trend,14.1,,7177,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,PAWS,7u9giStkHKbaw33vc9rKttAECVcLiQGvGvVqLWcLpump,soltracker,39.62,82.46,10002,no,,,skip,coin is 40 min old
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,Matrioshka,9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump,soltracker,27.47,78.8,8853,no,,,skip,coin is 27 min old
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,ELF,J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump,soltracker,2.128,71.52,6637,no,,,skip,bonding curve only 71.52%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,1000x,DMUYqzW5g9GB4YMnA2uoSgJdntxt2Ab6SQXKZiuUpump,soltracker,314.2,69.65,0,no,,,skip,bonding curve only 69.65%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,Glimmas,AB4ART6AcFK2wGMpzAi1715JbNLxunrPvUNpks57pump,soltracker,1.212,68.86,2535,no,,,skip,bonding curve only 68.86%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,GIBBOUS,Bz5aRJThJFquF8Q3zxjSGuTkpcGRERz8oWVDNaSnpump,soltracker,1.095,68.11,6670,no,,,skip,bonding curve only 68.11%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,FETCHY,2cwZnrnkH81S6FjvePKPCfqLMYk9vJZxZct1mCGAETCH,soltracker,28.23,63,10301,no,,,skip,bonding curve only 63%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,FCAT,Hcgp3wHE5d3rSkg3dBAtAbRwPn91QSf2DVoSUvmWpump,soltracker,26.17,57.59,4337,no,,,skip,bonding curve only 57.59%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,AgentOSS,6DMZLqHeV9m4u7pNcRxkmYvy4RrcGLraMKpUjG8oSC1J,soltracker,31.08,50.63,3981,no,,,skip,bonding curve only 50.63%
+2026-12-16T02:55:33Z,2026-12-16T02:55:19Z,Vanya,571PVEobdYqMmWmabFBwAXzcKVQs25qS9M8nhj91tUpM,soltracker,513.8,43.7,3402,no,,,skip,bonding curve only 43.7%
