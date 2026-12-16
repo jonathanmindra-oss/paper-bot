@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-16 03:35 UTC. Fake money only.
+Updated 2026-12-16 03:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $63.25 (-36.7%) = cash $46.44 + open coins $16.81 (started $100.00)
+- Account value: $63.12 (-36.9%) = cash $46.44 + open coins $16.68 (started $100.00)
 - Closed trades: 18 | wins 2 | open 2
 - Profit: -$39.56 | average win +$16.61 | average loss -$4.55
 - Profit without the single best trade: -$64.01
@@ -13,7 +13,7 @@ Updated 2026-12-16 03:35 UTC. Fake money only.
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
 | ISO | 12-15 17:30 | $7.00 | +43% |
-| ODALL | 12-15 21:10 | $7.00 | -2% |
+| ODALL | 12-15 21:10 | $7.00 | -3% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -28,11 +28,11 @@ Updated 2026-12-16 03:35 UTC. Fake money only.
 | 12-16 01:15 | ANIMAKER | -$3.49 | stop loss (-49%) |
 | 12-16 02:25 | MIMI | -$6.12 | stop loss (-92%) |
 
-**Alert scorecard** (4455 FOMO alerts logged, 20 bought; 2519 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4456 FOMO alerts logged, 20 bought; 2519 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 4003 | -15% | -14% | 30% | -29% | -15% |
+| 1 hour | 4005 | -15% | -14% | 30% | -29% | -15% |
 | 6 hours | 3884 | -27% | -34% | 24% | -49% | -27% |
 | 24 hours | 3673 | -33% | -58% | 17% | -71% | -33% |
 
@@ -42,10 +42,10 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 1764 | -8% | -13% | 30% |
-| 1 hour | Not trending | 2234 | -21% | -16% | 30% |
-| 1 hour | Graduated | 3445 | -9% | -10% | 33% |
-| 1 hour | Still bonding | 554 | -56% | -100% | 15% |
+| 1 hour | Trending | 1765 | -8% | -13% | 30% |
+| 1 hour | Not trending | 2235 | -21% | -16% | 30% |
+| 1 hour | Graduated | 3446 | -9% | -10% | 33% |
+| 1 hour | Still bonding | 555 | -56% | -100% | 15% |
 | 6 hours | Trending | 1698 | -22% | -31% | 24% |
 | 6 hours | Not trending | 2181 | -32% | -37% | 23% |
 | 6 hours | Graduated | 3333 | -22% | -28% | 26% |
@@ -59,8 +59,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 979 | +3% | -9% | 36% |
-| 1 hour | Not copycat | 3024 | -21% | -17% | 29% |
+| 1 hour | Copycat | 980 | +3% | -9% | 36% |
+| 1 hour | Not copycat | 3025 | -21% | -17% | 29% |
 | 6 hours | Copycat | 916 | -14% | -28% | 26% |
 | 6 hours | Not copycat | 2968 | -32% | -37% | 23% |
 | 24 hours | Copycat | 866 | -32% | -56% | 13% |
@@ -73,7 +73,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: under … FOMO traders | 2519 | -10% | -12% | -23% | -33% | -39% | -61% |
 | skip: top traders already selling | 1090 | -14% | -28% | -34% | -57% | -48% | -75% |
 | skip: only … top traders still holding | 924 | -33% | -41% | -41% | -67% | -42% | -78% |
-| skip: coin is … min old | 735 | -2% | -7% | -9% | -19% | -16% | -45% |
+| skip: coin is … min old | 736 | -2% | -7% | -9% | -19% | -16% | -45% |
 | skip: liquidity only $… | 681 | -22% | -37% | -43% | -62% | -39% | -74% |
 | skip: market cap $… outside range | 599 | -2% | -1% | -5% | -2% | -10% | -10% |
 | skip: no DEX Screener price yet | 233 | - | - | - | - | - | - |
@@ -86,7 +86,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $39.59 (-20.8%)
+- Buy and hold: $39.61 (-20.8%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
