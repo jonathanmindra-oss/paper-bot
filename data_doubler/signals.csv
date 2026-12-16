@@ -8682,3 +8682,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T19:36:08Z,2026-12-16T19:35:55Z,CATEMAS,GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump,soltracker,10.94,72.76,7107,no,7.106e-06,0,skip,"market cap $7,107 outside range"
 2026-12-16T19:45:35Z,2026-12-16T19:45:22Z,LOOT,E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump,jup_trend,28.74,,33384,yes,,,skip,already graduated
 2026-12-16T19:55:30Z,2026-12-16T19:55:19Z,KIMCHI,CTSdGHJJXRRVYRhKbNqxhpNTKEURt6MRq3CeiEjtpump,jup_trend,6.003,,13892,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T20:05:38Z,2026-12-16T20:05:27Z,BEANIE,F5jHuV1gc8Mg9TRQG74nmPNptpfaDBhLc1J7gKcYETCH,jup_trend,26.07,,11702,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
