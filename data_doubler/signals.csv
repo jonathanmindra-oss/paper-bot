@@ -8759,3 +8759,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T22:20:35Z,2026-12-16T22:20:22Z,AMC,6RX7iGUjCjBhtRrf5fb7kA2Rw64a2GuNeswnbqF82VDM,soltracker,11.34,97.47,18666,no,1.866e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-16T22:20:35Z,2026-12-16T22:20:22Z,Num,2habA2jGnbVJ58mstSPPqEXmweJ1Eqi3Ummztp6Spump,soltracker,2.606,82.5,10760,no,1.075e-05,0,skip,"market cap $10,760 outside range"
 2026-12-16T22:20:35Z,2026-12-16T22:20:22Z,Deadnet,CcyT8ju7QSjcnV37wx86quGyUnWPopnwf323hWUkpump,soltracker,3.523,78.06,10798,no,1.079e-05,0,skip,"market cap $10,798 outside range"
+2026-12-16T22:45:33Z,2026-12-16T22:45:22Z,whale,FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp,jup_trend,12.18,,19123,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T22:45:33Z,2026-12-16T22:45:22Z,Abeba,j5b2FK2dTGnBKTK3Tt5g2w9DxGegfPQaScu4dQ4pump,jup_trend,9.563,,14622,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T22:45:33Z,2026-12-16T22:45:22Z,BITBUX,4BLW6oMVMDB6RaLK7rqedpGNwSKwtbMWAjP2gP6BETCH,jup_trend,5.096,,7299,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T22:45:33Z,2026-12-16T22:45:22Z,AGI,BEnryqCyKidB829ktarWmLHsVFojp4ogiPN9yFGHpump,jup_trend,17.36,,7224,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
