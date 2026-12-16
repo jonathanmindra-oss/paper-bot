@@ -8347,3 +8347,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Achi Cups,79LohgAoDf8zr3G5VFp41JfGr94x5vcdyW4Yd9iXpump,soltracker,46.77,46.65,2152,no,,,skip,bonding curve only 46.65%
 2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Gepe,87HwboBZ7YbD5nWDS85eqEcptzdFpZYDTpikRZhjpump,soltracker,3.986,80.17,10489,no,1.048e-05,0,skip,"market cap $10,489 outside range"
 2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,AVA,BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump,soltracker,12.54,76.31,7630,no,7.63e-06,0,skip,"market cap $7,630 outside range"
+2026-12-16T06:30:43Z,2026-12-16T06:30:33Z,ACHI,4rUfhWTRpjD1ECGjw1UReVhA8G63CrATuoFLRVRkkqhs,jup_trend,1.527e+06,,21187,yes,,,skip,already graduated
