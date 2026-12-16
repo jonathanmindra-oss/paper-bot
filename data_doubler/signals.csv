@@ -8711,3 +8711,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T20:55:33Z,2026-12-16T20:55:23Z,AGORIA,F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump,jup_trend,5.161,,46861,yes,,,skip,already graduated
 2026-12-16T20:55:33Z,2026-12-16T20:55:23Z,Neurex,GtTGobY9e8gFt5kd3HUmu376k8AX5AczvksbceTwn2VW,jup_trend,13.49,,19664,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-16T21:00:38Z,2026-12-16T21:00:28Z,AGORIA,Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump,jup_trend,10.81,,16209,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T21:05:35Z,2026-12-16T21:05:23Z,SpaceChip,2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump,jup_trend,12.77,,30890,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T21:05:35Z,2026-12-16T21:05:23Z,FEDORA,FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat,jup_trend,3.008e+04,,10655,yes,,,skip,already graduated
