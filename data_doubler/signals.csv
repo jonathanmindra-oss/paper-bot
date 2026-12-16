@@ -8623,3 +8623,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T18:00:40Z,2026-12-16T18:00:32Z,FluenC,92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump,soltracker,9.213,74.15,7202,no,,,skip,no DEX Screener price yet
 2026-12-16T18:05:33Z,2026-12-16T18:05:23Z,monke,9EQSeWY7pDB7MYoSFr8QJ19onGS1ehDmLbSGT2b3pump,jup_trend,7.876e+05,,52829,yes,,,skip,already graduated
 2026-12-16T18:20:32Z,2026-12-16T18:20:22Z,DEVIN,7gbEP2TAy5wM3TmMp5utCrRvdJ3FFqYjgN5KDpXiWPmo,jup_trend,1.375e+06,,66405,yes,,,skip,already graduated
+2026-12-16T18:30:40Z,2026-12-16T18:30:29Z,ZOO,CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump,jup_trend,7.328,,61777,yes,,,skip,already graduated
