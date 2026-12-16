@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-16 15:10 UTC. Fake money only.
+Updated 2026-12-16 15:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $60.67 (-39.3%) = cash $46.44 + open coins $14.23 (started $100.00)
+- Account value: $61.19 (-38.8%) = cash $46.44 + open coins $14.75 (started $100.00)
 - Closed trades: 18 | wins 2 | open 2
 - Profit: -$39.56 | average win +$16.61 | average loss -$4.55
 - Profit without the single best trade: -$64.01
@@ -13,7 +13,7 @@ Updated 2026-12-16 15:10 UTC. Fake money only.
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
 | ISO | 12-15 17:30 | $7.00 | +14% |
-| ODALL | 12-15 21:10 | $7.00 | -10% |
+| ODALL | 12-15 21:10 | $7.00 | -2% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -28,12 +28,12 @@ Updated 2026-12-16 15:10 UTC. Fake money only.
 | 12-16 01:15 | ANIMAKER | -$3.49 | stop loss (-49%) |
 | 12-16 02:25 | MIMI | -$6.12 | stop loss (-92%) |
 
-**Alert scorecard** (4701 FOMO alerts logged, 20 bought; 2634 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (4705 FOMO alerts logged, 20 bought; 2634 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 4227 | -14% | -14% | 30% | -29% | -14% |
-| 6 hours | 4154 | -27% | -33% | 23% | -54% | -27% |
+| 6 hours | 4155 | -27% | -33% | 23% | -54% | -27% |
 | 24 hours | 3737 | -33% | -57% | 17% | -71% | -33% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -47,8 +47,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Graduated | 3652 | -7% | -10% | 33% |
 | 1 hour | Still bonding | 571 | -57% | -100% | 15% |
 | 6 hours | Trending | 1831 | -23% | -31% | 23% |
-| 6 hours | Not trending | 2318 | -30% | -35% | 24% |
-| 6 hours | Graduated | 3582 | -21% | -28% | 26% |
+| 6 hours | Not trending | 2319 | -30% | -35% | 24% |
+| 6 hours | Graduated | 3583 | -21% | -28% | 26% |
 | 6 hours | Still bonding | 568 | -64% | -100% | 10% |
 | 24 hours | Trending | 1630 | -29% | -54% | 17% |
 | 24 hours | Not trending | 2102 | -36% | -61% | 17% |
@@ -62,7 +62,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Copycat | 1085 | +2% | -8% | 35% |
 | 1 hour | Not copycat | 3142 | -19% | -17% | 28% |
 | 6 hours | Copycat | 1043 | -15% | -24% | 25% |
-| 6 hours | Not copycat | 3111 | -31% | -38% | 23% |
+| 6 hours | Not copycat | 3112 | -31% | -38% | 23% |
 | 24 hours | Copycat | 870 | -32% | -56% | 13% |
 | 24 hours | Not copycat | 2867 | -33% | -58% | 19% |
 
@@ -71,11 +71,11 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 2634 | -9% | -12% | -21% | -32% | -39% | -60% |
-| skip: top traders already selling | 1160 | -9% | -26% | -33% | -56% | -48% | -75% |
+| skip: top traders already selling | 1161 | -9% | -26% | -33% | -56% | -48% | -75% |
 | skip: only … top traders still holding | 956 | -32% | -41% | -42% | -67% | -42% | -77% |
-| skip: coin is … min old | 775 | -3% | -7% | -10% | -19% | -17% | -45% |
+| skip: coin is … min old | 777 | -3% | -7% | -10% | -19% | -17% | -45% |
 | skip: liquidity only $… | 706 | -23% | -37% | -42% | -61% | -39% | -73% |
-| skip: market cap $… outside range | 674 | -3% | -2% | -5% | -3% | -10% | -10% |
+| skip: market cap $… outside range | 675 | -3% | -2% | -5% | -3% | -10% | -10% |
 | skip: no DEX Screener price yet | 236 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 155 | -5% | -2% | -4% | -1% | -13% | -13% |
 | skip: already holding it | 13 | -17% | -14% | -32% | -31% | -71% | -87% |
@@ -86,7 +86,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $38.09 (-23.8%)
+- Buy and hold: $38.22 (-23.6%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
