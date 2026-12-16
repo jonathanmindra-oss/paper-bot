@@ -8462,3 +8462,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T12:35:31Z,2026-12-16T12:35:22Z,BROK,2GbxH4Ga7EjMyvWQjxohQtqAndy97f5kKWTdDnDdpump,soltracker,0.9183,40.16,1572,no,,,skip,bonding curve only 40.16%
 2026-12-16T12:35:31Z,2026-12-16T12:35:22Z,TETSUO,5spwuJ6tw1zZvG6bTFzhN8Fo3jdV9qaBEiM2CgCQs8eo,soltracker,1.702,77.86,7699,no,,,skip,no DEX Screener price yet
 2026-12-16T12:35:31Z,2026-12-16T12:35:22Z,TETSUO,HzvuJ8nvEfBto7FYMywocboVHtdytSjEQ46GaBVYpump,soltracker,3.935,76.17,8878,no,,,skip,no DEX Screener price yet
+2026-12-16T12:55:31Z,2026-12-16T12:55:20Z,DEGEN,FmjijgwEHpe32VPvHy1s7u7TLthh9yu1j75djVbWpump,jup_trend,3.053e+05,,15503,yes,,,skip,already graduated
