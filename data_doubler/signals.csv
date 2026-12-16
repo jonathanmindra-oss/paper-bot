@@ -8811,3 +8811,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T23:50:42Z,2026-12-16T23:50:29Z,TikTok US,6qtjxwwx4AaWrW1m1kpKwRQ4FD8hBHEkodu65vemgHDb,soltracker,15.63,96.89,18806,no,1.88e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-16T23:50:42Z,2026-12-16T23:50:29Z,Deadnet,5AtmyaUGsEnvUoNAAEWY2Vq69wFdXwZ1AvDaBuQgpump,soltracker,6.218,83.64,9992,no,9.992e-06,0,skip,"market cap $9,992 outside range"
 2026-12-16T23:50:42Z,2026-12-16T23:50:29Z,WHEEL,QeodRDJPnW55BPQc2SgjoqLzLXnyLEomEXbq274pump,soltracker,3.718,73.08,7087,no,7.086e-06,0,skip,"market cap $7,087 outside range"
+2026-12-16T23:55:33Z,2026-12-16T23:55:20Z,AgenFork,Hmr6c9ACdsWpf4iBbpjtAac6oSzKzzsLppaPC4H2agen,jup_trend,370.1,,15643,yes,,,skip,already graduated
