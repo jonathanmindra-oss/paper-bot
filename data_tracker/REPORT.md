@@ -1,6 +1,6 @@
 # Coin tracker
 
-Updated 2026-12-16 06:35 UTC. Tracking only: no trades, real or paper.
+Updated 2026-12-16 06:40 UTC. Tracking only: no trades, real or paper.
 
 - Coins logged: 11733 (each once, at first sight)
 - Scam filter: 8414 pass, 3319 fail
@@ -42,5 +42,5 @@ Filter fails on: mint or freeze authority on, top 10 holders > 30%, dev > 10%, s
 | Group | Coins | 1h n | 1h avg | 1h med | 6h n | 6h avg | 6h med | 24h n | 24h avg | 24h med | Rugged | 6h max gain avg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | (blank) | 26 | 26 | -36% | -51% | 26 | -33% | -57% | 26 | -19% | -58% | 0% of 26 | +30% |
-| no | 8126 | 8109 | -16% | -47% | 8010 | -29% | -58% | 7628 | -36% | -63% | 18% of 8119 | +103% |
+| no | 8126 | 8109 | -16% | -47% | 8010 | -29% | -58% | 7628 | -36% | -63% | 19% of 8119 | +103% |
 | yes | 3581 | 3580 | -15% | -3% | 3555 | -25% | -12% | 3454 | -29% | -19% | 18% of 3580 | +25684% |
