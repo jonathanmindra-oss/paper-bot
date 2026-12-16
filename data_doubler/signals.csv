@@ -8555,3 +8555,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T15:50:35Z,2026-12-16T15:50:22Z,HEIST,5miUk3TC8Nc5uJeJoABrA7W6TiC8dcEyUexERMvppump,soltracker,30.89,41.88,6269,no,,,skip,bonding curve only 41.88%
 2026-12-16T15:50:35Z,2026-12-16T15:50:22Z,RiskOn,2Py8QTz7A1yNYZ4WFgBwvcqT8inSfkaq8XputyVqpump,soltracker,0.3572,91.47,10348,no,,,skip,no DEX Screener price yet
 2026-12-16T15:50:35Z,2026-12-16T15:50:22Z,BROKIE,54JQA9T5W2ME6SjaGh1L9852LVBmWyBZCa9t6cSLpump,soltracker,2.493,90.94,8516,no,8.515e-06,0,skip,"market cap $8,516 outside range"
+2026-12-16T16:05:32Z,2026-12-16T16:05:21Z,SELLER,9mBEqBs2xMBkeTpUUeYFqRtnHGSkEmHz73zR5m74TRiX,jup_trend,2.793e+05,,27677,yes,,,skip,already graduated
