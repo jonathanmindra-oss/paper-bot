@@ -8443,3 +8443,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T11:35:33Z,2026-12-16T11:35:20Z,MFC,7ubUL1gMpBaGYsytN6YY3YbewcwVpjFetH9U9nuwpump,soltracker,1.388,43.39,3553,no,,,skip,bonding curve only 43.39%
 2026-12-16T11:50:26Z,2026-12-16T11:50:20Z,Token,7sjmnUt29G3TqauY8FkZx5Ycst9BVR2gDRMMbQeJ8cge,jup_trend,4.755,,20490,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-16T11:55:29Z,2026-12-16T11:55:19Z,AOW,9AwxXyhehSMyoKH54doKGg4fCetxvPGtUPFt77Rpump,jup_trend,3.626e+05,,55309,yes,,,skip,already graduated
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,HODLING,DqVdzQSNXAGRhqFnWEnNmSk2W47ELd8UGFM76n7tETCH,soltracker,0.7323,71.6,3255,no,,,skip,bonding curve only 71.6%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,Token,DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump,soltracker,9.432,69.8,6806,no,,,skip,bonding curve only 69.8%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,BRA,6xD7gVKUQJh2R3HeBAyGT3uUSgFbNEJLb8ZJv2k7pump,soltracker,14.83,61.73,2281,no,,,skip,bonding curve only 61.73%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,Token,F3nsCG2Ryyzg4JYfbmCjTroHGPTEhJUVfkiPUAT3pump,soltracker,7.882,52.94,7842,no,,,skip,bonding curve only 52.94%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,SIM,7hDCVbLx6iQ78GCRbjRtAfU9sWstXiEEEvkLCMo6pump,soltracker,0.3489,46.56,1559,no,,,skip,bonding curve only 46.56%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,ETCHYMAS,Gf92aiEQS5dpiccPm3JQii7fqUFbpP9z5tv2K6zaETCH,soltracker,1292,40.23,6006,no,,,skip,bonding curve only 40.23%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,TOMMY,wqzgkR2UysHe5nGxvnBo8ypbF5on4w7TceSuuwXpump,soltracker,1.565,40.18,3800,no,,,skip,bonding curve only 40.18%
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,Pokémon,5yAoDHwF67QEb7LVQhjBqmbQz3YFgx9CHaabE5miq4GW,soltracker,13.91,96.4,18691,no,1.869e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-16T12:05:34Z,2026-12-16T12:05:22Z,SALARY,DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump,soltracker,0.9156,87.54,10114,no,,,skip,no DEX Screener price yet
