@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-16 20:10 UTC. Fake money only.
+Updated 2026-12-16 20:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $37.76 (-62.2%) = cash $28.75 + open coins $9.01 (started $100.00)
+- Account value: $37.20 (-62.8%) = cash $28.75 + open coins $8.45 (started $100.00)
 - Closed trades: 214 | wins 59 | open 3
 - Profit: -$62.96 | average win +$4.15 | average loss -$1.99
 - Profit without the single best trade: -$75.60
@@ -14,7 +14,7 @@ Updated 2026-12-16 20:10 UTC. Fake money only.
 |---|---|---|---|
 | ISO | 12-15 17:30 | $3.18 | +9% |
 | ODALL | 12-15 21:10 | $3.02 | +13% |
-| REPO | 12-16 19:25 | $2.09 | +4% |
+| REPO | 12-16 19:25 | $2.09 | -23% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Updated 2026-12-16 20:10 UTC. Fake money only.
 | 12-16 20:00 | Moneycoin | -$0.90 | stop loss (-42%) |
 | 12-16 19:45 | BEANIE | +$3.07 | take profit (+152%) |
 
-**Alert scorecard** (11551 FOMO alerts logged, 217 bought; 4184 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (11556 FOMO alerts logged, 217 bought; 4185 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -71,12 +71,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 4184 | -18% | -31% | +393% | -64% | -45% | -83% |
-| skip: only … top traders still holding | 3359 | -42% | -64% | -52% | -79% | -54% | -87% |
-| skip: top traders already selling | 3229 | -17% | -39% | -35% | -67% | +1129% | -82% |
+| skip: under … FOMO traders | 4185 | -18% | -31% | +393% | -64% | -45% | -83% |
+| skip: only … top traders still holding | 3360 | -42% | -64% | -52% | -79% | -54% | -87% |
+| skip: top traders already selling | 3232 | -17% | -39% | -35% | -67% | +1129% | -82% |
 | skip: coin is … min old | 2007 | -5% | -9% | -16% | -26% | -28% | -53% |
 | skip: market cap $… outside range | 1155 | -5% | -2% | -11% | -8% | -11% | -17% |
-| skip: liquidity only $… | 571 | -35% | -100% | -54% | -100% | -52% | -100% |
+| skip: liquidity only $… | 572 | -35% | -100% | -54% | -100% | -52% | -100% |
 | skip: no DEX Screener price yet | 492 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 381 | -21% | -5% | -24% | -11% | -33% | -36% |
 | skip: already holding it | 84 | +10% | -24% | -45% | -69% | -16% | -88% |
