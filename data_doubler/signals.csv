@@ -8236,3 +8236,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T01:15:35Z,2026-12-16T01:15:25Z,q-chain,9iWMtkTUXtD7y8gCU9A93vfNM4LYWjpt9YGF8XFMpump,soltracker,3.999,77.49,9863,no,9.863e-06,0,skip,"market cap $9,863 outside range"
 2026-12-16T01:15:35Z,2026-12-16T01:15:25Z,CALLMAS,2eQjU2zH7qKFpV2dBmt6HUSeWZN7NtkdB3hTodwEpump,soltracker,0.9821,73.94,6209,no,6.209e-06,0,skip,"market cap $6,209 outside range"
 2026-12-16T01:15:35Z,2026-12-16T01:15:25Z,WHOREHOUSE,5q5XBzaXWmKfRsqmEkPeqifiPCVKbZtJ8XeiRtimpump,soltracker,15.79,73.8,16968,no,,,skip,no DEX Screener price yet
+2026-12-16T01:40:30Z,2026-12-16T01:40:24Z,TwoPumps,CNXJPLgh6223AigyxJrgzEtsPeVQJ27y1Vv1xLyBpump,jup_trend,14.31,,6435,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T01:40:30Z,2026-12-16T01:40:24Z,GPC,DUgEVBVJukYsw5BDnM81T2c6PZ1aCnk9zQJ5guJdpump,jup_trend,6.554e+05,,53517,yes,,,skip,already graduated
+2026-12-16T01:40:30Z,2026-12-16T01:40:24Z,TROLLIONS,E17RCiYCbUr6sLPRy1URTVruy9PkFdXJiJrh2rAtNmsM,jup_trend,1.246e+05,,34744,yes,,,skip,already graduated
