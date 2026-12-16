@@ -8348,3 +8348,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Gepe,87HwboBZ7YbD5nWDS85eqEcptzdFpZYDTpikRZhjpump,soltracker,3.986,80.17,10489,no,1.048e-05,0,skip,"market cap $10,489 outside range"
 2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,AVA,BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump,soltracker,12.54,76.31,7630,no,7.63e-06,0,skip,"market cap $7,630 outside range"
 2026-12-16T06:30:43Z,2026-12-16T06:30:33Z,ACHI,4rUfhWTRpjD1ECGjw1UReVhA8G63CrATuoFLRVRkkqhs,jup_trend,1.527e+06,,21187,yes,,,skip,already graduated
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,friends,bJrQLwCqpKe7DDXzmf5P4ZvAAT8umq7pFJxVFbipump,soltracker,35.23,74.34,7074,no,,,skip,coin is 35 min old
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,Miipʉvʉchi,HLVMXSTdeTyiTHijECasJdnZrEzyZzWZDJbBPyFzpump,soltracker,7.754,66.07,5085,no,,,skip,bonding curve only 66.07%
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,zoolander,FYdZEDpqxbpMbQ2KuFTJ6pt7cKNobqGFt54UkDbdpump,soltracker,30.1,62.31,5322,no,,,skip,bonding curve only 62.31%
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,Electrician,EhahqjctgjmcwZV3ZWcpAenRqdBcv7ZDrNopMvzkpump,soltracker,16.77,45.69,3422,no,,,skip,bonding curve only 45.69%
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,VISI,6BHfCbG3z4KXVYr6eDSWEFCBFz4xTKmREtf8o5vPpump,soltracker,3.037,43.62,5073,no,,,skip,bonding curve only 43.62%
+2026-12-16T06:45:39Z,2026-12-16T06:45:26Z,SatPad,oPn4BfNTg3yKTGhomDSd7oWT8d39PDpXJ9FrEm3pump,soltracker,19.32,80.91,6388,no,6.388e-06,0,skip,"market cap $6,388 outside range"
