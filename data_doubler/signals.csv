@@ -8696,3 +8696,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T20:20:37Z,2026-12-16T20:20:27Z,PUMPDOG,9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump,jup_trend,68.56,,266563,yes,,,skip,already graduated
 2026-12-16T20:25:30Z,2026-12-16T20:25:19Z,KIMCHI,5jqJ91y6oKbSQgNCFQbTnjSMwajzmpnF4kaWNL27pump,jup_trend,33.82,,19035,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-16T20:30:36Z,2026-12-16T20:30:26Z,🛡️,53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK,jup_trend,16.62,,30366,yes,,,skip,already graduated
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,Anna,BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump,soltracker,11.51,65.91,6358,no,,,skip,bonding curve only 65.91%
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,USQR,8W82ve4HR9xrkX7dRCJroV6oihiVi4DVRQZv1g8xpump,soltracker,5.813,56.21,4419,no,,,skip,bonding curve only 56.21%
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,WAVBEAR,9mRqqs42yrcrP21wpwPsKU5uC7rNYR5hsv4gNVGEpump,soltracker,0.6804,51.54,4295,no,,,skip,bonding curve only 51.54%
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,PAIDPAL,6tkdW28LrKcC7agsAAagzKDtb8SquYMFYwpGFKAtwC6t,soltracker,25.04,40.52,3252,no,,,skip,bonding curve only 40.52%
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,SCAT,He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz,jup_trend,1.253e+05,,31083,yes,,,skip,already graduated
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,Claude AI,9PvekbhqVcfystBpz2sGJKZ18xvdvkg8QoXFELU3ZCzG,soltracker,11.33,96.88,18735,no,1.873e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,OpenNeon,3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump,soltracker,3.313,80.79,9486,no,9.485e-06,0,skip,"market cap $9,486 outside range"
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,SENDMAS,26fydXvRxwEu4YRtGkqZfwJtwV4e8xZFdGbMnKcLpump,soltracker,0.5471,74.23,7604,no,,,skip,no DEX Screener price yet
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,SANTA,3reK1ZxgibUQzeboxW7HfCk6kWG8jEoV6DER7w1Cpump,soltracker,3.047,73.26,6954,no,6.954e-06,0,skip,"market cap $6,954 outside range"
+2026-12-16T20:40:53Z,2026-12-16T20:40:41Z,Claude AI,3SeQYXK7hWZ8G9gxQZbvsSYZkCGMUqsBnqQHZNPApump,soltracker,1.763,73.12,6410,no,6.41e-06,0,skip,"market cap $6,410 outside range"
