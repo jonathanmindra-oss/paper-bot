@@ -8402,3 +8402,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T08:55:38Z,2026-12-16T08:55:25Z,CALLA,4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB,soltracker,13.27,81.41,11615,no,1.161e-05,0,skip,"market cap $11,615 outside range"
 2026-12-16T09:00:43Z,2026-12-16T09:00:32Z,Memestonk,8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz,jup_trend,1.301e+05,,22887,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-16T09:20:38Z,2026-12-16T09:20:28Z,fwog,HbJ8wYe9SmkfNqp6AzrnjjUmxMufoUz3P27dxZJQpump,jup_trend,5.397,,49785,yes,,,skip,already graduated
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,TESLA SI,FdzKH53MZumzz6sSUbXSq2cVhggp4j5hEP9MqRcVZfKR,soltracker,27.48,96.35,18625,no,,,skip,coin is 27 min old
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,Hachi,BpKdeb2jukfSgbi86YRjECSMRynb4rCpoKrLMSs8pump,soltracker,20.66,80.16,7834,no,,,skip,coin is 21 min old
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,FUMI,5cqM6ZMKhZLnDxrZGbJV1NTBNQum1mPM5jZBuXE5pump,soltracker,12.35,62.47,5325,no,,,skip,bonding curve only 62.47%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,fwog,erPsbLNq7vaKQfanazLKdwJ5uj3KDakvd9awW4Cpump,soltracker,21.95,57.71,4750,no,,,skip,bonding curve only 57.71%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,GALLERI,DtubtC9i9Z1ZrK37G1bhosURs6DFXR4oEBtr349hFkab,soltracker,8.519,55,4547,no,,,skip,bonding curve only 55%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,FREEFLOW,BtJtfUTfQgbu4C4XxaLXS8itpSMxa9zXWSNtrbiepump,soltracker,17.05,46.32,3684,no,,,skip,bonding curve only 46.32%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,HAT,6dmmY9uADojQSvZyqfUboTSWbML2NNMr1PMfKZnMpump,soltracker,50.11,44.48,2245,no,,,skip,bonding curve only 44.48%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,inu,EyBxq544fMo5NQTaex5dXGg8nAqMU4PjCyqvznNxyZAG,soltracker,0.5027,43.46,4125,no,,,skip,bonding curve only 43.46%
+2026-12-16T09:30:31Z,2026-12-16T09:30:22Z,CALLA,HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump,soltracker,15.65,96.55,16433,no,1.643e-05,0,skip,bet $0.08 is under the $2 minimum buy
