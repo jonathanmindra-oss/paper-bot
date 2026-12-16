@@ -8340,3 +8340,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T05:35:35Z,2026-12-16T05:35:23Z,ESLINT,CAx45iTfE19A8tmoLVyuCDrQieQM2178XaUxd91Rpump,soltracker,34.86,51.93,4070,no,,,skip,bonding curve only 51.93%
 2026-12-16T05:35:35Z,2026-12-16T05:35:23Z,Achi Chairman,CWQR3jsV26cJEMY9WVTyMkNhLe74kbBdU5p5A6WoibD9,soltracker,37.71,47.13,6815,no,,,skip,bonding curve only 47.13%
 2026-12-16T05:35:35Z,2026-12-16T05:35:23Z,AIHulud,VjgatUU4rvCfrEzy8amBjEvSxqEnkr3kyeu9qvcpump,soltracker,7.57,42.03,3253,no,,,skip,bonding curve only 42.03%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,AvaNexus,J7tSbtHdvGpqsc6miMbRUmcSz3sga3pEbjd7y8hPpump,soltracker,22.42,58.01,4732,no,,,skip,bonding curve only 58.01%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,OIF,2d8DKoUZ5PH69wPpwgRSZs2F9ZPzUZP7ihEy9sNdpump,soltracker,21.4,53.26,4152,no,,,skip,bonding curve only 53.26%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,tetsuo,BkPgF98w3xcVZHVZ6dzyaZi34rk5KpcjxSZ3xdjHpump,soltracker,15.17,50.6,3824,no,,,skip,bonding curve only 50.6%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Tubbs,BCwjoJpxUNpC2uJpqJnMZrNeNbytTn21JS19TKLLpump,soltracker,46.54,49.36,3771,no,,,skip,bonding curve only 49.36%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Achi Cups,79LohgAoDf8zr3G5VFp41JfGr94x5vcdyW4Yd9iXpump,soltracker,46.77,46.65,2152,no,,,skip,bonding curve only 46.65%
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,Gepe,87HwboBZ7YbD5nWDS85eqEcptzdFpZYDTpikRZhjpump,soltracker,3.986,80.17,10489,no,1.048e-05,0,skip,"market cap $10,489 outside range"
+2026-12-16T06:10:35Z,2026-12-16T06:10:22Z,AVA,BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump,soltracker,12.54,76.31,7630,no,7.63e-06,0,skip,"market cap $7,630 outside range"
