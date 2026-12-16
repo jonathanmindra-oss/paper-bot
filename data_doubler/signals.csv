@@ -8695,3 +8695,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T20:10:39Z,2026-12-16T20:10:26Z,Boopkins,BMqZwPgsc5FiVGHwTA5RGtsCZa5Ydd4wxmxtkQQFpump,soltracker,7.925,77.36,7803,no,7.802e-06,0,skip,"market cap $7,803 outside range"
 2026-12-16T20:20:37Z,2026-12-16T20:20:27Z,PUMPDOG,9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump,jup_trend,68.56,,266563,yes,,,skip,already graduated
 2026-12-16T20:25:30Z,2026-12-16T20:25:19Z,KIMCHI,5jqJ91y6oKbSQgNCFQbTnjSMwajzmpnF4kaWNL27pump,jup_trend,33.82,,19035,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-16T20:30:36Z,2026-12-16T20:30:26Z,🛡️,53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK,jup_trend,16.62,,30366,yes,,,skip,already graduated
