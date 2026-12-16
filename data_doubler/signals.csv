@@ -8793,3 +8793,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-16T23:20:38Z,2026-12-16T23:20:26Z,fuck,7jnp4RSToVQFkP9n4zTUMeRoQLA2h7yQfW89cHe3pump,soltracker,0.832,78.62,3890,no,3.89e-06,0,skip,"market cap $3,890 outside range"
 2026-12-16T23:20:38Z,2026-12-16T23:20:26Z,FLYINGCAR,FyEd3sZLBi5wNNbDqC8CXhL7kyrLY5rsfkCJugPSpump,soltracker,3.599,74.6,7324,no,7.324e-06,0,skip,"market cap $7,324 outside range"
 2026-12-16T23:20:38Z,2026-12-16T23:20:26Z,??,8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump,soltracker,3.632,72.15,5638,no,5.638e-06,0,skip,"market cap $5,638 outside range"
+2026-12-16T23:30:41Z,2026-12-16T23:30:28Z,stonks,H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump,jup_trend,5589,,343986,yes,,,skip,already graduated
