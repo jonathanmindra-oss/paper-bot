@@ -8967,3 +8967,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T06:20:34Z,2026-12-17T06:20:21Z,elf,HWnJrUhoabCCjFG3N4g22fxDcv4YQXQ56sumYzUopump,jup_trend+soltracker,9.942,95.56,17991,no,1.799e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T06:20:34Z,2026-12-17T06:20:21Z,HODL,EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump,soltracker,1.942,76.31,6885,no,6.884e-06,0,skip,"market cap $6,885 outside range"
 2026-12-17T06:30:30Z,2026-12-17T06:30:25Z,LEANR,5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3,jup_trend,2963,,22792,yes,,,skip,already graduated
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,Greg,AEHGa6N3GfwGAEiaC5fSoRhXSHg7xKfMd2gShyLepump,soltracker,33.7,75.81,8085,no,,,skip,coin is 34 min old
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,Pixel,33L1ubUh1hmpeuGQfYUJ3nvXcUbmiiH4URAB5nH7DCFa,soltracker,1021,70.27,6578,no,,,skip,bonding curve only 70.27%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,swarmed,GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM,soltracker,2.394,67.63,6242,no,,,skip,bonding curve only 67.63%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,Haikuddle,B9zPcia6wz4E4TqJV82w7pGMJ6uwJ72f69F2YFxWpump,soltracker,7.811,60.1,5119,no,,,skip,bonding curve only 60.1%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,SEA,6FvyJT9rEy5XMQicRp8vDE7Az8r7uyq6E8qxyhVnpump,soltracker,23.51,52.75,4234,no,,,skip,bonding curve only 52.75%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,NOVAB,GDgq8TNhrsUKGTkhEVcW1BLtXHD5D17QbKbzRX8dpump,soltracker,45.18,48.81,3818,no,,,skip,bonding curve only 48.81%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,SMALLFLY,FndyGqyyJLUYUDsVNYkcAWmWvDE95gXqHEAwJ7sJpump,soltracker,11.26,46.01,3543,no,,,skip,bonding curve only 46.01%
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,ON1,ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump,soltracker,10.35,97.77,20285,no,2.028e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,guthib,8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump,soltracker,2.868,84.27,11179,no,1.117e-05,0,skip,"market cap $11,179 outside range"
+2026-12-17T06:55:36Z,2026-12-17T06:55:23Z,CallCash,H3YXv4VJaRKvGfC4VZ9UssaAqHyfQ6Qq3nW9ppc1pump,soltracker,3.902,78.56,8906,no,8.905e-06,0,skip,"market cap $8,906 outside range"
