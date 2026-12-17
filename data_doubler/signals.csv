@@ -8946,3 +8946,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T05:15:40Z,2026-12-17T05:15:27Z,MCU,3q3qMBghkm72kr6k5R5KjYG7W1zBi88Pjx8Bh6CvuqAH,soltracker,5.98,93.67,18088,no,1.808e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T05:15:40Z,2026-12-17T05:15:27Z,NEMOCHONK,6fPgJkFtfrAaA6YPdyGAgxfppxyjbSCmoY4Pi7cMpump,soltracker,2.413,93.54,30830,no,3.083e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T05:15:40Z,2026-12-17T05:15:27Z,Nubo,2kUffTYZt3LgrMkT6eEyeS52b9zmx46e1a3dqVTvpump,soltracker,17,88.13,5994,no,5.994e-06,0,skip,"market cap $5,994 outside range"
+2026-12-17T05:25:30Z,2026-12-17T05:25:19Z,Chaton,7kkQU6AhUadtoszttEKprirvpgBihJHPoHVczebvi7i3,jup_trend,2.667e+05,,8539,yes,,,skip,already graduated
