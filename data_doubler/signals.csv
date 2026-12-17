@@ -9087,3 +9087,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,ETCHSCAN,9Tapk5zb5ioxW3KModWHfGaYgrx75ZaZkhykWWqJETCH,soltracker,28.08,61.08,10806,no,,,skip,bonding curve only 61.08%
 2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,NVIDIA,4hNPj3UQVCNh9B5mgcoXiCmrYyVie1wN5md6BtLoD1RN,soltracker,35.55,53.21,4326,no,,,skip,bonding curve only 53.21%
 2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,Humanoit,4Mj1vfw1e9tRNKga5jyKqzJh1upYxZWtb4LFSzQ6pump,soltracker,2.734,81.56,6618,no,6.617e-06,0,skip,"market cap $6,618 outside range"
+2026-12-17T13:20:29Z,2026-12-17T13:20:24Z,Humanoit,HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump,jup_trend,659.6,,27545,yes,,,skip,already graduated
