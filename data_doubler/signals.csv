@@ -8938,3 +8938,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T04:45:40Z,2026-12-17T04:45:27Z,WIRE,CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump,soltracker,9.62,96.32,19192,no,1.919e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T04:45:40Z,2026-12-17T04:45:27Z,TRUMPEDO,5RbTZnGPRnEut7e2NYnNPvgPDPUg27dpoEGCRZcSpump,soltracker,2.47,75.99,6524,no,6.523e-06,0,skip,"market cap $6,524 outside range"
 2026-12-17T05:05:21Z,2026-12-17T05:05:16Z,FUCKBOT,EmcjkjfKUK6eePbnDJjETSqgQHSmLaeWU8GLmA8Qpump,jup_trend,5.844,,19507,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-17T05:10:32Z,2026-12-17T05:10:21Z,Blackout,CQ42qHLMLhaXUqRy9WKesJBM7vCwwEq37ppvt4JF7sCd,jup_trend,3563,,21319,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
