@@ -9042,3 +9042,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T10:15:35Z,2026-12-17T10:15:22Z,TWOBAGS,73gPCmHVDhTmoEorjsWHSZNw21Z4o78N6v86EvL1pump,soltracker,5.046,40.65,3478,no,,,skip,bonding curve only 40.65%
 2026-12-17T10:15:35Z,2026-12-17T10:15:22Z,MOG,BdZFjhnQpkN2WCkrt4A9w5GLsTXa2ejdVGQ3uS8eesxF,soltracker,1.056,91.54,13263,no,1.326e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T10:15:35Z,2026-12-17T10:15:22Z,Binu,2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump,soltracker,4.922,77.93,8789,no,8.788e-06,0,skip,"market cap $8,789 outside range"
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,MEH,8eEj9T7CQDR1My77o1c5vZFVRe1ANDVkrcK2FfJtpump,soltracker,21.51,69.76,6726,no,,,skip,bonding curve only 69.76%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,ALLAHMALS,DnT6CnAcoBoHgPGMMJoBREBS8NVp2fhdbExsDQGcpump,soltracker,488.9,68.44,6432,no,,,skip,bonding curve only 68.44%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,Orca,Bf7iGYwxsETNe3TdUvLouVuu1Nw8TqfUxY1if5YPpump,soltracker,64.99,65.85,5995,no,,,skip,bonding curve only 65.85%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,USQR,C2sDZUv4VoAAG4nFALZqcHjJj7WyGxrCqjbRMas4pump,soltracker,109,64.77,5872,no,,,skip,bonding curve only 64.77%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,善绵绵,88pmT72dyAaKUkGsdPKTHBwvBZj9R31eRifjyt1HFiBT,soltracker,16.29,62.65,5502,no,,,skip,bonding curve only 62.65%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,NVIDIA,9MwuJNDTCup6D6JmgpyZUtSbYCcWMkB2Aem2HVWP4vvB,soltracker,8.355,55.3,4548,no,,,skip,bonding curve only 55.3%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,Gemini,63sc2iTBUBk8wnc2QgbduwmJBdyMUWeK6v7o46q1V3oU,soltracker,18.39,55.11,4519,no,,,skip,bonding curve only 55.11%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,Claude AI,7UWm5zSdjxEwaTbVc5WR3c1SPpGAV3xuMQPSBP5X2EYP,soltracker,7.455,54.9,4502,no,,,skip,bonding curve only 54.9%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,Genius,82uE9A8YVfEiKrXkYNqvSDT9uywucRbZJUn7JzFSpump,soltracker,6.205,48.61,3819,no,,,skip,bonding curve only 48.61%
+2026-12-17T10:50:42Z,2026-12-17T10:50:29Z,Samsung,8su6ndew1dPTqy9U8MaHuCfN9A5zQnQeoZZUZrETxgxm,soltracker,6.495,97.02,19707,no,1.97e-05,0,skip,bet $0.08 is under the $2 minimum buy
