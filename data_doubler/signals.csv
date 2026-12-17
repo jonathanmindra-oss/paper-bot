@@ -9237,3 +9237,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T18:05:33Z,2026-12-17T18:05:23Z,INU,DdfetqiGDaVickEH7JiYTPq9dyndkBA6NffLgtt3bonk,jup_trend,1.703,,25645,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-17T18:25:31Z,2026-12-17T18:25:19Z,Dog,nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia,jup_trend,1503,,22299,yes,,,skip,already graduated
 2026-12-17T18:25:31Z,2026-12-17T18:25:19Z,SUDOKU,2pXbo3daXHa5mYrwDvCtCokMpcTdyoTbr2csdjMXpump,jup_trend,4.133,,14569,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,AVENGERS,5MuecYUsxhX3TcvNCc6UBGVZwjFRYuBMHNmNwiNnpump,soltracker,44.3,95.43,18749,no,,,skip,coin is 44 min old
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,mem,CjvM7zAmddBLG1rJnq1PpjBDu2miUHGykLUqUsE3pump,soltracker,2.882,57.59,6042,no,,,skip,bonding curve only 57.59%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,memeployed,95sZZWXx1v7qsUgPHtGYCiag2w97HkUpj2a4ZDBjpump,soltracker,0.582,52.61,4270,no,,,skip,bonding curve only 52.61%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,memeployed,YsaUQchjxaweCaZQSnQn9ybyHNt6nmdyeWzQp3spump,soltracker,0.782,52.19,4430,no,,,skip,bonding curve only 52.19%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,NULL403,4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump,soltracker,6.149,51.07,4151,no,,,skip,bonding curve only 51.07%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,$CHILL,Em94yomYW5h8TgimgUSg5FrZBMmT78zdDvB4gC8zpump,soltracker,141,51.02,4207,no,,,skip,bonding curve only 51.02%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,PINA,5dDCu5XG1y5MsmESVTBCTjb7DRmm6e2ctG9NZd9spump,soltracker,13.15,47.93,3493,no,,,skip,bonding curve only 47.93%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,AVENGERS,HVhN5k8y9MAeai9PdTWo5jJ1hdNtuBqF6k9Z3KoLpump,soltracker,41.06,47.04,3943,no,,,skip,bonding curve only 47.04%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,POLYGRAPH,DeaD63sxD9m2BmdLVh5RHJRvAZWFZGtWgSsWEyGwpump,soltracker,10.63,41.56,3370,no,,,skip,bonding curve only 41.56%
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,SER,37rMpjLAxEGziraHyiWJw4A9Pwd8W7keM6i9RMAKpump,soltracker,14.25,74.09,5190,no,5.189e-06,0,skip,"market cap $5,190 outside range"
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,MEMECOINS,3KU9EFSTAM8EqHFmT9bmG1orN2BBGZqb2pGztEBapump,soltracker,0.6837,73.18,5189,no,5.188e-06,0,skip,"market cap $5,189 outside range"
+2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,Swarmball,5BT3oX4siAZmkKzLxHTUFpNZ7XnqHKf8ZKH5oLGfpump,soltracker,5.434,72.8,14371,no,1.437e-05,0,skip,bet $0.08 is under the $2 minimum buy
