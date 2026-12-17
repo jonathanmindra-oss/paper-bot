@@ -9081,3 +9081,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T12:30:35Z,2026-12-17T12:30:28Z,MVG,DDPT7Mo1ggd2JS4Y1THzfqzjBJvZu4eWpYE6ARdb9NzZ,soltracker,8.132,50.78,4113,no,,,skip,bonding curve only 50.78%
 2026-12-17T12:30:35Z,2026-12-17T12:30:28Z,OREO,6c4SdNnHeoeVTofJmQWDsDAmKYkJkC8cJJRgRZGypump,soltracker,805.1,41,3300,no,,,skip,bonding curve only 41%
 2026-12-17T12:30:35Z,2026-12-17T12:30:28Z,TBC,43Bv9LrTd3DHbuTHicbhaid72K8R5CdLb2btC2XAETCH,soltracker,10.18,79.4,12404,no,1.24e-05,0,skip,"market cap $12,404 outside range"
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,Raissa,6KWeQWhh39L74muvfHw3xooSByDKze8kEx4b33D3KPdE,soltracker,30.42,93.94,17684,no,,,skip,coin is 30 min old
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,MVG,6THn3iEwehxgS1zbTNQtWnAiAz58WdBckC3FhMRMpump,soltracker,15.03,68.49,6527,no,,,skip,bonding curve only 68.49%
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,pinu,EqXW6UHbGt6Y8A9HscqYKYBDVKxfikgx8REDq9d3pump,soltracker,2.799,64.08,6644,no,,,skip,bonding curve only 64.08%
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,ETCHSCAN,9Tapk5zb5ioxW3KModWHfGaYgrx75ZaZkhykWWqJETCH,soltracker,28.08,61.08,10806,no,,,skip,bonding curve only 61.08%
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,NVIDIA,4hNPj3UQVCNh9B5mgcoXiCmrYyVie1wN5md6BtLoD1RN,soltracker,35.55,53.21,4326,no,,,skip,bonding curve only 53.21%
+2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,Humanoit,4Mj1vfw1e9tRNKga5jyKqzJh1upYxZWtb4LFSzQ6pump,soltracker,2.734,81.56,6618,no,6.617e-06,0,skip,"market cap $6,618 outside range"
