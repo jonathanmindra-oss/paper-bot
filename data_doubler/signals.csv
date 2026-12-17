@@ -9089,3 +9089,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T13:00:37Z,2026-12-17T13:00:28Z,Humanoit,4Mj1vfw1e9tRNKga5jyKqzJh1upYxZWtb4LFSzQ6pump,soltracker,2.734,81.56,6618,no,6.617e-06,0,skip,"market cap $6,618 outside range"
 2026-12-17T13:20:29Z,2026-12-17T13:20:24Z,Humanoit,HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump,jup_trend,659.6,,27545,yes,,,skip,already graduated
 2026-12-17T13:25:30Z,2026-12-17T13:25:25Z,BLOCK,C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump,jup_trend,4.593,,16560,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,PAWN,AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump,soltracker,24.61,71.7,7118,no,,,skip,bonding curve only 71.7%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,fungus,CHyPtBw2MS3SqCVUWUmgwheEVgMUxEym1jwQh1u2pump,soltracker,7.622,62.33,5403,no,,,skip,bonding curve only 62.33%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,BTC,FeWewyMdw1yCHsYLxkKztcnQTZPUNpbrpMEJCFhBpump,soltracker,34.09,56.8,8058,no,,,skip,bonding curve only 56.8%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,Nemesis,Ff96UdJeQBYLPFGqT8r8Gjyv71fyVadMrhYtFkQRpump,soltracker,1.038,53.25,8309,no,,,skip,bonding curve only 53.25%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,BOMB,6XeiEvo6T3UxgQyB3SX9v45DedTJcdQa5on36Z3Lpump,soltracker,16.46,53.06,4384,no,,,skip,bonding curve only 53.06%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,SCOOBY,DaDx9N3RKztuefNnxYcHPCkk1PuqwT52z4bDBMMWpump,soltracker,515.4,48.84,3893,no,,,skip,bonding curve only 48.84%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,マモト村,EHjBYrMzjaeg8Fgxn4PDDf4dxBNWWQDJWzVrasJapump,soltracker,190.8,43.06,3495,no,,,skip,bonding curve only 43.06%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,X Money,4jvWwTT1hGLmh5WfccZgAZkuNwNZ5hxKfC9uqLTqpump,soltracker,1.905,40.63,3257,no,,,skip,bonding curve only 40.63%
+2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,Binu,28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump,jup_trend,21.57,,37947,yes,,,skip,already graduated
