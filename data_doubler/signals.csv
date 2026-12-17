@@ -8857,3 +8857,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Farzad,7WCY7aRMz3KrkKXbGAUmYgUhGwnJakgtQx9Sxcdqpump,soltracker,7.135,47.2,2115,no,,,skip,bonding curve only 47.2%
 2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Joyride,8mvRzf5qna5Ls3YzwwoD3frydEyB9MmUA5GgQsJW3r9G,jup_trend,20.45,,18978,yes,,,skip,already graduated
 2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Offspring,W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump,soltracker,3.13,79.58,11266,no,1.126e-05,0,skip,"market cap $11,266 outside range"
+2026-12-17T01:45:32Z,2026-12-17T01:45:22Z,***,DendzbDSB2NLSzzNNU7UN5uUoxmfidmYLFEp266JVKeB,jup_trend,4.65,,29664,yes,,,skip,already graduated
