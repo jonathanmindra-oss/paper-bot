@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-17 17:00 UTC. Fake money only.
+Updated 2026-12-17 17:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $52.04 (-48.0%) = cash $38.36 + open coins $13.68 (started $100.00)
+- Account value: $52.10 (-47.9%) = cash $38.36 + open coins $13.74 (started $100.00)
 - Closed trades: 20 | wins 2 | open 2
 - Profit: -$47.64 | average win +$16.61 | average loss -$4.49
 - Profit without the single best trade: -$72.09
@@ -12,7 +12,7 @@ Updated 2026-12-17 17:00 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| ISO | 12-15 17:30 | $7.00 | +15% |
+| ISO | 12-15 17:30 | $7.00 | +16% |
 | ODALL | 12-15 21:10 | $7.00 | -19% |
 
 | Sold (UTC) | Coin | P&L | Why |
@@ -28,13 +28,13 @@ Updated 2026-12-17 17:00 UTC. Fake money only.
 | 12-16 22:25 | REVV | -$2.82 | stop loss (-46%) |
 | 12-16 23:15 | XingXing | -$5.26 | stop loss (-91%) |
 
-**Alert scorecard** (5080 FOMO alerts logged, 22 bought; 2942 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (5080 FOMO alerts logged, 22 bought; 2943 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 4606 | -15% | -14% | 30% | -35% | -15% |
 | 6 hours | 4570 | -28% | -33% | 23% | -58% | -28% |
-| 24 hours | 4325 | -34% | -58% | 17% | -65% | -33% |
+| 24 hours | 4326 | -34% | -58% | 17% | -65% | -33% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -51,8 +51,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Graduated | 3948 | -22% | -28% | 25% |
 | 6 hours | Still bonding | 618 | -65% | -100% | 10% |
 | 24 hours | Trending | 1902 | -30% | -54% | 17% |
-| 24 hours | Not trending | 2418 | -36% | -60% | 17% |
-| 24 hours | Graduated | 3747 | -30% | -52% | 18% |
+| 24 hours | Not trending | 2419 | -36% | -60% | 17% |
+| 24 hours | Graduated | 3748 | -30% | -52% | 18% |
 | 24 hours | Still bonding | 574 | -60% | -100% | 10% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -64,13 +64,13 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Copycat | 1171 | -17% | -27% | 23% |
 | 6 hours | Not copycat | 3399 | -32% | -37% | 23% |
 | 24 hours | Copycat | 1121 | -33% | -55% | 11% |
-| 24 hours | Not copycat | 3204 | -34% | -59% | 19% |
+| 24 hours | Not copycat | 3205 | -34% | -59% | 19% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 2942 | -9% | -12% | -20% | -29% | -38% | -58% |
+| skip: under … FOMO traders | 2943 | -9% | -12% | -20% | -29% | -38% | -58% |
 | skip: top traders already selling | 1259 | -11% | -27% | -34% | -55% | -46% | -75% |
 | skip: only … top traders still holding | 1037 | -32% | -43% | -44% | -67% | -42% | -77% |
 | skip: coin is … min old | 860 | -3% | -7% | -10% | -19% | -19% | -45% |
@@ -86,7 +86,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.13 (-17.7%)
+- Buy and hold: $41.39 (-17.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
