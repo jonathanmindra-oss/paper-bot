@@ -9147,3 +9147,19 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T15:15:36Z,2026-12-17T15:15:27Z,ONCHAIN,HYhAtCu1ggpxWv9CoHeFnJ7vbh5EbZGio8osmsGDpump,soltracker,0.8909,79.09,9542,no,9.542e-06,0,skip,"market cap $9,542 outside range"
 2026-12-17T15:25:53Z,2026-12-17T15:25:43Z,SANTA,3JHrZ3jacqEnqHk5joNAdHo5fqz87dkAgjwPfF8ipump,jup_trend,4964,,27101,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-17T15:30:29Z,2026-12-17T15:30:24Z,EMBEDIT,Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568,jup_trend,5.12,,12939,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,Freewill,DuvHsGxj6ebVJ31jZKoYhjSs5BurRA2tVS5SCxqmpump,soltracker,30.39,80.96,9876,no,,,skip,coin is 30 min old
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,SATOSHI,AcCBofumFpfABptGu7VAZ7hoYSyjHWnmpjuqp3CVETCH,soltracker,59.78,80.33,18425,no,,,skip,coin is 60 min old
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,市長の猫,857sT2K2GXsosz5WaapSXPeVS43cmgp29iMvcd9vpump,soltracker,32.28,61.05,5307,no,,,skip,bonding curve only 61.05%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,TOKENS,3bLtUFFqDmNiXnNzA6S62L1mMGkN1cShiY378soppump,soltracker,22.13,60.94,5166,no,,,skip,bonding curve only 60.94%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,Anthropic,4VtSPvgnQ1cNUcYVrmWxqWVuj9t5zFModw5iux9wtmQA,soltracker,4.345,60.39,5219,no,,,skip,bonding curve only 60.39%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,GIFTY,RoJhuNbrXFADxrKrkkL9siynjnion72sJGHEiRApump,soltracker,18.61,59.26,6284,no,,,skip,bonding curve only 59.26%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,BomboCat,A3moExNQJBqF7Ap5Z9Mdiptn68BDUyZH747WMZ5bpump,soltracker,7.162,56.84,4288,no,,,skip,bonding curve only 56.84%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,OPERATOR,5xbvXGTYCLx4MZGeSKnBQbrN9sjtpnnQoKjB58Szpump,soltracker,3.729,56.03,4720,no,,,skip,bonding curve only 56.03%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,Sugarscape,448afbjzijA4gigdjAqDoFvL4zSK642LRafheQT4pump,soltracker,1.745,52.69,4329,no,,,skip,bonding curve only 52.69%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,LORDSA,Ft8wsAFHpwJnzXQbPQb4p6wvCnSPB9PbQ1Lz1Hgcpump,soltracker,85.48,43.59,3516,no,,,skip,bonding curve only 43.59%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,EMBEDIT,7tyEFKR2ZUVCFysKYiqDkqKcg7v9cwrjWCZMopAUpump,soltracker,5.012,42.58,2699,no,,,skip,bonding curve only 42.58%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,市長の猫,5eaYe9C2gjjYMxzBpFMePjFbFQWy4HfLTjGxjBTTpump,soltracker,661.2,40.63,3265,no,,,skip,bonding curve only 40.63%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,ANIMUSCAT,6PvhFAqAmxP1EUoQJ4BCXcjGkAaLVWQfAPWeZ1u7v7XV,soltracker,35.34,40.23,3235,no,,,skip,bonding curve only 40.23%
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,George,3gz24FgWqr9cDu76kRBBT9wRTpFmQKdzfVJ88QEApump,jup_trend,2.995,,70416,yes,,,skip,already graduated
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,George,5KrZ9UZenCLqhJmK7EzShQzj5C93e2CzUtGSWkXAYAwx,jup_trend,1.162,,31531,yes,,,skip,already graduated
+2026-12-17T15:50:34Z,2026-12-17T15:50:21Z,MET,27qZS5HTyDtpoSiU67VfKiuKNnNgKr8c4oE9Vun9pump,soltracker,12.74,85.45,20054,no,,,skip,no DEX Screener price yet
