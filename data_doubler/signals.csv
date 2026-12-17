@@ -9249,3 +9249,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,SER,37rMpjLAxEGziraHyiWJw4A9Pwd8W7keM6i9RMAKpump,soltracker,14.25,74.09,5190,no,5.189e-06,0,skip,"market cap $5,190 outside range"
 2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,MEMECOINS,3KU9EFSTAM8EqHFmT9bmG1orN2BBGZqb2pGztEBapump,soltracker,0.6837,73.18,5189,no,5.188e-06,0,skip,"market cap $5,189 outside range"
 2026-12-17T18:30:45Z,2026-12-17T18:30:31Z,Swarmball,5BT3oX4siAZmkKzLxHTUFpNZ7XnqHKf8ZKH5oLGfpump,soltracker,5.434,72.8,14371,no,1.437e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-17T18:35:30Z,2026-12-17T18:35:19Z,Sol,2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump,jup_trend,4.95,,21926,yes,,,skip,already graduated
