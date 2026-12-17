@@ -9001,3 +9001,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,WEE,YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3,jup_trend+soltracker,0.286,99.46,23428,no,2.342e-05,8639,skip,bet $0.08 is under the $2 minimum buy
 2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,PS2FEEL,2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump,soltracker,8.069,86.34,10073,no,1.007e-05,0,skip,"market cap $10,073 outside range"
 2026-12-17T08:25:23Z,2026-12-17T08:25:18Z,iMolest,7iYM9cjpKKNyLvJfq4pYyjubk83dnqxtPDrRdf77pump,jup_trend,8.709e+04,,4446,yes,,,skip,already graduated
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,AI,8vnC1FoCFwQUBknKsjcUpbitCU8P3nXB8eEmXX3Dpump,soltracker,28.93,62.18,5130,no,,,skip,bonding curve only 62.18%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,Tesla,CgxhNcnAdwiWwnmdn2Xo7qF9vZuCM3wwXbT1bjaxg1dN,soltracker,14.37,54.9,4457,no,,,skip,bonding curve only 54.9%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,GPU,AWhkcEKzS4jDdPRocokEE3wKXGB8XpwySzD5SsGjpump,soltracker,1191,48.61,4174,no,,,skip,bonding curve only 48.61%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,ӾCOIN,Gr3qWA3ADMBQY5uPA23ubAjxMo8HubZsoJxSqCdmpump,soltracker,14.27,48.25,3948,no,,,skip,bonding curve only 48.25%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,LENS,3KqR1zGNa4vfGQxM8CUvi51RURvnPHfcgqKwYsyZpump,soltracker,774.3,47.89,3801,no,,,skip,bonding curve only 47.89%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,Qualts,GzemyHqu6Jeg5G7sByWUqBGc5tsJFcG8UwWjTjgGpump,soltracker,20.47,44.79,3549,no,,,skip,bonding curve only 44.79%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,Hat,AriPPquq3sWazPbvbh5FSEXi5Y3vCLtvfiCyevGzpump,soltracker,7.415,40.55,2479,no,,,skip,bonding curve only 40.55%
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,Anime,BxEKxsp3xgybTX4kp9qsxZUQMNkDmWwhFk4LLGgzpump,soltracker,2.229,89.05,10720,no,1.072e-05,0,skip,"market cap $10,720 outside range"
+2026-12-17T08:35:33Z,2026-12-17T08:35:20Z,SWARM,EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump,soltracker,8.445,79.71,9417,no,9.416e-06,0,skip,"market cap $9,417 outside range"
