@@ -9099,3 +9099,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,X Money,4jvWwTT1hGLmh5WfccZgAZkuNwNZ5hxKfC9uqLTqpump,soltracker,1.905,40.63,3257,no,,,skip,bonding curve only 40.63%
 2026-12-17T13:30:46Z,2026-12-17T13:30:33Z,Binu,28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump,jup_trend,21.57,,37947,yes,,,skip,already graduated
 2026-12-17T13:35:30Z,2026-12-17T13:35:19Z,Lab,1y6w5mM9xEpdgyWmHW66XMHwraPrmhni9cSHiLgPZHZ,jup_trend,85.36,,35729,yes,,,skip,already graduated
+2026-12-17T13:55:38Z,2026-12-17T13:55:33Z,WALTER,FV56CmR7fhEyPkymKfmviKV48uPo51ti9kAxssQqTDLu,jup_trend,1.351e+06,,99274,yes,,,skip,already graduated
