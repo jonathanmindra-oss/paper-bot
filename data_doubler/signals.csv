@@ -9328,3 +9328,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T21:25:24Z,2026-12-17T21:25:18Z,Crimecoin,HoMn2KjsekXWefxUXtT4J4f8FUGnKRY6hhHyNLxCbonk,jup_trend,27.54,,22442,yes,,,skip,already graduated
 2026-12-17T21:35:34Z,2026-12-17T21:35:24Z,KATAKANA,76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump,jup_trend,6.43,,130244,yes,,,skip,already graduated
 2026-12-17T21:35:34Z,2026-12-17T21:35:24Z,XCHANGE,AZs1Tqm6aWrdHjsrJizKGgXyhTfbL38PRe3FpPac6P96,jup_trend,5.597,,11041,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,KATAKANA,2P1ntXai14yBemeUBoRoLxnS9w74z4iR5qTNCJyLpump,jup_trend,7.493,,44690,yes,,,skip,already graduated
+2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,Andrew,7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump,jup_trend,4.51,,28524,yes,,,skip,already graduated
+2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,SOL777,23Y1bUqVcJsvWH9WpVJfj1xDozq2GdKbEhRSdGhDpump,jup_trend,2.982e+05,,193898,yes,,,skip,already graduated
