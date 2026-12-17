@@ -8853,3 +8853,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T01:00:43Z,2026-12-17T01:00:29Z,RIKO,BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump,soltracker,15.25,88.01,11175,no,1.117e-05,0,skip,"market cap $11,175 outside range"
 2026-12-17T01:10:35Z,2026-12-17T01:10:23Z,Joyride,9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump,jup_trend,5.667,,34111,yes,,,skip,already graduated
 2026-12-17T01:25:33Z,2026-12-17T01:25:22Z,ZOL,4AnSm1zsQ3Cp2mEHDx91FqffKhFG7jcxuZwTbBbNqJYw,jup_trend,9.967,,10888,yes,,,skip,already graduated
+2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Christmas,2bcPQFB5zobmfmNQBcHhWpoxmkhttf1teoNX8L5Zpump,soltracker,1.968,66.69,8935,no,,,skip,bonding curve only 66.69%
+2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Farzad,7WCY7aRMz3KrkKXbGAUmYgUhGwnJakgtQx9Sxcdqpump,soltracker,7.135,47.2,2115,no,,,skip,bonding curve only 47.2%
+2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Joyride,8mvRzf5qna5Ls3YzwwoD3frydEyB9MmUA5GgQsJW3r9G,jup_trend,20.45,,18978,yes,,,skip,already graduated
+2026-12-17T01:30:43Z,2026-12-17T01:30:31Z,Offspring,W76wMgPVLpGiE5UCrFTboSrKE2z1nWkSuA1rnwspump,soltracker,3.13,79.58,11266,no,1.126e-05,0,skip,"market cap $11,266 outside range"
