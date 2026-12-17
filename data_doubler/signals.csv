@@ -9119,3 +9119,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T14:15:32Z,2026-12-17T14:15:26Z,POUCH,GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx,jup_trend,1062,,113778,yes,,,skip,already graduated
 2026-12-17T14:20:27Z,2026-12-17T14:20:22Z,Raul,AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg,jup_trend,8.697,,15844,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-17T14:30:39Z,2026-12-17T14:30:28Z,Paul,2nqgNBafX6Q1gXEfBJvT1H5SYSL6bFH9kFjahqs3pump,jup_trend,17.35,,36695,yes,,,skip,already graduated
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,Samsung,Cz8YXht1VgaCSoq2sdKEm7ZQB3QXbkLQVwWSSpneULYb,soltracker,31.57,97.64,20414,no,,,skip,coin is 32 min old
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,HOLDMAS,9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump,soltracker,24.6,88.43,13189,no,,,skip,coin is 25 min old
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,Netaninu,9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump,soltracker,0.5875,69.6,6755,no,,,skip,bonding curve only 69.6%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,SATOSHI,5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH,soltracker,2.837,67.25,11743,no,,,skip,bonding curve only 67.25%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,King,Cf3kmVaHKziYN9yh6HZbsYjcswRUZVBZvhFfEobrpump,soltracker,52.3,62.35,5431,no,,,skip,bonding curve only 62.35%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,ANIMEPAD,G6nRB6SG1xoZfZWNAYngxBUkzLda17AbCSeByC6DERtX,soltracker,9.837,62.04,5426,no,,,skip,bonding curve only 62.04%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,AIHUB,6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump,soltracker,9.07,61.14,5283,no,,,skip,bonding curve only 61.14%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,DKR,Dp7CZi2xfQkmatqxSC4XyjGhWdg4T5du4AR245m8pump,soltracker,18.59,57.39,4785,no,,,skip,bonding curve only 57.39%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,SATOSHI,AGHsiBj3xVMvmu93UsTTsbAKGCVxnqNVL66d4BcxETCH,soltracker,0.3875,44.08,6019,no,,,skip,bonding curve only 44.08%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,GRAPHENE,79qxM6edKNxMmB2oAjpFN7bhj4zJ9qUgvm8uWoHu6Kky,soltracker,8.32,42.87,3486,no,,,skip,bonding curve only 42.87%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,STRX,2JZJXJkiz9waBfLFmLQTdEngcptwfucB4YGDC4DMpump,soltracker,26.32,42.42,3363,no,,,skip,bonding curve only 42.42%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,Marmots,8zjnV2bCEAVmkUv9zkVpn1sZUQpWDLypDxqq5kLGpump,soltracker,54.2,41.97,3364,no,,,skip,bonding curve only 41.97%
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,PEPE,7jBqGbi4UBXccm8Twdf5eFH5f3G5g8uqBAxYudWJpump,soltracker,13.01,86.38,12195,no,1.219e-05,0,skip,"market cap $12,195 outside range"
+2026-12-17T14:40:38Z,2026-12-17T14:40:30Z,Anime,E18LT7WAWoVhjFewsaEDp7h7RCy1vddDDfEM4WnXpump,soltracker,4.037,78.35,14762,no,,,skip,no DEX Screener price yet
