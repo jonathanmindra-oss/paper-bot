@@ -8990,3 +8990,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T07:30:36Z,2026-12-17T07:30:23Z,FORTMAS,GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump,soltracker,10.23,77.98,9175,no,9.174e-06,0,skip,"market cap $9,175 outside range"
 2026-12-17T07:45:32Z,2026-12-17T07:45:22Z,spcx,GE8SquB99LGTnNmZPabE36suRTMXc53p7MUWn5jPpump,jup_trend,5.284,,35587,yes,,,skip,already graduated
 2026-12-17T07:50:32Z,2026-12-17T07:50:22Z,WEE,C3y1j6ZHfXR94gnZUGZ1uZWeXXXJaKYmKGMYqaLQpump,jup_trend,5.088,,52192,yes,,,skip,already graduated
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,AI,2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump,soltracker,13.99,71.24,14289,no,,,skip,bonding curve only 71.24%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,SONNY,GVC7u99pJqJijSajFTCcgFP8Ws6saKrkx88zVMjfpump,soltracker,1104,66.07,6002,no,,,skip,bonding curve only 66.07%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,MEGA,2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump,soltracker,0.689,64.75,5187,no,,,skip,bonding curve only 64.75%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,PIVOTDOT,FxePGbJbp7Wv7BNse7bEZy9ww3dgPCFvtqe1VVnDpump,soltracker,3.705,64.45,5685,no,,,skip,bonding curve only 64.45%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,KURO,3QcSUJh8ucRHKjHPbFicPoGyqbn9ENmiUfQmyZKPpump,soltracker,10.27,52.04,3983,no,,,skip,bonding curve only 52.04%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,qBTC,88kLLBL2zjD6Hjh4fktze1qzq2KzPYMjT85F31CJpump,soltracker,14.77,51.84,4038,no,,,skip,bonding curve only 51.84%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,SI,AE8Fenwepo71YuhXm23DXVnkeRmH2KfgfBDE2R5npump,soltracker,2.039,51.48,3782,no,,,skip,bonding curve only 51.48%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,GOAT,6rQHPXPzmzZVtB4aNtiDq1o4KbqNQjNpU1DZQUKWpump,soltracker,28.24,43.63,3374,no,,,skip,bonding curve only 43.63%
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,WEE,YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3,jup_trend+soltracker,0.286,99.46,23428,no,2.342e-05,8639,skip,bet $0.08 is under the $2 minimum buy
+2026-12-17T08:00:41Z,2026-12-17T08:00:28Z,PS2FEEL,2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump,soltracker,8.069,86.34,10073,no,1.007e-05,0,skip,"market cap $10,073 outside range"
