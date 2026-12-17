@@ -9326,3 +9326,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T21:25:24Z,2026-12-17T21:25:18Z,Crime,EwP57T2zSLxDbrEStcw4EieKGvzvHyv7LZT8crgVbonk,jup_trend,22.88,,26010,yes,,,skip,already graduated
 2026-12-17T21:25:24Z,2026-12-17T21:25:18Z,REFLEX,C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump,jup_trend,27.71,,46851,yes,,,skip,already graduated
 2026-12-17T21:25:24Z,2026-12-17T21:25:18Z,Crimecoin,HoMn2KjsekXWefxUXtT4J4f8FUGnKRY6hhHyNLxCbonk,jup_trend,27.54,,22442,yes,,,skip,already graduated
+2026-12-17T21:35:34Z,2026-12-17T21:35:24Z,KATAKANA,76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump,jup_trend,6.43,,130244,yes,,,skip,already graduated
+2026-12-17T21:35:34Z,2026-12-17T21:35:24Z,XCHANGE,AZs1Tqm6aWrdHjsrJizKGgXyhTfbL38PRe3FpPac6P96,jup_trend,5.597,,11041,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
