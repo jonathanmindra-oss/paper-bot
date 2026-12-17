@@ -9331,3 +9331,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,KATAKANA,2P1ntXai14yBemeUBoRoLxnS9w74z4iR5qTNCJyLpump,jup_trend,7.493,,44690,yes,,,skip,already graduated
 2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,Andrew,7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump,jup_trend,4.51,,28524,yes,,,skip,already graduated
 2026-12-17T21:40:32Z,2026-12-17T21:40:21Z,SOL777,23Y1bUqVcJsvWH9WpVJfj1xDozq2GdKbEhRSdGhDpump,jup_trend,2.982e+05,,193898,yes,,,skip,already graduated
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,MARO,4oH4y5sBJZ5gNcryMsQhmz9f4o23r6ktmN97LE8wpump,soltracker,22.36,82.56,10579,no,,,skip,coin is 22 min old
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,PINOKIO,ABUWcQkaHQYnEGgaoorGNaUCEJX4T8btukoK7AG4pump,soltracker,665.6,56.99,4875,no,,,skip,bonding curve only 56.99%
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,Alive,FS1kY6JSTyfULx6YeMDAigY2MYrhgKAJXsVEUnaNpump,soltracker,6.589,54.83,4427,no,,,skip,bonding curve only 54.83%
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,KATAKANA,FDKNVAK9i7kxzcW7DRb9BR7m7MyZXi4zKzUqDVv3pump,soltracker,9.639,53.88,4458,no,,,skip,bonding curve only 53.88%
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,宫百万,28yVo6Rco6DWmKuSvjon114L5Z1JVSe58NcD436xpump,soltracker,36.24,51.49,4038,no,,,skip,bonding curve only 51.49%
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,SHOCKB,AXhZYef6wZ2txqLfPPSt3iTefM5rJB74XWfjRhNrpump,soltracker,131.5,49.36,4040,no,,,skip,bonding curve only 49.36%
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,ARIANNA,5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump,soltracker,1.27,90.58,10644,no,1.064e-05,0,skip,"market cap $10,644 outside range"
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,HERMANO,Bc69T74QWeQZcP6qCi17E22Y7KDfzfNsshtMVULTpump,soltracker,7.753,87.82,14553,no,1.455e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,X,9RmDy6PUNQpVW8rUL4GmiedUn47VjsXxPksQ3stDpump,soltracker,13.77,85.4,11879,no,1.187e-05,0,skip,"market cap $11,879 outside range"
+2026-12-17T21:45:36Z,2026-12-17T21:45:23Z,ARIANNA,HrQty5tEHLeydwy4rah42qa4DU4rChfgZuEqPVeCpump,soltracker,4.237,76.9,8838,no,8.837e-06,0,skip,"market cap $8,838 outside range"
