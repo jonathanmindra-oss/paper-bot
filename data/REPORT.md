@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-17 17:40 UTC. Fake money only.
+Updated 2026-12-17 17:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -33,7 +33,7 @@ Updated 2026-12-17 17:40 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 4615 | -15% | -14% | 30% | -35% | -15% |
 | 6 hours | 4573 | -28% | -33% | 23% | -58% | -28% |
-| 24 hours | 4338 | -34% | -57% | 17% | -65% | -33% |
+| 24 hours | 4340 | -34% | -57% | 17% | -65% | -33% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -49,9 +49,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Not trending | 2577 | -31% | -36% | 23% |
 | 6 hours | Graduated | 3950 | -22% | -28% | 25% |
 | 6 hours | Still bonding | 619 | -65% | -100% | 10% |
-| 24 hours | Trending | 1904 | -30% | -54% | 17% |
-| 24 hours | Not trending | 2429 | -37% | -60% | 17% |
-| 24 hours | Graduated | 3760 | -30% | -52% | 18% |
+| 24 hours | Trending | 1905 | -30% | -54% | 17% |
+| 24 hours | Not trending | 2430 | -37% | -60% | 17% |
+| 24 hours | Graduated | 3762 | -30% | -52% | 18% |
 | 24 hours | Still bonding | 574 | -60% | -100% | 10% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -62,8 +62,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Not copycat | 3440 | -20% | -17% | 28% |
 | 6 hours | Copycat | 1171 | -17% | -27% | 23% |
 | 6 hours | Not copycat | 3402 | -32% | -37% | 23% |
-| 24 hours | Copycat | 1125 | -33% | -55% | 11% |
-| 24 hours | Not copycat | 3213 | -34% | -59% | 19% |
+| 24 hours | Copycat | 1126 | -33% | -55% | 11% |
+| 24 hours | Not copycat | 3214 | -34% | -59% | 19% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
