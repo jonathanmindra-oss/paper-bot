@@ -9180,3 +9180,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-17T16:20:34Z,2026-12-17T16:20:24Z,CI,3Tki386tkjbQ4AZD128F12xefScZw8nbQagus23Hpump,soltracker,4.979,81.62,9303,no,9.302e-06,0,skip,"market cap $9,303 outside range"
 2026-12-17T16:20:34Z,2026-12-17T16:20:24Z,VANTA,CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump,soltracker,7.612,73.2,8182,no,8.181e-06,0,skip,"market cap $8,182 outside range"
 2026-12-17T16:20:34Z,2026-12-17T16:20:24Z,Elliot,BovmzFEYFFb1DwNb176aQTwuv2EEXvjPV3iWMhumpump,soltracker,10.31,72.49,8134,no,8.133e-06,0,skip,"market cap $8,134 outside range"
+2026-12-17T16:40:34Z,2026-12-17T16:40:23Z,SANTA,GeD3YpDB547RZ8AEnwrr62KqTJza5mDJBpEUoHmx9YgJ,jup_trend,13.32,,34562,yes,,,skip,already graduated
