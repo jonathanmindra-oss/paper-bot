@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-18 07:40 UTC. Fake money only.
+Updated 2026-12-18 07:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,9 +27,9 @@ Updated 2026-12-18 07:40 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 4772 | -15% | -14% | 30% | -35% | -15% |
-| 6 hours | 4721 | -28% | -33% | 23% | -58% | -28% |
-| 24 hours | 4557 | -32% | -57% | 17% | -68% | -32% |
+| 1 hour | 4773 | -15% | -14% | 30% | -35% | -15% |
+| 6 hours | 4724 | -28% | -33% | 23% | -58% | -28% |
+| 24 hours | 4558 | -32% | -57% | 17% | -68% | -32% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -38,16 +38,16 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 2068 | -10% | -12% | 30% |
-| 1 hour | Not trending | 2699 | -19% | -16% | 30% |
-| 1 hour | Graduated | 4111 | -8% | -10% | 32% |
+| 1 hour | Not trending | 2700 | -19% | -16% | 30% |
+| 1 hour | Graduated | 4112 | -8% | -10% | 32% |
 | 1 hour | Still bonding | 657 | -56% | -100% | 14% |
 | 6 hours | Trending | 2054 | -24% | -31% | 23% |
-| 6 hours | Not trending | 2662 | -31% | -36% | 23% |
-| 6 hours | Graduated | 4072 | -22% | -28% | 25% |
+| 6 hours | Not trending | 2665 | -31% | -36% | 23% |
+| 6 hours | Graduated | 4075 | -22% | -28% | 25% |
 | 6 hours | Still bonding | 645 | -62% | -100% | 10% |
-| 24 hours | Trending | 1984 | -28% | -54% | 18% |
+| 24 hours | Trending | 1985 | -28% | -54% | 18% |
 | 24 hours | Not trending | 2568 | -36% | -60% | 17% |
-| 24 hours | Graduated | 3941 | -28% | -51% | 18% |
+| 24 hours | Graduated | 3942 | -28% | -51% | 18% |
 | 24 hours | Still bonding | 612 | -61% | -100% | 10% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -55,11 +55,11 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1198 | -1% | -10% | 34% |
-| 1 hour | Not copycat | 3574 | -20% | -17% | 28% |
+| 1 hour | Not copycat | 3575 | -20% | -17% | 28% |
 | 6 hours | Copycat | 1189 | -18% | -27% | 23% |
-| 6 hours | Not copycat | 3532 | -31% | -36% | 23% |
+| 6 hours | Not copycat | 3535 | -31% | -36% | 23% |
 | 24 hours | Copycat | 1171 | -34% | -54% | 11% |
-| 24 hours | Not copycat | 3386 | -32% | -58% | 19% |
+| 24 hours | Not copycat | 3387 | -32% | -58% | 19% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
