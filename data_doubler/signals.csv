@@ -9850,3 +9850,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T17:00:41Z,2026-12-18T17:00:33Z,GROOM,Frb5uZvdFW4q5oSNsEi9qgWSP1SVYpcMps7BehYspump,soltracker,14.2,79.9,9491,no,9.491e-06,0,skip,"market cap $9,491 outside range"
 2026-12-18T17:10:34Z,2026-12-18T17:10:28Z,Carl,addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump,jup_trend,1.194,,15021,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-18T17:25:45Z,2026-12-18T17:25:35Z,MICHAEL,8NDYp3EArx4WXbjo1z3EwuaJYy9DtuTgUD4RQLcsfLd5,jup_trend,3.678,,24841,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,ViceM,4iPPcCtH1YodS4iDf7fEmF6QE4NMqTiryuAJ5W2ipump,soltracker,23.37,88.82,13412,no,,,skip,coin is 23 min old
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,SELFWARE,6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump,soltracker,27.65,79.85,9455,no,,,skip,coin is 28 min old
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,Field,4MGmyA5N4zwa9yy9ncHSn1RVD88vXbkfzBGhGQ9Cpump,soltracker,222.9,74.34,7794,no,,,skip,coin is 223 min old
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,DANIEL,2C8sL7MgwBqhA6zGcrAdrGJYevmbX1ML5ioR9dRRibdw,soltracker,8.97,57.97,9323,no,,,skip,bonding curve only 57.97%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,MISO,BVWGEvfDqgbnDnAefRKe7T2gSzMCUBEvAZDXwucZpump,soltracker,15.38,57.69,4828,no,,,skip,bonding curve only 57.69%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,Fox,GUd7FeEvmdSWf6uR5raHx5cyNyWxTxN2qovdWEQ2pump,soltracker,16.25,54.64,4388,no,,,skip,bonding curve only 54.64%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,BEN,HsPNA9NxZZ8Lm1EPHtp8fTwyG9Mf3UibfD2AJfNV5TtQ,soltracker,4.72,49.6,7874,no,,,skip,bonding curve only 49.6%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WALTER,8SvaTz5Bd4vimo3icFc5q9xVXvChdX8v4ZJCAHdESJHG,soltracker,3.07,41.46,7653,no,,,skip,bonding curve only 41.46%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WIFMAS,HSGmkfahf3QQ64mry6nRc9s4RuY32Pkc5vdPm6Umpump,soltracker,178.9,41.08,2495,no,,,skip,bonding curve only 41.08%
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WALTER,Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm,jup_trend,3.453,,303775,yes,,,skip,already graduated
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WALTER,3tScu2ywMCndysoegDAfr6WXeMPqUWM3ATDQ3Qwgpump,jup_trend,2.937,,24774,yes,,,skip,already graduated
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,OFF,HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG,jup_trend,2904,,31361,yes,,,skip,already graduated
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WALTER,2A6sD5h5Ln2ZfTtceDnimzDf2vEBa6jCea2nxWdppump,soltracker,1.623,86.89,19548,no,1.954e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,PPV,7w4xoHuDW8t8PfV4DadAZAJL3aHpEY9R8jmi78a9pump,soltracker,8.023,73.05,9187,no,9.187e-06,0,skip,"market cap $9,187 outside range"
