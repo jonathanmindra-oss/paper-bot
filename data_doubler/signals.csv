@@ -9811,3 +9811,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T16:00:37Z,2026-12-18T16:00:28Z,CHEPE,7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump,soltracker,6.838,88.56,12936,no,1.293e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T16:00:37Z,2026-12-18T16:00:28Z,CELLWORK,GQzreUZhrRx49zHoKVir8A5ABdLKFZSumkddEdjupump,soltracker,18.76,73.57,7177,no,7.176e-06,0,skip,"market cap $7,177 outside range"
 2026-12-18T16:00:37Z,2026-12-18T16:00:28Z,HORSE,D57HvnUfVer1sj6XYx9waLUfVQWKZcxMZGecDXEvpump,soltracker,5.972,72.46,7716,no,7.715e-06,0,skip,"market cap $7,716 outside range"
+2026-12-18T16:20:33Z,2026-12-18T16:20:27Z,CUBA,27T4BetBEXjxfqeUb7WWcCz8rKPUJuxNu2CGzApPpump,jup_trend,1.004e+06,,44690,yes,,,skip,already graduated
