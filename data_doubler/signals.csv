@@ -9668,3 +9668,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T09:10:40Z,2026-12-18T09:10:27Z,ROACH,HSmUCUcSDtXjE3YskE7zgZdoYC1zEtdg183E9Wy2pump,soltracker,91.34,42.45,2927,no,,,skip,bonding curve only 42.45%
 2026-12-18T09:10:40Z,2026-12-18T09:10:27Z,DOOMSDAY,9guzUxUnySpz49VKvvqoFH1exrW9xQ22JY6k46JRpump,soltracker,6.535,40.4,3152,no,,,skip,bonding curve only 40.4%
 2026-12-18T09:10:40Z,2026-12-18T09:10:27Z,Epstein,FPNXKMNWYf6ahY9iVZKKoPM9kmUqmNLsEFxES8Roq9EV,soltracker,8.777,86.96,9668,no,9.667e-06,0,skip,"market cap $9,668 outside range"
+2026-12-18T09:40:37Z,2026-12-18T09:40:29Z,COLLEGE,AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump,soltracker,1.895,70.57,6607,no,,,skip,bonding curve only 70.57%
+2026-12-18T09:40:37Z,2026-12-18T09:40:29Z,Edgeball,6cBbhXLQauDvHpnPf1ENfRuy5jS6N2XA5GHEbtpipump,soltracker,17.07,60.48,11113,no,,,skip,bonding curve only 60.48%
+2026-12-18T09:40:37Z,2026-12-18T09:40:29Z,Anthropic,HHcWhdNDpw5ssF1oKihZUeetF8k4vK3GXr2XgK2cpump,soltracker,0.4942,54.78,4369,no,,,skip,bonding curve only 54.78%
+2026-12-18T09:40:37Z,2026-12-18T09:40:29Z,Ragebait,FzYe3ka49KTa8CaAxHKx5PeugRRRyGZKMPSRUySnpump,soltracker,303.5,42.08,3434,no,,,skip,bonding curve only 42.08%
