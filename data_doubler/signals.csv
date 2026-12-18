@@ -9540,3 +9540,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T03:55:29Z,2026-12-18T03:55:19Z,tolysan,6H3sdUGgQFHNeQYZoyFPtZ752NZ8a8p5VvjrfngUpump,jup_trend,2.839e+05,,14067,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-18T04:00:35Z,2026-12-18T04:00:30Z,Klein11,HYHDWPf7tydNRBsEzS1uf9Ws559zFopoFmJiHUzSpump,jup_trend,7.943e+04,,18918,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-18T04:00:35Z,2026-12-18T04:00:30Z,MNEMOS,BMcReKHFc5KssDgDisZBq3YmJe5RdjnBUumxpXpRpump,jup_trend,3.197e+05,,44603,yes,,,skip,already graduated
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,Edgemine,BDGmwNdgXDb9WbHVz5goN2n2RNzcyr576M7jYi21pump,soltracker,28.62,85.15,21633,no,,,skip,coin is 29 min old
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,PORNHUB,2U7HVYWjcmJq1PYpaMngJkLTFtnexHpiTBaiBBM3D1fN,soltracker,22.25,82.41,10115,no,,,skip,coin is 22 min old
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,LOVEBENCH,6d6eQuyQoP1rZu1HPxcKF9BoQBaHZR9oqE1Ky97tpump,soltracker,6.034,64.93,13018,no,,,skip,bonding curve only 64.93%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,Sigil,J2BvkwHak6LY2SucVT1YoY84WP9W97H3youKAeRs3ZoF,soltracker,1.65,64.11,5556,no,,,skip,bonding curve only 64.11%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,birds,J3JD1ZNrMRAB5vJQEdVYbJN4PvQ9eNDYk96HU53Wpump,soltracker,16.77,59.82,5024,no,,,skip,bonding curve only 59.82%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,WORLD,HiLFD6ApARbgwjsZAZLJU1nVwZu836ip1zm76xpEpump,soltracker,9.6,56.43,4352,no,,,skip,bonding curve only 56.43%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,GaliGali,2tMMNiHjwGkhsXgp4fkkL2fg3A2Btt9ouf8CgYkdpump,soltracker,32.05,53.15,4180,no,,,skip,bonding curve only 53.15%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,m/acc,AfrXtbtQXm66nfbj6cDLX2UEXrqP9UteuX5QBUEZpump,soltracker,2.284,52,3984,no,,,skip,bonding curve only 52%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,NOPULL,9BgNJuNzsE15chXoSceeVggmEQmiADRGifKf7d8Xpump,soltracker,119.5,51.54,4080,no,,,skip,bonding curve only 51.54%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,Shit,EU9pp7YRCxtJbf88AA4G41icqDbaovu4w4i49fPk7Bue,soltracker,3.3,50.44,3495,no,,,skip,bonding curve only 50.44%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,ROGER,GS7pJjbCibV8FyQ3CwESYooneZYLdJPbPeMweT1Ypump,soltracker,5.667,47.93,3804,no,,,skip,bonding curve only 47.93%
+2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,AI,vdJTujoYFjzcad7gsK3tAdWN4bCJapYFYEo2gJXpump,soltracker,12.7,72.7,7281,no,,,skip,no DEX Screener price yet
