@@ -9903,3 +9903,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T19:10:58Z,2026-12-18T19:10:45Z,NICO,Y1gUDHY8vbL4Qcmhr1SBo1QHZsRbV8CKW1M9XjZpump,soltracker,7.784,78.9,9412,no,9.411e-06,0,skip,"market cap $9,412 outside range"
 2026-12-18T19:15:36Z,2026-12-18T19:15:30Z,SATOSHI,ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH,jup_trend,201.6,,25462,yes,,,skip,already graduated
 2026-12-18T19:20:32Z,2026-12-18T19:20:27Z,BLACKROCK,5tzjoTepg3tEupgKBjedF2SapniNaDrt1cVqdU4UfkjG,jup_trend,1.108e+05,,9973,yes,,,skip,already graduated
+2026-12-18T19:25:40Z,2026-12-18T19:25:30Z,TUPA,FnxbbrbfbdDzgUMjTJc64gxoq4XsxHNsf2tj5W5Npump,jup_trend,8.878e+05,,34919,yes,,,skip,already graduated
