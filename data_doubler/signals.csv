@@ -9791,3 +9791,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T15:25:32Z,2026-12-18T15:25:24Z,MEMEDEX,FSqPX8ysc7DVRCxehcHMms37kXf13ACQ9YPMnaFUmeme,soltracker,5.276,72.86,6692,no,6.691e-06,0,skip,"market cap $6,692 outside range"
 2026-12-18T15:35:32Z,2026-12-18T15:35:26Z,MULTIPOOL,HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3,jup_trend,20.04,,63384,yes,,,skip,already graduated
 2026-12-18T15:45:39Z,2026-12-18T15:45:28Z,FIBONACCI,ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump,jup_trend,7.417,,14119,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T15:55:28Z,2026-12-18T15:55:22Z,LUIGI,zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL,jup_trend,9.644,,14101,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T15:55:28Z,2026-12-18T15:55:22Z,ASSTRA,88kyvmsSHj1v46xRinWCyrWJgELNYeojMUnqMbbGrNrs,jup_trend,3636,,11231,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
