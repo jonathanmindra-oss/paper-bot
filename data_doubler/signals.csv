@@ -9928,3 +9928,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T19:45:39Z,2026-12-18T19:45:26Z,Christmas,z24gDydsmMcQPp78BVnue9LZVXKnDZduj2TaGjDpump,soltracker,2.027,96.24,5121,no,5.121e-06,0,skip,"market cap $5,121 outside range"
 2026-12-18T19:45:39Z,2026-12-18T19:45:26Z,20267,H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump,soltracker,2.961,89.93,15778,no,1.577e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T19:45:39Z,2026-12-18T19:45:26Z,Helium,Cfo6MC81W5CDswwUy9W19enmx3HgLdx2Giy6QrEKpump,soltracker,12.16,82.57,10280,no,1.027e-05,0,skip,"market cap $10,280 outside range"
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,LOOP,Gzx9GbAyNqVyV2V8zeUGXUrr4h9y8rQ7hpoqu5R7pump,jup_trend+soltracker,23.72,95.41,17317,no,,,skip,coin is 24 min old
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,BAWK,8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump,soltracker,21.49,86.77,12910,no,,,skip,coin is 21 min old
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,긴이휙슨,YqS9MLfzisCqePBEHVWwg3yt8rkYDQqD6XvDmk4pump,soltracker,12.59,69.41,6791,no,,,skip,bonding curve only 69.41%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,Dolly,3nTuS3QZztyU4S6RVJEdgoLzZgwLRB7oPaNUyzTcpump,soltracker,0.8517,67.47,1673,no,,,skip,bonding curve only 67.47%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,Spawn,BxZg8C8UsSEXK9CfoKzgL7rpDo858yr6fKAJLLgQpump,soltracker,1337,55.49,4840,no,,,skip,bonding curve only 55.49%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,TP,9f9feN1oaWy23Ya6enHmafahiTtH3GsGN1W14mSQpump,soltracker,22.35,48.59,3886,no,,,skip,bonding curve only 48.59%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,DMR,CpVxAwpzQrXWHDhB5DLnt7nRZPfXfVySi4fU7QAmDpzC,soltracker,1.635,46.16,3699,no,,,skip,bonding curve only 46.16%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,Bob,6qJfNcnmAQZNkQNB8q3KGzXteSApPeNgFax61qvkaQL2,soltracker,2.968,44.29,3145,no,,,skip,bonding curve only 44.29%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,NEEL,5RhYc3eCeuXcoJauq2ugnvNkkYjxyAx8Ams9no9rpump,soltracker,24.59,40.25,3194,no,,,skip,bonding curve only 40.25%
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,GTA,3uYPP1SngpEq3hmU5RrodSxQ1obWH9rXd7iJiRXJfed1,soltracker,2.303,97.54,1632,no,1.631e-06,0,skip,"market cap $1,632 outside range"
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,pedolon,7TufcN24BcXH4gMnDSwuM9KgqR9acAa1WSryXkP1pump,soltracker,3.086,93.67,17099,no,1.709e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,TIME,66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump,soltracker,18.35,81.04,9663,no,9.662e-06,0,skip,"market cap $9,663 outside range"
+2026-12-18T20:15:49Z,2026-12-18T20:15:36Z,QPAD,2Q9VN8jAZrDgkqDZAKzVByAU1LC5cKfXmVpXMdYgQPAD,soltracker,1.236,77.56,8509,no,8.508e-06,0,skip,"market cap $8,509 outside range"
