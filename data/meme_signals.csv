@@ -8526,3 +8526,4 @@ ev_c9f4ae5b0cd0c884,2026-12-18T20:07:43Z,2026-12-18T20:10:34Z,SEAL,J9cTn8jbHaQBT
 ev_e03864ccb7299252,2026-12-18T20:08:53Z,2026-12-18T20:10:34Z,TIME,66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump,bbbrucewaynee wamfire20,3,2,765,299,7945,7.924e-06,0,7924,skip: liquidity only $0,,,,no,no,,no
 ev_04f3b2d50dd9f0fd,2026-12-18T20:12:49Z,2026-12-18T20:20:22Z,BADGER,BrU1fJup9X8oC47gGH8LTqVLBU1P7HzvcCuSL2nSETCH,fuhyu TightHarshYak,2,0,2282,1272,8324,8.323e-06,0,8324,skip: only 0 top traders still holding,,,,no,no,,no
 ev_6e60434e0e5e72f0,2026-12-18T20:19:58Z,2026-12-18T20:20:22Z,BAWK,8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump,heat ragemode,3,2,2112,817,20525,2.274e-05,8661,22718,"skip: liquidity only $8,661",,,,no,yes,2,no
+ev_b49ae3fd51e4ba74,2026-12-18T20:25:49Z,2026-12-18T20:30:22Z,ragebait,Ak1ZjuCCQbNEjDhe9xwELA9iDX6VPhftcVSzRbibpump,Spoily dbcoopertrades,2,2,1623,201,31780,2.922e-05,16461,29185,"skip: liquidity only $16,461",,,,yes,yes,915269,yes
