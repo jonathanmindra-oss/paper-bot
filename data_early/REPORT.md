@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-18 14:00 UTC. Fake money only.
+Updated 2026-12-18 14:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-18 14:00 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 11642 | -21% | -28% | 25% | +8% | -22% |
 | 6 hours | 11514 | -35% | -54% | 19% | -30% | -35% |
-| 24 hours | 11005 | +245% | -72% | 14% | -29% | +251% |
+| 24 hours | 11008 | +245% | -72% | 14% | -29% | +251% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,10 +45,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Not trending | 7061 | -39% | -63% | 18% |
 | 6 hours | Graduated | 8936 | -26% | -39% | 22% |
 | 6 hours | Still bonding | 2574 | -66% | -100% | 7% |
-| 24 hours | Trending | 4286 | -32% | -65% | 15% |
-| 24 hours | Not trending | 6710 | +422% | -78% | 13% |
-| 24 hours | Graduated | 8561 | -30% | -62% | 16% |
-| 24 hours | Still bonding | 2440 | +1211% | -100% | 7% |
+| 24 hours | Trending | 4287 | -32% | -65% | 15% |
+| 24 hours | Not trending | 6712 | +422% | -78% | 13% |
+| 24 hours | Graduated | 8562 | -30% | -62% | 16% |
+| 24 hours | Still bonding | 2442 | +1210% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
@@ -59,7 +59,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 4024 | -24% | -41% | 22% |
 | 6 hours | Not copycat | 7490 | -41% | -63% | 17% |
 | 24 hours | Copycat | 3894 | -34% | -67% | 11% |
-| 24 hours | Not copycat | 7111 | +398% | -76% | 15% |
+| 24 hours | Not copycat | 7114 | +397% | -76% | 15% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
