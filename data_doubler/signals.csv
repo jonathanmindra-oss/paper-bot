@@ -9649,3 +9649,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T08:35:39Z,2026-12-18T08:35:26Z,GiGi,2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump,jup_trend,9.038e+04,,17163,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-18T08:35:39Z,2026-12-18T08:35:26Z,Samsung,8P54QnfNQpD5Dm6xFGuDrnfRemDVDo83TGihkuLfvCVg,soltracker,8.243,95.77,16745,no,1.674e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T08:35:39Z,2026-12-18T08:35:26Z,Cita,ETLmZAEJr8tmqvXhVu6ZqJMj1A8iJyQqXea6tV6Wpump,soltracker,7.559,85.8,10514,no,1.051e-05,0,skip,"market cap $10,514 outside range"
+2026-12-18T08:40:30Z,2026-12-18T08:40:25Z,CatFi,5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump,jup_trend,9.877e+05,,17672,yes,,,skip,already graduated
