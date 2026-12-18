@@ -37,6 +37,23 @@
     "price_2m": "1.51879e-06",
     "one_candle_share": "0.003"
    }
+  },
+  "HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG|2.787e-05|2026-12-18T17:10:24Z": {
+   "t": "2026-12-18T17:10:24Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 90% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-18T17:00:04Z",
+    "launch_pool": "meteora:6jDeXhLLJY65RzYQ6xf6a8A5C6iQtEHpV8DyM5BdsKJP",
+    "launch_price": "1.33482e-05",
+    "price_2m": "2.643e-05",
+    "one_candle_share": "0.901"
+   }
   }
  }
 }
