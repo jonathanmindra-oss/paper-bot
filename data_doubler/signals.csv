@@ -9475,3 +9475,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,ANDR,2sYPgrbJyPBrzAsrrniKmVFbSqjy6XH4E5qo4f57pump,soltracker,34.71,40.15,6326,no,,,skip,bonding curve only 40.15%
 2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,POLSIA,Gj6Umn97c1bYL14PmCGHomok217aAhkyqE54tgUpump,jup_trend,4.355e+05,,17602,yes,,,skip,already graduated
 2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,BOOM,A2iXS1EpVsoryHeGBRvipUiBbNSe4Anukkqoio8Ypump,soltracker,13.64,79.01,6926,no,6.926e-06,0,skip,"market cap $6,926 outside range"
+2026-12-18T01:40:57Z,2026-12-18T01:40:44Z,Ollie,CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump,jup_trend,25.58,,51278,yes,,,skip,already graduated
