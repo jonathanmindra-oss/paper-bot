@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-18 23:00 UTC. Fake money only.
+Updated 2026-12-18 23:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-18 23:00 UTC. Fake money only.
 | 12-18 21:00 | nima | -$1.25 | stop loss (-62%) |
 | 12-18 22:05 | SLOP | -$0.96 | stop loss (-47%) |
 
-**Alert scorecard** (13122 FOMO alerts logged, 246 bought; 4978 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (13124 FOMO alerts logged, 246 bought; 4979 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 11835 | -21% | -28% | 25% | +10% | -22% |
-| 6 hours | 11706 | -35% | -54% | 19% | -30% | -35% |
+| 1 hour | 11837 | -21% | -28% | 25% | +10% | -22% |
+| 6 hours | 11709 | -35% | -54% | 19% | -30% | -35% |
 | 24 hours | 11266 | +239% | -72% | 14% | -24% | +244% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -38,13 +38,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 4566 | -13% | -18% | 28% |
-| 1 hour | Not trending | 7260 | -27% | -39% | 24% |
-| 1 hour | Graduated | 9191 | -10% | -16% | 30% |
-| 1 hour | Still bonding | 2640 | -60% | -100% | 10% |
+| 1 hour | Not trending | 7262 | -27% | -39% | 24% |
+| 1 hour | Graduated | 9192 | -10% | -16% | 30% |
+| 1 hour | Still bonding | 2641 | -60% | -100% | 10% |
 | 6 hours | Trending | 4521 | -29% | -42% | 20% |
-| 6 hours | Not trending | 7176 | -39% | -63% | 18% |
-| 6 hours | Graduated | 9092 | -26% | -39% | 22% |
-| 6 hours | Still bonding | 2610 | -66% | -100% | 7% |
+| 6 hours | Not trending | 7179 | -39% | -63% | 18% |
+| 6 hours | Graduated | 9094 | -26% | -39% | 22% |
+| 6 hours | Still bonding | 2611 | -66% | -100% | 7% |
 | 24 hours | Trending | 4355 | -31% | -65% | 15% |
 | 24 hours | Not trending | 6902 | +409% | -78% | 13% |
 | 24 hours | Graduated | 8741 | -30% | -61% | 16% |
@@ -55,9 +55,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 4095 | -10% | -17% | 30% |
-| 1 hour | Not copycat | 7740 | -27% | -37% | 23% |
+| 1 hour | Not copycat | 7742 | -27% | -37% | 23% |
 | 6 hours | Copycat | 4068 | -24% | -41% | 22% |
-| 6 hours | Not copycat | 7638 | -41% | -63% | 17% |
+| 6 hours | Not copycat | 7641 | -41% | -63% | 17% |
 | 24 hours | Copycat | 3946 | -33% | -67% | 12% |
 | 24 hours | Not copycat | 7320 | +385% | -76% | 15% |
 
@@ -65,10 +65,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 4978 | -18% | -30% | +326% | -62% | -44% | -80% |
+| skip: under … FOMO traders | 4979 | -18% | -30% | +325% | -62% | -44% | -80% |
 | skip: only … top traders still holding | 3861 | -41% | -65% | -53% | -80% | -53% | -87% |
-| skip: top traders already selling | 3665 | -18% | -40% | -37% | -67% | +916% | -82% |
-| skip: coin is … min old | 2312 | -5% | -9% | -15% | -24% | -27% | -50% |
+| skip: top traders already selling | 3666 | -18% | -40% | -37% | -67% | +916% | -82% |
+| skip: coin is … min old | 2313 | -5% | -9% | -15% | -24% | -27% | -50% |
 | skip: market cap $… outside range | 1235 | -5% | -2% | -11% | -8% | -15% | -23% |
 | skip: liquidity only $… | 680 | -38% | -100% | -55% | -100% | -22% | -100% |
 | skip: no DEX Screener price yet | 532 | - | - | - | - | - | - |
