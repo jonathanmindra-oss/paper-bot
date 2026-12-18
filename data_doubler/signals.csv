@@ -9682,3 +9682,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T10:10:38Z,2026-12-18T10:10:30Z,"Lq[1/2,12]",584UtwQZD9cP9y48RQjBTZ64iGgeqWNpRSFcwMwEm4f8,soltracker,4.05,45.23,4196,no,,,skip,bonding curve only 45.23%
 2026-12-18T10:10:38Z,2026-12-18T10:10:30Z,DOC,DZHeY9qvrWsYUWmJRvzHmfX2cQ2aDrkmWR3GG3Svpump,soltracker,0.3333,43.22,3147,no,,,skip,bonding curve only 43.22%
 2026-12-18T10:10:38Z,2026-12-18T10:10:30Z,DOC,9UpxaqtkK8xcauLJKHsqvdh2RHsJXNydqTaEgDsupump,soltracker,5.798,78.9,8739,no,8.738e-06,0,skip,"market cap $8,739 outside range"
+2026-12-18T10:20:38Z,2026-12-18T10:20:27Z,PEERSWAP,2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH,jup_trend,4.527,,33082,yes,,,skip,already graduated
+2026-12-18T10:20:38Z,2026-12-18T10:20:27Z,onboard,5ubruMYpgKqw9ip5J1qrXbVGmMdn2VCsMg421B4bpump,jup_trend,9.016e+04,,9446,yes,,,skip,already graduated
