@@ -9440,3 +9440,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T00:30:42Z,2026-12-18T00:30:29Z,Edge,9R7gB4nXiB4R4SGC4ukWewfffp4H2i93pUwN2vaGpump,soltracker,2.547,91.38,16811,no,1.681e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T00:30:42Z,2026-12-18T00:30:29Z,GOLD,6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4,soltracker,13.28,75.43,16423,no,1.642e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T00:30:42Z,2026-12-18T00:30:29Z,BRN,3uRFSeRRNBV86XDF4iJZ856gGyjDGJsj72BHYpWqpump,soltracker,0.6435,74.53,7133,no,,,skip,no DEX Screener price yet
+2026-12-18T00:35:54Z,2026-12-18T00:35:42Z,QP,By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump,jup_trend,56.15,,31312,yes,,,skip,already graduated
