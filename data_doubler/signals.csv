@@ -9741,3 +9741,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T13:20:31Z,2026-12-18T13:20:23Z,THICCMAN,7hEukeLAZVrRD8ZyyooXr49oK62H3u2JEYR7UjGpump,soltracker,2.792,91.38,13948,no,1.394e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T13:20:31Z,2026-12-18T13:20:23Z,JAPAN,6z4A2B6kqsQxFe7ja6gxVsq8CtiZz7WqgUkBuwAgpump,soltracker,1.908,89.52,11633,no,1.163e-05,0,skip,"market cap $11,633 outside range"
 2026-12-18T13:20:31Z,2026-12-18T13:20:23Z,FOX,751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump,soltracker,7.425,82.22,7454,no,7.453e-06,0,skip,"market cap $7,454 outside range"
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,SLOP,DdRiwjXPCFLNjNKr8xukQm5JVuFeNw9VYg5HkW2Jpump,soltracker,8.373,59.77,5044,no,,,skip,bonding curve only 59.77%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,Rudolph,B84coDJEHiG97CHgvddiEmKTti7nojCGhh1bZ4kjpump,soltracker,3.773,57.23,4596,no,,,skip,bonding curve only 57.23%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,GitWorth,7FJCkV78VRJrRqqtHpJ5tRWHP4yPyVMNsYdGkjowpump,soltracker,1233,53.68,4070,no,,,skip,bonding curve only 53.68%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,Files,FXGRGHgwYHRiZBrcW1WmW1BYTST4nXq31YckGYBYpump,soltracker,522.4,52.08,8269,no,,,skip,bonding curve only 52.08%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,HUMAN,GC7KiFBjiEPH2qndAeCHPMUiwcaNdbSUDKmxWmrqpump,soltracker,8.99,48.87,3773,no,,,skip,bonding curve only 48.87%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,AMC,9k72tCwPyzoMCYsFsXqpGFsGbvrfwYQLDZqP7R7gdAiS,soltracker,5.073,46.66,3576,no,,,skip,bonding curve only 46.66%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,AMC,CFfqmR5JKMtLHjEc7mo7GcezdZALsyyvMt4cGWSHTTZT,soltracker,4.473,46.39,1558,no,,,skip,bonding curve only 46.39%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,CHILL,Fa7RPbNTbjMQvPqET6JdWKqkKW76xsFWRWQb8vnLpump,soltracker,18.98,44.14,3381,no,,,skip,bonding curve only 44.14%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,DINO,GQKbKzy1RUNhAcY5u36JcPiciBMQHsUNYLyrQPk7pump,soltracker,1.057,41.68,3143,no,,,skip,bonding curve only 41.68%
+2026-12-18T13:50:31Z,2026-12-18T13:50:23Z,STAN,PzPZUPSMnCm8PsW25RbM3SUG68djXZinFaYTjMQpump,soltracker,0.7067,74.38,7472,no,,,skip,no DEX Screener price yet
