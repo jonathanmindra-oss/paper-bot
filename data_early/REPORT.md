@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-18 06:50 UTC. Fake money only.
+Updated 2026-12-18 06:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-18 06:50 UTC. Fake money only.
 | 12-18 05:30 | Zerocoin | -$1.15 | stop loss (-57%) |
 | 12-18 06:35 | ANIME | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (12718 FOMO alerts logged, 240 bought; 4748 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (12720 FOMO alerts logged, 240 bought; 4749 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,9 +65,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 4748 | -19% | -30% | +342% | -62% | -43% | -79% |
-| skip: only … top traders still holding | 3731 | -41% | -65% | -53% | -80% | -54% | -86% |
-| skip: top traders already selling | 3565 | -19% | -40% | -37% | -67% | +943% | -81% |
+| skip: under … FOMO traders | 4749 | -19% | -30% | +342% | -62% | -43% | -79% |
+| skip: only … top traders still holding | 3732 | -41% | -65% | -53% | -80% | -54% | -86% |
+| skip: top traders already selling | 3566 | -19% | -40% | -37% | -67% | +943% | -81% |
 | skip: coin is … min old | 2221 | -5% | -9% | -16% | -24% | -28% | -51% |
 | skip: market cap $… outside range | 1219 | -5% | -2% | -11% | -8% | -16% | -23% |
 | skip: liquidity only $… | 657 | -37% | -100% | -56% | -100% | -19% | -100% |

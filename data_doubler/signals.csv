@@ -9592,3 +9592,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T06:25:50Z,2026-12-18T06:25:37Z,McDonald's,DSWsf6duoCMRNrMhg2JJBSkH2BKYd5SUkqUAChcJBCUM,soltracker,10.69,95.85,18350,no,1.834e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T06:25:50Z,2026-12-18T06:25:37Z,EDGE,5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge,soltracker,4.553,77.14,8344,no,8.344e-06,0,skip,"market cap $8,344 outside range"
 2026-12-18T06:25:50Z,2026-12-18T06:25:37Z,GIRLXIOM,FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump,soltracker,9.986,73.76,7231,no,7.23e-06,0,skip,"market cap $7,231 outside range"
+2026-12-18T06:55:29Z,2026-12-18T06:55:18Z,SOMETHING,8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump,jup_trend,335.7,,17279,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T06:55:29Z,2026-12-18T06:55:18Z,SOLARIS,8EZqVPJdEWt754S17nghfa4Y4jQJ7tigBwsGbo1Tpump,jup_trend,4.932e+05,,185565,yes,,,skip,already graduated
