@@ -9552,3 +9552,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,Shit,EU9pp7YRCxtJbf88AA4G41icqDbaovu4w4i49fPk7Bue,soltracker,3.3,50.44,3495,no,,,skip,bonding curve only 50.44%
 2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,ROGER,GS7pJjbCibV8FyQ3CwESYooneZYLdJPbPeMweT1Ypump,soltracker,5.667,47.93,3804,no,,,skip,bonding curve only 47.93%
 2026-12-18T04:10:46Z,2026-12-18T04:10:39Z,AI,vdJTujoYFjzcad7gsK3tAdWN4bCJapYFYEo2gJXpump,soltracker,12.7,72.7,7281,no,,,skip,no DEX Screener price yet
+2026-12-18T04:40:39Z,2026-12-18T04:40:28Z,宮百萬,4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump,jup_trend,6.818,,37248,yes,,,skip,already graduated
