@@ -9608,3 +9608,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T07:00:41Z,2026-12-18T07:00:28Z,KISSTOE,CRP2UupZfn1VLtDmaLUdTNSWgBkt9WHajfayYXyvpump,soltracker,138,42.09,3286,no,,,skip,bonding curve only 42.09%
 2026-12-18T07:00:41Z,2026-12-18T07:00:28Z,BNI,CeZaGrtLmEqMJaxwcvHowcM3X52qYZSmD3tYmnuQpump,jup_trend+soltracker,9.558,95.37,15363,no,1.536e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T07:10:38Z,2026-12-18T07:10:26Z,SEND,ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump,jup_trend,10.2,,15900,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,PROXIMAAI,6ToViZHUSb3gqZWdWdqfSPsC4G9DgD1MKV8uDxdGpump,soltracker,96.78,81.86,9554,no,,,skip,coin is 97 min old
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,Callout,Apq44oWXapstq7S7MjVxAewKJTp7omy7FU4b6hzjpump,soltracker,8.286,71.09,6365,no,,,skip,bonding curve only 71.09%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,HISSWIRЕ,GwfA1vspdiZWq8GMtJDcJK4WKknZLXYyUR4XydhKpump,soltracker,2.702,65.18,1701,no,,,skip,bonding curve only 65.18%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,Niko,EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump,soltracker,23.92,63.79,11109,no,,,skip,bonding curve only 63.79%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,WARBAND,2ahnYZGy6rJB2LAKYzhJMXzBRy2kepjTnkUbVXkkpump,soltracker,6.102,59.91,5120,no,,,skip,bonding curve only 59.91%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,EAGLE,4RHEJPpd3zPjgDQzZTHiqvPyNcZB2jyHPKiHsZX6pump,soltracker,7.336,55.55,2013,no,,,skip,bonding curve only 55.55%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,FREEDOM,84XzMCTG69r3MTrRLs1XbfZS3ynTqfji781vZ7i4pump,soltracker,2.286,52.61,4323,no,,,skip,bonding curve only 52.61%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,www,Box7hdxvbHxVaV5wB6BUNbPHv98SbuURaZspNkqGpump,soltracker,1.402,49.68,3374,no,,,skip,bonding curve only 49.68%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,HRM,G4YqqZgw4jp862hhwvE88n4QN3M2eTDRA18DFYW1pump,soltracker,36.25,46.18,3566,no,,,skip,bonding curve only 46.18%
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,Anthropic,5g7UTXAbwcN2TSdkrYVm5djnD7QnGzAVvzgogWRaea9P,soltracker,0.9042,97.18,3580,no,3.58e-06,0,skip,"market cap $3,580 outside range"
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,豆豆,2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump,soltracker,19.84,94.46,17154,no,1.715e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-18T07:35:32Z,2026-12-18T07:35:19Z,PEERSWAP,GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs,jup_trend+soltracker,12.85,90.07,14711,no,1.471e-05,0,skip,bet $0.08 is under the $2 minimum buy
