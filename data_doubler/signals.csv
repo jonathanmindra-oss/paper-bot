@@ -10013,3 +10013,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T22:25:46Z,2026-12-18T22:25:33Z,YUMI,292CQQFngD5oPwZJmeZdH54REzXfZntb3QvErUVVpump,soltracker,4.496,80.49,8234,no,8.233e-06,0,skip,"market cap $8,234 outside range"
 2026-12-18T22:25:46Z,2026-12-18T22:25:33Z,WoW,4UFB75WYNpaspq9kMDVjJYsJcKFyMmjXxGY5PmTApump,soltracker,18.28,74.35,8341,no,8.34e-06,0,skip,"market cap $8,341 outside range"
 2026-12-18T22:40:37Z,2026-12-18T22:40:26Z,ANIME,AJhxDMoxsm8ptZhbHUHr9FoDhkap2LQp5ui3kDrFpump,jup_trend,11.27,,34087,yes,,,skip,already graduated
+2026-12-18T22:50:37Z,2026-12-18T22:50:27Z,SAFEMARS,8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV,jup_trend,15.95,,146370,yes,,,skip,already graduated
