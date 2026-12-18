@@ -9462,3 +9462,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T01:00:44Z,2026-12-18T01:00:33Z,ROTATE,EgECT5fns6k5Jg9aBjPQrkj4WjVvDFQD5bP6h3gnpump,soltracker,9.217,75.24,7012,no,7.012e-06,0,skip,"market cap $7,012 outside range"
 2026-12-18T01:30:26Z,2026-12-18T01:30:21Z,POLSIA,CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump,jup_trend,3.855e+05,,41156,yes,,,skip,already graduated
 2026-12-18T01:30:26Z,2026-12-18T01:30:21Z,EDGENET,Yw9aU7vJRyjVzdeHmrnJF1rH9egHTsLzwFdQ6Fnpump,jup_trend,28.68,,18193,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,Roger,BSrypcuzt8UQy86gnmBa8zSCFerj7X5x3DYLvjd15MLt,soltracker,53.18,80.66,8876,no,,,skip,coin is 53 min old
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,numen,A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump,soltracker,20.56,77.63,8203,no,,,skip,coin is 21 min old
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,COGENT,9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump,soltracker,5.088,65.72,5858,no,,,skip,bonding curve only 65.72%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,GTUBE,Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump,soltracker,61.76,62.3,5427,no,,,skip,bonding curve only 62.3%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,TNDR,CXXNMaxxUFbK2ujFu3jR1LLd2vEgPzz7gjt63Vg1ew9x,soltracker,1.638,60.95,5168,no,,,skip,bonding curve only 60.95%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,Roger,CrHQBaSvZjnySNAAGQGezWWSEA7nF8RrVni8W668pump,soltracker,1.438,59.49,5260,no,,,skip,bonding curve only 59.49%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,ROLLUP,6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump,soltracker,487.9,57.59,4797,no,,,skip,bonding curve only 57.59%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,psyop,E4LxU3WupXNQVctM38L8djuinn3rqT2ute4KD1Dapump,soltracker,2.988,56.9,4848,no,,,skip,bonding curve only 56.9%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,MAGPIE,E266iRVUC5zbkKFq52MQmwcvToDqQtfzERq49smAgpie,soltracker,5.138,50.81,4041,no,,,skip,bonding curve only 50.81%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,CASHDUCK,2BFt9Y7S3v874Lb3v8EFdv2WXyrFuK6Uoxf2uaFFpump,soltracker,285.4,42.02,3317,no,,,skip,bonding curve only 42.02%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,ANDR,2sYPgrbJyPBrzAsrrniKmVFbSqjy6XH4E5qo4f57pump,soltracker,34.71,40.15,6326,no,,,skip,bonding curve only 40.15%
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,POLSIA,Gj6Umn97c1bYL14PmCGHomok217aAhkyqE54tgUpump,jup_trend,4.355e+05,,17602,yes,,,skip,already graduated
+2026-12-18T01:35:31Z,2026-12-18T01:35:18Z,BOOM,A2iXS1EpVsoryHeGBRvipUiBbNSe4Anukkqoio8Ypump,soltracker,13.64,79.01,6926,no,6.926e-06,0,skip,"market cap $6,926 outside range"
