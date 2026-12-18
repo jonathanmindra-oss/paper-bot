@@ -9725,3 +9725,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T12:50:35Z,2026-12-18T12:50:23Z,Ponta,CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea,soltracker,1.195,50.11,3085,no,,,skip,bonding curve only 50.11%
 2026-12-18T12:50:35Z,2026-12-18T12:50:23Z,X Money,7GHpnfRmHioLGJhk7WsX3kbbxvuR5JHLC7y6wmoPpump,soltracker,1.061,40.16,1610,no,,,skip,bonding curve only 40.16%
 2026-12-18T12:50:35Z,2026-12-18T12:50:23Z,NFT,9CvRAuufAarfyJNdd3QfB1gCK7SgoXSnHYASwfkApump,soltracker,4.361,81.79,11009,no,1.1e-05,0,skip,"market cap $11,009 outside range"
+2026-12-18T13:00:37Z,2026-12-18T13:00:31Z,BALL,3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump,jup_trend,22.11,,41012,yes,,,skip,already graduated
