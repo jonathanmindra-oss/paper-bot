@@ -9774,3 +9774,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T14:55:36Z,2026-12-18T14:55:23Z,Zendaya,A1GruYsYeM6KiM9Vpfh3YDxXwD9SZ9WVB7szsKEkpump,soltracker,4.626,44.11,3402,no,,,skip,bonding curve only 44.11%
 2026-12-18T14:55:36Z,2026-12-18T14:55:23Z,ARCH,J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump,soltracker,281.3,40,3170,no,,,skip,bonding curve only 40%
 2026-12-18T14:55:36Z,2026-12-18T14:55:23Z,Solana,GFhx1gjxsSQSLtaKxYzxcoiwS1sahCFb8HrbjxAipump,soltracker,9.912,84,10855,no,1.085e-05,0,skip,"market cap $10,855 outside range"
+2026-12-18T15:05:24Z,2026-12-18T15:05:18Z,AnTT,3xy32TWyL8uqXJyzwcCTgm29qTdokrG4KFQpxM4Dz7eA,jup_trend,4.879,,16442,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
