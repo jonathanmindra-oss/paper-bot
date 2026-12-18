@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-18 12:15 UTC. Fake money only.
+Updated 2026-12-18 12:20 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-18 12:15 UTC. Fake money only.
 | 12-18 05:30 | Zerocoin | -$1.15 | stop loss (-57%) |
 | 12-18 06:35 | ANIME | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (12853 FOMO alerts logged, 240 bought; 4819 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (12854 FOMO alerts logged, 240 bought; 4819 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 11586 | -21% | -28% | 25% | +8% | -22% |
+| 1 hour | 11588 | -21% | -28% | 25% | +8% | -22% |
 | 6 hours | 11481 | -35% | -54% | 19% | -29% | -35% |
-| 24 hours | 10968 | +246% | -72% | 14% | -29% | +252% |
+| 24 hours | 10969 | +246% | -72% | 14% | -29% | +252% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,36 +37,36 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 4484 | -13% | -18% | 28% |
-| 1 hour | Not trending | 7093 | -27% | -39% | 24% |
-| 1 hour | Graduated | 8997 | -10% | -16% | 30% |
+| 1 hour | Trending | 4485 | -13% | -18% | 28% |
+| 1 hour | Not trending | 7094 | -27% | -39% | 24% |
+| 1 hour | Graduated | 8999 | -10% | -16% | 30% |
 | 1 hour | Still bonding | 2585 | -59% | -100% | 10% |
 | 6 hours | Trending | 4432 | -29% | -43% | 20% |
 | 6 hours | Not trending | 7040 | -39% | -63% | 18% |
 | 6 hours | Graduated | 8914 | -26% | -39% | 22% |
 | 6 hours | Still bonding | 2563 | -66% | -100% | 7% |
 | 24 hours | Trending | 4279 | -32% | -65% | 15% |
-| 24 hours | Not trending | 6680 | +424% | -77% | 13% |
+| 24 hours | Not trending | 6681 | +424% | -77% | 13% |
 | 24 hours | Graduated | 8546 | -30% | -62% | 16% |
-| 24 hours | Still bonding | 2418 | +1222% | -100% | 7% |
+| 24 hours | Still bonding | 2419 | +1222% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 4039 | -10% | -17% | 30% |
-| 1 hour | Not copycat | 7547 | -28% | -37% | 23% |
+| 1 hour | Copycat | 4040 | -10% | -17% | 30% |
+| 1 hour | Not copycat | 7548 | -28% | -37% | 23% |
 | 6 hours | Copycat | 4014 | -24% | -41% | 22% |
 | 6 hours | Not copycat | 7467 | -41% | -63% | 17% |
 | 24 hours | Copycat | 3888 | -34% | -67% | 11% |
-| 24 hours | Not copycat | 7080 | +399% | -76% | 15% |
+| 24 hours | Not copycat | 7081 | +399% | -76% | 15% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 4819 | -18% | -30% | +336% | -62% | -43% | -79% |
-| skip: only … top traders still holding | 3777 | -41% | -65% | -53% | -80% | -54% | -87% |
+| skip: only … top traders still holding | 3778 | -41% | -65% | -53% | -80% | -54% | -87% |
 | skip: top traders already selling | 3603 | -18% | -40% | -37% | -67% | +940% | -81% |
 | skip: coin is … min old | 2254 | -5% | -9% | -16% | -24% | -28% | -51% |
 | skip: market cap $… outside range | 1226 | -5% | -2% | -11% | -8% | -16% | -23% |
