@@ -9864,3 +9864,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,OFF,HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG,jup_trend,2904,,31361,yes,,,skip,already graduated
 2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,WALTER,2A6sD5h5Ln2ZfTtceDnimzDf2vEBa6jCea2nxWdppump,soltracker,1.623,86.89,19548,no,1.954e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T17:31:00Z,2026-12-18T17:30:47Z,PPV,7w4xoHuDW8t8PfV4DadAZAJL3aHpEY9R8jmi78a9pump,soltracker,8.023,73.05,9187,no,9.187e-06,0,skip,"market cap $9,187 outside range"
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,Sandhill,28zJKRJJqqB5dpbZyrPQm5RUn1FQSFXPUanbt8AApump,soltracker,892.8,76.03,7908,no,,,skip,coin is 893 min old
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,JJAEMU,AqddoVcFgT2s4Vm9WW9X2acQPVtBMseCtUS1BUcJpump,soltracker,1.254,59.08,6330,no,,,skip,bonding curve only 59.08%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,PumpMass,J8CXS18RJESrfGMECGWNUhETQvVrvXvVTdtc2NJVpump,soltracker,36.46,58.7,5001,no,,,skip,bonding curve only 58.7%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,CHAINMIND,A3NcMiNvYR5JUz64J1WBhLFYS59roh7cS9zhyTttpump,soltracker,18.17,57.86,4853,no,,,skip,bonding curve only 57.86%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,PIKACHU,JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump,soltracker,30.42,53.1,4357,no,,,skip,bonding curve only 53.1%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,MERS,G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump,soltracker,3.771,51.62,5350,no,,,skip,bonding curve only 51.62%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,SHILLED,Hy8HoLXTFMchmuaaYJEq7LpvUKuBXFRQxCXTm22cwmAe,soltracker,52.94,40.83,3325,no,,,skip,bonding curve only 40.83%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,WICK,HhU7qb7C5SgCEeT5M4D2TUu92XKUYDM3jPvs8Uddpump,soltracker,13.44,40.06,3342,no,,,skip,bonding curve only 40.06%
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,EYED,GpmmQBjXxoppbELykD2PGQ4wwVR74o5sSZXVW6hVpump,jup_trend,3.928e+05,,103284,yes,,,skip,already graduated
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,WIFCHI,2jpPUMVmsQGaaGgw5XHLnTogJPGx8wP7zDXA4awDpump,jup_trend,8.212e+04,,5641,yes,,,skip,already graduated
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,SPOOL,k1GaEUgzttk1RRQtxVvNBcamSeBLifbhVtqU2Bppump,soltracker,7.718,77,8515,no,8.515e-06,0,skip,"market cap $8,515 outside range"
+2026-12-18T18:05:37Z,2026-12-18T18:05:24Z,LYX,AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump,soltracker,16.02,73.93,6842,no,6.842e-06,0,skip,"market cap $6,842 outside range"
