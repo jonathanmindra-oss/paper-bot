@@ -9580,3 +9580,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T05:50:50Z,2026-12-18T05:50:38Z,SKYCRAFT,HCiepJgbPGz4w7SXTicryVgkQ7GB13bDgtKSxHp5pump,soltracker,6.863,77.02,7625,no,7.625e-06,0,skip,"market cap $7,625 outside range"
 2026-12-18T05:50:50Z,2026-12-18T05:50:38Z,SKYCRAFT,BfBitM8Gdmyn89kraC6jSnDUNoVCz1ebKYgJF45Tpump,soltracker,5.18,73.83,13848,no,,,skip,no DEX Screener price yet
 2026-12-18T05:50:50Z,2026-12-18T05:50:38Z,CHIBINEKO,6g8LRiJbz8cXaD9dzTdBzLFcVoMFrYbAjGbYeEFT8RP9,soltracker,0.8468,73.57,7990,no,,,skip,no DEX Screener price yet
+2026-12-18T06:05:26Z,2026-12-18T06:05:21Z,NETWORK,AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump,jup_trend,36.66,,51029,yes,,,skip,already graduated
