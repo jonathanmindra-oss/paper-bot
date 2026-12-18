@@ -10030,3 +10030,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T23:00:45Z,2026-12-18T23:00:32Z,TikTok US,Bbn3MXZ4LNcDACU3xvrqVTupX4du5DBN1Lj9Mjnibvjj,soltracker,7.618,95.75,18939,no,1.893e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T23:00:45Z,2026-12-18T23:00:32Z,PODE,3R6rqgEVwUZpUSAvpPPqq2ph7BgcdC7tzkGgFK29pump,jup_trend+soltracker,8.051,95.28,20081,no,2.008e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-18T23:00:45Z,2026-12-18T23:00:32Z,ARCHIVE,95tRom8nt4Ue89aUCicffgsczR5vNqwS7yitG4HBpump,soltracker,3.385,77.88,10246,no,1.024e-05,0,skip,"market cap $10,246 outside range"
+2026-12-18T23:10:37Z,2026-12-18T23:10:26Z,DOXX,AthbBQNmhXWxdCwvxzhf9so4NsKjB4UxKtXGReTcdoge,jup_trend,3.76e+05,,34979,yes,,,skip,already graduated
