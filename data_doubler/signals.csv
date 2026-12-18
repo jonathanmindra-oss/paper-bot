@@ -9490,3 +9490,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T02:05:30Z,2026-12-18T02:05:22Z,TAIPALE,6dyNe3rStM3tkBBkSpZHnqt59xh8saGtLN9Hibnxpump,soltracker,242.8,40.99,3243,no,,,skip,bonding curve only 40.99%
 2026-12-18T02:05:30Z,2026-12-18T02:05:22Z,Vanya,G691qqUAW9f9tb5kxYXchVgxmi9551536KAiGfsZpump,soltracker,18.74,81.51,10308,no,1.03e-05,0,skip,"market cap $10,308 outside range"
 2026-12-18T02:10:38Z,2026-12-18T02:10:25Z,A/AUT,2svgF7Z53mspQGF4sroA3bSG7EXg3DLBupMdKsR3pump,jup_trend,4.602,,13469,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-18T02:20:32Z,2026-12-18T02:20:22Z,HAMI,4sp2EUDrQf46rZun6sYAWzjrXwUpx2T3njuoKmV766RJ,jup_trend,1.461e+06,,143798,yes,,,skip,already graduated
