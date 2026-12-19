@@ -10526,3 +10526,22 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T22:40:44Z,2026-12-19T22:40:34Z,SATL,4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump,jup_trend,13.73,,36209,yes,,,skip,already graduated
 2026-12-19T22:45:28Z,2026-12-19T22:45:23Z,YESCHAD,CopciBFapasiDayLip1vs22aimprzsuuevtwUBym9wE3,jup_trend,7.214e+05,,30847,yes,,,skip,already graduated
 2026-12-19T22:50:35Z,2026-12-19T22:50:25Z,OSTR,5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump,jup_trend,7.439,,152810,yes,,,skip,already graduated
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,DEJAVU,AQ7kxPgxBT9vVgA3BYaMiLFdyPu4496xKXPMxcBipump,soltracker,7.488,71.64,7685,no,,,skip,bonding curve only 71.64%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,e/open,3m8L4PLYogQYEA8GHamMPtQYry92S3ixp167gwozpump,soltracker,20.31,70.97,7440,no,,,skip,bonding curve only 70.97%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Tuzki,9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump,soltracker,1.888,68.78,7508,no,,,skip,bonding curve only 68.78%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,FLY,64MqBBVHMWLwd8hVw47VuSQnwk6KWzbCMwWoUm8Bpump,soltracker,3.205,67.12,6631,no,,,skip,bonding curve only 67.12%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Strangr,De6nNNy8Q9LoE5ksZA5Cp3TcnqVn34AwrXVKkvAEWr46,soltracker,1.788,65.81,6208,no,,,skip,bonding curve only 65.81%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,GIGADOGE,Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump,soltracker,6.588,58.9,5284,no,,,skip,bonding curve only 58.9%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Djungelskog,7b6QNgQqpqeq5JfCebodPjuqRFEgSk8qiPbiMqXgpump,soltracker,17.53,57.67,5280,no,,,skip,bonding curve only 57.67%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,SWFT,2JUKd2rSpp5qRNcVALGk2JnCiEYBqkrR2Z29XC8qpump,soltracker,3.205,53.51,7887,no,,,skip,bonding curve only 53.51%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,BROWN,DExwE35iCXCMMATPqGu6esgAtcuoijapZyM1u12Dpump,soltracker,321.4,53.29,4706,no,,,skip,bonding curve only 53.29%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,KISS,7VsaA3yN6jss25ryD478qQ7dXqYHeH25qZ7HfutJeNEH,soltracker,26.21,52.82,4361,no,,,skip,bonding curve only 52.82%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,RLAYER,EHNaBgGhWCqvfBaQ8U85FLRNvKrbzDXE63LQS4eEpump,soltracker,4.921,50.73,7904,no,,,skip,bonding curve only 50.73%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,COLONY,BZHayZd2PAvboWqmCtH7nvxzeD285NuCHr7bTb9oWSdt,soltracker,698.8,50.68,7852,no,,,skip,bonding curve only 50.68%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,HEROZEROA,8DTZwoUeWbL4qXuxRi38yNgX2LXtX1bRo8EAUt1epump,soltracker,106.2,48.35,4036,no,,,skip,bonding curve only 48.35%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Batman,2uawnKdXFG1SJy4xBRNv8JMZDPkCYFAYd2rZYoKbFev4,soltracker,14.18,46.09,3868,no,,,skip,bonding curve only 46.09%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,OVERRUN,FPNZSxYtG72wLKsz6wtoTNCVcykvwr1JLkBccTzSpump,soltracker,16.89,45.45,3839,no,,,skip,bonding curve only 45.45%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Quinn,DMASYZUmqd6rj6dw2EgmYCVp62Cp6rwB18FV7u8siW19,soltracker,192.4,41.33,3506,no,,,skip,bonding curve only 41.33%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Percy,3okwBbqFFrDE1iE58PMb9nhYHyVvDzsmk8K8JWsqpump,soltracker,5.321,40.56,3440,no,,,skip,bonding curve only 40.56%
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Anthropic,3i8RXdB7BZZM3Mto7DLCiGfckM33jt5zeF3AraQY4okZ,soltracker,11.67,96.99,21010,no,2.101e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Psyopcat,9tDJuaGWwr2gprYa52mXLgkuhyKcDxqLsVUkS9zjT1C5,soltracker,12.07,89.76,14510,no,1.451e-05,0,skip,bet $0.08 is under the $2 minimum buy
