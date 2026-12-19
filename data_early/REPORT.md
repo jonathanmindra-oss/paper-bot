@@ -1,22 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 09:00 UTC. Fake money only.
+Updated 2026-12-19 09:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $17.71 (-82.3%) = cash $16.52 + open coins $1.19 (started $100.00)
-- Closed trades: 251 | wins 66 | open 1
-- Profit: -$81.48 | average win +$3.96 | average loss -$1.85
-- Profit without the single best trade: -$94.12
-- How trades ended: stop loss 183, take profit 64, time limit 4
-
-| Holding | Bought (UTC) | In | Now |
-|---|---|---|---|
-| coal | 12-19 08:35 | $2.00 | -40% |
+- Account value: $16.69 (-83.3%) = cash $16.69 + open coins $0.00 (started $100.00)
+- Closed trades: 252 | wins 66 | open 0
+- Profit: -$83.31 | average win +$3.96 | average loss -$1.85
+- Profit without the single best trade: -$95.95
+- How trades ended: stop loss 184, take profit 64, time limit 4
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-18 19:50 | OFF | -$1.04 | stop loss (-51%) |
 | 12-18 20:25 | LYX | -$1.12 | stop loss (-55%) |
 | 12-18 20:40 | BAWK | +$2.93 | take profit (+152%) |
 | 12-18 21:00 | nima | -$1.25 | stop loss (-62%) |
@@ -26,8 +21,9 @@ Updated 2026-12-19 09:00 UTC. Fake money only.
 | 12-19 05:55 | SANTA | -$1.02 | stop loss (-50%) |
 | 12-19 07:25 | TOGI | +$3.75 | take profit (+193%) |
 | 12-19 08:35 | Horse | -$1.17 | stop loss (-58%) |
+| 12-19 09:05 | coal | -$1.83 | stop loss (-91%) |
 
-**Alert scorecard** (13360 FOMO alerts logged, 252 bought; 5143 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (13361 FOMO alerts logged, 252 bought; 5143 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -70,7 +66,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 5143 | -18% | -29% | +314% | -61% | -44% | -80% |
-| skip: only … top traders still holding | 3956 | -41% | -64% | -52% | -80% | -54% | -87% |
+| skip: only … top traders still holding | 3957 | -41% | -64% | -52% | -80% | -54% | -87% |
 | skip: top traders already selling | 3727 | -19% | -40% | -37% | -67% | +896% | -82% |
 | skip: coin is … min old | 2347 | -5% | -9% | -15% | -24% | -27% | -49% |
 | skip: market cap $… outside range | 1239 | -5% | -2% | -11% | -8% | -15% | -23% |
