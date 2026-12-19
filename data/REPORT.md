@@ -1,8 +1,8 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 17:05 UTC. Fake money only.
+Updated 2026-12-19 17:10 UTC. Fake money only.
 
-**Problem: the coinbase bot failed on its last run (2026-12-19 17:05 UTC): HTTPError: HTTP Error 503: Service Unavailable. Last good run: 2026-12-19 16:46.**
+**Problem: the coinbase bot failed on its last run (2026-12-19 17:10 UTC): HTTPError: HTTP Error 503: Service Unavailable. Last good run: 2026-12-19 16:46.**
 
 ## Meme coins (copying FOMO top traders)
 
@@ -25,7 +25,7 @@ Updated 2026-12-19 17:05 UTC. Fake money only.
 | 12-16 22:25 | REVV | -$2.82 | stop loss (-46%) |
 | 12-16 23:15 | XingXing | -$5.26 | stop loss (-91%) |
 
-**Alert scorecard** (5499 FOMO alerts logged, 22 bought; 3331 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (5500 FOMO alerts logged, 22 bought; 3331 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 3331 | -9% | -11% | -20% | -29% | -36% | -54% |
-| skip: top traders already selling | 1357 | -11% | -27% | -33% | -55% | -45% | -75% |
+| skip: top traders already selling | 1358 | -11% | -27% | -33% | -55% | -45% | -75% |
 | skip: only … top traders still holding | 1155 | -30% | -40% | -40% | -67% | -42% | -79% |
 | skip: coin is … min old | 939 | -3% | -7% | -10% | -18% | -18% | -43% |
 | skip: liquidity only $… | 827 | -23% | -38% | -41% | -61% | -23% | -73% |
