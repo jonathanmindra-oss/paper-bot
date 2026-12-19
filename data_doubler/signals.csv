@@ -10338,3 +10338,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T16:30:51Z,2026-12-19T16:30:42Z,Djungelskog,3WNq6TDqa7AnLyfuhYp4CQ44QmnyuwQ5gdfKf16Qpump,soltracker,0.5821,41.27,3671,no,,,skip,bonding curve only 41.27%
 2026-12-19T16:41:14Z,2026-12-19T16:41:08Z,SQUATTERCOIN,DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump,jup_trend,2.899,,37080,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T16:46:17Z,2026-12-19T16:46:11Z,Declaude,9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5,jup_trend,488.9,,32486,yes,,,skip,already graduated
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,Rotabo,9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump,soltracker,46.69,79.93,10232,no,,,skip,coin is 47 min old
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,PATCH,3KhT8a6VF9ApxxFvvj3z8biUnfwdCMyTzEQzEff8pump,soltracker,3.822,67.98,6272,no,,,skip,bonding curve only 67.98%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,RattleR,9aEiuZLee5zbRqdtfp1jej5D2rzUtgSBh8ZWbZ1epump,soltracker,4.955,63.06,6012,no,,,skip,bonding curve only 63.06%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,MogBattles,32kzxTCxSTtcNtofovKKtbizE7tkqe5PHZzj2oibpump,soltracker,9.572,61.41,5578,no,,,skip,bonding curve only 61.41%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,Ribbon,GZ56GjCdbVdHaa5WqFDYNiZ4bfkC9w1aZQe7Uf9Kpump,soltracker,1.289,55.01,4818,no,,,skip,bonding curve only 55.01%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,FLOW,HHdm1ahdhjk6zJw3thA5H3zHK8nN9SgksfUkoJPcpump,soltracker,64.28,50.34,3996,no,,,skip,bonding curve only 50.34%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,NR,J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump,soltracker,7.905,47.22,4749,no,,,skip,bonding curve only 47.22%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,fomo,86eDwtkEJQoNPuShczmpxEG5nRGsAs4g82SCnScypz3k,soltracker,16.76,44.87,3765,no,,,skip,bonding curve only 44.87%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,PARMAA,5XdF3ZCeGktrDfEaL8U1tMzw3iKkBxdJD7SdFUp7pump,soltracker,148.3,43.79,3676,no,,,skip,bonding curve only 43.79%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,CARAMEL,43vpa7ABf6MNrd4kLGkC9gWX351zHAAvYmX7bG9Spump,soltracker,4.005,40.47,3399,no,,,skip,bonding curve only 40.47%
+2026-12-19T17:00:55Z,2026-12-19T17:00:47Z,Otheym,GBskkKsazpKGGGNqM8bkZDhNhsDF9AUe36DA7jENpump,soltracker,18.61,89.12,13965,no,1.396e-05,0,skip,bet $0.08 is under the $2 minimum buy
