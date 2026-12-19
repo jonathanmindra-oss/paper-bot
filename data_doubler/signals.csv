@@ -10448,3 +10448,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T20:20:49Z,2026-12-19T20:20:36Z,XMASCOIN,CU8Acz9rcgxTu87b4CBFPkrmhTENAKwsCvy4JPVPpump,soltracker,19.45,96.3,20077,no,2.007e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-19T20:20:49Z,2026-12-19T20:20:36Z,CNN,5GCKU3uRehfjQkM8S9RTd81tunPBDRw4QZobvUzT1WpQ,soltracker,6.235,96.2,21100,no,2.11e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-19T20:20:49Z,2026-12-19T20:20:36Z,XMASCOIN,J6pocmJAZZiFPcJzA3o1tA864pGHpKr9MtGXD4kGpump,soltracker,18.7,96.09,19936,no,1.993e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T20:25:36Z,2026-12-19T20:25:24Z,KRUISE,8VrpwBo8nN5f3CBQneo9csAKDBg4J7KkM5iiadwspump,jup_trend,3.966,,21439,yes,,,skip,already graduated
+2026-12-19T20:25:36Z,2026-12-19T20:25:24Z,ELEKTRO,BTJzsixuJCCg2iL8GV8N98RaiwkHVdt65CFpNZdEmfun,jup_trend,7.382e+04,,23686,yes,,,skip,already graduated

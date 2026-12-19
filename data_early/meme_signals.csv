@@ -18989,3 +18989,8 @@ ev_f9dcd4dc369f0dd6,2026-12-19T20:18:48Z,2026-12-19T20:20:33Z,LAMPORT,D4CzGsZgus
 ev_6e24669ccceccaf5,2026-12-19T20:19:12Z,2026-12-19T20:20:33Z,Vodka,2EQKGMhRSijx2fFcFjoRe9LmQfu2L9tomFX7dQ1fpump,BoredRichEgret,3,0,1136,495,10602,1.06e-05,0,10602,skip: only 0 top traders still holding,,,,no,no,,no
 ev_cb6d54e6815f343f,2026-12-19T20:14:56Z,2026-12-19T20:20:33Z,RUCKUS,9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump,,3,1,1323,1509,25080,2.587e-05,9384,25832,skip: under 1 FOMO traders,,,,no,yes,23,no
 ev_c8e029f58875129f,2026-12-19T20:19:52Z,2026-12-19T20:20:33Z,Ape,D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump,,5,2,4664,2954,0,4.582e-05,12952,45749,skip: under 1 FOMO traders,,,,yes,yes,4,yes
+ev_be9cd62f6ba8e4c5,2026-12-19T20:21:08Z,2026-12-19T20:25:21Z,INSTAR,9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump,playboisniper,6,3,45265,18503,388984,0.0003469,40766,346995,skip: coin is 98 min old,,,,yes,yes,93,no
+ev_bc3d859609e8b0f4,2026-12-19T20:22:26Z,2026-12-19T20:25:21Z,Quinn,EUcTTDMKreEzEnWjspPZVMZn8UepoG8jsqsCx5dEpump,firebrigadier heat Bayc364,3,0,3051,2250,14696,1.475e-05,6884,14728,skip: only 0 top traders still holding,,,,no,yes,50,no
+ev_8b4a844e2bc1f216,2026-12-19T20:22:43Z,2026-12-19T20:25:21Z,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,bigwarzeth,5,3,14162,9834,268879,0.0002599,41374,259917,skip: top traders already selling,,,,yes,yes,63402,no
+ev_1b2e7d49a8273cb9,2026-12-19T20:20:19Z,2026-12-19T20:25:21Z,Ape,D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump,,5,1,6097,4056,33588,4.275e-05,12964,42682,skip: under 1 FOMO traders,,,,yes,yes,5,yes
+ev_08e3178141854103,2026-12-19T20:21:58Z,2026-12-19T20:25:21Z,RUCKUS,9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump,,3,1,1326,1554,21273,2.162e-05,8502,21587,skip: under 1 FOMO traders,,,,no,yes,30,no
