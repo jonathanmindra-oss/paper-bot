@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 00:40 UTC. Fake money only.
+Updated 2026-12-19 00:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-19 00:40 UTC. Fake money only.
 | 12-18 21:00 | nima | -$1.25 | stop loss (-62%) |
 | 12-18 22:05 | SLOP | -$0.96 | stop loss (-47%) |
 
-**Alert scorecard** (13169 FOMO alerts logged, 246 bought; 5010 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (13173 FOMO alerts logged, 246 bought; 5012 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,11 +65,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 5010 | -18% | -29% | +323% | -62% | -43% | -79% |
-| skip: only … top traders still holding | 3870 | -41% | -65% | -53% | -80% | -53% | -87% |
+| skip: under … FOMO traders | 5012 | -18% | -29% | +323% | -62% | -43% | -79% |
+| skip: only … top traders still holding | 3871 | -41% | -65% | -53% | -80% | -53% | -87% |
 | skip: top traders already selling | 3687 | -18% | -40% | -37% | -67% | +911% | -82% |
-| skip: coin is … min old | 2324 | -5% | -9% | -15% | -24% | -27% | -50% |
-| skip: market cap $… outside range | 1235 | -5% | -2% | -11% | -8% | -15% | -23% |
+| skip: coin is … min old | 2326 | -5% | -9% | -15% | -24% | -27% | -50% |
+| skip: market cap $… outside range | 1236 | -5% | -2% | -11% | -8% | -15% | -23% |
 | skip: liquidity only $… | 683 | -38% | -100% | -56% | -100% | -22% | -100% |
 | skip: no DEX Screener price yet | 532 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 439 | -17% | -6% | -22% | -13% | -29% | -36% |
