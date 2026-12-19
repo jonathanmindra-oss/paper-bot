@@ -1,22 +1,5 @@
 {
  "coins": {
-  "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump": {
-   "bundler_pct": "0.0156",
-   "buys": "91",
-   "unique_buyers": "69",
-   "unique_ratio": "0.758",
-   "buy_cv": "1.98",
-   "same_size_share": "0.0549",
-   "dev_wallet": "Bn6zN4Hd8wyZd1WGvpPVar2CARxU5Q2VDXVSHVZ7Ys82",
-   "dev_coins": "0",
-   "dev_rugs": "0",
-   "sniper_pct": "7.91",
-   "insider_pct": "0",
-   "t": "2026-12-19T12:25:21Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  },
   "5MYoGpKvsyPDq6ASd8TGMRg9XPqtAkRM681Cyxvypump": {
    "bundler_pct": "0.0589",
    "buys": "106",
@@ -87,11 +70,6 @@
   }
  },
  "devs": {
-  "Bn6zN4Hd8wyZd1WGvpPVar2CARxU5Q2VDXVSHVZ7Ys82": {
-   "t": "2026-12-19T12:25:21Z",
-   "coins": 0,
-   "rugs": 0
-  },
   "BNUjJJd4CBtj6QorScTaoWdBnFCRA94UzXDjxU2B3vqQ": {
    "t": "2026-12-19T13:15:33Z",
    "coins": 15,
@@ -114,18 +92,6 @@
   }
  },
  "watch": {
-  "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump|2.935e-05|2026-12-19T12:25:21Z": {
-   "t": "2026-12-19T12:25:21Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-18T17:35:12Z",
-    "launch_pool": "pumpfun:BW3uFErdqRswGkhFEp4KDa35scmM3hRea5irJivmenon",
-    "launch_price": "2.11719e-06",
-    "price_2m": "3.81463e-06",
-    "one_candle_share": "0.062"
-   }
-  },
   "5MYoGpKvsyPDq6ASd8TGMRg9XPqtAkRM681Cyxvypump|2.696e-05|2026-12-19T13:15:33Z": {
    "t": "2026-12-19T13:15:33Z",
    "hits": [],
@@ -184,6 +150,18 @@
     "launch_price": "2.32772e-06",
     "price_2m": "9.99987e-06",
     "one_candle_share": "0.207"
+   }
+  },
+  "EUcTTDMKreEzEnWjspPZVMZn8UepoG8jsqsCx5dEpump|3.297e-05|2026-12-19T19:40:23Z": {
+   "t": "2026-12-19T19:40:23Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-18T12:05:48Z",
+    "launch_pool": "pumpfun:29X9GxYyJqaFKoo3cEetDio6XgczggcKWFejSjH8VaJc",
+    "launch_price": "3.17834e-06",
+    "price_2m": "3.85094e-06",
+    "one_candle_share": "0.023"
    }
   }
  }
