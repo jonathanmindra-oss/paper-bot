@@ -18174,3 +18174,5 @@ ev_135beb3d5abcfcb5,2026-12-19T00:21:49Z,2026-12-19T00:25:22Z,TRD,Dzsv2RBKoJBa67
 ev_32038f42b7a298ce,2026-12-19T00:27:12Z,2026-12-19T00:30:42Z,1B,4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump,heat,5,0,9381,7881,20005,2.164e-05,8683,21573,skip: only 0 top traders still holding,,,,no,yes,52,no
 ev_90573b754f59e5d0,2026-12-19T00:29:41Z,2026-12-19T00:30:42Z,SolBlox,S69GHyNahPKB5uKKFLaNVnpvSxktW1gx24JLZV1pump,zoryvek,2,2,1662,1139,0,2.041e-05,8211,20383,skip: top traders already selling,,,,no,yes,1,no
 ev_d4cac9658a7c7cee,2026-12-19T00:28:04Z,2026-12-19T00:30:42Z,e/opt,8xochELe6NSu6rY27L4JRJfEnbpoy8ZCGqh6ztzxpump,,6,3,9358,3198,73531,7.297e-05,18528,72868,skip: under 1 FOMO traders,,,,no,yes,1509,yes
+ev_db3dd5a1d57eb4b4,2026-12-19T00:32:27Z,2026-12-19T00:35:21Z,TRD,Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump,alterig,3,1,10966,5872,265179,0.0002888,36467,288524,skip: only 1 top traders still holding,,,,yes,yes,177,no
+ev_a1221459a22c477a,2026-12-19T00:34:00Z,2026-12-19T00:35:21Z,BAWK,8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump,bigwarzeth wariaal dreamloaderxo,3,3,4534,357,170938,0.0001763,28022,176152,skip: coin is 257 min old,,,,yes,yes,256,no
