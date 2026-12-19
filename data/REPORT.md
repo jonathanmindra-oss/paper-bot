@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 18:00 UTC. Fake money only.
+Updated 2026-12-19 18:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-19 18:00 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 5003 | -14% | -14% | 30% | -35% | -14% |
+| 1 hour | 5004 | -14% | -14% | 30% | -35% | -14% |
 | 6 hours | 4975 | -27% | -33% | 23% | -58% | -27% |
 | 24 hours | 4853 | -30% | -57% | 18% | -68% | -30% |
 
@@ -37,9 +37,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 2171 | -9% | -12% | 30% |
+| 1 hour | Trending | 2172 | -9% | -12% | 30% |
 | 1 hour | Not trending | 2827 | -18% | -16% | 30% |
-| 1 hour | Graduated | 4303 | -8% | -10% | 32% |
+| 1 hour | Graduated | 4304 | -8% | -10% | 32% |
 | 1 hour | Still bonding | 696 | -53% | -100% | 14% |
 | 6 hours | Trending | 2158 | -23% | -31% | 24% |
 | 6 hours | Not trending | 2812 | -30% | -36% | 23% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1223 | -1% | -10% | 34% |
-| 1 hour | Not copycat | 3780 | -18% | -16% | 29% |
+| 1 hour | Not copycat | 3781 | -18% | -16% | 29% |
 | 6 hours | Copycat | 1220 | -18% | -28% | 23% |
 | 6 hours | Not copycat | 3755 | -30% | -36% | 24% |
 | 24 hours | Copycat | 1207 | -35% | -55% | 11% |
@@ -65,7 +65,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 3332 | -9% | -11% | -20% | -29% | -36% | -54% |
+| skip: under … FOMO traders | 3332 | -9% | -11% | -20% | -29% | -37% | -54% |
 | skip: top traders already selling | 1361 | -11% | -27% | -33% | -55% | -45% | -75% |
 | skip: only … top traders still holding | 1157 | -30% | -40% | -40% | -67% | -42% | -79% |
 | skip: coin is … min old | 939 | -3% | -7% | -10% | -18% | -19% | -42% |
