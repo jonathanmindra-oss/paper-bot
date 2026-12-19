@@ -10513,3 +10513,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T22:05:35Z,2026-12-19T22:05:24Z,Heresy,Gfr6qZJugE1ziAAhcEgMdJr1Bof69YWGx9idMh6Qpump,jup_trend,9.798,,20088,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T22:10:33Z,2026-12-19T22:10:27Z,DECLAUDE,8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y,jup_trend,11.43,,32154,yes,,,skip,already graduated
 2026-12-19T22:15:34Z,2026-12-19T22:15:24Z,rover,5GWEAVrj2JcxDnX56hy3J2xYFmWyoZkSFmvftyo7pump,jup_trend,10.84,,17206,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,ASI,6gJGgkfAkUo1Ea16SDAXzmpXqkLZV21GFAEtXh76pump,soltracker,0.5331,60.94,1688,no,,,skip,bonding curve only 60.94%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,RVOTE,HCGVcYVo9KRV87EDMWqo21UambJQRe6dt8nKzYy6BX19,soltracker,5.85,60.41,5113,no,,,skip,bonding curve only 60.41%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,GRETA,BiHwBfmpZ8LPVVXfGWoB1jUSENPt7Prn8Ta2TcWpump,soltracker,6.366,56.67,4629,no,,,skip,bonding curve only 56.67%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,IMAGO,4yiAumCrDjDhrESoG8x9ATWjLFMvCAdSQrAE3jfFpump,soltracker,62.12,52.47,4502,no,,,skip,bonding curve only 52.47%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,crime,GEtUQ662irG7kr7DeT1MQcc6MVYduhW9uaQpxbPupump,soltracker,25.42,51.41,8110,no,,,skip,bonding curve only 51.41%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,2he,CnteDQ2XXhdcqVhxHgSxLUosPmLagBrkPJWt4RKssByQ,soltracker,2.816,50.63,4337,no,,,skip,bonding curve only 50.63%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,GRAPES,7XV8UXDY5kKZ7FwCre8i3G6E9LmT5szM6kjA3Bqmpump,soltracker,42.45,43.7,3733,no,,,skip,bonding curve only 43.7%
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,SANTA,6hVohWpiUVzBWzchDNrMK33nyk1Ve9xb3VtnJcyLTyUP,soltracker,10.25,96.92,20908,no,2.09e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,Ben,2hyGQGxzEVtV2KmxgUF2G4oLaTmgD4fa9TPe7cGhWFvw,soltracker,7.446,85.59,12147,no,1.214e-05,0,skip,"market cap $12,147 outside range"
+2026-12-19T22:25:53Z,2026-12-19T22:25:39Z,GoPump,2EuXHvPC1tYpGG1wwMZCNEfV8iP8TGviRvMDZ1HnTaeC,soltracker,2.979,76.57,5127,no,5.126e-06,0,skip,"market cap $5,127 outside range"
