@@ -10156,3 +10156,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T06:30:42Z,2026-12-19T06:30:30Z,Mistletoe,ADZJ7hMYhitYUjjBhDf9X896yAP5hVCgNKChuboWpump,soltracker,158.7,42.54,3641,no,,,skip,bonding curve only 42.54%
 2026-12-19T06:30:42Z,2026-12-19T06:30:30Z,CATEMAS,2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump,soltracker,12.28,91.99,25696,no,2.569e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-19T06:30:42Z,2026-12-19T06:30:30Z,VITALY,ABttkpCxAx5bDfFdLqxZPRwd8NRqf6viPv3sazqYpump,soltracker,2.818,87.45,12135,no,1.213e-05,0,skip,"market cap $12,135 outside range"
+2026-12-19T06:35:36Z,2026-12-19T06:35:27Z,CLAV,D3LovQJh6rwsxtSUvRs4Y1cUpVnQM3ujvyA4NmAdBAGS,jup_trend,4.692e+04,,36185,yes,,,skip,already graduated
