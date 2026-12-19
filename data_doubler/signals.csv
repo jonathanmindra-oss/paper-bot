@@ -10278,3 +10278,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,Horse,5i1poBYfGZkmVJoEo9tZe6ZiX2EfU6YVbd7F3bqjpump,soltracker,0.5125,40.45,3428,no,,,skip,bonding curve only 40.45%
 2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,PQAI,8EZGUr1gbFMs4Vk3Zss2mT6UpV2aCCGveD6kvyeqedge,soltracker,10.05,81.43,9701,no,9.701e-06,0,skip,"market cap $9,701 outside range"
 2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,PORNOFREE,HDncQVR44PMJS7tKzYHUuY1NsdvFqi6WdTpZcrWtpump,soltracker,12.64,79.35,8570,no,8.569e-06,0,skip,"market cap $8,570 outside range"
+2026-12-19T14:45:36Z,2026-12-19T14:45:27Z,Banthropic,2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3,jup_trend,8.388,,31866,yes,,,skip,already graduated
