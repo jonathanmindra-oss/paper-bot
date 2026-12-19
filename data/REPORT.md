@@ -1,6 +1,8 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 16:46 UTC. Fake money only.
+Updated 2026-12-19 16:50 UTC. Fake money only.
+
+**Problem: the coinbase bot failed on its last run (2026-12-19 16:50 UTC): HTTPError: HTTP Error 503: Service Unavailable. Last good run: 2026-12-19 16:46.**
 
 ## Meme coins (copying FOMO top traders)
 
