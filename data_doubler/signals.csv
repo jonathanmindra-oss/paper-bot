@@ -10182,3 +10182,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T08:15:41Z,2026-12-19T08:15:35Z,Jackson,6miBrGo58PvQfeMEtqm4gfv2Xtss9xSQ2yTRk7RCyCgt,soltracker,0.9182,96.6,3546,no,3.546e-06,0,skip,"market cap $3,546 outside range"
 2026-12-19T08:15:41Z,2026-12-19T08:15:35Z,penh,FAykcKyF6txuyfm7XgRqdNbZqdgDF6ENzLZX9QR5pump,soltracker,9.185,75.6,8698,no,8.698e-06,0,skip,"market cap $8,698 outside range"
 2026-12-19T08:35:25Z,2026-12-19T08:35:22Z,coal,CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump,jup_trend,13.45,,41753,yes,,,skip,already graduated
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,RECEIPTS,C6nP1uQSLRdHXhXvGkeKtCejbTr8N68Cmqsep2z6pump,soltracker,26.36,85.48,12021,no,,,skip,coin is 26 min old
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,TREE,GXEbFYRr2Fpn8rBW4rUeGvs4nQCmdpAFP8MikECzpump,soltracker,1.525,64.67,7295,no,,,skip,bonding curve only 64.67%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,COMPUTE,FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H,soltracker,18.76,64.31,8859,no,,,skip,bonding curve only 64.31%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,SANTA,3xHfQc3z41g3gMbNGNbZyedmLBGoqPsw1Xkmj538pump,soltracker,14.48,61.95,6041,no,,,skip,bonding curve only 61.95%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,wallahi,7BLhm4gusdc4DygGMR8LcWiQ8nxmNLYgCgVqfgTCpump,soltracker,894.5,46.85,3978,no,,,skip,bonding curve only 46.85%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,AI,48eFhQc3r9LAiEFzk4ChcXXQq65obaMQCNfmTVHZpump,soltracker,9.258,44.87,3786,no,,,skip,bonding curve only 44.87%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,Ya’nan,BYgCo8LdU4sAdtwAEJQJStdYsWQYQJVR5nConBU7Er9y,soltracker,0.8749,41.17,3444,no,,,skip,bonding curve only 41.17%
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,RATTLE,FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU,soltracker,19.53,86.58,13395,no,1.339e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T08:50:38Z,2026-12-19T08:50:27Z,SANTARALLY,JcvKR8CAn7VkVavWtv164ANbg1P5KVhH33qqJrcpump,soltracker,1.233,76.97,9152,no,9.151e-06,0,skip,"market cap $9,152 outside range"
