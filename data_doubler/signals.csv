@@ -10238,3 +10238,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T12:05:37Z,2026-12-19T12:05:26Z,INUTILITY,BG1Vp1yAHaRxjDRxWePSaCf8CmwQNREsgupa5V7GQqRF,soltracker,7.297,52.09,4325,no,,,skip,bonding curve only 52.09%
 2026-12-19T12:05:37Z,2026-12-19T12:05:26Z,AgenC,8Dbfnh8zqGvgiXVRaA3zB6A7mYToRMUyaMd2hUgzpump,soltracker,0.9305,40.86,3472,no,,,skip,bonding curve only 40.86%
 2026-12-19T12:05:37Z,2026-12-19T12:05:26Z,hibidi,Cj3DMHo56qCkfqLxtcG1ctpFcU8ZHigir9CXKdHSpump,soltracker,17.31,91.55,17013,no,1.701e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,SAPE,8okAhrP7CuYgsfcQogw7MKLpmj5LLM4vETDVs6VDpump,soltracker,26.35,79.79,9913,no,,,skip,coin is 26 min old
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,NisemonoAI,BTF2YzgXisAX4Vye3dzs1nD9JFA6JDbgxhYVkNY1pump,soltracker,501.5,65.26,5190,no,,,skip,bonding curve only 65.26%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,SIDE,SoLsiSUb3D1PSVUvadrZeLmXt7qzsY3YH3JH4pzSt88,soltracker,14.95,55.99,5190,no,,,skip,bonding curve only 55.99%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,JON-M,Bn9g7uXmnm6QQmBAByWU9oWeUietNL1HjtuTLUampump,soltracker,50.15,49.86,4320,no,,,skip,bonding curve only 49.86%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,Rae,3sWkf4e789D5wCXzDnpBas8cKQPaxzpK9uxReGFRpump,soltracker,30.8,42.31,3542,no,,,skip,bonding curve only 42.31%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,KYRONIX,ErPSUSvAHVKF3ZP56bPViQpeH7Mdjc2PV3ow73HXpump,soltracker,54.9,41.09,3441,no,,,skip,bonding curve only 41.09%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,MATRIX,Hwe5VBJNrmdAkoN8cXLyErttzw5ztSwpm71ZbGVipump,soltracker,1.717,40.15,2125,no,,,skip,bonding curve only 40.15%
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,MEMESZN,F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump,jup_trend+soltracker,4.3,82.97,10554,no,1.055e-05,0,skip,"market cap $10,554 outside range"
+2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,SOLMAS,6RUMmpv1hP3ugWDffybYwUMDozR5DkrsBzdgP7kVpump,soltracker,11.07,76.61,9702,no,9.702e-06,0,skip,"market cap $9,702 outside range"
