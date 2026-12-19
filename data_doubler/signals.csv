@@ -10201,3 +10201,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T09:25:31Z,2026-12-19T09:25:21Z,TikTok US,9jRizEj7neBgPNqX4QJpQMq3wsCXQYUxP8moyi5CuQWi,soltracker,15.59,42.2,3554,no,,,skip,bonding curve only 42.2%
 2026-12-19T09:25:31Z,2026-12-19T09:25:21Z,conviction,6PeX77DMD6xgi5R8LXRTgB9Jde8JTVjX97iD3noGpump,soltracker,2.77,42.01,3533,no,,,skip,bonding curve only 42.01%
 2026-12-19T09:25:31Z,2026-12-19T09:25:21Z,KANTARO,ASyszfydKMHcH5mrcRCwQftZWxGCGc1innwbBLJ4pump,soltracker,8.262,76.02,8100,no,8.099e-06,0,skip,"market cap $8,100 outside range"
+2026-12-19T09:45:36Z,2026-12-19T09:45:28Z,SPEED,HS99vo6emdKS2kizWdSA7KHLrvhHx2j1tDa9PsESBAGS,jup_trend,111,,30242,yes,,,skip,already graduated
