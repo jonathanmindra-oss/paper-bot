@@ -10117,3 +10117,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T03:20:30Z,2026-12-19T03:20:22Z,Oatmeal,Bfd5DZgxpatkdrTgdRMxGnEEpNXgS7hvegCizVp1pump,soltracker,640,60.67,3807,no,,,skip,bonding curve only 60.67%
 2026-12-19T03:30:39Z,2026-12-19T03:30:29Z,SantaHat,1KDL5h3MoWYNLwMCtPvLfTzKCHR9XG6d8TxvAxkpump,jup_trend,5.087,,12713,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T03:35:42Z,2026-12-19T03:35:32Z,Remus,23e4CNuJxvBQ7RjNLc8Bh3yN3pQq6jeiTbyzJGXYPgme,jup_trend,1.894e+05,,14840,yes,,,skip,already graduated
+2026-12-19T03:50:38Z,2026-12-19T03:50:25Z,BullRun,7s448YWicMPqht4rTsxMEhP3vYd4oiax1F2QxMKFpump,soltracker,89.67,71.86,7597,no,,,skip,bonding curve only 71.86%
+2026-12-19T03:50:38Z,2026-12-19T03:50:25Z,SEOULA,7KF9dQKa6dGjR4FAmDWqjDV8te27wHwhLNRNQ7eNpump,soltracker,88.31,60.14,5099,no,,,skip,bonding curve only 60.14%
+2026-12-19T03:50:38Z,2026-12-19T03:50:25Z,Bobcoin,DjUkQoWX9F69n6WMvZyM1jKPAH66iy8bHtqXK6Vspump,soltracker,1357,40.23,12395,no,,,skip,bonding curve only 40.23%
+2026-12-19T03:50:38Z,2026-12-19T03:50:25Z,MERSE,4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump,jup_trend,21.01,,13673,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
