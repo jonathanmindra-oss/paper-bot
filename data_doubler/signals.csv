@@ -10545,3 +10545,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Percy,3okwBbqFFrDE1iE58PMb9nhYHyVvDzsmk8K8JWsqpump,soltracker,5.321,40.56,3440,no,,,skip,bonding curve only 40.56%
 2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Anthropic,3i8RXdB7BZZM3Mto7DLCiGfckM33jt5zeF3AraQY4okZ,soltracker,11.67,96.99,21010,no,2.101e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-19T23:01:01Z,2026-12-19T23:00:46Z,Psyopcat,9tDJuaGWwr2gprYa52mXLgkuhyKcDxqLsVUkS9zjT1C5,soltracker,12.07,89.76,14510,no,1.451e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T23:05:40Z,2026-12-19T23:05:27Z,rovers,AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump,jup_trend,36.38,,30357,yes,,,skip,already graduated
