@@ -10054,3 +10054,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-18T23:35:54Z,2026-12-18T23:35:42Z,Polly,ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump,jup_trend,6.616,,42745,yes,,,skip,already graduated
 2026-12-19T00:00:45Z,2026-12-19T00:00:34Z,Shao,3rB56ZCFoU1eo3BJHQfdmiiHrbjAAZVRdNMRCiGkpump,jup_trend,4.641,,13943,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T00:00:45Z,2026-12-19T00:00:34Z,ECCHI,2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH,jup_trend,8447,,26350,yes,,,skip,already graduated
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,Conductors,7UiP444NAkX8TYGNkmEqpBiKujdbnsmAqzTW1RGxCQNY,soltracker,24.21,74.23,8203,no,,,skip,coin is 24 min old
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,rollball,4KLQhkhb8zjnYmdLYh6XxSefM91M2cJZjApXfgbGpump,soltracker,18.74,67.14,6511,no,,,skip,bonding curve only 67.14%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,REVIVAL,Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump,soltracker,27.86,66.74,6288,no,,,skip,bonding curve only 66.74%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,黄少玲,4S9XGxzBy4wCUhYoSK9PziysRPtAugLxd6SDC3pspump,soltracker,0.9568,64.46,7774,no,,,skip,bonding curve only 64.46%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,CRT,8avKTJzjRjMgrnHAanFfqTGnTBoHggQ69ZqCjXKHpump,soltracker,11.24,54.64,5024,no,,,skip,bonding curve only 54.64%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,beyond,CvhBMroG2Tbdq5j7WH3q2ngHU2eMgmEFSSDYuzvRUAGz,soltracker,1.69,47.14,7052,no,,,skip,bonding curve only 47.14%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,WHOSRIGHT,DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump,soltracker,204.7,47.12,3723,no,,,skip,bonding curve only 47.12%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,CLANKER,8kU5kJVwTw7okdNXzW3aUEDpJRm5vv4wUqxghRNppump,soltracker,139.2,45.11,6961,no,,,skip,bonding curve only 45.11%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,Luzia,DZnVL3gJB3TkUS26SWum5nwb4KM8bZqk1zVV5XuLpump,soltracker,508,44.43,3410,no,,,skip,bonding curve only 44.43%
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,BGB,GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump,soltracker,15.89,86.35,12112,no,1.211e-05,0,skip,"market cap $12,112 outside range"
+2026-12-19T00:05:38Z,2026-12-19T00:05:25Z,CLOCK,sWGiNmJJdisyDm1Fgybvyp2DbZmZog3RavJ3ownpump,soltracker,1.945,77.47,6659,no,6.659e-06,0,skip,"market cap $6,659 outside range"
