@@ -10080,3 +10080,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T00:35:38Z,2026-12-19T00:35:25Z,HI,6aWktSENxX4xybSSnpu4a1ydspL5VhzA6edXMyripump,soltracker,1.584,73.55,4711,no,4.711e-06,0,skip,"market cap $4,711 outside range"
 2026-12-19T00:45:34Z,2026-12-19T00:45:24Z,SC,HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump,jup_trend,7.78,,18839,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T01:00:43Z,2026-12-19T01:00:32Z,MEOW,8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump,jup_trend,5.719,,13733,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,TWONEO,n9xkF2jrgKHXfusmPxoF8GJvTcQHzxB7oKiiXJZpump,soltracker,1.671,67.78,1652,no,,,skip,bonding curve only 67.78%
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,DUNESDAY,6RLpZR7jjaJryWLvk8obh8T9fZfeaTwSHAbw492wpump,soltracker,167.3,56.88,4928,no,,,skip,bonding curve only 56.88%
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,PUMPBLOX,DAKsiVf5EdDQP7Bat9feGXKVfjquyLvct5srB15Kpump,soltracker,16.59,55.71,4671,no,,,skip,bonding curve only 55.71%
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,astramakers,D6m2uudbj1Phbj6zTBHSpFMssnL2MehJpfFLc1JZpump,soltracker,1.788,48.52,1675,no,,,skip,bonding curve only 48.52%
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,Tuffy,3irZRwaMFxcU5cqdELLkxSfd37CXvVKjD2bc3Nbsbonk,jup_trend,2.305,,18332,yes,,,skip,already graduated
+2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,ASTRABLOX,DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump,soltracker,5.596,82.57,8013,no,8.013e-06,0,skip,"market cap $8,013 outside range"
