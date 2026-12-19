@@ -10247,3 +10247,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,MATRIX,Hwe5VBJNrmdAkoN8cXLyErttzw5ztSwpm71ZbGVipump,soltracker,1.717,40.15,2125,no,,,skip,bonding curve only 40.15%
 2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,MEMESZN,F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump,jup_trend+soltracker,4.3,82.97,10554,no,1.055e-05,0,skip,"market cap $10,554 outside range"
 2026-12-19T12:40:38Z,2026-12-19T12:40:26Z,SOLMAS,6RUMmpv1hP3ugWDffybYwUMDozR5DkrsBzdgP7kVpump,soltracker,11.07,76.61,9702,no,9.702e-06,0,skip,"market cap $9,702 outside range"
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,AwesomeFreeAi,7Su9DVG6hF745RuEvP33v5ZdYc7HjZ7CsjE48x33me1W,soltracker,151.1,77.95,9188,no,,,skip,coin is 151 min old
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,RENTR,Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN,soltracker,1.095,68.04,6043,no,,,skip,bonding curve only 68.04%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,뚜비,44KGRSwuQ689ys2F8PBta2wmhGXvML3D2c9APDmNpump,soltracker,9.995,67.31,6500,no,,,skip,bonding curve only 67.31%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,santahat,Fi3zh1TEC97CnLFqCdJTxVUUHLjbtUo1TZwG8gg8pump,soltracker,633.7,65.38,7844,no,,,skip,bonding curve only 65.38%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,Alternate,3PQMYQNPHvDihWyMNsRrafgTB5qPQ4G3NfqgZz14pump,soltracker,53.28,63.44,6003,no,,,skip,bonding curve only 63.44%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,PS,Cbqbip7XiRXA8w2L6JB7LNKWbxKY6jGbXw4VB4Qepump,soltracker,1.228,60.03,5552,no,,,skip,bonding curve only 60.03%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,fNFTs,GGb8xXL6ixVhR7UuqUc3SeA1Tdr1iGoG737jY15Dpump,soltracker,7.345,59.72,5247,no,,,skip,bonding curve only 59.72%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,Gemini,4kL4d2b6ae9wdn7kDeKjGBnkjDMiXyZC28iomcQJ1aFC,soltracker,4.211,48.19,1701,no,,,skip,bonding curve only 48.19%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,Claude AI,JNSupvDS8ww4fU4k9RRiP8xauaYc5GFpeHcjNHe4Jgr,soltracker,29.18,46.45,3911,no,,,skip,bonding curve only 46.45%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,LauraMas,8sxdiQwGmnvm3S8u7RmsBLHyUR4cT7cBWufnVhWqpump,soltracker,588.3,41.15,5457,no,,,skip,bonding curve only 41.15%
+2026-12-19T13:15:43Z,2026-12-19T13:15:37Z,SHRINK,5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump,soltracker,8.301,83.36,12518,no,1.251e-05,0,skip,bet $0.08 is under the $2 minimum buy
