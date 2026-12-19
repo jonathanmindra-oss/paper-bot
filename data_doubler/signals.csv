@@ -10369,3 +10369,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T17:40:34Z,2026-12-19T17:40:28Z,CARAMEL,CryzYpvUqhRyhXdLhggLYKEegVsDhRZndsssoWagpump,jup_trend,4909,,13284,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T18:00:45Z,2026-12-19T18:00:34Z,SixM,7V8te69ruoijRkaHPq9xrm1U5stDrTsoWQ4U4rB7pump,jup_trend,14.86,,64889,yes,,,skip,already graduated
 2026-12-19T18:00:45Z,2026-12-19T18:00:34Z,FOXSY,CgGWS19zR5xTzgCEcW5Svsuon4hBZwzBwUFimoJStCf2,jup_trend,1.191e+06,,437547,yes,,,skip,already graduated
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,Kid Owner,4Uqy45bX7cmAFUnaYgv5ExuxeSSwv3wBRBaQWbUipump,soltracker,34.73,96.16,19866,no,,,skip,coin is 35 min old
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,SNL,2Tiz5aAwr12GMc7QvT7X6ZxU9wuNmaSMVrxpddZ7pump,soltracker,21.82,84.22,11744,no,,,skip,coin is 22 min old
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,SixM,6T6ZTqxJozEfMA5oDc8e9Hy2aGa63gxVM4qhzgHDpump,soltracker,342.8,81.32,10419,no,,,skip,coin is 343 min old
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,DREAM COUNTRY,DqV3wHo1FkG11e4ujUySRPAyjvAgbH1sdMjEVREYpump,soltracker,55.85,73.68,7583,no,,,skip,coin is 56 min old
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,PIP,7adACpqQnKVHS6fwAFwCe1wFwDC9h5fgBGVQpX9ppump,soltracker,26.5,69.21,6968,no,,,skip,bonding curve only 69.21%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,Tony,J1fmzSqEKD3oKvmxGVjeQAAm3tonyF58ze5EYoqqpump,soltracker,8.232,66.32,6407,no,,,skip,bonding curve only 66.32%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,CATILITY,7LGTWdPGuzz7ZzqbeeM2R6AedDEnCCrvhqiq99uopump,soltracker,2.732,52.06,4393,no,,,skip,bonding curve only 52.06%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,DREAM,EzcktQ7tfRmvP3YMRmThu2BbC2Durt245TfHkkQypump,soltracker,232.8,47.56,3754,no,,,skip,bonding curve only 47.56%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,SUSPENDED,9iZqpPTfrwNg8zcC2wRdaFZ9BRAmrKTE8Uk5hjnnpump,soltracker,0.8493,46.64,3788,no,,,skip,bonding curve only 46.64%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,FBI,5dhLxRiqvZGxzgHq7iizEkACHwuhUHV7pdAbK3yPpump,soltracker,0.6493,46.08,7302,no,,,skip,bonding curve only 46.08%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,DEGENTS,Hzqa7yU3XrUsFpPFh92RdasFWCxLvhaSqkRk4MnXpump,soltracker,10.3,40.4,3311,no,,,skip,bonding curve only 40.4%
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,Tony,3is7YNTetc1SFVj5TsWHMWwPFXNU1pqCnDJETZpKpump,jup_trend,9.149,,50066,yes,,,skip,already graduated
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,Bobby,CJziEXbgT1UYUisrYEhh6mDgKf2QBhMKxuqv521LYbr8,soltracker,3.459,93.97,7793,no,7.792e-06,0,skip,"market cap $7,793 outside range"
+2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,WEWO,2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump,soltracker,0.3326,91.52,15799,no,,,skip,no DEX Screener price yet
