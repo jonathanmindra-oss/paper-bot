@@ -10101,3 +10101,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,Fantastic,2b6JsLoocwZn5uDCZq4PkLbJRGet64kR97W5xa49pump,soltracker,6.682,41.3,3486,no,,,skip,bonding curve only 41.3%
 2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,RATTLESNAKE,BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump,jup_trend,8.749,,28430,yes,,,skip,already graduated
 2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,RATTLESNAKE,5q1cv5GPBjmiVqEk3fRCKVooaASQyZkMTTUV12Jq1gTc,soltracker,6.742,76.29,13381,no,1.338e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T01:45:47Z,2026-12-19T01:45:37Z,bottom,F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump,jup_trend,5.289,,49896,yes,,,skip,already graduated
+2026-12-19T01:45:47Z,2026-12-19T01:45:37Z,EPYH,ABkr21iDncsKabf4CVfXuvkUjCWQkJszGyASL9M7pump,jup_trend,7.28e+04,,24709,yes,,,skip,already graduated
