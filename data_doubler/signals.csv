@@ -10384,3 +10384,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,Bobby,CJziEXbgT1UYUisrYEhh6mDgKf2QBhMKxuqv521LYbr8,soltracker,3.459,93.97,7793,no,7.792e-06,0,skip,"market cap $7,793 outside range"
 2026-12-19T18:10:47Z,2026-12-19T18:10:35Z,WEWO,2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump,soltracker,0.3326,91.52,15799,no,,,skip,no DEX Screener price yet
 2026-12-19T18:40:40Z,2026-12-19T18:40:29Z,Thor,F7eRWkWd3oz1gsRNebynNsqY6917FrQe8kLNAdn9pump,jup_trend,26.27,,34733,yes,,,skip,already graduated
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,LANTERN,27du34saRttdDQjJmpQsWDu8vuYkZwMUrka4qVd98voz,soltracker,38.51,75.01,8350,no,,,skip,coin is 39 min old
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,MISANTHROPIC,GmGaPfRFG95tuaqZUK15ezJk1sKLdqNFviVVJ2ahpump,soltracker,0.4569,68.76,1687,no,,,skip,bonding curve only 68.76%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,RUCKUS,9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump,soltracker,19.74,66.1,6137,no,,,skip,bonding curve only 66.1%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,INSTAR,9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump,soltracker,0.9402,63.54,8021,no,,,skip,bonding curve only 63.54%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,MogBattles,HQNMuQWwuiXHcKHUNBBkqoqXSjB9c1Ymcc7gXfuqpump,soltracker,15.24,61.72,5613,no,,,skip,bonding curve only 61.72%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,BASISSOL,GfYDs6xN3fMZLQywcJsptxkGHiGeoRXVxQXibM3wpump,soltracker,29.97,61.42,5596,no,,,skip,bonding curve only 61.42%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,WifPump,FowjYm9T73PC4R1osRihdHqDaquvyLCV985jXa6Hpump,soltracker,19.86,53.16,8328,no,,,skip,bonding curve only 53.16%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,GUNICORN,5nkPqFKRBGvqgb2mXdc3g8WC6e9kqvSNh5W71ds6pump,soltracker,34.44,45.43,3757,no,,,skip,bonding curve only 45.43%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,BingBing,Cx3i45kWoxXqVzTSXwSWsfySo2mYmxUfK4Ykenc9pump,soltracker,0.3902,43.31,2697,no,,,skip,bonding curve only 43.31%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,SuujiBare,GzEwtLDpmCjRS4VH5ewt1zWf8f7iysttsmnvBUvhpump,soltracker,27.27,43.18,3847,no,,,skip,bonding curve only 43.18%
+2026-12-19T18:45:41Z,2026-12-19T18:45:28Z,SixM,HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump,jup_trend,18.87,,106255,yes,,,skip,already graduated
