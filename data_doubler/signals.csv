@@ -10127,3 +10127,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T04:20:54Z,2026-12-19T04:20:41Z,SHILLS,ERBXC8ZNRsekiJmixRCsGG49z76tJqHRGor4mjnUpump,soltracker,161.1,91.81,2518,no,,,skip,coin is 161 min old
 2026-12-19T04:55:46Z,2026-12-19T04:55:35Z,Jesus,DrN6s5cMNTQ8SQXUUWJFc8DZxuG3QD7AeXcPYZPQpump,jup_trend,11.72,,15804,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-19T04:55:46Z,2026-12-19T04:55:35Z,SANTACLAWDE,EY9LmoxiTM2NDqfF5wWkiDvNpPjeiyWj3aRcGGgBM48e,jup_trend,1248,,37728,yes,,,skip,already graduated
+2026-12-19T05:10:32Z,2026-12-19T05:10:24Z,WAR,8opvqaWysX1oYbXuTL8PHaoaTiXD69VFYAX4smPebonk,jup_trend,4.782e+05,,98394,yes,,,skip,already graduated
