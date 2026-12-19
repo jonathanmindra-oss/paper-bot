@@ -10133,3 +10133,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T05:40:25Z,2026-12-19T05:40:22Z,ABCDEFGHIJKLMNOPQRSTUVWXYZ,24FusnRnwJdRyDTeH34LHQvjuUStiZFQbDfRtDHKTwEt,jup_trend,22.93,,64794,yes,,,skip,already graduated
 2026-12-19T05:45:36Z,2026-12-19T05:45:27Z,ABCDEFGHIJ,98VQ6RRJpqBQkeq7hap5W51HKXNQFLT7WoqUbJMSpump,jup_trend,32.16,,26047,yes,,,skip,already graduated
 2026-12-19T05:55:33Z,2026-12-19T05:55:25Z,ABCDEFGHIJKLMNOPQRSTUVWXYZ,9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd,jup_trend,14.11,,25654,yes,,,skip,already graduated
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,Samsung,36bjsGiN7AsRcSNDosvFkt1moBZUu1snYEezNDRs24Hk,soltracker,33.72,97.04,21081,no,,,skip,coin is 34 min old
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,EYEKLO,7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump,soltracker,37.91,96.92,20908,no,,,skip,coin is 38 min old
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,BYTE505,56SiN36h48Mx1g1oo3XfaSfZSNsFpjU2SedbnFpmpump,soltracker,17.54,54.64,2090,no,,,skip,bonding curve only 54.64%
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,HOMERPC,ETqqwCtLQqHCoH6bxKx4uCnDtzWW4PL3kphFi19Hpump,soltracker,61.17,54.08,4484,no,,,skip,bonding curve only 54.08%
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,1999,7QSdSt3dwwpJug7kaYKDUbwV9k84a3ugxbmhXh2opump,soltracker,12.34,51.8,2997,no,,,skip,bonding curve only 51.8%
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,NisemonoAI,2WcNZUXYoLBaAT8rFvvhAEeMAHKqKHzuiWXrQonQpump,soltracker,101.1,41.25,3256,no,,,skip,bonding curve only 41.25%
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,TIME,83gepviV6EaXomtSiGZrT3vJq9fJZ8UhEsFV1W6qtime,soltracker,34.69,40.19,3442,no,,,skip,bonding curve only 40.19%
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,Horse,CSAUzqTCgV3j5TQh3FhLadaA7MSbkY5i1hGjgDuPpump,soltracker,9.66,94.3,18529,no,1.852e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-19T06:00:41Z,2026-12-19T06:00:30Z,$SLAB,38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump,soltracker,10.34,92.19,12034,no,1.203e-05,0,skip,"market cap $12,034 outside range"
