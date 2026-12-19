@@ -1,11 +1,11 @@
 {
  "memes": {
   "ok": true,
-  "last_ok_utc": "2026-12-19T16:35:20Z"
+  "last_ok_utc": "2026-12-19T16:40:21Z"
  },
  "coinbase": {
-  "ok": false,
-  "last_ok_utc": "2026-12-19T16:21:06Z",
+  "ok": true,
+  "last_ok_utc": "2026-12-19T16:41:05Z",
   "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
   "last_error_utc": "2026-12-19T16:35:34Z"
  }
