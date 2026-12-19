@@ -18339,3 +18339,5 @@ ev_c978a88415f51ebb,2026-12-19T05:07:30Z,2026-12-19T05:20:23Z,Santa,EKfyQFrUNsqn
 ev_db01ecddccbc3da5,2026-12-19T05:19:52Z,2026-12-19T05:25:38Z,GRINCH,HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump,reldnahc,2,0,1012,824,6603,7.542e-06,4607,7535,skip: only 0 top traders still holding,,,,no,yes,62,yes
 ev_4e918dc4097a58a4,2026-12-19T05:24:08Z,2026-12-19T05:25:38Z,Santa,EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump,kordaxdegen,3,2,5452,581,252999,0.0002341,33291,233928,skip: coin is 132 min old,,,,yes,yes,131,yes
 ev_3118745da8b52b89,2026-12-19T05:24:13Z,2026-12-19T05:25:38Z,BQWbv1Be,BQWbv1BezsxT8LsPMZtmiR3e391qXYL9DW4UZboapump,,5,5,1907,2661,22906,2.266e-05,8009,22665,skip: under 1 FOMO traders,,,,no,yes,-0,no
+ev_831d2d6b7598624c,2026-12-19T05:24:02Z,2026-12-19T05:30:25Z,Santa,EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump,kordaxdegen,3,1,3172,567,195473,0.0001887,29990,188617,skip: only 1 top traders still holding,,,,no,yes,131,yes
+ev_8d8f52a39401109d,2026-12-19T05:27:22Z,2026-12-19T05:30:25Z,RATTLE,AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump,xfilesboy,3,1,6745,3119,49424,5.483e-05,15564,54833,skip: only 1 top traders still holding,,,,yes,yes,230,yes
