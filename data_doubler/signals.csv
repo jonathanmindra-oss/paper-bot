@@ -10088,3 +10088,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,ASTRABLOX,DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump,soltracker,5.596,82.57,8013,no,8.013e-06,0,skip,"market cap $8,013 outside range"
 2026-12-19T01:15:37Z,2026-12-19T01:15:25Z,Sumida,4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump,jup_trend,6.858,,37964,yes,,,skip,already graduated
 2026-12-19T01:25:45Z,2026-12-19T01:25:35Z,USFF,qf6h5QhieVNZAKkNU8tTJcg7ySwrNi1x7Np3fMEpump,jup_trend,577.4,,2061918066,yes,,,skip,already graduated
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,Mitsuki,QZVWGevi6SNwNDHYFPaK8i5nfrvLByFeQPtnCW9pump,soltracker,16.9,71.43,7518,no,,,skip,bonding curve only 71.43%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,DUNCE,CvSAN9Jn198GsWpaTiC6j8rursdp9Nm8v41oFPvNvMmf,soltracker,1.565,69.35,6669,no,,,skip,bonding curve only 69.35%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,SHAO,GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump,soltracker,4.849,67.51,6808,no,,,skip,bonding curve only 67.51%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,ANIME,D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump,soltracker,9.049,64.9,6218,no,,,skip,bonding curve only 64.9%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,BITMAS,2ggMuqDCQE8iH2LcFt4yieyLzLup6gDBhvFGjejMETCH,soltracker,19.19,52.52,8525,no,,,skip,bonding curve only 52.52%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,RigTop,Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump,soltracker,9.015,51.98,4395,no,,,skip,bonding curve only 51.98%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,STURN,8MW4ejjHBf97fk3exVomHbows2KSwGCogR8TzXnsturn,soltracker,15.75,50.03,4109,no,,,skip,bonding curve only 50.03%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,bottom,J7aCJgmCDgw4BxjrJsQVms6Sk79MFwis6SBGsLBbpump,soltracker,1.132,47.49,2801,no,,,skip,bonding curve only 47.49%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,DEEPSLEEPA,JCHbsN9FKBkB2Gbe7ZQR5Yo26ceCfpyUZRM7onECpump,soltracker,165.6,44.08,3708,no,,,skip,bonding curve only 44.08%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,CHRIS,WRVNW2Q8T93rcoZQfoyasxZQjN84LrnxzniqA8Jpump,soltracker,4.615,43.51,3583,no,,,skip,bonding curve only 43.51%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,Fantastic,2b6JsLoocwZn5uDCZq4PkLbJRGet64kR97W5xa49pump,soltracker,6.682,41.3,3486,no,,,skip,bonding curve only 41.3%
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,RATTLESNAKE,BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump,jup_trend,8.749,,28430,yes,,,skip,already graduated
+2026-12-19T01:40:47Z,2026-12-19T01:40:40Z,RATTLESNAKE,5q1cv5GPBjmiVqEk3fRCKVooaASQyZkMTTUV12Jq1gTc,soltracker,6.742,76.29,13381,no,1.338e-05,0,skip,bet $0.08 is under the $2 minimum buy
