@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-19 10:40 UTC. Fake money only.
+Updated 2026-12-19 10:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -29,7 +29,7 @@ Updated 2026-12-19 10:40 UTC. Fake money only.
 |---|---|---|---|---|---|---|
 | 1 hour | 4966 | -15% | -14% | 30% | -35% | -14% |
 | 6 hours | 4941 | -27% | -33% | 23% | -58% | -27% |
-| 24 hours | 4805 | -31% | -57% | 18% | -68% | -31% |
+| 24 hours | 4806 | -31% | -57% | 18% | -68% | -30% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -45,9 +45,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Not trending | 2786 | -30% | -36% | 23% |
 | 6 hours | Graduated | 4258 | -21% | -28% | 26% |
 | 6 hours | Still bonding | 679 | -62% | -100% | 10% |
-| 24 hours | Trending | 2086 | -26% | -53% | 19% |
+| 24 hours | Trending | 2087 | -26% | -53% | 19% |
 | 24 hours | Not trending | 2714 | -35% | -61% | 17% |
-| 24 hours | Graduated | 4139 | -26% | -51% | 19% |
+| 24 hours | Graduated | 4140 | -26% | -51% | 19% |
 | 24 hours | Still bonding | 662 | -58% | -100% | 11% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 2 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,7 +59,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 6 hours | Copycat | 1218 | -18% | -28% | 23% |
 | 6 hours | Not copycat | 3723 | -30% | -36% | 24% |
 | 24 hours | Copycat | 1202 | -35% | -55% | 11% |
-| 24 hours | Not copycat | 3603 | -29% | -58% | 20% |
+| 24 hours | Not copycat | 3604 | -29% | -58% | 20% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
