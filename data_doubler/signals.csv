@@ -10086,3 +10086,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,astramakers,D6m2uudbj1Phbj6zTBHSpFMssnL2MehJpfFLc1JZpump,soltracker,1.788,48.52,1675,no,,,skip,bonding curve only 48.52%
 2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,Tuffy,3irZRwaMFxcU5cqdELLkxSfd37CXvVKjD2bc3Nbsbonk,jup_trend,2.305,,18332,yes,,,skip,already graduated
 2026-12-19T01:05:50Z,2026-12-19T01:05:36Z,ASTRABLOX,DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump,soltracker,5.596,82.57,8013,no,8.013e-06,0,skip,"market cap $8,013 outside range"
+2026-12-19T01:15:37Z,2026-12-19T01:15:25Z,Sumida,4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump,jup_trend,6.858,,37964,yes,,,skip,already graduated
