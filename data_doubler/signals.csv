@@ -10268,3 +10268,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-19T13:50:35Z,2026-12-19T13:50:29Z,DOOMSDAY,Hs2x49yLG2nwqBfkfyhku6d2ApLEudkESarbX9Sopump,soltracker,0.7824,40.48,1728,no,,,skip,bonding curve only 40.48%
 2026-12-19T13:50:35Z,2026-12-19T13:50:29Z,Nekobinsen,j1BzmqB5QoJ7kTCUEjY1YUrXSyUbiNNpTWWVUPepump,soltracker,14.86,77.51,8370,no,8.37e-06,0,skip,"market cap $8,370 outside range"
 2026-12-19T14:15:28Z,2026-12-19T14:15:25Z,PQAI,92DBgLaRu5Gsdb26HPppa8bwxAvzn9Tp2bppCfYCjnfp,jup_trend,8.213,,34098,yes,,,skip,already graduated
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,Grinchmas,CCoyGuFZNjbWT2CM9yKqyLCrwLF5qe9aZMsFncWPpump,soltracker,27.53,89.42,14733,no,,,skip,coin is 28 min old
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,CLAWTUM,5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH,soltracker,35.04,70.35,13417,no,,,skip,bonding curve only 70.35%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,24/25/26,6MCJNzX1Z776tBTvC56mGcKvEPXPiof9FifHr8k2pump,soltracker,122.1,69.01,7016,no,,,skip,bonding curve only 69.01%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,OpenFile,9obkSUyi5ckKU5A5icrbctCJNHfYCQViw78Jcrfxpump,soltracker,29.21,67.72,6697,no,,,skip,bonding curve only 67.72%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,GOODFIRE,3FWUbhkwzWS6Ez7766cqrMfpyU9T2daYRpR7pmtEpump,soltracker,28.69,56.59,4972,no,,,skip,bonding curve only 56.59%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,PQAI,2PHQgUzVLMyEqEaZSBJ8J27kogK74Tgc8cHwHiBrpump,soltracker,14.71,56.54,5225,no,,,skip,bonding curve only 56.54%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,HLDM,2nJDNNJsKuSDqNrSWWUFZkjdDXcTnnMRTt4JtYPaqxEE,soltracker,76.36,48.19,4063,no,,,skip,bonding curve only 48.19%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,Horse,5i1poBYfGZkmVJoEo9tZe6ZiX2EfU6YVbd7F3bqjpump,soltracker,0.5125,40.45,3428,no,,,skip,bonding curve only 40.45%
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,PQAI,8EZGUr1gbFMs4Vk3Zss2mT6UpV2aCCGveD6kvyeqedge,soltracker,10.05,81.43,9701,no,9.701e-06,0,skip,"market cap $9,701 outside range"
+2026-12-19T14:25:41Z,2026-12-19T14:25:35Z,PORNOFREE,HDncQVR44PMJS7tKzYHUuY1NsdvFqi6WdTpZcrWtpump,soltracker,12.64,79.35,8570,no,8.569e-06,0,skip,"market cap $8,570 outside range"
