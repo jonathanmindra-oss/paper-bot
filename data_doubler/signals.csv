@@ -10695,3 +10695,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T05:20:50Z,2026-12-20T05:20:37Z,Marvolo,C386Ljoo4FAqbvUS9pycqZ11rBAUkBZ2bRPoYShPpump,soltracker,1.87,84.07,8527,no,8.527e-06,0,skip,"market cap $8,527 outside range"
 2026-12-20T05:40:34Z,2026-12-20T05:40:28Z,XPT,DmxDBXTxEnNXVNNVVZe9QhgoKnr8anjE1b49dpZapump,jup_trend,4.401e+05,,324551,yes,,,skip,already graduated
 2026-12-20T05:40:34Z,2026-12-20T05:40:28Z,Kekius,H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump,jup_trend,4.619e+04,,3681,yes,,,skip,already graduated
+2026-12-20T05:45:41Z,2026-12-20T05:45:31Z,fibonacci,8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump,jup_trend,13.98,,44533,yes,,,skip,already graduated
