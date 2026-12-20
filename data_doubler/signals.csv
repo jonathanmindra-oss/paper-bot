@@ -11055,3 +11055,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T20:40:40Z,2026-12-20T20:40:27Z,AUTISM,4ExkZ8yoFjTvGnbKJKWJGt4FcN2RFtc4x2wTEAASpump,soltracker,1.265,86.69,6639,no,6.639e-06,0,skip,"market cap $6,639 outside range"
 2026-12-20T20:40:40Z,2026-12-20T20:40:27Z,FWOGBOYMEMES,2954XDrtb9LmDaSyRQe1ALHVRd1LKuAs6GNFiH2Dpump,soltracker,5.865,82.97,9201,no,9.201e-06,0,skip,"market cap $9,201 outside range"
 2026-12-20T20:40:40Z,2026-12-20T20:40:27Z,MeiMei,FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump,soltracker,19.8,75.74,7531,no,7.53e-06,0,skip,"market cap $7,531 outside range"
+2026-12-20T20:45:37Z,2026-12-20T20:45:27Z,ESTR,ECePE3wp2fovRonCBc98SKNeNFzjXeAZiECJfcMUETCH,jup_trend,45.85,,58431,yes,,,skip,already graduated
