@@ -11068,3 +11068,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T21:10:49Z,2026-12-20T21:10:37Z,DOPAMINE,CSbjUSdxt5178KuT5JPST23EtqijY9uSfT76wtqNpump,soltracker,4.416,96.02,19354,no,1.935e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T21:10:49Z,2026-12-20T21:10:37Z,QualityCat,7GQXohdeRH7hcKKYR7bnAGBYcZJQeK6D2RV5Cip3pump,soltracker,9.25,85.17,12408,no,1.24e-05,0,skip,"market cap $12,408 outside range"
 2026-12-20T21:20:34Z,2026-12-20T21:20:24Z,$DIMETHY,Gfb4wCAPE4EP56KtNNkE3yKTrnvkKabBfwb9cG6Vpump,jup_trend,6.379,,84622,yes,,,skip,already graduated
+2026-12-20T21:30:40Z,2026-12-20T21:30:29Z,OPAIUM,4HuSTfcJruukNbhrF9sc5iKrMeGxNBs6XpQ1L2hUpump,jup_trend,1.094e+06,,33210,yes,,,skip,already graduated
