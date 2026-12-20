@@ -10997,3 +10997,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T18:50:39Z,2026-12-20T18:50:28Z,YESNO,3ccQ584ekGssfdDKocZoXCNXq3Wr48ysNH5N1Ctkpump,jup_trend,3.109,,14965,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-20T18:55:39Z,2026-12-20T18:55:29Z,Fuckdario,AC8bCJgZcDtESz2bJT7XhnTUvtNE3MmTzHSm9YHmpump,jup_trend,9.204,,16309,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-20T19:00:36Z,2026-12-20T19:00:31Z,DD,FFa7yXsH8MntJ4xdWmAX63miYWBxJLLkjwxjsK9xpump,jup_trend,10.41,,55354,yes,,,skip,already graduated
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,NEURA,F99gXhFAbcC8qHZZgn6wE2sTnFRtaccoAGxQvYEwpump,soltracker,24.48,78.48,9059,no,,,skip,coin is 24 min old
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,MEDITATION,GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump,soltracker,16.68,69.11,12906,no,,,skip,bonding curve only 69.11%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,LORE,A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump,soltracker,26.05,68.87,6942,no,,,skip,bonding curve only 68.87%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,Aximer,BDnA3CG9LpafsKCkU7pWzpzE3yz7mW5SLMkgiYA4pump,soltracker,21.45,67.2,6719,no,,,skip,bonding curve only 67.2%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,Tree,C71A29a62sjmNQWoqNNGts2mahf59RD9tutgzThGpump,soltracker,1.3,64.53,10791,no,,,skip,bonding curve only 64.53%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,VEYRA,4itSMLALC66aVd8ZhgzyTLgb8k98BYjyLsEfyRQqpump,soltracker,5.467,62.11,6291,no,,,skip,bonding curve only 62.11%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,BRAINS,BnzLaqdPsSW51FveSgK7VoAfUxLViVgAnxKnP2hmpump,soltracker,3.433,60.49,2431,no,,,skip,bonding curve only 60.49%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,PERKS,8wQBnaVt95a5ciWroQ45XQZQdygUbatuvTEvq6ZPpump,soltracker,19.48,49.3,4172,no,,,skip,bonding curve only 49.3%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,WARDEN,GsbeUVzb9frXv3zky1p9uZ2U66o1Wk47jHnTU3xxpump,soltracker,8.583,46.69,3812,no,,,skip,bonding curve only 46.69%
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,SANTAMUS,8eSgg2kkS6DRcNH5iuePrssPnY6ByQkxoZRzRXQrLf7X,soltracker,0.9647,96.98,3805,no,3.804e-06,0,skip,"market cap $3,805 outside range"
+2026-12-20T19:05:37Z,2026-12-20T19:05:25Z,BREAD,HJgux5MrR8AYFGrxFVPtPfKg6acHKtkcrNY47rLtpump,soltracker,9.015,81.81,10360,no,1.035e-05,0,skip,"market cap $10,360 outside range"
