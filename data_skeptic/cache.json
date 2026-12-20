@@ -101,6 +101,23 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "AV1iyRp5PKdoA46LFudTAxM58hox4jMHR3s1m3nvETCH": {
+   "bundler_pct": "2.38",
+   "buys": "98",
+   "unique_buyers": "85",
+   "unique_ratio": "0.867",
+   "buy_cv": "2.61",
+   "same_size_share": "0.051",
+   "dev_wallet": "E1oSRdpiHi3PVyMDCc2yjB6Tb4cFKKNPYehMwVBv9BNJ",
+   "dev_coins": "70",
+   "dev_rugs": "1",
+   "sniper_pct": "0",
+   "insider_pct": "0",
+   "t": "2026-12-20T04:35:21Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -133,33 +150,14 @@
    "t": "2026-12-20T02:20:22Z",
    "coins": 1,
    "rugs": 0
+  },
+  "E1oSRdpiHi3PVyMDCc2yjB6Tb4cFKKNPYehMwVBv9BNJ": {
+   "t": "2026-12-20T04:35:21Z",
+   "coins": 70,
+   "rugs": 1
   }
  },
  "watch": {
-  "EUcTTDMKreEzEnWjspPZVMZn8UepoG8jsqsCx5dEpump|3.297e-05|2026-12-19T19:40:23Z": {
-   "t": "2026-12-19T19:40:23Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-18T12:05:48Z",
-    "launch_pool": "pumpfun:29X9GxYyJqaFKoo3cEetDio6XgczggcKWFejSjH8VaJc",
-    "launch_price": "3.17834e-06",
-    "price_2m": "3.85094e-06",
-    "one_candle_share": "0.023"
-   }
-  },
-  "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump|2.676e-05|2026-12-19T21:05:21Z": {
-   "t": "2026-12-19T21:05:21Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-19T19:39:14Z",
-    "launch_pool": "pumpfun:bhjnMuEhxn94eDZ1pMWohfm8kGfFnT4vUZjDrQtw44u",
-    "launch_price": "2.25832e-06",
-    "price_2m": "1.14558e-05",
-    "one_candle_share": "0.375"
-   }
-  },
   "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump|2.154e-05|2026-12-19T21:50:23Z": {
    "t": "2026-12-19T21:50:23Z",
    "hits": [],
@@ -254,6 +252,18 @@
     "launch_price": "2.77031e-06",
     "price_2m": "2.67277e-06",
     "one_candle_share": "-0.004"
+   }
+  },
+  "AV1iyRp5PKdoA46LFudTAxM58hox4jMHR3s1m3nvETCH|7.501e-05|2026-12-20T04:35:21Z": {
+   "t": "2026-12-20T04:35:21Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-20T03:40:33Z",
+    "launch_pool": "pumpfun:7f43RDYuTJQmDsm8LS8uofxqBLKxRi6WyBEqfUNE1w9e",
+    "launch_price": "3.11052e-06",
+    "price_2m": "4.00912e-06",
+    "one_candle_share": "0.012"
    }
   }
  }
