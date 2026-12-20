@@ -11127,3 +11127,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T23:05:45Z,2026-12-20T23:05:35Z,EIM1,85PRHH3u46AbMake4jLF4rq1zesQaXH5BAoenUzLpump,jup_trend,10.16,,24234,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-20T23:20:38Z,2026-12-20T23:20:27Z,brrrrrr,7jxFeDLDTZT2eeeDmPQEFYk6dSMYVjfKJXgVWX7epump,jup_trend,30.08,,12203,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-20T23:20:38Z,2026-12-20T23:20:27Z,offline,CvT9dpozPvJqdAaRbW2GLbfvwqcx3fPpTysQwCRFNnHp,jup_trend,8849,,20909,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,X,5ncqxoR3aVAitGw6X5GnXBCyQG4er3kP9G6Tw4GCyhbq,soltracker,28.83,96.69,20361,no,,,skip,coin is 29 min old
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,melania,C73rLoNHWz21SQKcbhu3c9FYEeSgwoBhy2Bo2TWKpump,soltracker,29.02,75.62,2510,no,,,skip,coin is 29 min old
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,Remnic,HpyhC8CqWvVGgDQEtiq3mZJAWUmDGYqVdJWdBCQSpump,soltracker,2.72,67.38,6572,no,,,skip,bonding curve only 67.38%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,MAGIC,J8sm2mpb3p4pVWagzRyLEjNTjppfjrBXHtNy2nu8pump,soltracker,40.45,58.28,5105,no,,,skip,bonding curve only 58.28%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,Artcoin,2Sp85b951GztvTXCnco3fPWHckUGCpzmejNRDWkWpump,soltracker,17.52,56.66,9517,no,,,skip,bonding curve only 56.66%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,Ray,2PqUGirK7G9e3p2tqTQ5qz9FFMS8hUACu7DYQDg7pump,soltracker,30.93,54.59,4616,no,,,skip,bonding curve only 54.59%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,RAMADAN,GznchZuE6YKoHfWMyXGymW9c78pCfvhVu2WMZwkTpump,soltracker,70.03,53.49,4550,no,,,skip,bonding curve only 53.49%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,2027,BfiC1Ergk49oPHmS8hdhT3qRC9D8pyZD34ZUB5PBtUyx,soltracker,316.1,42.71,3559,no,,,skip,bonding curve only 42.71%
+2026-12-20T23:25:44Z,2026-12-20T23:25:32Z,daughter,EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump,soltracker,5.77,95,38063,no,,,skip,no DEX Screener price yet
