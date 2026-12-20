@@ -11070,3 +11070,25 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T21:20:34Z,2026-12-20T21:20:24Z,$DIMETHY,Gfb4wCAPE4EP56KtNNkE3yKTrnvkKabBfwb9cG6Vpump,jup_trend,6.379,,84622,yes,,,skip,already graduated
 2026-12-20T21:30:40Z,2026-12-20T21:30:29Z,OPAIUM,4HuSTfcJruukNbhrF9sc5iKrMeGxNBs6XpQ1L2hUpump,jup_trend,1.094e+06,,33210,yes,,,skip,already graduated
 2026-12-20T21:40:36Z,2026-12-20T21:40:25Z,MCAIFEE,26uQuEQcqZTvZAkR8MoHWTx2yWBn6gHV25VHPkRAETCH,jup_trend,2.312,,38795,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,CNN,GZsGA5XSvrvtsmLZaY7BkTa9sVrfWETVScR9FKY7LHL1,soltracker,51.33,95.11,18989,no,,,skip,coin is 51 min old
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,BISCOTTI,EAaje3gs8tPkVPDjGkYuoo2QZ6VN3geYfRDKq74qpump,soltracker,33.16,90.22,14827,no,,,skip,coin is 33 min old
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,SATOSHAI,884nTFUkzWE8hTsRTgKimrBdE36MH2ftYSC2ZwktETCH,soltracker,1.832,67.51,13403,no,,,skip,bonding curve only 67.51%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,Wanwan,FktUJPn4CtgcvZRwknqjRbVbAfHcdavg5vG6twRupump,soltracker,11.48,66.87,6338,no,,,skip,bonding curve only 66.87%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,FWOGBOY,29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump,soltracker,43.61,65.05,6239,no,,,skip,bonding curve only 65.05%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,Ollie,8yqWBZyj75fx2U84WmdaphmA4BKtc4XqZBStgXMYpump,soltracker,6.982,60.77,5042,no,,,skip,bonding curve only 60.77%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,FAE,3Z6gxCKphqkRz8yn6prMTsU7tnGK8qyi2x3PwxUd6XLL,soltracker,26.23,57.25,4997,no,,,skip,bonding curve only 57.25%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,flooz,HvDL8KaNK4FPm6x8DPaEpJ5Gz8R4cWssrTH1mcq9pump,soltracker,12.76,54.15,4726,no,,,skip,bonding curve only 54.15%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,PAWSED,PXpcEXYfzaMK1vLQHTuDA2TpYKMvDQrHxxbcgbWpump,soltracker,0.6154,53.53,4491,no,,,skip,bonding curve only 53.53%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,Crust,DW2zvTDagXNpSxGM6JE9UBFVF2LyPCYg7uNrAFySpump,soltracker,15.85,53.46,4375,no,,,skip,bonding curve only 53.46%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,99STRIKES,7LYFJp3BnnXiHL7hsbjPHRjnAivhZf89wyTjw6zvpump,soltracker,27.5,49.86,4182,no,,,skip,bonding curve only 49.86%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,MELENCHON,5wfVhcxDrSPheXPG5vpuQvRdz2F3ss3vF8cqG3Sqpump,soltracker,20.8,46.95,3914,no,,,skip,bonding curve only 46.95%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,EOPCAT,87GqZAV6XULGbaEfH2PhsHKRZUfxwjDYhkNhpix9ETCH,soltracker,2.199,45.73,6859,no,,,skip,bonding curve only 45.73%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,UNKNOWNC,9fAH8mkCEDNKhwPbioAXCWZw4oz8dSkzvcxULaVVpump,soltracker,188.2,45.37,3800,no,,,skip,bonding curve only 45.37%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,Nimazaki,DmvCnuTtRBXRXXW41kbbkApvR37RZNNUkM9nPfFWpump,soltracker,12.4,45.11,3652,no,,,skip,bonding curve only 45.11%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,SHARKITA,ueyui5DGnVkauQ84Fgkwe6hefd6cDP3EgCAz3Eypump,soltracker,43.5,45.08,3318,no,,,skip,bonding curve only 45.08%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,2027,EB3UysMNsGVEZL4U8kST6y7qbWGSc45dLgbHGRZvpump,soltracker,160,43.23,3658,no,,,skip,bonding curve only 43.23%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,FAE,4Vvfeqb6mQo1UE4Kn9bdFykpN3x3oR8ARWFewpKJpump,soltracker,25.15,41.74,3540,no,,,skip,bonding curve only 41.74%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,TITS,39SwhKzXuCuP5YLNRm7sThGLX4kHYnNaKKDGQoKnpump,soltracker,6.049,40.8,2455,no,,,skip,bonding curve only 40.8%
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,SHIP,4KWDP6DpqrhB7Cm1fgFZFC1JYyikdo4oCKyiZ56xpump,jup_trend,4.669e+05,,44155,yes,,,skip,already graduated
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,NongKagi,22sLHuXjg1CFaMqfVt1yvrnkgGFDXRi8nhqS1A2wpump,soltracker,6.74,93.98,18005,no,1.8e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-20T21:45:38Z,2026-12-20T21:45:25Z,MATE,AjgAcqCQFyRgXZFBNvsJtbr3PMhcHYViKyt2TPWqpump,soltracker,11.41,80.3,9596,no,9.596e-06,0,skip,"market cap $9,596 outside range"
