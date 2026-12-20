@@ -10655,3 +10655,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T03:15:28Z,2026-12-20T03:15:21Z,Anthropic,CA1pAmua2F7wreNBnXFGQf1uWDJPKjvaTdsYxp8Wpump,soltracker,0.7202,40.88,3454,no,,,skip,bonding curve only 40.88%
 2026-12-20T03:15:28Z,2026-12-20T03:15:21Z,DOGEMAS,DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn,jup_trend,25.67,,43435,yes,,,skip,already graduated
 2026-12-20T03:15:28Z,2026-12-20T03:15:21Z,xD,xxwbStbLfrdwx5DPrZr8Hch6yNw543imnYmb5V3pump,soltracker,6.564,86.44,12294,no,1.229e-05,0,skip,"market cap $12,294 outside range"
+2026-12-20T03:30:36Z,2026-12-20T03:30:26Z,$TAP,ADcF26nFGKMuRZ7va5361H2PCHCDRi2FmeJBkX3Spump,jup_trend,1.606e+05,,82132,yes,,,skip,already graduated
+2026-12-20T03:30:36Z,2026-12-20T03:30:26Z,Venice,4FEYQw5d7a3A7JvD7gXnK37EiHVJcuTG3ssKGF9RfarS,jup_trend,1.073e+05,,13498,yes,,,skip,already graduated
