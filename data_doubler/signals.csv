@@ -10646,3 +10646,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T02:45:45Z,2026-12-20T02:45:34Z,NIKUMARU,3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump,jup_trend,33.08,,60562,yes,,,skip,already graduated
 2026-12-20T02:45:45Z,2026-12-20T02:45:34Z,XBT,8NfX91yvHXyHKn8cnMjg9Q4bCeRLKFDoVtEomXstpump,jup_trend,8.92e+04,,3156,yes,,,skip,already graduated
 2026-12-20T02:50:33Z,2026-12-20T02:50:23Z,vivarium,3rnbRFVW17XU9nisyo3YAL41CYNdnigGfoEFvCRppump,jup_trend,8.66,,13742,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-20T02:55:32Z,2026-12-20T02:55:22Z,SPCX,E6ifp2mJy8cYQehUGUtFvrXriRKxRuonLmrvTFypump,jup_trend,1.009e+06,,96003,yes,,,skip,already graduated
