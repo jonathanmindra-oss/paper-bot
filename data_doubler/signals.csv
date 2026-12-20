@@ -10754,3 +10754,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,WORK,95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump,soltracker,2.188,86.92,11363,no,1.136e-05,0,skip,"market cap $11,363 outside range"
 2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,INFRABOTICS,638ohJEq1A5DhwHKZCyyNHh5YKXTpzKAhSNCdP99pump,soltracker,7.688,74.93,8140,no,8.14e-06,0,skip,"market cap $8,140 outside range"
 2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,GOLEM,5TzRdukDsnqZGp8EMyLEP5zo7be6bN2ckQpz7DYBpump,soltracker,1.288,74.4,8312,no,8.312e-06,0,skip,"market cap $8,312 outside range"
+2026-12-20T09:05:36Z,2026-12-20T09:05:25Z,Z3R0,8fp4huKrYvZ4q7SSRXteKBSLoxrUcU4dBLrrouWjpump,jup_trend,5.425e+04,,38156,yes,,,skip,already graduated
