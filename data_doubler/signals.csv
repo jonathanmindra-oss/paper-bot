@@ -10807,3 +10807,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T11:30:52Z,2026-12-20T11:30:40Z,INACTIVEC,HcxGU5dQyZA96L5Dxybc1SJREj94kkkQ8DyK76Yppump,soltracker,376.4,41.41,3498,no,,,skip,bonding curve only 41.41%
 2026-12-20T11:30:52Z,2026-12-20T11:30:40Z,CAT,G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump,soltracker,12.46,76.56,17334,no,1.733e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T11:40:36Z,2026-12-20T11:40:26Z,BUZZ,9DHe3pycTuymFk4H4bbPoAJ4hQrr2kaLDF6J6aAKpump,jup_trend,1.032e+06,,203391,yes,,,skip,already graduated
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,Billion,3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump,soltracker,19.05,71.45,7505,no,,,skip,bonding curve only 71.45%
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,C,J1cxscMCMtaPuz1ZHeGtY8XmzbBoRjJEBBHonFgFpump,soltracker,20.51,60.46,9966,no,,,skip,bonding curve only 60.46%
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,Thanos,BSFyYiDzCVBP4UA5aQ4BVqrPXc6uLhySj5yp9i6epump,soltracker,196.3,50.4,4271,no,,,skip,bonding curve only 50.4%
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,PQINDEX,EUedawqAE4DMPXXX2koHXoiB6MnYxiHwD41SJpCKpump,soltracker,9.828,49.92,4198,no,,,skip,bonding curve only 49.92%
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,TSLA1000,E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump,jup_trend,22.65,,62623,yes,,,skip,already graduated
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,MUSK1000,36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump,jup_trend,21.98,,41602,yes,,,skip,already graduated
+2026-12-20T12:05:32Z,2026-12-20T12:05:19Z,3301,GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1,soltracker,11.43,77.54,8795,no,8.795e-06,0,skip,"market cap $8,795 outside range"
