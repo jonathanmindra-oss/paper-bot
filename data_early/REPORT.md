@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-20 02:45 UTC. Fake money only.
+Updated 2026-12-20 02:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-20 02:45 UTC. Fake money only.
 | 12-20 02:20 | DECLAUDE | -$0.93 | stop loss (-45%) |
 | 12-20 02:30 | NIKUMARU | +$2.14 | take profit (+111%) |
 
-**Alert scorecard** (13923 FOMO alerts logged, 269 bought; 5430 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (13928 FOMO alerts logged, 269 bought; 5430 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -66,11 +66,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 5430 | -18% | -28% | +295% | -60% | -44% | -79% |
-| skip: only … top traders still holding | 4134 | -41% | -63% | -52% | -79% | -53% | -87% |
+| skip: only … top traders still holding | 4136 | -41% | -63% | -52% | -79% | -53% | -87% |
 | skip: top traders already selling | 3864 | -17% | -39% | -35% | -67% | +866% | -82% |
-| skip: coin is … min old | 2466 | -4% | -9% | -15% | -24% | -26% | -48% |
+| skip: coin is … min old | 2468 | -4% | -9% | -15% | -24% | -26% | -48% |
 | skip: market cap $… outside range | 1251 | -5% | -2% | -11% | -8% | -15% | -22% |
-| skip: liquidity only $… | 757 | -39% | -100% | -54% | -100% | -22% | -100% |
+| skip: liquidity only $… | 758 | -39% | -100% | -54% | -100% | -22% | -100% |
 | skip: no DEX Screener price yet | 552 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 455 | -18% | -6% | -21% | -12% | -28% | -37% |
 | skip: already holding it | 106 | +4% | -32% | -20% | -62% | -20% | -87% |
