@@ -10945,3 +10945,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T16:55:36Z,2026-12-20T16:55:23Z,STARSHIP,J1n2ft1oUxS1ykwM6ZGR9YwGbmsF2oVEaFfdi98Wpump,soltracker,18.7,97.12,21090,no,2.109e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T16:55:36Z,2026-12-20T16:55:23Z,PQS,2bGPB3Cj1JLgw61t1LVwvvfyGDGExXf7b9B4beC8pump,soltracker,0.9954,88.83,6815,no,6.815e-06,0,skip,"market cap $6,815 outside range"
 2026-12-20T17:00:41Z,2026-12-20T17:00:31Z,NEKO,2puzdNa4yqXF8EGPzDyERQ24qbDhoyMCTu61u3dGETCH,jup_trend,8.943e+04,,15157,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-20T17:15:30Z,2026-12-20T17:15:25Z,b0dy,DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump,jup_trend,3.916,,17800,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
