@@ -10744,3 +10744,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T08:15:39Z,2026-12-20T08:15:26Z,TESLA SI,ED6mVGiD9Y5HQgAqGxxBrZQdr71uhqy7KCWRpbMpq9A9,soltracker,19.86,45.57,3815,no,,,skip,bonding curve only 45.57%
 2026-12-20T08:15:39Z,2026-12-20T08:15:26Z,Misanthropic,Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump,soltracker,6.32,84.33,11297,no,1.129e-05,0,skip,"market cap $11,297 outside range"
 2026-12-20T08:15:39Z,2026-12-20T08:15:26Z,ASSEMBLY,HURQTmVeQNyPwCY98XGs7LqyY4xToRzM5Lr8US51pump,soltracker,2.803,73.46,7360,no,7.359e-06,0,skip,"market cap $7,360 outside range"
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,STEGG,BDZEnjCBgHhwC9z8WV5apkzJZ2kJcASq2d1sQ7rFpump,soltracker,23.92,74.06,8188,no,,,skip,coin is 24 min old
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,NYA,352LaFbtrYYm8yFctaLCP7tJUBnyp3y7GtEEcvnJpump,soltracker,108.7,55.85,4801,no,,,skip,bonding curve only 55.85%
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,CWADE,7vPg9X3qmQ2utwmVuUVpRvvbLbsjRyLw1WtTgcWkcHVN,soltracker,143.6,52.08,5269,no,,,skip,bonding curve only 52.08%
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,SKYDIVE,GjmWXDnRtLPPGvHFP9iug2op3CxgmGGC641zLGzYpump,soltracker,9.539,44.67,3716,no,,,skip,bonding curve only 44.67%
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,Miracle,Up32C9xLPCaZFUzKTeHNkvWJw43UiJBfzJ2wVuBpump,soltracker,4.889,43.38,3393,no,,,skip,bonding curve only 43.38%
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,prompt,Eii9c1s5cTz2k658V8aYgJx9Tc4QA8D8VLZPwyFKpump,soltracker,1.555,40.99,3512,no,,,skip,bonding curve only 40.99%
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,NYAA,2pspqEk8M6MpP3w3JPaYeQ6UfYfoWCGz5AkKyK4tpump,jup_trend,3675,,29023,yes,,,skip,already graduated
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,WORK,95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump,soltracker,2.188,86.92,11363,no,1.136e-05,0,skip,"market cap $11,363 outside range"
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,INFRABOTICS,638ohJEq1A5DhwHKZCyyNHh5YKXTpzKAhSNCdP99pump,soltracker,7.688,74.93,8140,no,8.14e-06,0,skip,"market cap $8,140 outside range"
+2026-12-20T08:45:44Z,2026-12-20T08:45:31Z,GOLEM,5TzRdukDsnqZGp8EMyLEP5zo7be6bN2ckQpz7DYBpump,soltracker,1.288,74.4,8312,no,8.312e-06,0,skip,"market cap $8,312 outside range"
