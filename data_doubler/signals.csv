@@ -10621,3 +10621,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T01:40:41Z,2026-12-20T01:40:26Z,Speed,4KF7X1BEBZtwcQMk7DTPbWhQuokffQWkJZQrAuUoh6bm,soltracker,5.303,95.87,19798,no,1.979e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T01:40:41Z,2026-12-20T01:40:26Z,LOLCOIN,6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH,soltracker,3.77,87.2,25396,no,2.539e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T01:40:41Z,2026-12-20T01:40:26Z,GIFTED,GXjYw9p2sxd1gkRe7tdNNdsU6vugud2DeRBFvxHZgift,soltracker,10.99,76.44,8965,no,8.964e-06,0,skip,"market cap $8,965 outside range"
+2026-12-20T01:50:39Z,2026-12-20T01:50:27Z,CLAWD,8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump,jup_trend,3.686e+05,,89273,yes,,,skip,already graduated
