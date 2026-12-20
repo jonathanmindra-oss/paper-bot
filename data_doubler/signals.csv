@@ -11025,3 +11025,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T19:40:36Z,2026-12-20T19:40:24Z,MMGA,M7L11w7v3HRK3v5ZViENsuhrt2omPE3ZAXKHGtapump,soltracker,0.8159,92.33,7599,no,7.598e-06,0,skip,"market cap $7,599 outside range"
 2026-12-20T19:40:36Z,2026-12-20T19:40:24Z,THE VERDICT,D2iA8zAgMG3nvTRPqkQUX9TLttSUddHunUHAK9GNpump,soltracker,13.1,92.23,16652,no,1.665e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-20T19:40:36Z,2026-12-20T19:40:24Z,CATMAN,8k4LWA3B4hMdfNfLQtXUuPyvnRcJkZt8G7GWVkUqpump,soltracker,11.29,78,10472,no,,,skip,no DEX Screener price yet
+2026-12-20T19:55:34Z,2026-12-20T19:55:23Z,FLOYD,Gjd3JUbNG2C3n5Ww98SfPxyWaqvDk2BkiKongGwEpump,jup_trend,9.809e+04,,5211,yes,,,skip,already graduated
