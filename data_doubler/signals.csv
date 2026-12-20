@@ -10630,3 +10630,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T02:10:35Z,2026-12-20T02:10:27Z,Penelope,7PeDUtdddCncKSQo4D5RcxqxEBRupPJxJptMZGHQpump,soltracker,512.5,41.63,3496,no,,,skip,bonding curve only 41.63%
 2026-12-20T02:10:35Z,2026-12-20T02:10:27Z,DECLAUDE,BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump,jup_trend,9.848,,33719,yes,,,skip,already graduated
 2026-12-20T02:10:35Z,2026-12-20T02:10:27Z,NIKUMARU,5iAwDFTkDom8hyFRNrYJkZcS3dUHQBphexmvB89Ypump,soltracker,6.999,82.54,5882,no,5.882e-06,0,skip,"market cap $5,882 outside range"
+2026-12-20T02:15:49Z,2026-12-20T02:15:37Z,NIKUMARU,67B6P7HY7ZoX5Azwtcs4uxPRTiNGcf5R5gEsXL3Mpump,jup_trend,3.41,,40584,yes,,,skip,already graduated
