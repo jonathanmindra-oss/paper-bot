@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-20 20:00 UTC. Fake money only.
+Updated 2026-12-20 20:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-20 20:00 UTC. Fake money only.
 | 12-20 18:00 | R3D | -$0.88 | stop loss (-43%) |
 | 12-20 18:50 | RUNES | +$2.21 | take profit (+115%) |
 
-**Alert scorecard** (14447 FOMO alerts logged, 278 bought; 5654 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (14450 FOMO alerts logged, 278 bought; 5654 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -67,11 +67,11 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 5654 | -18% | -28% | +281% | -59% | -43% | -78% |
 | skip: only … top traders still holding | 4310 | -41% | -62% | -52% | -79% | -53% | -86% |
-| skip: top traders already selling | 3965 | -18% | -39% | -35% | -67% | +839% | -81% |
-| skip: coin is … min old | 2588 | -4% | -9% | -14% | -23% | -25% | -48% |
+| skip: top traders already selling | 3966 | -18% | -39% | -35% | -67% | +839% | -81% |
+| skip: coin is … min old | 2589 | -4% | -9% | -14% | -23% | -25% | -48% |
 | skip: market cap $… outside range | 1290 | -5% | -2% | -11% | -8% | -15% | -22% |
 | skip: liquidity only $… | 797 | -42% | -100% | -55% | -100% | -22% | -100% |
-| skip: no DEX Screener price yet | 562 | - | - | - | - | - | - |
+| skip: no DEX Screener price yet | 563 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 477 | -18% | -6% | -22% | -12% | -28% | -37% |
 | skip: already holding it | 108 | +6% | -31% | -20% | -59% | +7% | -86% |
 | skip: bought it recently | 30 | -5% | -37% | -41% | -56% | -44% | -82% |
