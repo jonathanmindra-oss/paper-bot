@@ -10725,3 +10725,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-20T07:05:49Z,2026-12-20T07:05:37Z,ZENITH,5bUtiePJ9Et3cRLaQGCYpWHX7urWiiG24rK3PJE7pump,soltracker,10.72,86.92,10374,no,1.037e-05,0,skip,"market cap $10,374 outside range"
 2026-12-20T07:05:49Z,2026-12-20T07:05:37Z,Likeson,9iYtNsvJHfQewKX6yTZnf2iKrLTFHMoyz4U5Bhxkpump,soltracker,18.28,75.17,7553,no,7.552e-06,0,skip,"market cap $7,553 outside range"
 2026-12-20T07:20:52Z,2026-12-20T07:20:41Z,Larpmas,3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump,jup_trend,13.82,,14802,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,Snowflake,6yQ9NoYuyGC8DcyGv2kJYHct48Aiw62DAKed5GaTpump,soltracker,3.561,71.74,6488,no,,,skip,bonding curve only 71.74%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,KNOT,KNoTuHz4QEgsuQnTVBuD8NsviNaoLUYbMwuqkRRDfLN,soltracker,8.295,61.91,5601,no,,,skip,bonding curve only 61.91%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,Vanta,35CfVPvjGSrYv4WRApTRFjSRznvpZwFCMNLuowGfpump,soltracker,18.23,59.69,5343,no,,,skip,bonding curve only 59.69%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,Nyaa,CWqRJjPgrH9LjdHpEj2EHxHGfzPTsdGuijtT5FWBpump,soltracker,1370,59.33,5274,no,,,skip,bonding curve only 59.33%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,ROBBED,J2rSWwtS7N7UtkEFQouWzwM4m5qmAuWXyv2pPt3Wpump,soltracker,0.8778,50.45,4212,no,,,skip,bonding curve only 50.45%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,meowjak,2DJn6Lscr36RU5q33P5ftczDKDrUUB4kqxNjSCGBpump,soltracker,3.211,43.19,3498,no,,,skip,bonding curve only 43.19%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,Cheese,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,soltracker,29.83,40.05,3379,no,,,skip,bonding curve only 40.05%
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,GIFTMAS,Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump,soltracker,7.035,97.4,17052,no,1.705e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-20T07:40:55Z,2026-12-20T07:40:42Z,ALLY,DUQKFi7PSbGRDs1zD5HFKeFYrji1U7RpnVALg2HVpump,soltracker,6.769,78.59,8666,no,8.666e-06,0,skip,"market cap $8,666 outside range"
