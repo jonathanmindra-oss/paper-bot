@@ -11656,3 +11656,25 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T21:05:34Z,2026-12-21T21:05:26Z,perc,GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump,jup_trend,203.2,,152082,yes,,,skip,already graduated
 2026-12-21T21:10:37Z,2026-12-21T21:10:26Z,AT,HBByvsRPFwcJbV516QVmtHxYwEZhrDX3f9Bgn5M9pump,jup_trend,3.812e+05,,26358,yes,,,skip,already graduated
 2026-12-21T21:30:41Z,2026-12-21T21:30:30Z,PUMP24,DogwbygvRthfApcvNqP6usFatnXQbNp8HcZq9gc7pump,jup_trend,33.09,,20974,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,AMC,EMKhec9ZWx9nyNUpozicvRan8uPKnLcGq6vUoH97frA7,soltracker,29.06,97.22,20269,no,,,skip,coin is 29 min old
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,CI,76DAaCgXczqqtWsK7DujCqqohTivg8gqtf5S74NYrdXU,soltracker,30.46,88.01,13373,no,,,skip,coin is 30 min old
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,Syntax,CPUQ3oUJKDdRQFDGZ1dRedD95BMtGMoP3DKkj7ebpump,soltracker,8.644,68.37,7243,no,,,skip,bonding curve only 68.37%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,GEN1,6S8Avn5b3aMsUQPS6n99TZiFpmrrtY9hhkrPszqYpump,soltracker,1.261,64.27,6159,no,,,skip,bonding curve only 64.27%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,EUFORM,4HDfGDDu9kdt6Yk93ST3gKJg1TacUku1iZ22DvJPpump,soltracker,213.7,60.66,5260,no,,,skip,bonding curve only 60.66%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,SAMO,2eCNf1soPvdVDye62pHsP34wfqjE9SmNEokngnEb5s76,soltracker,61.19,60.51,9250,no,,,skip,bonding curve only 60.51%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,Lovergirl,FBTKVrfxwxahsPJoKcmay1kC1VfVbEAFYfV9p8Eppump,soltracker,21.21,60.26,5289,no,,,skip,bonding curve only 60.26%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,MUISHIKI,AwuuzGTyE6Yru7wykL3mtYAtp5j19QxTPtpaKPBnpump,soltracker,1.461,59.43,4646,no,,,skip,bonding curve only 59.43%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,SOLC,APdBu62X8TFr5sTPQKwirDKJbv8QEHDdeJ2kfSU8pump,soltracker,30.68,55.65,6079,no,,,skip,bonding curve only 55.65%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,☉,AifxJShZusfEm97VB1gywoMszrttDed8qDY4KcBXpump,soltracker,0.5942,55.15,1556,no,,,skip,bonding curve only 55.15%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,PNUTC,ByTb1jSWN4hck13Hv8moAZTtX2zpcrUF3jKnaAPgpump,soltracker,23.94,53.31,5080,no,,,skip,bonding curve only 53.31%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,ETHC,5rTaB6R37W86Lr1YverCyNDeGfVJafATSYTpAFhypump,soltracker,15.46,50.21,7705,no,,,skip,bonding curve only 50.21%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,BRAINROT,CWLCJwKYRkRXBEiJ7HXzA9raR3knWLqQtvTrxjwpump,soltracker,47.78,42.47,3379,no,,,skip,bonding curve only 42.47%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,orion,EA8y7pJoNMhxgezJLfXQbLswS3cwq4Rh8bY7VZo8pump,soltracker,2.444,41.56,3333,no,,,skip,bonding curve only 41.56%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,SOLCAT,G4KD5n1tBBoo3HuzkAonK4LD93HoLCwXPtAg1bLZzxYv,soltracker,19.81,40.18,3359,no,,,skip,bonding curve only 40.18%
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,BTCC,EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH,jup_trend,146.3,,77216,yes,,,skip,already graduated
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,NISEAI,EX3erkbxddsqqJQQYpuCEzLjEUak9KopGnhtbybFhASS,soltracker,4.808,97.08,20081,no,2.008e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,SOLO,7mY7bqjfE2RmPuNvqbpgSjft7h8ZjpoUry4y138fpump,soltracker,10.07,91.16,15670,no,1.567e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,Felt,EwTENZQTt3DUqBUFPsu6pnbc2nUmLD1EV5tZrfFspump,soltracker,5.841,90.03,16364,no,1.636e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,☉,2G97M2VmZstn978t4LWooB4KPrKtFoy7DbZev8cNpump,soltracker,1.127,88.45,12179,no,,,skip,no DEX Screener price yet
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,Velatus,FeMSyPUaiy1P5afJZtD7VcDWCDfsr6f4FJBAPW9ypump,soltracker,0.3775,79.83,10508,no,,,skip,no DEX Screener price yet
+2026-12-21T21:35:31Z,2026-12-21T21:35:23Z,RON,Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza,soltracker,18.66,79.46,9736,no,9.735e-06,0,skip,"market cap $9,736 outside range"
