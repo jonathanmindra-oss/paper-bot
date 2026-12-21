@@ -11281,3 +11281,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T05:35:44Z,2026-12-21T05:35:31Z,ShaperNet,C6Zvd31BF8BS6E9GGA4WcepFWee4CP1KeSYwEjaFPFB3,soltracker,1.603,49.34,3573,no,,,skip,bonding curve only 49.34%
 2026-12-21T05:35:44Z,2026-12-21T05:35:31Z,SAKU,9cU7LhuH96jhzHArT4W5bFu8TG7VmbkgvsktQohdpump,soltracker,11.64,44.81,3668,no,,,skip,bonding curve only 44.81%
 2026-12-21T05:35:44Z,2026-12-21T05:35:31Z,Grinch,3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump,soltracker,9.004,93.74,14143,no,1.414e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T05:45:34Z,2026-12-21T05:45:27Z,neuron,HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump,jup_trend,12.23,,39989,yes,,,skip,already graduated
