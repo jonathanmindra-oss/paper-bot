@@ -11430,3 +11430,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T13:25:32Z,2026-12-21T13:25:24Z,YOKAI,5TTnUjHrXpFmocKFSfS4mW6XgsBzcFASK8rWnXKHpump,soltracker,13.84,83.43,10961,no,1.096e-05,0,skip,"market cap $10,961 outside range"
 2026-12-21T13:25:32Z,2026-12-21T13:25:24Z,词元,Dz2vrGZL2KJ6fvN8QbqUbNeQLvabS1e7ACupbENWpump,soltracker,1.081,76.24,7791,no,,,skip,no DEX Screener price yet
 2026-12-21T13:25:32Z,2026-12-21T13:25:24Z,PIXLEY,3EShcspNEMhtiWKoXamDaHMSUjQ3ALdjEWsoqb5Qpump,soltracker,4.275,72.73,6145,no,6.145e-06,0,skip,"market cap $6,145 outside range"
+2026-12-21T13:50:41Z,2026-12-21T13:50:30Z,AUTON,6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn,jup_trend,16.78,,22901,yes,,,skip,already graduated
+2026-12-21T13:50:41Z,2026-12-21T13:50:30Z,SKYE,26QehLqaR4KSGpNHHRiqXSRLjRn5gUx6f8hGEerZ412c,jup_trend,2.253,,17812,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T13:50:41Z,2026-12-21T13:50:30Z,Steps,FkLP5CsyATZCiuiuK5TqRejRrZsSXq2eJnnokLdfpump,jup_trend,9.419,,17302,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
