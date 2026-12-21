@@ -11235,3 +11235,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T03:35:32Z,2026-12-21T03:35:22Z,chinamaxxing,5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn,jup_trend,10.32,,14296,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T03:40:31Z,2026-12-21T03:40:25Z,XΞS,4LGycKkhnUuh16F5Gde3yq1SRpjLd4RuRhbit8J2pump,jup_trend,47.19,,11646,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T03:45:36Z,2026-12-21T03:45:25Z,ANIMA,37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF,jup_trend,25.03,,48128,yes,,,skip,already graduated
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,GEM,3rETa73nKFXW1nzzYDvxL66b6QGMTafoZrQywiyEpump,soltracker,51.35,80.11,10137,no,,,skip,coin is 51 min old
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,SLOP,8QkK3q4KDn6rg54gothK8ZUn8DsUcvb8AE18MD71pump,soltracker,4.601,66.61,5767,no,,,skip,bonding curve only 66.61%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,Ber,6qLXGpcpyQ9vwKtmVMuwD8FBvAh3jPEoWjFhx3eTpump,soltracker,4.551,66.29,3588,no,,,skip,bonding curve only 66.29%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,째앙금,8rXiqkBRD4PcGjd56uJQ2RZpugJpaLFefpik3wmspump,soltracker,18.66,54.44,4559,no,,,skip,bonding curve only 54.44%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,Saberspark,F2AaAapPtpiierdxp6hWxvaqCDMfZpekDDfqUzytpump,soltracker,22.75,49.42,4088,no,,,skip,bonding curve only 49.42%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,SOLANA,3nACcA3eXS193RzkK3eprTdu7yuUAjhbpJY8ppjYpump,soltracker,0.8013,48.48,3640,no,,,skip,bonding curve only 48.48%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,Hermes,3vevTjGpJn74Qqk6pXftU5rJLy8pXcdvPd3QBc2Npump,soltracker,14.83,46.74,3854,no,,,skip,bonding curve only 46.74%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,Bear,77fwaGXLC6U2kZcZZgSk8tVozakzUfpomzntic9Mpump,soltracker,18.28,41.98,1470,no,,,skip,bonding curve only 41.98%
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,wen,FgPoZkVGzcX4R2wxwMz8sxk5HZ38jdj7qppc9ay8pump,jup_trend+soltracker,13.64,89.6,12663,no,1.266e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T03:50:32Z,2026-12-21T03:50:24Z,Hermes,8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump,soltracker,15.91,81.06,9803,no,9.802e-06,0,skip,"market cap $9,803 outside range"
