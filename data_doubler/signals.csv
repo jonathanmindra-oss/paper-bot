@@ -11528,3 +11528,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T17:15:51Z,2026-12-21T17:15:41Z,STABLE,37Lb22WLf1VMAbAFovyx4C1pgzLGpzLf6MCmnqpjpump,jup_trend,6.044,,14340,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T17:15:51Z,2026-12-21T17:15:41Z,가나디,4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump,jup_trend,1.203e+04,,33491,yes,,,skip,already graduated
 2026-12-21T17:20:28Z,2026-12-21T17:20:22Z,norovirus,3sVZn2XVJ8TC1zjMmfhfnmKfmFSc1npvR6fQcPompump,jup_trend,4.008,,17543,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T17:25:49Z,2026-12-21T17:25:39Z,Xeet,2xWbVpcYG8UE6cnTHR42WnpmD4BcXMAUJxhqzAXFpump,jup_trend,4.433,,14877,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
