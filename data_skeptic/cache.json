@@ -1,22 +1,5 @@
 {
  "coins": {
-  "9BxTtBGuk1Epk4BWXUHTi6F7eBXBBYt9NGxgmf2qDATA": {
-   "bundler_pct": "0.0001",
-   "buys": "122",
-   "unique_buyers": "86",
-   "unique_ratio": "0.705",
-   "buy_cv": "1.61",
-   "same_size_share": "0.082",
-   "dev_wallet": "3GM6Z6njdACXnwySfsj7wmjqAidFXm3B3m7YWnGoH5hU",
-   "dev_coins": "0",
-   "dev_rugs": "0",
-   "sniper_pct": "0",
-   "insider_pct": "0",
-   "t": "2026-12-21T13:00:29Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  },
   "H17wrTU6kfLPtSTqZeS6YjgTXExBexUCnUNvXg8Gpump": {
    "bundler_pct": "1.77",
    "buys": "96",
@@ -70,11 +53,6 @@
   }
  },
  "devs": {
-  "3GM6Z6njdACXnwySfsj7wmjqAidFXm3B3m7YWnGoH5hU": {
-   "t": "2026-12-21T13:00:29Z",
-   "coins": 0,
-   "rugs": 0
-  },
   "9sL6U7mqNjPU3YsWMALQoh8uVRf4LMTSackwWgJsazj8": {
    "t": "2026-12-21T14:15:25Z",
    "coins": 97,
@@ -87,18 +65,6 @@
   }
  },
  "watch": {
-  "9BxTtBGuk1Epk4BWXUHTi6F7eBXBBYt9NGxgmf2qDATA|2.838e-05|2026-12-21T13:00:29Z": {
-   "t": "2026-12-21T13:00:29Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-20T19:56:49Z",
-    "launch_pool": "raydium-launchlab:GXi2DsgG6Fs66QSccjEC6aBNoasBG9u3VE7rpt9QB4XH",
-    "launch_price": "2.61676e-06",
-    "price_2m": "1.0484e-05",
-    "one_candle_share": "0.305"
-   }
-  },
   "H17wrTU6kfLPtSTqZeS6YjgTXExBexUCnUNvXg8Gpump|4.321e-05|2026-12-21T14:15:25Z": {
    "t": "2026-12-21T14:15:25Z",
    "hits": [],
@@ -179,6 +145,23 @@
     "launch_price": "2.25847e-06",
     "price_2m": "4.65719e-06",
     "one_candle_share": "0.123"
+   }
+  },
+  "9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump|2.457e-05|2026-12-21T20:45:27Z": {
+   "t": "2026-12-21T20:45:27Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 92% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-21T20:39:08Z",
+    "launch_pool": "pumpfun:EUWyLrdTKQQEjEK477ELoW43Eq3wMqQ5XExGc4KxEz66",
+    "launch_price": "5.56327e-06",
+    "price_2m": "2.31224e-05",
+    "one_candle_share": "0.924"
    }
   }
  }
