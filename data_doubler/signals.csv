@@ -11185,3 +11185,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T01:10:37Z,2026-12-21T01:10:24Z,clog,295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump,soltracker,2.019,78.44,5062,no,5.062e-06,0,skip,"market cap $5,062 outside range"
 2026-12-21T01:35:35Z,2026-12-21T01:35:24Z,PROBE,6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump,jup_trend,23.85,,118938,yes,,,skip,already graduated
 2026-12-21T01:35:35Z,2026-12-21T01:35:24Z,HIBIDI,2B2Ci1LQzEwDafkNbkHM2v8X2XBpxgQu2HSGCzGPpump,jup_trend,16.68,,70803,yes,,,skip,already graduated
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,catmas,EC9YNThfS4M8fKobrk1Xr8xR53c3diQkxibRqWUrzdCE,soltracker,264.4,97.32,20825,no,,,skip,coin is 264 min old
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,Probinu,G3XH7Hpx31CVqSjKYHHwcUqsss3jeDwd2YtRnwa7pump,soltracker,10.09,69.41,8231,no,,,skip,bonding curve only 69.41%
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,DISNEY,3vkx9CKuEWYj3bDvhrexmFFEKwZEDaB83ojpPpc34rQ5,soltracker,23.46,55.83,4770,no,,,skip,bonding curve only 55.83%
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,Inked,295M1q8o9bgaCn3aJ6NgoGT3xUbFeESd5fDd7JdEpump,soltracker,4.823,52.05,4305,no,,,skip,bonding curve only 52.05%
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,BUILD,75nVvrETrmUVhmjo57qpX2ma7H4VJ4QBWCnX8bRAtTLE,soltracker,20.66,49.54,4136,no,,,skip,bonding curve only 49.54%
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,TIDE,BLJj1nJafmxfvpAXbAwVyXEpedCb9vnn3MH2sjE9pump,soltracker,23.74,44.77,3710,no,,,skip,bonding curve only 44.77%
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,Simpsons,2Ho7f2trV6AKGnzPMXy2UhN5oqAuTf1gVtJmz6HErN8H,soltracker,6.977,95.21,18819,no,1.881e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,humanoid,eap3gDJY1yLMGDYuyWf3cAtgCGYr36UbwrYDc46pump,soltracker,2.111,86.57,18083,no,1.808e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T01:40:38Z,2026-12-21T01:40:25Z,Junkcoin,kBJ8kH1zCpt7eMj5Myo1orWuftDDzq3kH78voF8pump,soltracker,2.144,73.4,5863,no,5.863e-06,0,skip,"market cap $5,863 outside range"
