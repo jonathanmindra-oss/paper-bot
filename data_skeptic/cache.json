@@ -151,6 +151,23 @@
     "price_2m": "4.70317e-06",
     "one_candle_share": "0.080"
    }
+  },
+  "4H27PA2xHtBjANX2FCnzMMENWCQxLc4SaotQ4J1Zmfun|3.026e-05|2026-12-21T18:30:33Z": {
+   "t": "2026-12-21T18:30:33Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 70% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-21T18:25:13Z",
+    "launch_pool": "raydium-launchlab:FZrhHVeroiCTg2it9hQhfBSF4LLG9uNtHhmMLUbZHfwp",
+    "launch_price": "3.3642e-06",
+    "price_2m": "2.21517e-05",
+    "one_candle_share": "0.699"
+   }
   }
  }
 }
