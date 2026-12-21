@@ -50,6 +50,23 @@
    "flagged": false,
    "rules": "",
    "reasons": []
+  },
+  "GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump": {
+   "bundler_pct": "1.09",
+   "buys": "117",
+   "unique_buyers": "94",
+   "unique_ratio": "0.803",
+   "buy_cv": "2.59",
+   "same_size_share": "0.0342",
+   "dev_wallet": "2w3zDW2e1KjYtM2pHTkgh78L8DjMrC6fuB9uhwKNigTs",
+   "dev_coins": "16",
+   "dev_rugs": "0",
+   "sniper_pct": "2.31",
+   "insider_pct": "0",
+   "t": "2026-12-21T17:50:25Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -109,6 +126,18 @@
     "launch_price": "3.20518e-06",
     "price_2m": "2.3539e-05",
     "one_candle_share": "0.649"
+   }
+  },
+  "GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump|3.746e-05|2026-12-21T17:50:25Z": {
+   "t": "2026-12-21T17:50:25Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-21T17:42:19Z",
+    "launch_pool": "pumpfun:6pqkhJoFS5yfnYkGbPTvw9r1qXNTEErpJNRBjVxb9nbL",
+    "launch_price": "2.23075e-06",
+    "price_2m": "2.21237e-05",
+    "one_candle_share": "0.565"
    }
   }
  }
