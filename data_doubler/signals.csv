@@ -11530,3 +11530,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T17:20:28Z,2026-12-21T17:20:22Z,norovirus,3sVZn2XVJ8TC1zjMmfhfnmKfmFSc1npvR6fQcPompump,jup_trend,4.008,,17543,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T17:25:49Z,2026-12-21T17:25:39Z,Xeet,2xWbVpcYG8UE6cnTHR42WnpmD4BcXMAUJxhqzAXFpump,jup_trend,4.433,,14877,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T17:35:30Z,2026-12-21T17:35:24Z,Critterz,JAWYU58siLAdhVhuUxkpibD41ksUNWCtrLV47ZHmpump,jup_trend,225.7,,11850,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,Yin,Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump,soltracker,25.87,75.02,8395,no,,,skip,coin is 26 min old
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,GRIFU,6ggiPAwj6ZEMtforUXebFMmdjUeZPYk5X1CDbuxdpump,soltracker,34.26,72.58,7292,no,,,skip,coin is 34 min old
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,SI,778c7R5GC4UStmpkXFcEiatqp1kGRPe2KisKaULBpump,soltracker,1.772,70.88,6876,no,,,skip,bonding curve only 70.88%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,CHAT,AsnDWDfP2MZxZQLrfqGkHvMxHonGc53QzZaSJkWapump,soltracker,3.038,61.9,6294,no,,,skip,bonding curve only 61.9%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,Yang,9wf35FNoJRzj7N3BQvF3MNfd6Ae3wxKCPfXAZR6ppump,soltracker,25.71,61.14,5173,no,,,skip,bonding curve only 61.14%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,ZENA,4jsDxQbuSMvoVqSdThr5rzyJKF5EpnWXTo7JZ7JJpump,soltracker,10.89,49.06,3789,no,,,skip,bonding curve only 49.06%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,GLYPHS,CVj6oS3kdquQf3LyPfHpo1phoi4qbhjn4qobn82opump,soltracker,18.66,47.17,7291,no,,,skip,bonding curve only 47.17%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,X-Grok,124TaiVpikjsSRKW9WYzsYoV1h8o3yAqMnuXEJWecS74,soltracker,3.205,45.56,3643,no,,,skip,bonding curve only 45.56%
+2026-12-21T17:40:39Z,2026-12-21T17:40:26Z,BOSS,AUwfFfwD51C1rP4QDALWCN8KQgRzeztXcyGt28Hcpump,soltracker,20.07,42.09,3392,no,,,skip,bonding curve only 42.09%
