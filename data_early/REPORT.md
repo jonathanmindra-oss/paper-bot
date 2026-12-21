@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-21 16:05 UTC. Fake money only.
+Updated 2026-12-21 16:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-21 16:05 UTC. Fake money only.
 | 12-21 14:40 | AREYOUGAY | -$1.14 | stop loss (-56%) |
 | 12-21 16:05 | PSC | -$1.04 | stop loss (-51%) |
 
-**Alert scorecard** (15175 FOMO alerts logged, 293 bought; 5933 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (15178 FOMO alerts logged, 293 bought; 5934 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 13701 | -22% | -28% | 26% | +3% | -22% |
-| 6 hours | 13568 | -34% | -54% | 19% | -23% | -34% |
+| 1 hour | 13702 | -22% | -28% | 26% | +3% | -22% |
+| 6 hours | 13572 | -34% | -54% | 19% | -23% | -34% |
 | 24 hours | 12982 | +204% | -72% | 15% | -13% | +209% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -38,13 +38,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 5313 | -11% | -18% | 29% |
-| 1 hour | Not trending | 8373 | -28% | -39% | 23% |
+| 1 hour | Not trending | 8374 | -28% | -39% | 23% |
 | 1 hour | Graduated | 10629 | -10% | -16% | 30% |
-| 1 hour | Still bonding | 3068 | -61% | -100% | 10% |
-| 6 hours | Trending | 5252 | -26% | -41% | 21% |
-| 6 hours | Not trending | 8301 | -39% | -63% | 18% |
-| 6 hours | Graduated | 10522 | -25% | -38% | 23% |
-| 6 hours | Still bonding | 3042 | -67% | -100% | 7% |
+| 1 hour | Still bonding | 3069 | -61% | -100% | 10% |
+| 6 hours | Trending | 5253 | -26% | -41% | 21% |
+| 6 hours | Not trending | 8304 | -39% | -63% | 18% |
+| 6 hours | Graduated | 10524 | -25% | -38% | 23% |
+| 6 hours | Still bonding | 3044 | -67% | -100% | 7% |
 | 24 hours | Trending | 5021 | -27% | -64% | 17% |
 | 24 hours | Not trending | 7952 | +350% | -77% | 13% |
 | 24 hours | Graduated | 10071 | -27% | -61% | 17% |
@@ -55,9 +55,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 4533 | -11% | -17% | 30% |
-| 1 hour | Not copycat | 9168 | -27% | -36% | 23% |
-| 6 hours | Copycat | 4483 | -25% | -41% | 22% |
-| 6 hours | Not copycat | 9085 | -39% | -61% | 18% |
+| 1 hour | Not copycat | 9169 | -27% | -36% | 23% |
+| 6 hours | Copycat | 4485 | -25% | -41% | 22% |
+| 6 hours | Not copycat | 9087 | -39% | -61% | 18% |
 | 24 hours | Copycat | 4376 | -32% | -66% | 12% |
 | 24 hours | Not copycat | 8606 | +324% | -76% | 16% |
 
@@ -65,10 +65,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 5933 | -17% | -28% | +267% | -58% | -44% | -77% |
-| skip: only … top traders still holding | 4544 | -41% | -62% | -52% | -79% | -53% | -86% |
-| skip: top traders already selling | 4173 | -18% | -39% | -35% | -67% | +811% | -81% |
-| skip: coin is … min old | 2741 | -4% | -8% | -13% | -23% | -25% | -47% |
+| skip: under … FOMO traders | 5934 | -17% | -28% | +267% | -58% | -44% | -77% |
+| skip: only … top traders still holding | 4545 | -41% | -62% | -52% | -79% | -53% | -86% |
+| skip: top traders already selling | 4174 | -18% | -39% | -35% | -67% | +811% | -81% |
+| skip: coin is … min old | 2742 | -4% | -8% | -13% | -23% | -25% | -47% |
 | skip: market cap $… outside range | 1306 | -5% | -2% | -11% | -8% | -16% | -24% |
 | skip: liquidity only $… | 833 | -42% | -100% | -56% | -100% | -25% | -100% |
 | skip: no DEX Screener price yet | 590 | - | - | - | - | - | - |
