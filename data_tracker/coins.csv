@@ -15001,3 +15001,4 @@ Club",7TM7VvzH3k4FkpjPbCVvXGViap6AftSKyiy9gtFipump,18.31,14829,5341,160,25.19,0,
 2026-12-21T19:55:39Z,soltracker,Pipenv,Pipenv,DsdQgWBbbAZAd5cjmZtUsFQHRucmHGeptxh9C8i6pump,2.837,3450,2524,28,22.73,0,0,0,9,off,off,0,61,29,3192,61,29,3192,yes,no,yes,no,no,43.46,,,,3.4503709e-06,pass,ok
 2026-12-21T19:55:39Z,soltracker,VECTOR,Vector Arena,7EkGZGUiyiz8seKbZTforNa6iKbSpANcLVm5ZtJapump,28.75,3334,2478,22,20.73,1.932,0,0,9,off,off,0,0,0,,54,42,6452,yes,no,yes,no,no,41.75,,,,3.3340151e-06,pass,ok
 2026-12-21T19:55:39Z,soltracker,CLOS,CLOS,EXF6nbYdTZUaRtxjBbNoEegv3KrTfRxm3waMvfZ7pump,46.09,2799,2096,28,26.18,0,0,0,8,off,off,0,2,0,24.3593,8,2,179.206,no,no,yes,no,no,40.9,,,,2.7985019e-06,pass,ok
+2026-12-21T20:00:34Z,jup_trend,CRIME,Crime Cat,xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR,91713,16408,5117,188,60.73,,,,,off,off,0,2,1,618.008,2,2,624.317,yes,no,no,yes,yes,,,,,1.6949051e-05,fail,"top10 61% (unknown: dev, snipers, bundlers, risk)"

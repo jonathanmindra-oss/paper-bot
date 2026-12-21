@@ -11612,3 +11612,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T19:55:51Z,2026-12-21T19:55:39Z,BOARD,4XJ8GABHZyjaBBZZat5cEKRH17jB85V8UtGJAwu7pump,soltracker,14.69,94.16,17124,no,1.712e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-21T19:55:51Z,2026-12-21T19:55:39Z,해치,81EJnxfDQsivYi6qoZYDVeSWzqKFBmppu2W8t7Y7pump,soltracker,7.711,85.45,11292,no,1.129e-05,0,skip,"market cap $11,292 outside range"
 2026-12-21T19:55:51Z,2026-12-21T19:55:39Z,Kathleen,JG6TLZVmFiwUYYNvDzNYFpjnSff8vrB8UYp88XSpump,soltracker,19.83,79.36,17507,no,,,skip,no DEX Screener price yet
+2026-12-21T20:00:39Z,2026-12-21T20:00:34Z,CRIME,xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR,jup_trend,9.171e+04,,16408,yes,,,skip,already graduated
