@@ -11259,3 +11259,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T04:25:46Z,2026-12-21T04:25:34Z,YOKAI,B86LTrZDrH8G9zqMvXzFfwH8txDy8Sy7TZabjabTkids,jup_trend,8.966e+04,,37354,yes,,,skip,already graduated
 2026-12-21T04:25:46Z,2026-12-21T04:25:34Z,guardrails,2tBdbwSbmDPPfDRZhNvroTaUfKUYsKJBetnez34Npump,soltracker,4.646,73.51,16660,no,1.666e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-21T04:50:49Z,2026-12-21T04:50:38Z,OFFICENOUN,8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu,jup_trend,5.508e+04,,13943,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,CEPE,DuopC2ZuH4xSvENArZ5NVc3ttWHnHYuDFWhVGjzMh3Nv,soltracker,34.41,91.61,10032,no,,,skip,coin is 34 min old
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,INCOME,BE1mrJ5c2YigCDvce1AwgiCTbnfCHFVhFRUeQHG4pump,soltracker,36.98,71.16,7947,no,,,skip,bonding curve only 71.16%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,PROTEUS,BVFx3A9E62cz4PaapexuYyDFkFMGZVVSj17zpfuFpump,soltracker,5.885,69.63,7579,no,,,skip,bonding curve only 69.63%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,Clankbud,FDvN27HB5C1KUmgJshxMPqF6qc7nhALNd533Vtz1pump,soltracker,38.21,64.39,5987,no,,,skip,bonding curve only 64.39%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,WIKIVERSE,6H7RtJQH4MJxrRsW32e9MmPyAdGRBkkoNx3FETa55Da4,soltracker,0.452,58.78,5135,no,,,skip,bonding curve only 58.78%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,JAMES,2eQpFuGYBwu3HGzfHNiakaiMzfMUHFTTBVQgMSbfpump,soltracker,3.235,56.94,5109,no,,,skip,bonding curve only 56.94%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,FRANKIE,7cSDZeDFWdQTRKcB5fwWN5ejVZjce9zEisDhS591pump,soltracker,5.819,54.27,4656,no,,,skip,bonding curve only 54.27%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,RUNEY,982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH,soltracker,15.66,48.53,7683,no,,,skip,bonding curve only 48.53%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,Classic,DT4VGWS1QGFPqGqMPFoxwFMDAFPZ9epdN8cDTKACpump,soltracker,22.78,41.35,2762,no,,,skip,bonding curve only 41.35%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,neuron,8LrsXoEASZJMYC3zsZds8oJ6Rjh8wWzxzvq66bvkpump,soltracker,46.5,41.15,3424,no,,,skip,bonding curve only 41.15%
+2026-12-21T05:01:02Z,2026-12-21T05:00:49Z,One,9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump,soltracker,19.47,83.39,11986,no,1.198e-05,0,skip,"market cap $11,986 outside range"
