@@ -88,6 +88,23 @@
    "reasons": [
     "bundlers hold 11.6% of supply (over 5%)"
    ]
+  },
+  "iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump": {
+   "bundler_pct": "4.56",
+   "buys": "106",
+   "unique_buyers": "81",
+   "unique_ratio": "0.764",
+   "buy_cv": "1.62",
+   "same_size_share": "0.0472",
+   "dev_wallet": "H5Wh4EDvWQT4mShH746V5VDqxHQkaQZyPWfuhy1PRVBg",
+   "dev_coins": "87",
+   "dev_rugs": "0",
+   "sniper_pct": "4.06",
+   "insider_pct": "0",
+   "t": "2026-12-21T05:50:22Z",
+   "flagged": false,
+   "rules": "",
+   "reasons": []
   }
  },
  "devs": {
@@ -105,33 +122,14 @@
    "t": "2026-12-21T02:45:22Z",
    "coins": 0,
    "rugs": 0
+  },
+  "H5Wh4EDvWQT4mShH746V5VDqxHQkaQZyPWfuhy1PRVBg": {
+   "t": "2026-12-21T05:50:22Z",
+   "coins": 87,
+   "rugs": 0
   }
  },
  "watch": {
-  "DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump|2.701e-05|2026-12-20T21:25:32Z": {
-   "t": "2026-12-20T21:25:32Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-20T20:13:06Z",
-    "launch_pool": "pumpfun:6ytywBV5kUNjPTD577QefTgMzRijEaMSMwtp3gACGoFK",
-    "launch_price": "1.74576e-06",
-    "price_2m": "2.73317e-06",
-    "one_candle_share": "0.039"
-   }
-  },
-  "r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink|3.817e-05|2026-12-20T22:35:22Z": {
-   "t": "2026-12-20T22:35:22Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-20T20:48:25Z",
-    "launch_pool": "raydium-launchlab:6J2a8BzZB5WjKApf9X7Z5ZHYTxvx5rJbtVxNNM73dhxC",
-    "launch_price": "2.69273e-06",
-    "price_2m": "6.31055e-06",
-    "one_candle_share": "0.102"
-   }
-  },
   "PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump|4.14e-05|2026-12-21T00:00:29Z": {
    "t": "2026-12-21T00:00:29Z",
    "hits": [],
@@ -195,6 +193,23 @@
     "launch_price": "2.90967e-06",
     "price_2m": "1.03343e-05",
     "one_candle_share": "0.417"
+   }
+  },
+  "iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump|3.796e-05|2026-12-21T05:50:22Z": {
+   "t": "2026-12-21T05:50:22Z",
+   "hits": [
+    [
+     "one_candle",
+     "one-candle launch: 98% of the rise from launch happened in the first 2 min (over 60%)"
+    ]
+   ],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-21T05:44:37Z",
+    "launch_pool": "pumpfun:FExNeMuesoP9qbneS9K9hxAECjsNZcCbxe5jKkpxwmL1",
+    "launch_price": "3.07565e-06",
+    "price_2m": "3.71951e-05",
+    "one_candle_share": "0.978"
    }
   }
  }
