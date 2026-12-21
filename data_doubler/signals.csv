@@ -11464,3 +11464,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T15:00:49Z,2026-12-21T15:00:36Z,CI,81uwzSbLqBHxd7oADmhz6Rf3THaoysDQUtchnMGSk8s4,jup_trend+soltracker,9.845,98.04,17039,no,1.703e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-21T15:00:49Z,2026-12-21T15:00:36Z,TGPT,2jSbhyDY6igTQgYv4bjJKjkcmmUBFDtpyW1vCWi7pump,soltracker,12.13,88.75,11442,no,1.144e-05,0,skip,"market cap $11,442 outside range"
 2026-12-21T15:00:49Z,2026-12-21T15:00:36Z,HUB,Hbz5PN9cKmzjomijdh65usuwnABCWxEjDVzSFeUSpump,soltracker,11.04,75.69,9601,no,9.601e-06,0,skip,"market cap $9,601 outside range"
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,GOD IS GOOD,B4xA3goqzrVoqPXoKsEQLimqpCfgdct9aS7J7hgbpump,soltracker,715.1,95.12,18264,no,,,skip,coin is 715 min old
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,SWARM,AP6qcwDgcXxKkmRH9xg8dB7RL3x9k8yxKWZqk63Lpump,soltracker,4.93,71.17,6704,no,,,skip,bonding curve only 71.17%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,NET,GjshBYVpvLA3UWrQJ285V4QTaGPvLGPX1sU5azJKpump,soltracker,4.664,70.84,13708,no,,,skip,bonding curve only 70.84%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,POLARBEARS,2MqFaRmBaqLBgz4Y7Z5syQH3wN5w48otQiwJepgrpump,soltracker,2.047,55.33,5320,no,,,skip,bonding curve only 55.33%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,AMANDA,39wj5Y43dxiPZxWaEEduDnLLawwnekd5RNHf5Xgepump,soltracker,326.1,49.86,6926,no,,,skip,bonding curve only 49.86%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,Compr,FVPBaF6a5SuXbwLZKRZDjE8xnoH8nSzZA4QAKwGLDcmr,soltracker,20.15,48.76,3766,no,,,skip,bonding curve only 48.76%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,huhdog,DgwgCoSM7PdPZj6b2zNcsFTNYevQc1m3XRf8ex7cpump,soltracker,370.6,44.19,3616,no,,,skip,bonding curve only 44.19%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,Yogurt,E5yb13RZKyvNFNM5tcipb4wFg9hUXBBhdcii4EQWpump,soltracker,32.88,44.1,3557,no,,,skip,bonding curve only 44.1%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,SETTO,C4UKorQ1T4zGdD6qQHbDh1PWYB6WiusXUKmSh6n9pump,soltracker,1.78,41.07,3109,no,,,skip,bonding curve only 41.07%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,TARENA,9rFcN1nwAErNYq978MynsxFR4UhBuJ26pHw3VVP8pump,soltracker,29.35,41.07,3314,no,,,skip,bonding curve only 41.07%
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,Sol,F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump,jup_trend+soltracker,13.84,90.53,16226,no,1.622e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,POLARBEARS,5SD9U1kX9ZZgQ7CdkyfHAvLK3B9S4M5TyzmRwnLmpump,soltracker,4.059,82.95,10235,no,1.023e-05,0,skip,"market cap $10,235 outside range"
+2026-12-21T15:35:33Z,2026-12-21T15:35:25Z,ArtemisIV,6CrLyQMzHXfkGJhUsURCNP5jvsovFHYCZZVhWtaApump,soltracker,6.192,72.98,15961,no,1.596e-05,0,skip,bet $0.08 is under the $2 minimum buy
