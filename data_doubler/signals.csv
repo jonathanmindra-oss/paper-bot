@@ -11333,3 +11333,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T08:25:38Z,2026-12-21T08:25:25Z,OpenHack,7BYwGFmiQGACABaGtLsJJZexFi5TEBKedMn5y5hgpump,soltracker,1.463,49.34,4183,no,,,skip,bonding curve only 49.34%
 2026-12-21T08:25:38Z,2026-12-21T08:25:25Z,20267,7ogk6KqKPF2VdnKRrxQWAU2dxyqdPXqLkSqghvmZpump,soltracker,2.98,46.72,4013,no,,,skip,bonding curve only 46.72%
 2026-12-21T08:30:41Z,2026-12-21T08:30:30Z,Tilcayo,AyYNfPtftg2zDP4ZbgcoQMggQtwLh4zpfVVmUJs2thto,jup_trend,1.364e+05,,20704,yes,,,skip,already graduated
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,NBC,8tBpKtYSLs1VeS4HeTUFB13XDjxFQSwpAU4ib8uHpump,soltracker,958.3,68.96,6755,no,,,skip,bonding curve only 68.96%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,PUZZLE,9iDidpm3Q1ARZ1NhR6NwuRN4QCo6RoANuT3EgDv8pump,soltracker,1.844,65.55,6158,no,,,skip,bonding curve only 65.55%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,KINEMA,3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump,soltracker,4.727,64.41,5709,no,,,skip,bonding curve only 64.41%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,EMBERVANE,D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump,soltracker,41.76,61.62,5459,no,,,skip,bonding curve only 61.62%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,Maltese,4ajGzLGQ97BcqGfgyYiTKCARrpGbq3gXzu857SVQpump,soltracker,1.411,59.01,7475,no,,,skip,bonding curve only 59.01%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,AgenC,4LS4TUdCA89bzgH8TQuyNdS5S75XcpfdvLsAEu14pump,soltracker,0.3778,54.76,4596,no,,,skip,bonding curve only 54.76%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,MIRIN,27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump,soltracker,4.594,48.55,3926,no,,,skip,bonding curve only 48.55%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,MIRIN,F1YkHDDMNni7enKj9rFcrHpg18SXt8jXuiVijudVpump,soltracker,13.18,47.29,3920,no,,,skip,bonding curve only 47.29%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,So-kun,xzjRveHe9k5pvSTmonCXRbHLgzLeaeqE7phyQRbpump,soltracker,19.16,46.94,3815,no,,,skip,bonding curve only 46.94%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,ChatGPT,9eKARn83ZPYKUDaixEEtQ3GdFQFivhyBn7bapiTuuUQn,soltracker,17.75,44.29,3589,no,,,skip,bonding curve only 44.29%
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,Loop,BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump,soltracker,12.21,77.6,8648,no,8.648e-06,0,skip,"market cap $8,648 outside range"
+2026-12-21T09:00:45Z,2026-12-21T09:00:32Z,UP,HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup,soltracker,10.6,72.24,7736,no,7.735e-06,0,skip,"market cap $7,736 outside range"
