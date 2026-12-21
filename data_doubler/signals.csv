@@ -11439,3 +11439,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T13:55:49Z,2026-12-21T13:55:37Z,Critterz,HQECa8XiJYb5KTAv4QATKy44Z2YGCB9c73PwMtqjpump,soltracker,2.693,44.63,6819,no,,,skip,bonding curve only 44.63%
 2026-12-21T13:55:49Z,2026-12-21T13:55:37Z,ADA,3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump,soltracker,8.759,72.95,13977,no,,,skip,no DEX Screener price yet
 2026-12-21T14:15:35Z,2026-12-21T14:15:30Z,AREYOUGAY,H17wrTU6kfLPtSTqZeS6YjgTXExBexUCnUNvXg8Gpump,jup_trend,42.92,,37943,yes,,,skip,already graduated
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,PARI,2Ay6RuZM3pajDjzY1YNqCtoUqZpHpqJforBpUp86pump,soltracker,26.68,92.89,15586,no,,,skip,coin is 27 min old
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,Farouk,2MFcnTi36cFoTWmsQMrbm7rSzHRb1PSKrzVmsDbtpump,soltracker,30.91,76.65,8586,no,,,skip,coin is 31 min old
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,COKE,E1okdNSGkGyf7cpbRGqWseXRzCMc7LWL7ZX7QpaGpump,soltracker,20.59,74.62,6382,no,,,skip,coin is 21 min old
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,Anthropic,3Ka5FCFRNBpNdVZKVqZ3927kaS3Skg9zvTjd2EUQKi1j,soltracker,105.7,70.16,6947,no,,,skip,bonding curve only 70.16%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,quANT,GjPKJpkPw7czAhBq8m2EaFaayyNkovhWqTcdAnu1pump,soltracker,9.381,57.78,4211,no,,,skip,bonding curve only 57.78%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,精神,EbvkRjCXuHZ9N2qbMuB8nb1aEASMBFY9M4Wt5Pgjpump,soltracker,1.097,52.57,5194,no,,,skip,bonding curve only 52.57%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,INSTINCT,7QowuiZmgVAnkUoncvquHXszAc127iRggrCSyFj2pump,soltracker,2.997,48.67,3924,no,,,skip,bonding curve only 48.67%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,ADA,7uYTZvezH41wkB8N44PUoxviSuekpyxqmiTe2MEi5Zjs,soltracker,20.06,43.47,6551,no,,,skip,bonding curve only 43.47%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,Detangle,7SP19sUhwcgX7MmCUAmWbwRLJtRnTsfZDJDcVfiGpump,soltracker,277.3,42.7,3443,no,,,skip,bonding curve only 42.7%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,burgertwt,G3soY6n2ZYeU8TWCER3d31wCAJWf2guHrPcyqJK5pump,soltracker,106.5,41.51,3393,no,,,skip,bonding curve only 41.51%
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,PUPPET,5mP7EqohreYTbYvgfTh5faaHYounxDFf4xBMaQZZpump,soltracker,6.449,82.98,11124,no,1.112e-05,0,skip,"market cap $11,124 outside range"
+2026-12-21T14:30:44Z,2026-12-21T14:30:31Z,Chomps,DoEX7AthVu7WPFvP9WqzaYonxwgThSv6zsZtBkNbpump,soltracker,11.99,77.56,15597,no,,,skip,no DEX Screener price yet
