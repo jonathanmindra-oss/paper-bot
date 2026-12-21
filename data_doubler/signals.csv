@@ -11304,3 +11304,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T06:40:51Z,2026-12-21T06:40:38Z,qBitcoin,PYUMBu4NuwyLB6cbtZK5CT2fgNDF6K9Jurms6hUpump,jup_trend+soltracker,13.19,92.24,16423,no,1.642e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-21T06:40:51Z,2026-12-21T06:40:38Z,PRETRAIN,C5XduBG4dansdzKC6Hg31obuGdvooDZNa4wD8tntoooo,soltracker,19.39,72.51,8058,no,8.058e-06,0,skip,"market cap $8,058 outside range"
 2026-12-21T06:50:31Z,2026-12-21T06:50:26Z,Quant,BzK8x5y33E9JpUL5wU7MrpiejFLBwYgbaouMLoobpump,jup_trend,8.975,,17338,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,CLAWNT,Mxq41UcQPq2fdvhjMgj6ASSuSE1GvDbqXZocwTtpump,soltracker,12.64,71.74,7574,no,,,skip,bonding curve only 71.74%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,Burn,DL1Qcu5qk4ApmcB8CGCZdc4xxkWkoqXA7pUbJuBspump,soltracker,27.44,63.48,5867,no,,,skip,bonding curve only 63.48%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,ECO,2mvndCpRJSCE9tQFjrnwQpnaFzm4TXKu1CrsDwgypump,soltracker,319.2,60.2,5395,no,,,skip,bonding curve only 60.2%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,BOTPTO,FcfzAbLbYGMJ2Z4piRE2tU7A1gRVwcL1otKqsu76pump,soltracker,15.27,59.36,5258,no,,,skip,bonding curve only 59.36%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,OPENFACE,7aR4yddGsTVnvVXETTmWL3Q6bNsfmmaaVGkx4U9hpump,soltracker,133.1,58.85,5266,no,,,skip,bonding curve only 58.85%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,quant,B1cNmzZ59LstQ7nkEgiPjo2gktSGYuiRsF6PfpvGpump,soltracker,0.7021,49.22,3731,no,,,skip,bonding curve only 49.22%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,CIVS,9N9Z52WfUvhnJHgmfWs3Ssh8kDyXv2YCnJcvBat7pump,soltracker,15.01,45.55,3930,no,,,skip,bonding curve only 45.55%
+2026-12-21T07:15:56Z,2026-12-21T07:15:44Z,Timothée,8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump,soltracker,6.915,88.49,15614,no,1.561e-05,0,skip,bet $0.08 is under the $2 minimum buy
