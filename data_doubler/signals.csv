@@ -11382,3 +11382,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T11:15:42Z,2026-12-21T11:15:29Z,COLONY,8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump,jup_trend,33.27,,33203,yes,,,skip,already graduated
 2026-12-21T11:30:44Z,2026-12-21T11:30:32Z,SuperSONIC,EtoBLeVm3avVCoao6j2PjXKz25zLShqbFfKeUX8Ppump,jup_trend,15.18,,12796,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-21T11:45:32Z,2026-12-21T11:45:28Z,RENEE,HsUZ6iXgDgV3dYi56RJG4vmwCNLRG3rG6MxwTBtjpump,jup_trend,22.68,,16246,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,Hood,HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump,soltracker,40.46,89.66,14264,no,,,skip,coin is 40 min old
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,Jeff,J4BGNZYWJQNLtBGKvvANtsawVxQ7iV8MnHVDrePspump,soltracker,17.26,66.85,6218,no,,,skip,bonding curve only 66.85%
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,Lumine2,GeeEN7qm7QX9mtXGD3u7PtwKLMwhAyq3o11DNCeCpump,soltracker,16.03,66.41,6207,no,,,skip,bonding curve only 66.41%
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,Skyphone,FoBc1LfKspi65YTtb1KXnbi1qPF98NKCJkf71Fpopump,soltracker,5.297,53.02,4229,no,,,skip,bonding curve only 53.02%
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,AGENESIS,21nKDgJLfcJULHE4RUV8uqxSV8ib3Lb25QMCEDkPRRLT,soltracker,65.21,44.97,3622,no,,,skip,bonding curve only 44.97%
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,Backward,EExJCGAtndoDUH5GWqnKG9ASfaY9b4UvXNXkLWhMpump,soltracker,812.9,43.27,3458,no,,,skip,bonding curve only 43.27%
+2026-12-21T11:50:31Z,2026-12-21T11:50:25Z,RR,2ef3BjHPsrw4fBZKem71yv5moDh2tuXPUt6n8nBfSwec,soltracker,3.797,84.9,7987,no,,,skip,no DEX Screener price yet
