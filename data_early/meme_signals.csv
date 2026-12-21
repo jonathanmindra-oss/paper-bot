@@ -21177,7 +21177,7 @@ ev_a6b6fba72c2d1bfd,2026-12-21T17:13:07Z,2026-12-21T17:15:38Z,Cheese,5kMez1eEsZ8
 ev_1c17517a009fab81,2026-12-21T17:09:02Z,2026-12-21T17:15:38Z,ERebgQUs,ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump,,5,2,23779,18626,109434,0.000117,22598,117054,skip: under 1 FOMO traders,8.36e-05,,,yes,yes,21,no
 ev_cf63990cad889647,2026-12-21T17:13:33Z,2026-12-21T17:15:38Z,TA,Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU,,4,3,9122,5212,228176,0.0002303,45477,230363,skip: under 1 FOMO traders,0.0003034,,,no,yes,14157,no
 ev_d250a87bdb6be779,2026-12-21T17:13:45Z,2026-12-21T17:15:38Z,MITNC,Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump,,4,3,4654,1988,34494,3.573e-05,11456,35705,skip: under 1 FOMO traders,2.014e-05,,,yes,yes,4,no
-ev_c35a3a60514f68bc,2026-12-21T17:23:37Z,2026-12-21T17:25:36Z,2xWbVpcY,2xWbVpcYG8UE6cnTHR42WnpmD4BcXMAUJxhqzAXFpump,firebrigadier,10,2,5979,4714,0,1.25e-05,0,12507,skip: top traders already selling,,,,yes,no,,no
+ev_c35a3a60514f68bc,2026-12-21T17:23:37Z,2026-12-21T17:25:36Z,2xWbVpcY,2xWbVpcYG8UE6cnTHR42WnpmD4BcXMAUJxhqzAXFpump,firebrigadier,10,2,5979,4714,0,1.25e-05,0,12507,skip: top traders already selling,0,,,yes,no,,no
 ev_305821218a2a2ebb,2026-12-21T17:24:13Z,2026-12-21T17:25:36Z,CCAT,5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u,bystevenr trador67 notOBV redzzk1,3,3,2539,209,73638,8.413e-05,28544,84139,skip: coin is 798 min old,7.671e-05,,,no,yes,796,no
 ev_615f8f30ce5a463f,2026-12-21T17:21:37Z,2026-12-21T17:25:36Z,Library,2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump,,5,2,3358,3036,22338,2.744e-05,9978,27441,skip: under 1 FOMO traders,1.928e-05,,,no,yes,74,no
 ev_5fb0699d79987101,2026-12-21T17:24:38Z,2026-12-21T17:25:36Z,MITNC,Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump,,3,2,4985,2344,29454,4.823e-05,13263,48192,skip: under 1 FOMO traders,4.508e-05,,,yes,yes,15,no
@@ -21252,3 +21252,8 @@ ev_9b03b5bf2a98e5b6,2026-12-21T18:36:33Z,2026-12-21T18:40:23Z,SI,fZcxYpjYVStXE84
 ev_244f0bfc2f5b0d0d,2026-12-21T18:36:54Z,2026-12-21T18:40:23Z,SKYE,26QehLqaR4KSGpNHHRiqXSRLjRn5gUx6f8hGEerZ412c,SaiyanCryptoZ,4,2,6203,3042,0,,,,skip: no DEX Screener price yet,,,,yes,yes,4,no
 ev_46358a107732d2c0,2026-12-21T18:37:53Z,2026-12-21T18:40:23Z,Inked,295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump,TheDazzleNovak nodrogelo,3,2,3567,1030,24892,2.411e-05,9047,24084,skip: already holding it,,,,no,yes,24,no
 ev_b947f330f57d37ee,2026-12-21T18:38:50Z,2026-12-21T18:40:23Z,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,ninety Lordeddy v22nik,2,1,13713,567,1276500,0.001343,84799,1343574,skip: only 1 top traders still holding,,,,yes,yes,1090,no
+ev_7b075dada0c5d89e,2026-12-21T18:40:44Z,2026-12-21T18:45:21Z,MTRA,Es4CaVnqWn3UkKGY2kqkk7oc4cXdnwDYRHAkgno2ETCH,0xAvast vascodicaprio SaulBadman,2,2,2561,711,14540,,,,skip: no DEX Screener price yet,,,,no,no,,no
+ev_766ccfd40da71215,2026-12-21T18:40:58Z,2026-12-21T18:45:21Z,SKYE,26QehLqaR4KSGpNHHRiqXSRLjRn5gUx6f8hGEerZ412c,SaiyanCryptoZ,5,3,7510,3151,0,,,,skip: no DEX Screener price yet,,,,yes,yes,8,no
+ev_7c83878b60971d9d,2026-12-21T18:42:10Z,2026-12-21T18:45:21Z,Yin,Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump,moon1185 jo5htheboss,2,0,978,629,10628,1.01e-05,0,10106,skip: only 0 top traders still holding,,,,no,no,,no
+ev_2dc6574df377721c,2026-12-21T18:43:11Z,2026-12-21T18:45:21Z,SAMOc,GXZu8Sky64XQYu9WyXzWbvXDLsZuXoejXskasJ4gCyKJ,1928,4,3,1335,1178,5831,,,,skip: top traders already selling,,,,no,no,,no
+ev_f82aa8dc7db11fe1,2026-12-21T18:42:51Z,2026-12-21T18:45:21Z,해치,2yoVGrUKVPrkZ33XSc2meK3XWM5PQPwnkmSChVYZpump,,7,3,5167,4690,22369,2.492e-05,9578,24877,skip: under 1 FOMO traders,,,,no,yes,4,no
