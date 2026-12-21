@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-21 12:25 UTC. Fake money only.
+Updated 2026-12-21 12:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-21 12:25 UTC. Fake money only.
 | 12-16 23:15 | XingXing | -$5.26 | stop loss (-91%) |
 | 12-20 18:50 | RUNES | +$5.97 | take profit (+120%) |
 
-**Alert scorecard** (6055 FOMO alerts logged, 23 bought; 3690 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (6056 FOMO alerts logged, 23 bought; 3691 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 5505 | -15% | -14% | 30% | -31% | -15% |
-| 6 hours | 5461 | -27% | -33% | 23% | -53% | -27% |
+| 1 hour | 5508 | -15% | -14% | 30% | -31% | -15% |
+| 6 hours | 5465 | -27% | -33% | 23% | -53% | -27% |
 | 24 hours | 5254 | -29% | -57% | 18% | -68% | -29% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,14 +37,14 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 2404 | -9% | -12% | 30% |
-| 1 hour | Not trending | 3096 | -19% | -16% | 29% |
-| 1 hour | Graduated | 4719 | -8% | -10% | 32% |
+| 1 hour | Trending | 2405 | -9% | -12% | 30% |
+| 1 hour | Not trending | 3098 | -19% | -16% | 29% |
+| 1 hour | Graduated | 4722 | -8% | -10% | 32% |
 | 1 hour | Still bonding | 782 | -55% | -100% | 14% |
 | 6 hours | Trending | 2387 | -23% | -31% | 23% |
-| 6 hours | Not trending | 3069 | -30% | -37% | 23% |
-| 6 hours | Graduated | 4685 | -21% | -28% | 25% |
-| 6 hours | Still bonding | 772 | -61% | -100% | 11% |
+| 6 hours | Not trending | 3073 | -30% | -37% | 23% |
+| 6 hours | Graduated | 4686 | -21% | -28% | 25% |
+| 6 hours | Still bonding | 775 | -61% | -100% | 11% |
 | 24 hours | Trending | 2278 | -23% | -52% | 20% |
 | 24 hours | Not trending | 2971 | -34% | -61% | 17% |
 | 24 hours | Graduated | 4506 | -24% | -50% | 20% |
@@ -54,10 +54,10 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 1243 | -2% | -10% | 34% |
-| 1 hour | Not copycat | 4262 | -18% | -16% | 28% |
-| 6 hours | Copycat | 1237 | -18% | -28% | 23% |
-| 6 hours | Not copycat | 4224 | -29% | -36% | 23% |
+| 1 hour | Copycat | 1244 | -2% | -10% | 34% |
+| 1 hour | Not copycat | 4264 | -18% | -16% | 28% |
+| 6 hours | Copycat | 1239 | -18% | -28% | 23% |
+| 6 hours | Not copycat | 4226 | -29% | -36% | 23% |
 | 24 hours | Copycat | 1233 | -35% | -56% | 11% |
 | 24 hours | Not copycat | 4021 | -27% | -57% | 21% |
 
@@ -65,10 +65,10 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 3690 | -8% | -11% | -18% | -27% | -34% | -53% |
+| skip: under … FOMO traders | 3691 | -8% | -11% | -18% | -27% | -34% | -53% |
 | skip: top traders already selling | 1455 | -12% | -27% | -33% | -55% | -42% | -75% |
 | skip: only … top traders still holding | 1312 | -30% | -39% | -40% | -63% | -42% | -78% |
-| skip: coin is … min old | 1057 | -2% | -6% | -8% | -16% | -16% | -40% |
+| skip: coin is … min old | 1058 | -2% | -6% | -8% | -16% | -16% | -40% |
 | skip: liquidity only $… | 947 | -25% | -38% | -41% | -62% | -21% | -73% |
 | skip: market cap $… outside range | 782 | -3% | -2% | -7% | -4% | -17% | -16% |
 | skip: no DEX Screener price yet | 278 | - | - | - | - | - | - |
