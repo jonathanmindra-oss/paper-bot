@@ -11990,3 +11990,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T10:05:36Z,2026-12-22T10:05:27Z,RTM,78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump,soltracker,12.01,84.66,11814,no,1.181e-05,0,skip,"market cap $11,814 outside range"
 2026-12-22T10:05:36Z,2026-12-22T10:05:27Z,Edge,25D9BqZqaEm9rupbtoPomQezERhpeWnwbjSLFn9ipump,soltracker,11.53,80.18,11330,no,1.133e-05,0,skip,"market cap $11,330 outside range"
 2026-12-22T10:25:33Z,2026-12-22T10:25:23Z,XMAS,9BYVxhYF4tWSRVyJUBSVC8PaAhuuiCiAbmfy4hUApump,jup_trend,5.548e+05,,17989,yes,,,skip,already graduated
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,Police,BUWvZAG94uYa2WJ2p4Wn8CPRiUMkKF3x71batdaHpump,soltracker,4.056,70.77,7636,no,,,skip,bonding curve only 70.77%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,호수,14C3SMdorUNEB5cUL9h8nxDnpyMTqi6yeb2eqoUopump,soltracker,2.306,64.05,6037,no,,,skip,bonding curve only 64.05%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,CCX168,DEB4kvjnbM9NK1HcWZJAHYuPL1anxPkyXDDYJb6Upump,soltracker,60.51,58.25,5595,no,,,skip,bonding curve only 58.25%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,PILLY,6Y3N6kajvgVbyioBwsC5KQabX6Vf2Cphqf5WWeMTpump,soltracker,511,54.95,9346,no,,,skip,bonding curve only 54.95%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,SPB,tfTqCesV8yRgEttpJjDAvFcGrnTcvzU93JGmbNygVQC,soltracker,495.4,54.62,4570,no,,,skip,bonding curve only 54.62%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,LastDrop,B6vPeWMmACcM2AnfRN3Tyi72RBzMyshD5rSTDDhTpump,soltracker,610.5,43.11,3947,no,,,skip,bonding curve only 43.11%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,LOOPY,A17BZ7FpnLPnEnZGTTgQ3mCq1A9ES6d34VjGfrjqsp6R,soltracker,5.506,42.79,2877,no,,,skip,bonding curve only 42.79%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,Ripsolve,4DLHT6CHz5GC6jeq7RKzffzTYdpfeFC1jFczScn6pump,soltracker,2.489,41.5,3174,no,,,skip,bonding curve only 41.5%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,ZOGE,8yXUUdimUbuPpqyn4ZDw5bDR8MxPAnmHNaNiTU5Epump,soltracker,26.51,41.39,3335,no,,,skip,bonding curve only 41.39%
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,vvaifu,FQ1tyso61AH1tzodyJfSwmzsD3GToybbRNoZxUBz21p8,jup_trend,1.144e+06,,132000,yes,,,skip,already graduated
+2026-12-22T10:35:54Z,2026-12-22T10:35:41Z,WURK,ALR5X2H6THn2VDPoMtkVwxVktcN1kQGvxCwLfejzpump,jup_trend,6.503e+05,,40001,yes,,,skip,already graduated
