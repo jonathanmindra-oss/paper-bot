@@ -11840,3 +11840,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,Winter,GefgY4mnAqnGHDCxyKMfiueStszuLnFMWAtuLMKXpump,soltracker,15.47,87.07,14284,no,1.428e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,CANDLES,67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump,soltracker,15.12,79.85,8776,no,8.776e-06,0,skip,"market cap $8,776 outside range"
 2026-12-22T03:00:40Z,2026-12-22T03:00:32Z,HERD,GC6dS7jM55cD4sPoYJ6y5p6mWWaoKJ8nZfWm3ohykGN,jup_trend,312,,24713,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,ARTBLOOM,HdNp4RT6dBg6xdtr5ucpEtCGFfqJyAShve1iEsvdpump,soltracker,21.65,86.38,12668,no,,,skip,coin is 22 min old
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,WoW,5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump,soltracker,54.65,65.45,6654,no,,,skip,bonding curve only 65.45%
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,CATMAS,DjyZEadhHyLaCGP8SkG1ybctiBbrggqDStxs8o5Xpump,soltracker,28.03,63.47,5850,no,,,skip,bonding curve only 63.47%
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,MCM,7iAKWGV6yjmcGmmYs5JUnr8f2RLwRDdqSDTQpPjWpump,soltracker,14.15,61.22,10004,no,,,skip,bonding curve only 61.22%
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,MIMIC,5xx2XugGQeiyaQb52yuP7Z22SdEXte9hAVxEAVT2pump,soltracker,7.185,57.9,5290,no,,,skip,bonding curve only 57.9%
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,FAIR,37pXMrvDZr2o6BbwKm2pknvbCFev33V5vEufoBu7NvTu,soltracker,3.618,52.67,4676,no,,,skip,bonding curve only 52.67%
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,Luno,7DvFzydfWvGc4iSJtkmZq4ZWvjqdg3UgAoPbfiU9GALH,soltracker,5.206,82.65,10145,no,1.014e-05,0,skip,"market cap $10,145 outside range"
+2026-12-22T03:30:41Z,2026-12-22T03:30:28Z,PUPE,DfVjbVzYerro8yt3GbYqt1V85QpYPL1zcwonS1eypump,soltracker,19.61,78.24,9159,no,9.158e-06,0,skip,"market cap $9,159 outside range"
