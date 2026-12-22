@@ -11753,3 +11753,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,jup_trend,16.27,,50081,yes,,,skip,already graduated
 2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,Pilly,5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump,jup_trend,1.124e+05,,46442,yes,,,skip,already graduated
 2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,PILLY,2WVthqDUqTfmKniBvXz2guGwCAJSNTHKGnebUeBvpump,jup_trend,7.512e+04,,5721,yes,,,skip,already graduated
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,BUILD,HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1,soltracker,22.3,62.09,5489,no,,,skip,bonding curve only 62.09%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,CLASS,Hj4B8rKCrU9cAgX964wcjRrRjXX9bMNBgFMSV4T4SoLC,soltracker,15.88,52.26,4559,no,,,skip,bonding curve only 52.26%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,CCARDS,C5mD8rkj4bwSqaRU9DEqY5KJUTW6hyWcTGJVx7ACCARD,soltracker,30.5,47.87,3771,no,,,skip,bonding curve only 47.87%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,TRENCHCOURT,3aS4o4haduVyMPbLD7EGtr1TCJuL6LdfYThFk6r2oLo8,soltracker,13.62,47.78,3878,no,,,skip,bonding curve only 47.78%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,Ben,GrR1mQtMsDrEN1XPQmo4tdy3R4CqQb6bd9Hb7Jxspump,soltracker,17.82,47.54,3838,no,,,skip,bonding curve only 47.54%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,LEOPARD2027,GgZ1MWzgSU7tAZnu2EMuuzM5aebRjn726k6MBSzYpump,soltracker,25.68,46.62,3769,no,,,skip,bonding curve only 46.62%
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,EDGY,AWerxUCDLXep5T4yKE5vUgEicbVqhb2pTFwhbw5edgy,soltracker,6.845,86.9,13650,no,1.365e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T00:15:39Z,2026-12-22T00:15:28Z,CROSSC,HiEfkd1L5fF6C4xVHLmgeZVVQwwvk7AQRc44j2pcpump,soltracker,17.72,78.68,8839,no,,,skip,no DEX Screener price yet
