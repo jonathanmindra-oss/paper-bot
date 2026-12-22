@@ -11946,3 +11946,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T07:50:36Z,2026-12-22T07:50:27Z,PVE,GUWo6uZpYZjY8UgT2JY8EgCpCLV6rJMZVn8qE7KKpump,soltracker,13.93,82.52,9943,no,9.942e-06,0,skip,"market cap $9,943 outside range"
 2026-12-22T07:50:36Z,2026-12-22T07:50:27Z,COMMUNITY,9PTm3Xk2uuF7HAdcAEm5tWzAh2X4F6x3gFY7hx3gpump,soltracker,5.483,75.56,7989,no,7.989e-06,0,skip,"market cap $7,989 outside range"
 2026-12-22T08:00:54Z,2026-12-22T08:00:44Z,Monkey,EQR7uy2V84sPdLpekZ8XQ4T8t9KdQcRREWc1nmWHzrVx,jup_trend,17.28,,16786,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,GTA,BA8MEqbHQy4iB1YTtF7UGjy391dyvnmLKpDjdbKxHRuK,soltracker,25.33,95.64,18498,no,,,skip,coin is 25 min old
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,WORKERS,6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump,soltracker,29.18,75.35,8148,no,,,skip,coin is 29 min old
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,Wifmas,BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump,soltracker,62.78,70.68,6974,no,,,skip,bonding curve only 70.68%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,PILLY,83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump,soltracker,366.5,63.85,10765,no,,,skip,bonding curve only 63.85%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,Bottom,8JDyp6VgxkuUohsGnAcraWGTsaPb7KXp2n2AxGPxpump,soltracker,9.547,55.1,4584,no,,,skip,bonding curve only 55.1%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,Monkey,5pvF21K1XXQEmUTmzzRSNuyipmPMPEC6wGLQhrG2pump,soltracker,25.62,54.2,4193,no,,,skip,bonding curve only 54.2%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,food,5sCRVH3E3yuN4gw15qaRtbh9TEerhPsRCxA7687Apump,soltracker,61.4,53.61,4249,no,,,skip,bonding curve only 53.61%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,CLANKER,CaEvvLpM2CmvuVwobrWQvfEuGp2bgfMt8m1EiMJnpump,soltracker,0.9477,51.38,3293,no,,,skip,bonding curve only 51.38%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,HEDGIE,7teFPudV4Sbncp8tCcCVjJb8JPWsfzqC6FBzRk55pump,soltracker,823.1,48.64,9749,no,,,skip,bonding curve only 48.64%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,INSTAR,3b9YFuSa3nAvvFRt99DD4wBNHsJy8kn78uNX5BSMk1e9,soltracker,8.864,45.94,3646,no,,,skip,bonding curve only 45.94%
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,MACAQUE,3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump,jup_trend+soltracker,9.632,97.83,17919,no,1.791e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T08:25:33Z,2026-12-22T08:25:25Z,Pill Lab,DJ3gM3pN3QFf8xXToAY24GwbopSKf3BZ8BNJB8NKpump,soltracker,3.332,84.12,7645,no,7.644e-06,0,skip,"market cap $7,645 outside range"
