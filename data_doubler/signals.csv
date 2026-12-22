@@ -11809,3 +11809,23 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T01:50:39Z,2026-12-22T01:50:28Z,SI,2pe4YWPN51AiARfUNwpriAau9hDjDH5CRbr8Gxzypump,soltracker,7.699,89.18,14018,no,1.401e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T01:50:39Z,2026-12-22T01:50:28Z,FINALCUT,CUTUbcRVidFbPRY3MjiGV41xoHMxN1xsehVPsWqwjb1a,soltracker,4.649,78.71,9345,no,9.344e-06,0,skip,"market cap $9,345 outside range"
 2026-12-22T02:00:43Z,2026-12-22T02:00:35Z,BITCOIN,GuXZxB1jZmvPfa7gk6LPBuPQcyViW4yz8gZ2CFuTETCH,jup_trend,11.15,,39015,yes,,,skip,already graduated
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,OSTools,5xDWaNSpkxvyDqph6LL7imhocRzTJgM94UzweYpxpump,soltracker,13.28,61.73,5490,no,,,skip,bonding curve only 61.73%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,VORT,CQnwyQZD24HhCZo3WzTdN7gRJi6zY8Pu3H4UkauYvort,soltracker,2.414,60.8,5268,no,,,skip,bonding curve only 60.8%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,Creator,9x9tS918i8KedVsbqWsH3wFoH2JPtW3vNnsKjY18pump,soltracker,9.764,59.3,4162,no,,,skip,bonding curve only 59.3%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,Claudia,6QpK2M3nkqHWBQSxk1TKyLw3YZShcEGgoMVcn5etpump,soltracker,6.914,53.93,8300,no,,,skip,bonding curve only 53.93%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,Sockmas,4tJDPo2QAGkKVhGUEgbzBsTzTkBE6kak7xDbgEZSpump,soltracker,13.98,53.5,4510,no,,,skip,bonding curve only 53.5%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,WCR,8xUNwYsgx8BvpWAgYw3NrU4MJke4Gw7fCS4mKaM7pump,soltracker,18.18,45.13,3598,no,,,skip,bonding curve only 45.13%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,ICEMANA,67tXYzYwbbuY7bh6PHkHDkeXpCZmNK4AiuxaHaVspump,soltracker,441.3,40.92,3307,no,,,skip,bonding curve only 40.92%
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,Anzu,D2ZgKvmQAmX7GnAc2EDi8BhNa4ydX8UH8FDRVspXpump,jup_trend,9.48,,38904,yes,,,skip,already graduated
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,TOLCASH,2USY4q4u7ZfhezVNW8X42hJybbBQsW1GiyGrpSukpump,soltracker,3.014,97.24,45582,no,,,skip,no DEX Screener price yet
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,TOLCASH,HHtCoX8Mhf2dhRnxErnPk3zqcxnFr4csQDVB4x6upump,soltracker,3.014,97.14,45205,no,,,skip,no DEX Screener price yet
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,TOLCASH,EB29h7nZmpWrkyxNpZtP8yBAWo5NkLReuHMZ2m7vpump,soltracker,3.014,96.97,43108,no,,,skip,no DEX Screener price yet
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,TOLCASH,EN3fXrY5aa2wKuuotedAgdLajyr3CqgsajLLyUVApump,soltracker,3.014,96.86,42416,no,,,skip,no DEX Screener price yet
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,TOLCASH,92mrjYgaVGN2QUy6wZTosioat8HYHJKAZnyYtuxzpump,soltracker,3.014,96.72,41257,no,,,skip,no DEX Screener price yet
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,HX1pRZwB9fhEZcFUXxcRjHJagbusywyVZYcQM6jHpump,soltracker,3.002,95.41,18470,no,1.847e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,8v32Q4jC1SAxpmg86qSogrufoz25Fvzf5DUa6bgDpump,soltracker,3.002,95.35,18399,no,1.839e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump,soltracker,3.002,95.29,18397,no,1.839e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,Fen9UMFN6y1zcAu2yyJNTp3ZdkgnorftFWVZiYjWpump,soltracker,3.002,95.28,18370,no,1.836e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,BaRt54fJtX6kF3c5tm63mb9TYu3N1PJnPGJsxFccpump,soltracker,3.002,95.28,18424,no,1.842e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,PumpYear,6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump,jup_trend+soltracker,15.67,94.25,18028,no,1.802e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,J*B,9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump,jup_trend+soltracker,3.502,78.54,17401,no,1.74e-05,0,skip,bet $0.08 is under the $2 minimum buy
