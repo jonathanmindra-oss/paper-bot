@@ -20698,7 +20698,7 @@ ev_f74d9ea717dfa76d,2026-12-21T06:02:53Z,2026-12-21T06:05:16Z,OFFICENOUN,8eR2JE3
 ev_482821d2e9d5f7a9,2026-12-21T06:06:09Z,2026-12-21T06:10:22Z,EIMY,5NecQ7khwRSH3UGgQ8PXahaaTSiD1SYUHcd2WKfLEtr8,eatingudon,7,0,2849,2182,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
 ev_a7973dfd2d65460b,2026-12-21T06:08:13Z,2026-12-21T06:10:22Z,RSI,DSNjnYEzjETWEYQJ7hWe3d4oUBsAmiS6nkmsB82SYzz5,eatingudon,8,8,1683,891,9147,9.147e-06,5,9147,skip: top traders already selling,0,0,,no,no,,no
 ev_2e626590885f7ddd,2026-12-21T06:09:40Z,2026-12-21T06:10:22Z,Bob,HSYEy8T3zf1qJ4QtbTXDfd3jtz1anv5DDjFxpEB9pump,heat Bigwhale007 ibuyfloors,3,3,1527,286,10637,1.177e-05,0,11770,skip: liquidity only $0,0,0,2.494e-06,no,no,,yes
-ev_161df20517ad82b6,2026-12-21T06:08:45Z,2026-12-21T06:15:21Z,Bob,HSYEy8T3zf1qJ4QtbTXDfd3jtz1anv5DDjFxpEB9pump,heat Bigwhale007 ibuyfloors,3,1,1650,762,9909,1.296e-05,0,12967,skip: only 1 top traders still holding,0,0,,no,no,,yes
+ev_161df20517ad82b6,2026-12-21T06:08:45Z,2026-12-21T06:15:21Z,Bob,HSYEy8T3zf1qJ4QtbTXDfd3jtz1anv5DDjFxpEB9pump,heat Bigwhale007 ibuyfloors,3,1,1650,762,9909,1.296e-05,0,12967,skip: only 1 top traders still holding,0,0,2.494e-06,no,no,,yes
 ev_3f7308308ae5f6dd,2026-12-21T06:13:22Z,2026-12-21T06:15:21Z,EIMY,5NecQ7khwRSH3UGgQ8PXahaaTSiD1SYUHcd2WKfLEtr8,eatingudon,7,0,2854,2182,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
 ev_0fe4a0ba45c8cc09,2026-12-21T06:13:26Z,2026-12-21T06:15:21Z,RSI,DSNjnYEzjETWEYQJ7hWe3d4oUBsAmiS6nkmsB82SYzz5,eatingudon,8,8,1693,1078,9147,9.147e-06,11,9147,skip: top traders already selling,0,0,,no,no,,no
 ev_fea071e1081bc80e,2026-12-21T06:13:27Z,2026-12-21T06:15:21Z,PROTEUS,BVFx3A9E62cz4PaapexuYyDFkFMGZVVSj17zpfuFpump,steaktacos DEXWireNews,2,0,1334,1107,4538,4.22e-06,0,4221,skip: only 0 top traders still holding,0,0,,no,no,,no
@@ -22123,3 +22123,8 @@ ev_240705108a3dfb21,2026-12-22T06:08:56Z,2026-12-22T06:10:25Z,FIESTA,BhUTeUUj1zS
 ev_7d4d4a04a12b0407,2026-12-22T06:05:02Z,2026-12-22T06:10:25Z,jesus,c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump,,12,5,3518,1185,67002,7.85e-05,17205,78456,skip: under 1 FOMO traders,,,,yes,yes,105,no
 ev_34860d74fdf8f7d8,2026-12-22T06:05:05Z,2026-12-22T06:10:25Z,SOLT,CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,,4,3,6730,5162,33082,3.381e-05,10842,33767,skip: under 1 FOMO traders,,,,no,yes,51,no
 ev_213012045bd7623f,2026-12-22T06:07:27Z,2026-12-22T06:10:25Z,Loom,31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT,,8,2,11208,5446,25984,3.181e-05,10798,31756,skip: under 1 FOMO traders,,,,no,yes,83,yes
+ev_15fa04fbc7d53cf1,2026-12-22T06:09:39Z,2026-12-22T06:15:21Z,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,dr_crypto_calls,14,4,9868,11720,75826,8.556e-05,17554,85565,skip: top traders already selling,,,,yes,yes,15,yes
+ev_1afb536609597403,2026-12-22T06:11:06Z,2026-12-22T06:15:21Z,METC,NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump,steaktacos,3,2,927,304,13090,1.312e-05,0,13122,skip: liquidity only $0,,,,yes,no,,no
+ev_747a79c8b271a795,2026-12-22T06:12:36Z,2026-12-22T06:15:21Z,RYOSHI,DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump,dr_crypto_calls,13,12,5461,2827,56714,5.331e-05,14277,53267,skip: top traders already selling,,,,yes,yes,3,no
+ev_f50f76fcbc905dae,2026-12-22T06:10:34Z,2026-12-22T06:15:21Z,Loom,31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT,,9,4,9084,5076,28696,2.874e-05,10270,28693,skip: under 1 FOMO traders,,,,no,yes,86,yes
+ev_d365719791a4bf8f,2026-12-22T06:13:15Z,2026-12-22T06:15:21Z,jesus,c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump,,13,5,3689,1655,63908,6.458e-05,15531,64550,skip: under 1 FOMO traders,,,,yes,yes,114,no
