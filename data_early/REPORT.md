@@ -1,14 +1,18 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-22 04:30 UTC. Fake money only.
+Updated 2026-12-22 04:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $10.62 (-89.4%) = cash $10.62 + open coins $0.00 (started $100.00)
-- Closed trades: 306 | wins 78 | open 0
+- Account value: $10.59 (-89.4%) = cash $8.62 + open coins $1.97 (started $100.00)
+- Closed trades: 306 | wins 78 | open 1
 - Profit: -$89.38 | average win +$3.93 | average loss -$1.74
 - Profit without the single best trade: -$102.02
 - How trades ended: stop loss 226, take profit 76, time limit 4
+
+| Holding | Bought (UTC) | In | Now |
+|---|---|---|---|
+| jesus | 12-22 04:35 | $2.00 | -1% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -23,13 +27,13 @@ Updated 2026-12-22 04:30 UTC. Fake money only.
 | 12-22 02:05 | BITCOIN | -$1.50 | stop loss (-74%) |
 | 12-22 03:25 | PERC | -$1.50 | stop loss (-75%) |
 
-**Alert scorecard** (15808 FOMO alerts logged, 306 bought; 6196 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (15813 FOMO alerts logged, 307 bought; 6200 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 14273 | -21% | -28% | 26% | +5% | -21% |
 | 6 hours | 14012 | +0% | -53% | 19% | -23% | +1% |
-| 24 hours | 13384 | +197% | -72% | 15% | -15% | +201% |
+| 24 hours | 13386 | +197% | -72% | 15% | -15% | +201% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -46,8 +50,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Graduated | 10886 | +20% | -38% | 22% |
 | 6 hours | Still bonding | 3122 | -67% | -100% | 7% |
 | 24 hours | Trending | 5190 | -26% | -64% | 17% |
-| 24 hours | Not trending | 8179 | +339% | -78% | 13% |
-| 24 hours | Graduated | 10405 | -27% | -61% | 17% |
+| 24 hours | Not trending | 8181 | +338% | -78% | 13% |
+| 24 hours | Graduated | 10407 | -27% | -61% | 17% |
 | 24 hours | Still bonding | 2975 | +981% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
@@ -59,16 +63,16 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 6 hours | Copycat | 4592 | -25% | -42% | 21% |
 | 6 hours | Not copycat | 9420 | +13% | -61% | 18% |
 | 24 hours | Copycat | 4438 | -33% | -67% | 12% |
-| 24 hours | Not copycat | 8946 | +310% | -76% | 16% |
+| 24 hours | Not copycat | 8948 | +310% | -76% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6196 | -17% | -28% | +257% | -58% | -37% | -76% |
-| skip: only … top traders still holding | 4675 | -41% | -61% | -52% | -78% | -53% | -86% |
+| skip: under … FOMO traders | 6200 | -17% | -28% | +257% | -58% | -37% | -76% |
+| skip: only … top traders still holding | 4676 | -41% | -61% | -52% | -78% | -53% | -86% |
 | skip: top traders already selling | 4391 | -16% | -39% | -36% | -67% | +787% | -81% |
-| skip: coin is … min old | 2900 | -4% | -8% | -13% | -23% | -23% | -49% |
+| skip: coin is … min old | 2903 | -4% | -8% | -13% | -23% | -23% | -49% |
 | skip: market cap $… outside range | 1364 | -6% | -2% | +351% | -8% | -16% | -24% |
 | skip: liquidity only $… | 855 | -40% | -100% | -56% | -100% | -27% | -100% |
 | skip: no DEX Screener price yet | 604 | - | - | - | - | - | - |
