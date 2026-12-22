@@ -11868,3 +11868,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T04:35:35Z,2026-12-22T04:35:27Z,Light,C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump,soltracker,11.45,82.01,9959,no,9.959e-06,0,skip,"market cap $9,959 outside range"
 2026-12-22T04:35:35Z,2026-12-22T04:35:27Z,orion,GhPScTsASAHxciZzHieGUajawMLDYYhA9mWJmZ42pump,soltracker,9.286,78.14,7758,no,7.757e-06,0,skip,"market cap $7,758 outside range"
 2026-12-22T04:35:35Z,2026-12-22T04:35:27Z,BUMBLE,GXw7xE2snJXaWH941nWNofQJaKscFZ1pJ2ozF6Vdpump,soltracker,17.85,72.14,6359,no,6.359e-06,0,skip,"market cap $6,359 outside range"
+2026-12-22T04:55:31Z,2026-12-22T04:55:25Z,Loom,31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT,jup_trend,11.32,,40983,yes,,,skip,already graduated
+2026-12-22T04:55:31Z,2026-12-22T04:55:25Z,COCK,F7TJmrq87HCyTiEGDMxDworV79Np5dvMyqbBjoGKpump,jup_trend,7.624,,19712,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-22T04:55:31Z,2026-12-22T04:55:25Z,FAFO,DcUwezFD5HaRKupjxw82d91S7fh3Qn7gGagHZNKEbonk,jup_trend,6.614e+05,,14229,yes,,,skip,already graduated
