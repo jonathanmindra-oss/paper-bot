@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-22 11:20 UTC. Fake money only.
+Updated 2026-12-22 11:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $14.31 (-85.7%) = cash $12.50 + open coins $1.81 (started $100.00)
+- Account value: $14.26 (-85.7%) = cash $12.50 + open coins $1.76 (started $100.00)
 - Closed trades: 312 | wins 81 | open 1
 - Profit: -$85.50 | average win +$3.87 | average loss -$1.73
 - Profit without the single best trade: -$98.14
@@ -12,7 +12,7 @@ Updated 2026-12-22 11:20 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| oli | 12-22 06:45 | $2.00 | -9% |
+| oli | 12-22 06:45 | $2.00 | -11% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-22 11:20 UTC. Fake money only.
 | 12-22 07:50 | auracat | +$2.05 | take profit (+106%) |
 | 12-22 09:10 | うみ | -$0.88 | stop loss (-43%) |
 
-**Alert scorecard** (16035 FOMO alerts logged, 313 bought; 6345 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (16035 FOMO alerts logged, 313 bought; 6346 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6345 | -17% | -28% | +249% | -58% | -37% | -76% |
+| skip: under … FOMO traders | 6346 | -17% | -28% | +249% | -58% | -37% | -76% |
 | skip: only … top traders still holding | 4733 | -40% | -62% | -52% | -78% | -54% | -86% |
 | skip: top traders already selling | 4455 | -16% | -39% | -35% | -67% | +770% | -82% |
 | skip: coin is … min old | 2951 | -3% | -8% | -13% | -23% | -24% | -49% |
