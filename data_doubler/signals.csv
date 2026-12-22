@@ -12243,3 +12243,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T18:55:36Z,2026-12-22T18:55:25Z,Fartmas,BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump,soltracker,9.704,73.39,7550,no,7.55e-06,0,skip,"market cap $7,550 outside range"
 2026-12-22T19:20:39Z,2026-12-22T19:20:28Z,botbook,J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump,jup_trend,9.131e+04,,64584,yes,,,skip,already graduated
 2026-12-22T19:20:39Z,2026-12-22T19:20:28Z,botbook,ESkDZ93ZHVzHthJMuosNYZny1rDhUNVZ9VGaCrsEpump,jup_trend,2.692e+04,,62108,yes,,,skip,already graduated
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,Trump Xmas,2c8wT5f6vqWErrgitkJFyTwS6r1pgn56WjGkuw22pump,soltracker,24.15,95.95,18987,no,,,skip,coin is 24 min old
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,GOD IS GOOD,GtkbhEZYsPkvor2B1i1NeesMGTAV5uWNVG7yEtfdpump,soltracker,28.45,95.8,18800,no,,,skip,coin is 28 min old
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,LAW,7KUJXNcoVbdutJ3GUQc5Cjnw48mdd1wFyGmgSaUUpump,soltracker,1.786,65.28,6257,no,,,skip,bonding curve only 65.28%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,MEMETIC,Eonhwr7LyQzKtrKjAgw47RdV57fxuMcK7fWGJaYVpump,soltracker,9.103,62.93,9914,no,,,skip,bonding curve only 62.93%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,CPTL,CtJbHhBG7XaFiDQ1ro3J2pzgp9pmXx5pDk9VVb3A1Wep,soltracker,0.5366,57.76,4833,no,,,skip,bonding curve only 57.76%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,Jarvis,8u6VYhan1dcjLdtRtZ95rDnDJWrLDFr72HBYYbrCpump,soltracker,26.77,55.53,4590,no,,,skip,bonding curve only 55.53%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,Jarvis,13EHSpUMkmAY6XaJeeuTKGYJemsuHBqSMBuU2n3wpump,soltracker,11.45,48.71,3874,no,,,skip,bonding curve only 48.71%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,MMNG,9NEjxEyuUY4DTxX3AEuwTecP59qiqEkq3dTW9Lxypump,soltracker,10.58,46.68,3780,no,,,skip,bonding curve only 46.68%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,c/c,HVMAfzVtqoFB2z95w1wJnmmx7k8NBSwgXVD3AQkrpump,soltracker,12.32,46.03,3544,no,,,skip,bonding curve only 46.03%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,ELLIOT,Ax9X5G8EFjiKmgBVJpYtrmE3RTosL729LHbjStsopump,soltracker,10.97,42.76,3596,no,,,skip,bonding curve only 42.76%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,BUILDMAS,J9RneEPMHd3DeDPmF5XdfS97gmhz8TSsvsZARbtRpump,soltracker,55.82,40.96,3357,no,,,skip,bonding curve only 40.96%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,ACTIII,CN9yDf6ziWpq5Z6Pf8QkiuXJfRpPZweB4DHFyRtCpump,soltracker,16.1,40.83,3285,no,,,skip,bonding curve only 40.83%
+2026-12-22T19:25:38Z,2026-12-22T19:25:27Z,MERS,CRUtJBG3Vx2RHUNGLUJGzNWxYYwwuuSr5S3xjKAwpump,soltracker,16.47,83.76,11519,no,1.151e-05,0,skip,"market cap $11,519 outside range"
