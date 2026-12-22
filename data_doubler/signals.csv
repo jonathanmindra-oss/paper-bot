@@ -12131,3 +12131,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T15:55:32Z,2026-12-22T15:55:26Z,GNCE,BFH8akyaSHJfp1XzfXmj2JPXdNkv4mpN3SrLDfrAuray,jup_trend,761.4,,80332,yes,,,skip,already graduated
 2026-12-22T15:55:32Z,2026-12-22T15:55:26Z,PVP,4mw1kQm7KBd9DEF2PaQqeendAPQnYP136U25Ps2cpump,jup_trend,4.491,,17270,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-22T15:55:32Z,2026-12-22T15:55:26Z,SHIELD,CMYb1BRKQyJBVRkrFdATB14PM62JbULzHsgbozGs2Sqx,jup_trend,5.615e+04,,26228,yes,,,skip,already graduated
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,DOGEMAS,81nhPsr2M3jqCurKZ7TTwWoLDdBw8ymTLy4aZqPqpump,soltracker,16.71,60.53,5281,no,,,skip,bonding curve only 60.53%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,CQ,DmjF46RaXEjWj6Q8Hip3osNcgmNECuzrEWF7EtX9pump,soltracker,15.18,57.02,4770,no,,,skip,bonding curve only 57.02%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,WICK,7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump,soltracker,16.63,56.43,4600,no,,,skip,bonding curve only 56.43%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,Alon,74TFbM9Th7WZvRSaYtHUJd53AbE93xXmRoVsfn9Gpump,soltracker,15.69,54.57,8487,no,,,skip,bonding curve only 54.57%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,car,8sZxd4xh9G39vsBr5gDp3WDxBth8PfC8hfocwLE2pump,soltracker,5.531,54.09,4501,no,,,skip,bonding curve only 54.09%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,heimer,3i4ivJQK6WTLtpZVq1cMCiFFxZCzyursQfPLDdxKpump,soltracker,14.64,52.67,4307,no,,,skip,bonding curve only 52.67%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,Pigeon,HCMFixs2cF9JnvLP3LuibVKg3kB3EWyhYt7hj8FSpump,soltracker,57.16,50.85,4051,no,,,skip,bonding curve only 50.85%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,COINGEN,25P2o1GSZybR7ieSpLhiLwMnZAna5EMFmhLwmuNVpump,soltracker,8.964,45.04,3586,no,,,skip,bonding curve only 45.04%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,SCORE,7Rh9XnJ35jyvbkjKck5pg9BHjz6tDyQajKeFnENrpump,soltracker,22.89,40.82,3290,no,,,skip,bonding curve only 40.82%
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,Daichan,69gddro2vNjccCiY98SdYxW9EoyUczdCozbayfTRpump,jup_trend,12.91,,50002,yes,,,skip,already graduated
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,大ちゃん,CEgcTdBmengteoeT8ETZf8oipNnUoT6oYMgAvuXoyqE5,soltracker,12.55,83.96,11375,no,1.137e-05,0,skip,"market cap $11,375 outside range"
+2026-12-22T16:10:39Z,2026-12-22T16:10:30Z,Alon,xo5M6h4tcjcVzrrTk9qx2C9PmigHC8WmL5M5531QzyP,soltracker,9.254,76.07,5896,no,5.895e-06,0,skip,"market cap $5,896 outside range"
