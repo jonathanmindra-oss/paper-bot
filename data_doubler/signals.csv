@@ -11900,3 +11900,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T05:50:50Z,2026-12-22T05:50:40Z,RICE,3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump,jup_trend,3.467e+04,,2821,yes,,,skip,already graduated
 2026-12-22T06:05:37Z,2026-12-22T06:05:26Z,FIESTA,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,jup_trend,13.63,,74893,yes,,,skip,already graduated
 2026-12-22T06:05:37Z,2026-12-22T06:05:26Z,NYAN,CMx7yon2cLzHcXqgHsKJhuU3MmME6noWLQk2rAycBAGS,jup_trend,7.234e+05,,36047,yes,,,skip,already graduated
+2026-12-22T06:10:40Z,2026-12-22T06:10:32Z,CA,EF8o4W59a8xGPTPpy5NymPBK7P4vAT3DCnVDVce9MLfp,soltracker,1.361,96.07,31497,yes,,,skip,already graduated
+2026-12-22T06:10:40Z,2026-12-22T06:10:32Z,TRIMMY,7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump,jup_trend+soltracker,28.74,91.6,15548,no,,,skip,coin is 29 min old
+2026-12-22T06:10:40Z,2026-12-22T06:10:32Z,FIESTA,BhUTeUUj1zSSeDxRvCL8x23fJipuiBhcyhcwefjopump,soltracker,17.48,68.55,6096,no,,,skip,bonding curve only 68.55%
+2026-12-22T06:10:40Z,2026-12-22T06:10:32Z,METC,NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump,soltracker,8.574,83.4,10480,no,1.047e-05,0,skip,"market cap $10,480 outside range"
+2026-12-22T06:10:40Z,2026-12-22T06:10:32Z,Larry,2QPg3iQMvULjzcMRvx4Vo4PJifag77Yz1yDCvqqLpump,soltracker,11.41,77,7929,no,7.928e-06,0,skip,"market cap $7,929 outside range"
