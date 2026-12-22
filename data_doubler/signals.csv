@@ -12389,3 +12389,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T23:25:57Z,2026-12-22T23:25:44Z,Gavel,37wAQdPiotA5AnBxMRHeG2JxWXPRz8KYz9Y5E52Ypump,soltracker,13.58,92.13,14768,no,1.476e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T23:25:57Z,2026-12-22T23:25:44Z,EARTH,J4d6F6HXHTqsU7HKk59HY8n6UEA6d4CRrD4bWYjpump,soltracker,1.192,85.31,6753,no,6.752e-06,0,skip,"market cap $6,753 outside range"
 2026-12-22T23:25:57Z,2026-12-22T23:25:44Z,disastra,wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump,soltracker,4.309,76.97,7895,no,7.895e-06,0,skip,"market cap $7,895 outside range"
+2026-12-22T23:30:42Z,2026-12-22T23:30:29Z,Alice,GLnfJEEC87jUSTpZMVrPkQFsmeQLiHYGkeTAguoAutM3,jup_trend,8.185,,28133,yes,,,skip,already graduated
+2026-12-22T23:30:42Z,2026-12-22T23:30:29Z,SEAL,2szoVqokhJLy7tyqUJptRSbvYtAKRFogvcHpDH6JYzec,jup_trend,8.535,,32364,yes,,,skip,already graduated
+2026-12-22T23:30:42Z,2026-12-22T23:30:29Z,dih,B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU,jup_trend,20.06,,24250,yes,,,skip,already graduated
