@@ -12015,3 +12015,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T11:10:39Z,2026-12-22T11:10:26Z,하양기,EeyppdFyB3zyRPWH1UrfphCGhe2DdzvyFEBmUtVSpump,jup_trend+soltracker,12.13,90.09,14519,no,1.451e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T11:10:39Z,2026-12-22T11:10:26Z,BUNK,E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump,soltracker,0.9439,81.85,5794,no,5.793e-06,0,skip,"market cap $5,794 outside range"
 2026-12-22T11:10:39Z,2026-12-22T11:10:26Z,Darly,D7LnL9ihZMPwaYCEKV2Cb4Ns6nB5y2jyVP6hyXm4pump,soltracker,11.26,74.27,10620,no,1.061e-05,0,skip,"market cap $10,620 outside range"
+2026-12-22T11:35:38Z,2026-12-22T11:35:33Z,SSI,DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump,jup_trend,19.76,,29281,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
