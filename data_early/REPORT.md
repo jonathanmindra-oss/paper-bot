@@ -1,22 +1,17 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-22 03:20 UTC. Fake money only.
+Updated 2026-12-22 03:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $12.09 (-87.9%) = cash $10.12 + open coins $1.97 (started $100.00)
-- Closed trades: 305 | wins 78 | open 1
-- Profit: -$87.88 | average win +$3.93 | average loss -$1.74
-- Profit without the single best trade: -$100.52
-- How trades ended: stop loss 225, take profit 76, time limit 4
-
-| Holding | Bought (UTC) | In | Now |
-|---|---|---|---|
-| PERC | 12-22 03:20 | $2.00 | -1% |
+- Account value: $10.62 (-89.4%) = cash $10.62 + open coins $0.00 (started $100.00)
+- Closed trades: 306 | wins 78 | open 0
+- Profit: -$89.38 | average win +$3.93 | average loss -$1.74
+- Profit without the single best trade: -$102.02
+- How trades ended: stop loss 226, take profit 76, time limit 4
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-21 18:40 | GRAB | -$1.32 | stop loss (-66%) |
 | 12-21 21:10 | Vodka | +$2.05 | take profit (+107%) |
 | 12-21 20:50 | LOOM | -$1.12 | stop loss (-55%) |
 | 12-21 22:45 | Petryk | -$1.03 | stop loss (-51%) |
@@ -26,8 +21,9 @@ Updated 2026-12-22 03:20 UTC. Fake money only.
 | 12-22 01:05 | after | -$0.96 | stop loss (-47%) |
 | 12-22 02:10 | fun | -$0.92 | stop loss (-45%) |
 | 12-22 02:05 | BITCOIN | -$1.50 | stop loss (-74%) |
+| 12-22 03:25 | PERC | -$1.50 | stop loss (-75%) |
 
-**Alert scorecard** (15745 FOMO alerts logged, 306 bought; 6170 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (15750 FOMO alerts logged, 306 bought; 6171 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,10 +65,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6170 | -17% | -28% | +259% | -58% | -37% | -76% |
-| skip: only … top traders still holding | 4651 | -41% | -61% | -52% | -78% | -53% | -86% |
-| skip: top traders already selling | 4379 | -17% | -39% | -36% | -67% | +789% | -81% |
-| skip: coin is … min old | 2882 | -4% | -8% | -13% | -23% | -24% | -49% |
+| skip: under … FOMO traders | 6171 | -17% | -28% | +259% | -58% | -37% | -76% |
+| skip: only … top traders still holding | 4653 | -41% | -61% | -52% | -78% | -53% | -86% |
+| skip: top traders already selling | 4380 | -17% | -39% | -36% | -67% | +789% | -81% |
+| skip: coin is … min old | 2884 | -4% | -8% | -13% | -23% | -24% | -49% |
 | skip: market cap $… outside range | 1360 | -6% | -2% | +353% | -8% | -16% | -24% |
 | skip: liquidity only $… | 853 | -40% | -100% | -56% | -100% | -27% | -100% |
 | skip: no DEX Screener price yet | 604 | - | - | - | - | - | - |
