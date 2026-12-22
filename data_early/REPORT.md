@@ -1,24 +1,22 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-22 19:50 UTC. Fake money only.
+Updated 2026-12-22 19:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $10.85 (-89.1%) = cash $4.30 + open coins $6.55 (started $100.00)
-- Closed trades: 322 | wins 83 | open 3
-- Profit: -$89.70 | average win +$3.83 | average loss -$1.70
-- Profit without the single best trade: -$102.34
-- How trades ended: stop loss 237, take profit 81, time limit 4
+- Account value: $9.34 (-90.7%) = cash $5.47 + open coins $3.87 (started $100.00)
+- Closed trades: 323 | wins 83 | open 2
+- Profit: -$90.53 | average win +$3.83 | average loss -$1.70
+- Profit without the single best trade: -$103.17
+- How trades ended: stop loss 238, take profit 81, time limit 4
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| PS2 | 12-22 15:05 | $2.00 | -10% |
-| Slopcoin | 12-22 18:55 | $2.00 | +49% |
-| botbook | 12-22 19:25 | $2.00 | -10% |
+| PS2 | 12-22 15:05 | $2.00 | -2% |
+| Slopcoin | 12-22 18:55 | $2.00 | -3% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
-| 12-22 09:10 | うみ | -$0.88 | stop loss (-43%) |
 | 12-22 13:10 | ROOT | -$0.94 | stop loss (-46%) |
 | 12-22 14:15 | CREW | -$0.86 | stop loss (-42%) |
 | 12-22 15:05 | PI | -$1.64 | stop loss (-82%) |
@@ -28,14 +26,15 @@ Updated 2026-12-22 19:50 UTC. Fake money only.
 | 12-22 17:15 | USERZERO | +$2.32 | take profit (+120%) |
 | 12-22 17:40 | Melvin | +$2.16 | take profit (+112%) |
 | 12-22 19:45 | MUNARA | -$0.98 | stop loss (-48%) |
+| 12-22 19:55 | botbook | -$0.83 | stop loss (-40%) |
 
-**Alert scorecard** (16473 FOMO alerts logged, 325 bought; 6573 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (16483 FOMO alerts logged, 325 bought; 6576 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 14896 | -20% | -28% | 26% | +4% | -21% |
+| 1 hour | 14900 | -20% | -28% | 26% | +4% | -21% |
 | 6 hours | 14640 | -0% | -53% | 19% | -15% | +0% |
-| 24 hours | 13867 | +223% | -73% | 14% | -17% | +228% |
+| 24 hours | 13872 | +223% | -73% | 14% | -17% | +228% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -43,42 +42,42 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 5803 | -10% | -18% | 29% |
-| 1 hour | Not trending | 9070 | -27% | -39% | 24% |
-| 1 hour | Graduated | 11613 | -10% | -16% | 30% |
+| 1 hour | Trending | 5805 | -10% | -18% | 29% |
+| 1 hour | Not trending | 9072 | -27% | -39% | 24% |
+| 1 hour | Graduated | 11617 | -10% | -16% | 30% |
 | 1 hour | Still bonding | 3279 | -58% | -100% | 10% |
 | 6 hours | Trending | 5681 | -25% | -41% | 21% |
 | 6 hours | Not trending | 8936 | +16% | -62% | 18% |
 | 6 hours | Graduated | 11397 | +19% | -38% | 23% |
 | 6 hours | Still bonding | 3239 | -66% | -100% | 8% |
-| 24 hours | Trending | 5370 | -27% | -64% | 16% |
-| 24 hours | Not trending | 8482 | +382% | -78% | 13% |
-| 24 hours | Graduated | 10759 | +17% | -61% | 17% |
-| 24 hours | Still bonding | 3104 | +936% | -100% | 7% |
+| 24 hours | Trending | 5372 | -27% | -64% | 16% |
+| 24 hours | Not trending | 8485 | +382% | -78% | 13% |
+| 24 hours | Graduated | 10762 | +17% | -61% | 17% |
+| 24 hours | Still bonding | 3106 | +936% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 4789 | -11% | -17% | 30% |
-| 1 hour | Not copycat | 10107 | -25% | -34% | 24% |
+| 1 hour | Not copycat | 10111 | -25% | -34% | 24% |
 | 6 hours | Copycat | 4717 | -24% | -41% | 22% |
 | 6 hours | Not copycat | 9923 | +11% | -60% | 18% |
 | 24 hours | Copycat | 4552 | -34% | -68% | 12% |
-| 24 hours | Not copycat | 9315 | +348% | -76% | 16% |
+| 24 hours | Not copycat | 9320 | +348% | -76% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6573 | -16% | -27% | +244% | -58% | -37% | -76% |
+| skip: under … FOMO traders | 6576 | -16% | -28% | +244% | -58% | -37% | -76% |
 | skip: only … top traders still holding | 4829 | -40% | -62% | -52% | -79% | -54% | -86% |
-| skip: top traders already selling | 4627 | -16% | -39% | -35% | -67% | +759% | -82% |
+| skip: top traders already selling | 4635 | -16% | -39% | -35% | -67% | +759% | -82% |
 | skip: coin is … min old | 3043 | -3% | -8% | -12% | -22% | -24% | -48% |
-| skip: market cap $… outside range | 1403 | -5% | -2% | +340% | -8% | +354% | -24% |
+| skip: market cap $… outside range | 1404 | -5% | -2% | +340% | -8% | +354% | -24% |
 | skip: liquidity only $… | 880 | -42% | -100% | -57% | -100% | -29% | -100% |
 | skip: no DEX Screener price yet | 611 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 547 | -19% | -6% | -21% | -13% | -31% | -40% |
+| skip: top traders only bought $… | 548 | -19% | -6% | -21% | -13% | -31% | -40% |
 | skip: already holding it | 133 | +0% | -31% | -24% | -60% | +0% | -85% |
 | skip: bought it recently | 32 | -3% | -30% | -39% | -52% | -45% | -76% |
 | skip: already up …% since the alert | 29 | -14% | -37% | -68% | -76% | -84% | -92% |
