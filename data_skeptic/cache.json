@@ -1,22 +1,5 @@
 {
  "coins": {
-  "Hk745cwrdep8wNBDmsH63pXTDDvrakDSZDqUny21pump": {
-   "bundler_pct": "1.02",
-   "buys": "131",
-   "unique_buyers": "87",
-   "unique_ratio": "0.664",
-   "buy_cv": "1.45",
-   "same_size_share": "0.0763",
-   "dev_wallet": "9h7Rc6CRwx1ckBvQx9r4dw6uZDv67bcxuuZ2V1yxcSYF",
-   "dev_coins": "4",
-   "dev_rugs": "0",
-   "sniper_pct": "0",
-   "insider_pct": "0",
-   "t": "2026-12-22T08:25:21Z",
-   "flagged": false,
-   "rules": "",
-   "reasons": []
-  },
   "8aB6EpQovBwv7Zr1e7KWjf2xDiutjNVX6udgF8Xy98hb": {
    "bundler_pct": "8.35",
    "buys": "",
@@ -37,26 +20,8 @@
    ]
   }
  },
- "devs": {
-  "9h7Rc6CRwx1ckBvQx9r4dw6uZDv67bcxuuZ2V1yxcSYF": {
-   "t": "2026-12-22T08:25:21Z",
-   "coins": 4,
-   "rugs": 0
-  }
- },
+ "devs": {},
  "watch": {
-  "Hk745cwrdep8wNBDmsH63pXTDDvrakDSZDqUny21pump|2.96e-05|2026-12-22T08:25:21Z": {
-   "t": "2026-12-22T08:25:21Z",
-   "hits": [],
-   "notes": [],
-   "fields": {
-    "launch_utc": "2026-12-17T02:25:54Z",
-    "launch_pool": "pumpfun:46iXs6ucCmeyjuhkYZfHrECdmhqDx4Xt3nUQYxtQuWD6",
-    "launch_price": "1.5514e-06",
-    "price_2m": "1.6985e-06",
-    "one_candle_share": "0.005"
-   }
-  },
   "FQr3ig6CxHFam8GrY8f7c9bxcyGh6TNXGqmBihJV3nY6|8.297e-05|2026-12-22T12:00:33Z": {
    "t": "2026-12-22T12:00:33Z",
    "hits": [],
@@ -103,6 +68,30 @@
     "launch_price": "1.62225e-06",
     "price_2m": "1.60338e-06",
     "one_candle_share": "-0.001"
+   }
+  },
+  "2uj5pgjFrC5mXENzwzakD9xidTfF2c7JDSAGqYdqpump|2.501e-05|2026-12-22T15:55:22Z": {
+   "t": "2026-12-22T15:55:22Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-22T14:51:54Z",
+    "launch_pool": "pumpfun:GUsFusbsKFQv87ja1EvcbjNhiKGP5QWN63qTJ9JmKypi",
+    "launch_price": "2.30354e-06",
+    "price_2m": "3.77161e-06",
+    "one_candle_share": "0.065"
+   }
+  },
+  "BFH8akyaSHJfp1XzfXmj2JPXdNkv4mpN3SrLDfrAuray|0.0007817|2026-12-22T15:55:22Z": {
+   "t": "2026-12-22T15:55:22Z",
+   "hits": [],
+   "notes": [],
+   "fields": {
+    "launch_utc": "2026-12-22T03:14:07Z",
+    "launch_pool": "raydium-launchlab:A2BcC6X5BLxBDr1wt5XV41UZ9KMafTk3pDnx2yn1X2dg",
+    "launch_price": "2.0029e-05",
+    "price_2m": "2.53712e-05",
+    "one_candle_share": "0.007"
    }
   }
  }
