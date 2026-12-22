@@ -12165,3 +12165,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T16:45:34Z,2026-12-22T16:45:26Z,NOMAD,6FFG4buE5o3Ydj3WsoZVQBjMEUEazYbwYjxbX8wzpump,soltracker,5.511,90.13,14859,no,1.485e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T16:45:34Z,2026-12-22T16:45:26Z,SANTA FORCE,2s2noyrTjRsFbTuXzNaWx3KXozNwdUmAuzP54486pump,soltracker,2.845,87.64,12939,no,1.293e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T16:45:34Z,2026-12-22T16:45:26Z,DO!,A4q9gmBon1ytZ4zscjun7WTrnN1un72HwCKXuuuLpump,soltracker,8.545,80.43,11339,no,1.133e-05,0,skip,"market cap $11,339 outside range"
+2026-12-22T17:00:48Z,2026-12-22T17:00:37Z,USERZERO,5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump,jup_trend,13.22,,65445,yes,,,skip,already graduated
