@@ -11829,3 +11829,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,SOLCASH,BaRt54fJtX6kF3c5tm63mb9TYu3N1PJnPGJsxFccpump,soltracker,3.002,95.28,18424,no,1.842e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,PumpYear,6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump,jup_trend+soltracker,15.67,94.25,18028,no,1.802e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-22T02:20:44Z,2026-12-22T02:20:30Z,J*B,9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump,jup_trend+soltracker,3.502,78.54,17401,no,1.74e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,Pingu,EtPoLHbkmoFEXv967c2jCc5cccR7aYdJCoqH3dPWc6gQ,soltracker,34.81,72.91,7022,no,,,skip,coin is 35 min old
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,XPL01T,2vJX7e3T1sUdwz9ajTBFeFMHjmNA3ox1fZXkRQAKpump,soltracker,23.67,67.97,7220,no,,,skip,bonding curve only 67.97%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,FORGE,5GxJ74eiWVJEXbzths4SuyitHXx5NXFTiiSDUD9Ppump,soltracker,4.626,67.44,6887,no,,,skip,bonding curve only 67.44%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,food,HBEWotEFMAsGPPn9ZEsskJZqTyDBDUkQJkkZc7LYTFLC,soltracker,156.6,65.96,6144,no,,,skip,bonding curve only 65.96%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,Unipad,EkbmEzvF6woW9pYT65bn9Kbk1pqUq5rGrpQEzmEwfD8F,soltracker,1.743,64.54,5256,no,,,skip,bonding curve only 64.54%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,DI,9fwQ1mhaEBz1JGoDmrhYQrshZoCXT861Fa49P3Cepump,soltracker,9.793,58.93,5075,no,,,skip,bonding curve only 58.93%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,Jaguar,6xRLq5shnc2UwwUCMBm13WYmYAyEmt8f9TR334GBpump,soltracker,488.2,45.63,2172,no,,,skip,bonding curve only 45.63%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,GOKU,81LiD2GCMd8EeBP4EpYhqfmTaMrBqBakhoA3vzffpump,soltracker,33.86,44.95,3631,no,,,skip,bonding curve only 44.95%
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,Winter,GefgY4mnAqnGHDCxyKMfiueStszuLnFMWAtuLMKXpump,soltracker,15.47,87.07,14284,no,1.428e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-22T02:55:37Z,2026-12-22T02:55:24Z,CANDLES,67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump,soltracker,15.12,79.85,8776,no,8.776e-06,0,skip,"market cap $8,776 outside range"
