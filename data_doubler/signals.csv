@@ -11750,3 +11750,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-21T23:40:40Z,2026-12-21T23:40:29Z,HANDS,JQgJM7y8VTvqNLg6fZa3ggCisqvVkUfMD7E8g8Ahand,soltracker,9.905,74.36,9416,no,9.415e-06,0,skip,"market cap $9,416 outside range"
 2026-12-21T23:50:39Z,2026-12-21T23:50:26Z,SOLP,4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump,jup_trend,8.693,,29119,yes,,,skip,already graduated
 2026-12-21T23:55:54Z,2026-12-21T23:55:42Z,ONE,Eckg2J7GZdYcK1q4QpztYeGdeSCPobHUuDdnXmgbXezX,jup_trend,4.457e+04,,23151,yes,,,skip,already graduated
+2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,Pilly,5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump,jup_trend,16.27,,50081,yes,,,skip,already graduated
+2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,Pilly,5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump,jup_trend,1.124e+05,,46442,yes,,,skip,already graduated
+2026-12-22T00:00:45Z,2026-12-22T00:00:37Z,PILLY,2WVthqDUqTfmKniBvXz2guGwCAJSNTHKGnebUeBvpump,jup_trend,7.512e+04,,5721,yes,,,skip,already graduated
