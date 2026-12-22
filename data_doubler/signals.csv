@@ -12227,3 +12227,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-22T18:20:36Z,2026-12-22T18:20:28Z,OCULUS,4Q7agnazRAXV3TgTHRKroPMenH7szBbrgbZ9gnJxpump,soltracker,10.63,75.22,7953,no,7.953e-06,0,skip,"market cap $7,953 outside range"
 2026-12-22T18:25:37Z,2026-12-22T18:25:27Z,MUNARA,6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump,jup_trend,19.88,,56519,yes,,,skip,already graduated
 2026-12-22T18:30:39Z,2026-12-22T18:30:29Z,Galois,9biM348uMA9Yat4o4D62Q4XwrapmRDqpSot95iqCpump,jup_trend,5.228,,35538,yes,,,skip,already graduated
+2026-12-22T18:45:37Z,2026-12-22T18:45:27Z,MONA,FzeFWDN6BgjBMhDuq7cfNwqFvp9s6eACBdpKAhGnpump,jup_trend,19.33,,61528,yes,,,skip,already graduated
