@@ -12565,3 +12565,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T05:40:36Z,2026-12-23T05:40:28Z,NOVARA,FWGdESVAeLx5bGsDWG4T2Qc1VkgrijdWURXzXriqpump,soltracker,36.47,46.98,3779,no,,,skip,bonding curve only 46.98%
 2026-12-23T05:40:36Z,2026-12-23T05:40:28Z,GENESIA,GN9heUxwtbVTjTRsHv9eVWW83votvW5Yu6Yaswtupump,soltracker,20.06,43.1,3785,no,,,skip,bonding curve only 43.1%
 2026-12-23T06:05:37Z,2026-12-23T06:05:26Z,FOOD,9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump,jup_trend,7.215,,32944,yes,,,skip,already graduated
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,PURRYANI,9CyLYwBh1SSH5MivzWHMcxUQrf9HpxMjj7j2WPywpump,soltracker,24.47,96.2,19525,no,,,skip,coin is 24 min old
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,Loong,7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump,soltracker,20.71,73.54,7827,no,,,skip,coin is 21 min old
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,AON,Hj4EVKkk2wNoErB2k9tNZh56U8TzJRcauZGDE3RZpump,soltracker,14.61,67.19,5864,no,,,skip,bonding curve only 67.19%
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,Zcashed,23LbZ4PtgX1rVsL5xQa6jVMdHYeE7PADX78cde1Wpump,soltracker,27.74,62.68,10775,no,,,skip,bonding curve only 62.68%
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,Monkey,8a4mxsgixs7ZUgxvhxo8e7n7siFxEFgF2B8U3QL2pump,soltracker,879.9,45.54,3227,no,,,skip,bonding curve only 45.54%
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,POSTFUN,89BuJnuKmyvx1yy41RMww3avthzi546pu1UfD6MGpump,soltracker,1.772,45.44,2193,no,,,skip,bonding curve only 45.44%
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,NOAH,3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump,soltracker,2.372,85.16,18846,no,1.884e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T06:15:34Z,2026-12-23T06:15:26Z,ACCELERATE,BcH58UQD6JJpJ75iitrurMMUSd3WGSiwqtWo6rUUpump,soltracker,1.222,72.28,6118,no,6.117e-06,0,skip,"market cap $6,118 outside range"
