@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 09:40 UTC. Fake money only.
+Updated 2026-12-23 09:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $3.46 (-96.5%) = cash $1.80 + open coins $1.66 (started $100.00)
+- Account value: $3.53 (-96.5%) = cash $1.80 + open coins $1.73 (started $100.00)
 - Closed trades: 328 | wins 83 | open 1
 - Profit: -$96.20 | average win +$3.83 | average loss -$1.69
 - Profit without the single best trade: -$108.84
@@ -12,7 +12,7 @@ Updated 2026-12-23 09:40 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| PS2 | 12-22 15:05 | $2.00 | -16% |
+| PS2 | 12-22 15:05 | $2.00 | -13% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,11 +27,11 @@ Updated 2026-12-23 09:40 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17386 FOMO alerts logged, 329 bought; 6822 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17391 FOMO alerts logged, 329 bought; 6825 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 15764 | -20% | -28% | 26% | +3% | -21% |
+| 1 hour | 15767 | -20% | -28% | 26% | +3% | -21% |
 | 6 hours | 15575 | -3% | -53% | 19% | -17% | -2% |
 | 24 hours | 14522 | +211% | -72% | 15% | -16% | +216% |
 
@@ -41,10 +41,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 6204 | -11% | -18% | 29% |
-| 1 hour | Not trending | 9537 | -27% | -39% | 24% |
-| 1 hour | Graduated | 12355 | -10% | -16% | 30% |
-| 1 hour | Still bonding | 3405 | -58% | -100% | 10% |
+| 1 hour | Trending | 6205 | -11% | -18% | 29% |
+| 1 hour | Not trending | 9539 | -27% | -39% | 24% |
+| 1 hour | Graduated | 12357 | -10% | -16% | 30% |
+| 1 hour | Still bonding | 3406 | -58% | -100% | 10% |
 | 6 hours | Trending | 6135 | -27% | -42% | 21% |
 | 6 hours | Not trending | 9417 | +13% | -61% | 18% |
 | 6 hours | Graduated | 12211 | +15% | -38% | 22% |
@@ -59,7 +59,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 5105 | -11% | -18% | 30% |
-| 1 hour | Not copycat | 10659 | -25% | -34% | 24% |
+| 1 hour | Not copycat | 10662 | -25% | -34% | 24% |
 | 6 hours | Copycat | 5060 | -25% | -42% | 22% |
 | 6 hours | Not copycat | 10515 | +8% | -60% | 18% |
 | 24 hours | Copycat | 4678 | -34% | -68% | 12% |
@@ -69,10 +69,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6822 | -16% | -27% | +231% | -57% | -38% | -76% |
-| skip: only … top traders still holding | 5019 | -39% | -60% | -52% | -78% | -54% | -86% |
-| skip: top traders already selling | 5011 | -17% | -40% | -36% | -67% | +713% | -81% |
-| skip: coin is … min old | 3187 | -4% | -8% | -12% | -23% | -24% | -47% |
+| skip: under … FOMO traders | 6825 | -16% | -27% | +231% | -57% | -38% | -76% |
+| skip: only … top traders still holding | 5021 | -39% | -60% | -52% | -78% | -54% | -86% |
+| skip: top traders already selling | 5013 | -17% | -40% | -36% | -67% | +713% | -81% |
+| skip: coin is … min old | 3188 | -4% | -8% | -12% | -23% | -24% | -47% |
 | skip: market cap $… outside range | 1471 | -5% | -2% | +320% | -8% | +339% | -24% |
 | skip: liquidity only $… | 920 | -43% | -100% | -58% | -100% | -30% | -100% |
 | skip: no DEX Screener price yet | 644 | - | - | - | - | - | - |
