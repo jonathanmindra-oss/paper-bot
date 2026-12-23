@@ -12636,3 +12636,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,Pepina,9rGSVsMW6sVSMXkeezYfMSB8p6mFov61x7zT8LDtpump,soltracker,1.826,74.16,13251,no,,,skip,no DEX Screener price yet
 2026-12-23T09:30:41Z,2026-12-23T09:30:30Z,CHIRPTO,FsEhPWDe7RXpbSDVJzd8igTmvXJo63ZnCcRUWsAneyFQ,jup_trend,6.439,,118269,yes,,,skip,already graduated
 2026-12-23T09:30:41Z,2026-12-23T09:30:30Z,PEPINA,HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump,jup_trend,18.04,,15037,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,20267,ECTJQQNApJ4Q4t11PUmRSkcw2urmQapcWLtxHApGpump,soltracker,35.42,74.07,21644,no,,,skip,coin is 35 min old
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,LONG,6RCJFfjk8xCa7dCt8B2HK8osYrpSntdnFpcstQEKpump,soltracker,3.665,67.39,1753,no,,,skip,bonding curve only 67.39%
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,GABEISM,hoGtH4ujV9C8D5sHQQ7yGv7bpikpyA9EAXfq18Gpump,soltracker,1.948,64.94,10606,no,,,skip,bonding curve only 64.94%
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,AEGIS,yk8i9LsGYrajbShoi7ivaySqYneEZeNvreLiNbUpump,soltracker,4.865,48.49,4203,no,,,skip,bonding curve only 48.49%
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,Cheesemas,BCuB7veeAXdzMXQ9yP2kwEXWHjUnC5VSKw91wvfDTJ8R,soltracker,56.57,48.35,3982,no,,,skip,bonding curve only 48.35%
+2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,CHIRPTO,Eimudi6LPvZisJSiehwLeZcRGse25vWmWnjH75rCpump,soltracker,12.98,74.38,11892,no,1.189e-05,0,skip,"market cap $11,892 outside range"
