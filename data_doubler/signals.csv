@@ -12884,3 +12884,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T18:30:42Z,2026-12-23T18:30:31Z,INCLUSION,3Ytvf1w1XHV4MPRs41FcLHj93KSeXeiwguvZ1DQ2pump,jup_trend,7.372,,26726,yes,,,skip,already graduated
 2026-12-23T18:30:42Z,2026-12-23T18:30:31Z,KEK,FUmffFpjjqh2KcPit2ijAPBDBn242ndkhtURAM3cBAGS,jup_trend,7.176e+05,,30215,yes,,,skip,already graduated
 2026-12-23T18:30:42Z,2026-12-23T18:30:31Z,KEKIUS,XC78JjRHnSqaysrHiTrhR8eRngFbvX3rrHyRjWEpump,jup_trend,1.043e+06,,42867,yes,,,skip,already graduated
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,Tobi,2Nt4BHCFoKgR6t7UsfnjAb3GusNtPvn3VTxdw4D1pump,soltracker,1.041,65.68,11083,no,,,skip,bonding curve only 65.68%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,solpq,6inJWsMiPW8bBAjNpoTNwiJfNTvqS7YeUo9GoCi9pump,soltracker,8.358,64.05,3157,no,,,skip,bonding curve only 64.05%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,ZNTRA,6drt3ytabRoAwVzkLYpb7czmdA6cqX5pSCswuFUvpump,soltracker,8.308,63.01,10941,no,,,skip,bonding curve only 63.01%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,Tobi,EPCHUUusLGqKHoZHP4EjpuJd3K83yam6qjNmyXcapump,soltracker,2.008,61.65,9121,no,,,skip,bonding curve only 61.65%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,BUNKER,CBHuXTexB18WCYM3iZiD4dMq173wJ8iHXSg3gs5Hpump,soltracker,31.68,55.86,8227,no,,,skip,bonding curve only 55.86%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,KEKIUS,FUTykcHEawFVeveZ2YxXfPSZJSLZzxMPqaEd9d8rpump,soltracker,23.7,46.64,7134,no,,,skip,bonding curve only 46.64%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,KISHU,CWHoyfmHz97dNYJZLk4dFX7UDdiLjwYzwZJiVp6DRcQe,soltracker,3.824,45.96,3828,no,,,skip,bonding curve only 45.96%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,Hole,3XAdk9cmiGWghH1KtuuQmPkEkTttZpU24tp1Ama7pump,soltracker,131.7,40.83,3435,no,,,skip,bonding curve only 40.83%
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,TOM,CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump,jup_trend,19.88,,35023,yes,,,skip,already graduated
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,Inumas,BBYFy9XenKyrHbn75DMJJiyjpdQXTGo6CmQBy3Lupump,soltracker,5.932,80.89,11931,no,1.193e-05,0,skip,"market cap $11,931 outside range"
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,GRINCH,DFyinbmp9gujWW7UvU1iCPds5B3a85BgiVTQJNhmpump,soltracker,7.499,79.02,9448,no,9.447e-06,0,skip,"market cap $9,448 outside range"
+2026-12-23T18:35:36Z,2026-12-23T18:35:24Z,Harvo,4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump,soltracker,0.5906,74.8,8051,no,,,skip,no DEX Screener price yet
