@@ -12720,3 +12720,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T13:05:36Z,2026-12-23T13:05:23Z,ZPAD,J8iu4hLmTwGt4AW4MEwSW96xve8f7yZWy4MShC4Tpump,soltracker,7.379,41.77,3455,no,,,skip,bonding curve only 41.77%
 2026-12-23T13:05:36Z,2026-12-23T13:05:23Z,OWL,2jJfeJ5vF8riCac1HUXx7jbWiwQ3tGGp6iqoHxL1zEaX,jup_trend,7.057e+04,,31257,yes,,,skip,already graduated
 2026-12-23T13:05:36Z,2026-12-23T13:05:23Z,GTS,2EAmH1VuWSULtmNP7zVk3tvbAECmGo5q3GMPsay7u62G,soltracker,5.456,89.37,14462,no,1.446e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,fastdepth,4HwxmaLF3hNBTPsgDsUYi7TBjiZy4BbMx7Xx1pNTpump,soltracker,22.15,95.15,17533,no,,,skip,coin is 22 min old
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,PANDA,EAyXDvpH9VTQEfQdKNtR1WZsZuQCEe1kd2BvnShNpump,soltracker,4.02,67.53,7993,no,,,skip,bonding curve only 67.53%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,bob,AV9yhQcTtXB1WAw2zc6PK5vcYcaTEKaHCnGftTsppump,soltracker,22.2,67.02,7076,no,,,skip,bonding curve only 67.02%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,Elliot,AoZh9CqDiduiBptmyc5DCqANHey2494AkF2NDwN6pump,soltracker,22.84,62.53,5682,no,,,skip,bonding curve only 62.53%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,MR,DLuFghY3dWJ2mJMJ6habtHXAqh2qbvgGTukrJoJCpump,soltracker,10.72,61.82,5644,no,,,skip,bonding curve only 61.82%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,EQUUS,9sv8YFM3mvbhRjjTW7Eq5aLB81jCwawYZiU32vRFTcmF,soltracker,51.05,59.25,8144,no,,,skip,bonding curve only 59.25%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,QCAT,DwFdzbzVogeYRVeZs4eaKzgK2fDndoq6BL35eL3Qavvi,soltracker,151.6,51.44,4242,no,,,skip,bonding curve only 51.44%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,qGLOW,FySZX78KJCigrW87qSjR1EM31G4CeBD8aCdtuadCpump,soltracker,108.6,47.41,3906,no,,,skip,bonding curve only 47.41%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,Beagle,B8Qhs2f3ckHBkQvU1u97wVw23pqGsvUq6ZhGkgDJpump,soltracker,0.4532,46.94,3829,no,,,skip,bonding curve only 46.94%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,OPUS,4xKJmuRdgZAewhTcx5ZP7CsyEbV9h1MNQWSMqjLjmHhd,soltracker,59.1,41.29,5013,no,,,skip,bonding curve only 41.29%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,QI,3Wzia7X6653AeA1d4Cbpkk9cGMBoyDLVCpGa8vDQavvi,soltracker,19.92,40.71,3255,no,,,skip,bonding curve only 40.71%
+2026-12-23T13:35:42Z,2026-12-23T13:35:29Z,Shoggoth,CLWT27jMG8swFfzD7KyECfXngreVMpbByhtHHBBXpump,soltracker,17.25,88.42,29095,no,,,skip,no DEX Screener price yet
