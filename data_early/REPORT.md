@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 12:55 UTC. Fake money only.
+Updated 2026-12-23 13:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $3.21 (-96.8%) = cash $1.80 + open coins $1.41 (started $100.00)
+- Account value: $3.20 (-96.8%) = cash $1.80 + open coins $1.40 (started $100.00)
 - Closed trades: 328 | wins 83 | open 1
 - Profit: -$96.20 | average win +$3.83 | average loss -$1.69
 - Profit without the single best trade: -$108.84
@@ -27,12 +27,12 @@ Updated 2026-12-23 12:55 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17463 FOMO alerts logged, 329 bought; 6868 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17466 FOMO alerts logged, 329 bought; 6871 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 15854 | -20% | -28% | 26% | +3% | -21% |
-| 6 hours | 15701 | -3% | -53% | 19% | -17% | -3% |
+| 6 hours | 15702 | -3% | -53% | 19% | -17% | -3% |
 | 24 hours | 14610 | +209% | -72% | 15% | -16% | +214% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -46,9 +46,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Graduated | 12424 | -10% | -16% | 30% |
 | 1 hour | Still bonding | 3426 | -58% | -100% | 10% |
 | 6 hours | Trending | 6189 | -27% | -42% | 20% |
-| 6 hours | Not trending | 9489 | +13% | -61% | 18% |
+| 6 hours | Not trending | 9490 | +13% | -62% | 18% |
 | 6 hours | Graduated | 12311 | +14% | -39% | 22% |
-| 6 hours | Still bonding | 3386 | -67% | -100% | 8% |
+| 6 hours | Still bonding | 3387 | -67% | -100% | 8% |
 | 24 hours | Trending | 5672 | -28% | -64% | 17% |
 | 24 hours | Not trending | 8915 | +361% | -77% | 13% |
 | 24 hours | Graduated | 11372 | +14% | -61% | 17% |
@@ -60,7 +60,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 5114 | -11% | -18% | 30% |
 | 1 hour | Not copycat | 10740 | -25% | -34% | 24% |
-| 6 hours | Copycat | 5079 | -25% | -42% | 22% |
+| 6 hours | Copycat | 5080 | -25% | -42% | 22% |
 | 6 hours | Not copycat | 10622 | +7% | -60% | 18% |
 | 24 hours | Copycat | 4707 | -34% | -68% | 12% |
 | 24 hours | Not copycat | 9903 | +325% | -75% | 16% |
@@ -69,12 +69,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6868 | -16% | -27% | +229% | -57% | -37% | -76% |
-| skip: only … top traders still holding | 5040 | -39% | -59% | -51% | -78% | -54% | -86% |
+| skip: under … FOMO traders | 6871 | -16% | -27% | +229% | -57% | -37% | -76% |
+| skip: only … top traders still holding | 5041 | -39% | -59% | -51% | -78% | -54% | -86% |
 | skip: top traders already selling | 5034 | -17% | -40% | -37% | -67% | +708% | -81% |
 | skip: coin is … min old | 3208 | -4% | -8% | -13% | -23% | -24% | -47% |
-| skip: market cap $… outside range | 1472 | -5% | -2% | +320% | -8% | +337% | -24% |
-| skip: liquidity only $… | 923 | -43% | -100% | -58% | -100% | -31% | -100% |
+| skip: market cap $… outside range | 1473 | -5% | -2% | +320% | -8% | +337% | -24% |
+| skip: liquidity only $… | 924 | -43% | -100% | -58% | -100% | -31% | -100% |
 | skip: no DEX Screener price yet | 648 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 576 | -20% | -7% | -22% | -14% | -31% | -40% |
 | skip: already holding it | 134 | -1% | -31% | -27% | -65% | -3% | -86% |
