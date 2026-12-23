@@ -12624,3 +12624,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,Twitch,82YqJLMbtZ5WwwYVWt7bf4X6HizLmMs2RXj9oULYpump,soltracker,1.306,74.18,7966,no,7.965e-06,0,skip,"market cap $7,966 outside range"
 2026-12-23T08:45:40Z,2026-12-23T08:45:29Z,Zetched,4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump,jup_trend,6.473,,22423,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T09:00:33Z,2026-12-23T09:00:27Z,YIBAO,Au7162jCyXuBaeiMyrJruQuGL2qPK7sitWMRny2Upump,jup_trend,6.248e+04,,18710,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,PONY,6X4nqTAtZPjGPd4mTzQoE7MX6CwXvHCbHrBAbwrdpump,soltracker,24.41,76.93,16503,no,,,skip,coin is 24 min old
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,CBTC,GYRQy8pHfGBu5hodVcQq2x2m5RpT8hdXsbRPtZ5Apump,soltracker,3.393,63.92,5933,no,,,skip,bonding curve only 63.92%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,qGLOW,DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q,soltracker,14.94,61.22,5722,no,,,skip,bonding curve only 61.22%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,HackLLM,J3oGBqq8gBUfQ2eSp1PAhNV87Gi1qLBtk5psYs2npump,soltracker,18.69,54.28,3907,no,,,skip,bonding curve only 54.28%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,SI,78rxrJ5vEto3ks4YoEJogP1fK2AdFDtyiQdH4DZYpump,soltracker,2.893,47.2,3758,no,,,skip,bonding curve only 47.2%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,Christine,E6CPTAm4tgUkiaDBzkPgukoLt5nyNQEc91mBtUbYpump,soltracker,14.19,44.68,3707,no,,,skip,bonding curve only 44.68%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,pony,J2hrA5sertpq1R9NuTWnnbod13s8HNmUtWprxDV5pump,soltracker,17.99,42.43,3774,no,,,skip,bonding curve only 42.43%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,Puli,6TiBXq1BT4zJFgsjkK73EPks3QEQ2WV1mA2yteKzBgvx,soltracker,1.009,40.7,2111,no,,,skip,bonding curve only 40.7%
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,socialball,FApciNu1Eoj7VUZHv4UuM59vxwRZ9v7LWSTxJVfHpump,soltracker,5.634,75.14,8598,no,8.598e-06,0,skip,"market cap $8,598 outside range"
+2026-12-23T09:05:36Z,2026-12-23T09:05:27Z,Pepina,9rGSVsMW6sVSMXkeezYfMSB8p6mFov61x7zT8LDtpump,soltracker,1.826,74.16,13251,no,,,skip,no DEX Screener price yet
