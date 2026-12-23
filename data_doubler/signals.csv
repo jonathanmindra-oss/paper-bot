@@ -12597,3 +12597,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,⏸️,ECdfZPaQMWqzfnt7aGTCwMxApCfT4TvhEXV1N8Vfpump,soltracker,6.163,72.53,9969,no,9.968e-06,0,skip,"market cap $9,969 outside range"
 2026-12-23T07:40:37Z,2026-12-23T07:40:26Z,RoboHarm,AYQDwnS7T59qFr1JfAT4adDrjVo5pAUYtPNY5JA6pump,jup_trend,10.58,,13379,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T07:55:36Z,2026-12-23T07:55:25Z,BLOOD,BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump,jup_trend,15.1,,47144,yes,,,skip,already graduated
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,BENDSWAP,AwkNZyiCXDt1eWuD2BRHEp8bNF6ZAnf5QXQapX18pump,soltracker,32.25,81.93,10764,no,,,skip,coin is 32 min old
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,XORN,HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump,soltracker,29.93,79.99,10036,no,,,skip,coin is 30 min old
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,clanker,A5VuPLsob5bhwmz6VgyGjQBcYyvqm9ioj1XujscMpump,soltracker,3.168,70.63,7333,no,,,skip,bonding curve only 70.63%
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,HomeAlone,4bHzHvYvzibNh4YfSEptri1bvHMmY3AH9NAkrTHUpump,soltracker,0.801,50.48,4205,no,,,skip,bonding curve only 50.48%
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Horse,HrZgK2CcH2AsRtzFDQgwjoG7tszKDmpXvEPaU7H5pump,soltracker,33.35,41.14,3412,no,,,skip,bonding curve only 41.14%
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Horizon,66ztYskyVd381jWwd3mAdf78RAxU5bRaoGf8JbLdpump,soltracker,14.35,40.94,3605,no,,,skip,bonding curve only 40.94%
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Kit,12hJohhAUoM3MYienA6N3GZURugN6BKuvdyi9i8Qpump,soltracker,9.334,40.47,3382,no,,,skip,bonding curve only 40.47%
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,SOLucky,6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump,soltracker,4.132,97.77,19210,no,1.92e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Kit,A9dZ27khE7w357qiaczoy3Jr9eANPNFU3fGFbYYMpump,soltracker,7.834,87.3,9855,no,,,skip,no DEX Screener price yet
+2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Selfmade,5xWyKZwzQacjewP5zKxUpQQhDPhyrCecEDMRZzCjpump,soltracker,17.68,79.89,9854,no,9.853e-06,0,skip,"market cap $9,854 outside range"
