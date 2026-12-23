@@ -12586,3 +12586,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T06:50:44Z,2026-12-23T06:50:32Z,페페,3SwYyMFwziR5Pd6koPrpqDCvDxZhyzfEk5bstwP9pump,soltracker,3.113,77.06,8488,no,8.487e-06,0,skip,"market cap $8,488 outside range"
 2026-12-23T07:10:38Z,2026-12-23T07:10:27Z,Tempura,9VGwRQumG4ZSKv2vtk7swSEFBd1Y1Z2asGLxKrxdg8KV,jup_trend,2.473e+04,,18060,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T07:15:38Z,2026-12-23T07:15:28Z,⏹️,8g5DXfj3Y33S3pszsujEjg187MpPZjv4AYKd6qhWpump,jup_trend,9.456,,37280,yes,,,skip,already graduated
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,DèClaus,2dZbs4rYxWuL2XTf1kVoQskkhMbVCtG4HGS5o8VpmANK,soltracker,28.02,97.08,20636,no,,,skip,coin is 28 min old
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,DOB,5wsmcfAusSDVXjUvdPj1oPukzKi6FcSg34FDDwFDnWcv,soltracker,22.95,96.79,20330,no,,,skip,coin is 23 min old
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,SKYPER,CHcm39HvYCyMkeNLJ6teDtczAZ5AwWyCB775NwHupump,soltracker,31.6,86.89,12742,no,,,skip,coin is 32 min old
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,Excal,AbVRmgoK6TMHtJZXc96yUjNvsKWaWkaQMMNrKqBMpump,soltracker,20.43,65.14,6091,no,,,skip,bonding curve only 65.14%
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,DèClaus,DNogpTk2qtNhEkpygtZDAGnsiUEA6Wtrt7WbY5cEpump,soltracker,32,63.34,5818,no,,,skip,bonding curve only 63.34%
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,⏹️,9Wu5897G7KrZWzRAyFCkpBLTfSWAWepfP6zgkQ2Hpump,soltracker,690.2,48.95,4037,no,,,skip,bonding curve only 48.95%
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,Fatigue,BsncExXdzEwoVZ4Fhp3wT8uWRzESpQW7ADi8QheNpump,soltracker,991.5,46.61,3611,no,,,skip,bonding curve only 46.61%
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,Speed,3nffAK3R1oLu16Dt2Q9FqQ5utZBCF7f8UB5BSY5x3LKe,soltracker,1.413,44.7,3672,no,,,skip,bonding curve only 44.7%
+2026-12-23T07:25:38Z,2026-12-23T07:25:30Z,⏸️,ECdfZPaQMWqzfnt7aGTCwMxApCfT4TvhEXV1N8Vfpump,soltracker,6.163,72.53,9969,no,9.968e-06,0,skip,"market cap $9,969 outside range"
