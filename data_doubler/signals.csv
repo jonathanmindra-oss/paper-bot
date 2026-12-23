@@ -12608,3 +12608,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Kit,A9dZ27khE7w357qiaczoy3Jr9eANPNFU3fGFbYYMpump,soltracker,7.834,87.3,9855,no,,,skip,no DEX Screener price yet
 2026-12-23T08:00:42Z,2026-12-23T08:00:30Z,Selfmade,5xWyKZwzQacjewP5zKxUpQQhDPhyrCecEDMRZzCjpump,soltracker,17.68,79.89,9854,no,9.853e-06,0,skip,"market cap $9,854 outside range"
 2026-12-23T08:05:53Z,2026-12-23T08:05:42Z,Blood,XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump,jup_trend,6.541e+04,,13546,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T08:25:40Z,2026-12-23T08:25:29Z,DI,84eU2EZBkodVTSxB2Tz4fNhyqXXj7VCfYxA7pn8bpump,jup_trend,9.114,,50784,yes,,,skip,already graduated
+2026-12-23T08:25:40Z,2026-12-23T08:25:29Z,Treeman,E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump,jup_trend,21.18,,32640,yes,,,skip,already graduated
