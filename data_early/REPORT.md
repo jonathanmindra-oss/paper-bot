@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 18:40 UTC. Fake money only.
+Updated 2026-12-23 18:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $2.90 (-97.1%) = cash $0.93 + open coins $1.97 (started $100.00)
+- Account value: $4.21 (-95.8%) = cash $0.93 + open coins $3.28 (started $100.00)
 - Closed trades: 329 | wins 83 | open 1
 - Profit: -$97.07 | average win +$3.83 | average loss -$1.69
 - Profit without the single best trade: -$109.71
@@ -12,7 +12,7 @@ Updated 2026-12-23 18:40 UTC. Fake money only.
 
 | Holding | Bought (UTC) | In | Now |
 |---|---|---|---|
-| Harvo | 12-23 18:40 | $2.00 | -1% |
+| Harvo | 12-23 18:40 | $2.00 | +65% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-23 18:40 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17684 FOMO alerts logged, 330 bought; 7010 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17686 FOMO alerts logged, 330 bought; 7012 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,9 +69,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 7010 | -16% | -27% | +227% | -57% | -35% | -76% |
+| skip: under … FOMO traders | 7012 | -16% | -27% | +226% | -57% | -35% | -76% |
 | skip: top traders already selling | 5109 | -17% | -40% | -37% | -68% | +691% | -81% |
-| skip: only … top traders still holding | 5096 | -38% | -59% | -52% | -78% | -53% | -86% |
+| skip: only … top traders still holding | 5098 | -38% | -59% | -52% | -78% | -53% | -86% |
 | skip: coin is … min old | 3242 | -4% | -8% | -13% | -23% | -24% | -47% |
 | skip: market cap $… outside range | 1482 | -6% | -2% | +318% | -9% | +332% | -24% |
 | skip: liquidity only $… | 943 | -44% | -100% | -59% | -100% | -31% | -100% |
