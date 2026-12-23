@@ -12764,3 +12764,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T14:40:39Z,2026-12-23T14:40:26Z,MemesAI,4i7AHzGkMRfuq7dsDtDYRJhNPWJox4Lgh5kN2Awhpump,jup_trend,2.381e+05,,55995,yes,,,skip,already graduated
 2026-12-23T14:40:39Z,2026-12-23T14:40:26Z,NVIDIA,65Xhf74NuKzhvyHFTR2NzmhVRPHbk6yTRmTB8SSZd6sk,soltracker,3.444,95.32,18304,no,1.83e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-23T14:40:39Z,2026-12-23T14:40:26Z,Agatha,4MoouVeHPnqPkkgVsVveJuqRhkemGq1giorHeiN4pump,soltracker,6.228,78.65,8717,no,8.717e-06,0,skip,"market cap $8,717 outside range"
+2026-12-23T14:45:39Z,2026-12-23T14:45:28Z,ICEFROG,8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump,jup_trend,25.07,,76873,yes,,,skip,already graduated
+2026-12-23T14:45:39Z,2026-12-23T14:45:28Z,CHIPS,CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE,jup_trend,6.426,,27666,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
