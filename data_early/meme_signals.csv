@@ -24066,7 +24066,7 @@ ev_509d38900ed35a27,2026-12-23T06:51:14Z,2026-12-23T06:55:22Z,DOOM,297WoQz7uoVVd
 ev_c7e1c7e1837603f7,2026-12-23T06:52:38Z,2026-12-23T06:55:22Z,HEGO,8unpWEC5XTY3fbiPhCdcBUeg341BZjHQn33eme9qhego,fauni,16,7,13658,7360,0,,,,skip: top traders already selling,,,,yes,yes,42,no
 ev_abf04275ce693d09,2026-12-23T06:54:15Z,2026-12-23T06:55:22Z,Monke,3CTgzeL3tDXLCwp4sLw73KZrhcKFvDaTPcorgp4jpump,dr_crypto_calls,4,3,1783,1002,24534,2.723e-05,9723,27198,skip: top traders already selling,1.78e-06,,,no,yes,1,yes
 ev_baaa91fda78313ad,2026-12-23T06:54:21Z,2026-12-23T06:55:22Z,BEAN,HRifYQ19224juysyQoMmAGVzu7aeFP7T1wEoXgfvpump,ibdul,3,2,2281,1130,24854,2.545e-05,12298,25451,skip: coin is 103 min old,7.028e-06,,,yes,yes,102,no
-ev_8ab3084e84cd935a,2026-12-23T06:54:28Z,2026-12-23T06:55:22Z,DOOM,BBkRcqwUBSHxEcWN6QXkbCcKx8f5ESvkhRqrZcyVpump,butlers,2,2,648,101,8634,9.642e-06,0,9642,skip: liquidity only $0,,,,no,no,,yes
+ev_8ab3084e84cd935a,2026-12-23T06:54:28Z,2026-12-23T06:55:22Z,DOOM,BBkRcqwUBSHxEcWN6QXkbCcKx8f5ESvkhRqrZcyVpump,butlers,2,2,648,101,8634,9.642e-06,0,9642,skip: liquidity only $0,0,,,no,no,,yes
 ev_bde219e033bb8826,2026-12-23T06:52:50Z,2026-12-23T07:00:29Z,Monke,3CTgzeL3tDXLCwp4sLw73KZrhcKFvDaTPcorgp4jpump,dr_crypto_calls,5,2,2488,1513,33589,2.994e-05,10417,29909,skip: top traders already selling,1.756e-06,,,no,yes,-0,yes
 ev_c4f52059ee2c6ac1,2026-12-23T06:56:16Z,2026-12-23T07:00:29Z,MillyMane,FCmYPPsKrTzgLh7D5eVWvFMBZdsavNFaMQ8yPZQ9pump,leweegi,6,1,363,231,7176,7.221e-06,0,7221,skip: only 1 top traders still holding,,,,no,no,,no
 ev_c4a4ff6ef9b260f3,2026-12-23T06:56:26Z,2026-12-23T07:00:29Z,LMEOW,4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND,hokies Bellaboston,2,1,2627,1351,113816,1.138e-06,25346,113858,skip: only 1 top traders still holding,7.529e-07,,,no,yes,,no
@@ -24134,3 +24134,6 @@ ev_a4b3c5d644f0519a,2026-12-23T07:58:39Z,2026-12-23T08:00:27Z,BLOOD,BK9AJo2XniS2
 ev_2ccbefbe240e20a0,2026-12-23T07:59:56Z,2026-12-23T08:05:39Z,⏹️,8g5DXfj3Y33S3pszsujEjg187MpPZjv4AYKd6qhWpump,dr_crypto_calls Abemoney,7,2,14256,11239,13139,1.36e-05,6822,13609,skip: top traders already selling,,,,no,yes,50,no
 ev_a8e1de16a62f62c8,2026-12-23T08:00:18Z,2026-12-23T08:05:39Z,Kit,A9dZ27khE7w357qiaczoy3Jr9eANPNFU3fGFbYYMpump,troublemakersss1,8,2,1204,840,6979,,,,skip: top traders already selling,,,,no,no,,no
 ev_1ce5e279f2ce71ec,2026-12-23T08:02:52Z,2026-12-23T08:05:39Z,BLOOD,BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump,,10,4,4810,5397,44548,3.2e-05,10856,31949,skip: under 1 FOMO traders,,,,yes,yes,13,yes
+ev_570f29a4932ef1ee,2026-12-23T08:07:08Z,2026-12-23T08:10:22Z,⏹️,8g5DXfj3Y33S3pszsujEjg187MpPZjv4AYKd6qhWpump,Abemoney dr_crypto_calls,7,1,13472,10859,8151,7.168e-06,4696,7169,skip: only 1 top traders still holding,,,,no,yes,57,no
+ev_0a81ef45f53a372e,2026-12-23T08:07:47Z,2026-12-23T08:10:22Z,KNIFE,7FghPPEryMkcBwk88naMFQKFLzcVng4NUZeG1sS2pump,bbbrucewaynee,2,1,895,493,6387,6.689e-06,0,6690,skip: only 1 top traders still holding,,,,no,no,,no
+ev_9e0522711727dd41,2026-12-23T08:08:08Z,2026-12-23T08:10:22Z,BLOOD,BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump,,10,2,5429,7279,40728,3.944e-05,12452,39372,skip: under 1 FOMO traders,,,,yes,yes,18,yes
