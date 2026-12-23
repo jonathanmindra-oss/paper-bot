@@ -12685,3 +12685,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T11:25:36Z,2026-12-23T11:25:23Z,SYM,Cxiy96TVx6SBzLAh8zKrvSRwTzQyTySQUWJGF8zPpump,soltracker,11.04,87.15,24785,no,,,skip,no DEX Screener price yet
 2026-12-23T11:25:36Z,2026-12-23T11:25:23Z,MariahCarey,6GjGjmNpYtSNEY1pdYcJXruX96cRrzYSraxkqRk3pump,soltracker,6.921,72.92,7128,no,7.127e-06,0,skip,"market cap $7,128 outside range"
 2026-12-23T11:40:37Z,2026-12-23T11:40:26Z,GAY,9CWNf5QhmBWb5PWX4gn2pXtJMpKvXhkYQuVBtnWpump,jup_trend,9.826,,14136,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,X,DN641hmzknEJD8botQiB2n5MmuktrZUk2bHCYdPJpump,soltracker,0.5937,69.73,8448,no,,,skip,bonding curve only 69.73%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,catalyst,EhPT2bhF7PLnfdR8MT7q3iZEi6KBsH4YTxzcJWeHpump,soltracker,9.494,68.4,6669,no,,,skip,bonding curve only 68.4%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,FLIP,G9FH18jchSGj2RJUTU3xGAEQRNM2krAQ2YSq8fgBpump,soltracker,5.077,68.1,2205,no,,,skip,bonding curve only 68.1%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,Zecard,72at3CW6XYyEdGsSTz61ZZLX7Qy1dqNcyRrtBPvDpump,soltracker,18.98,68.06,12377,no,,,skip,bonding curve only 68.06%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,FERGAMAS,4P8pUUFD3s1VePqGPagAkBgUX6Wy2LmT5UX5HedMpump,soltracker,19.23,67.12,6473,no,,,skip,bonding curve only 67.12%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,FLIP,3PUKXwqMguMByymfDr1irMRkdBuGPstgwD3QAfqopump,soltracker,0.7771,44.86,3712,no,,,skip,bonding curve only 44.86%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,Wifmas,BQ7cUTET9Ea4aWyWhUfPwsQfSg7e8DqpqbxY6ok6pump,soltracker,0.6937,42.61,3499,no,,,skip,bonding curve only 42.61%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,Horse,9aYhsGARGoQhMjfVoPa1i6RE8VzoCvqviDyKvruDpump,soltracker,6.794,41.22,3415,no,,,skip,bonding curve only 41.22%
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,Life,hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump,soltracker,15.33,94.85,15912,no,1.591e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T11:55:34Z,2026-12-23T11:55:25Z,VANTA,5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump,soltracker,11.16,77.42,9895,no,9.895e-06,0,skip,"market cap $9,895 outside range"
