@@ -12642,3 +12642,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,AEGIS,yk8i9LsGYrajbShoi7ivaySqYneEZeNvreLiNbUpump,soltracker,4.865,48.49,4203,no,,,skip,bonding curve only 48.49%
 2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,Cheesemas,BCuB7veeAXdzMXQ9yP2kwEXWHjUnC5VSKw91wvfDTJ8R,soltracker,56.57,48.35,3982,no,,,skip,bonding curve only 48.35%
 2026-12-23T09:40:42Z,2026-12-23T09:40:29Z,CHIRPTO,Eimudi6LPvZisJSiehwLeZcRGse25vWmWnjH75rCpump,soltracker,12.98,74.38,11892,no,1.189e-05,0,skip,"market cap $11,892 outside range"
+2026-12-23T10:00:42Z,2026-12-23T10:00:31Z,JUICE,2LzLh5pHg3nDQz6goTLAvDXfDbSBgAR8qem3bdXdpump,jup_trend,5.263e+05,,18874,yes,,,skip,already graduated
