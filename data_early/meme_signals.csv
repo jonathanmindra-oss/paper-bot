@@ -23605,3 +23605,9 @@ ev_1729000a09e28b5d,2026-12-22T23:57:59Z,2026-12-23T00:00:35Z,disastra,wK2cKsPdc
 ev_47462cd66b08327b,2026-12-22T23:59:19Z,2026-12-23T00:00:35Z,ZPAID,BNkTgJDuYmxSQ5y1B6qUBUaoiA4bYjXjwRW5tsZPA1D,1928,2,1,1323,292,0,7.848e-06,0,7849,skip: only 1 top traders still holding,,,,no,no,,no
 ev_0357f50436470bf0,2026-12-22T23:59:48Z,2026-12-23T00:00:35Z,ZAT,EtpwAHUc72ekBrKnYb2hMNEKkAF5wUdNUtp16dZfn1pz,xfilesboy,12,5,14056,7595,16357,2.675e-05,12882,26717,skip: top traders already selling,,,,yes,yes,8,yes
 ev_66a14321d224576d,2026-12-22T23:59:25Z,2026-12-23T00:00:35Z,LANA,AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG,,3,3,2894,553,39362,4.152e-05,13141,41526,skip: under 1 FOMO traders,,,,yes,yes,1466,no
+ev_90a827d049f0d5cc,2026-12-23T00:02:39Z,2026-12-23T00:05:20Z,QTC,5FSkCmanozmZGNcVhG81ySwT1Wjswrb41vCXnVViLyXu,dr_crypto_calls,4,3,2423,1235,19742,,,,skip: top traders already selling,,,,no,no,,no
+ev_1ab39c70956b9244,2026-12-23T00:02:57Z,2026-12-23T00:05:20Z,CELL,FKUxGK767YK4HrVrdJb3VgpTwZ6QiZK6KA7E3koT7CC3,CheeseToast,2,2,581,0,0,,,,skip: no DEX Screener price yet,,,,no,no,,no
+ev_591fafed4f843e34,2026-12-23T00:03:09Z,2026-12-23T00:05:20Z,ZAT,EtpwAHUc72ekBrKnYb2hMNEKkAF5wUdNUtp16dZfn1pz,xfilesboy,13,6,15612,8245,26074,5.623e-05,17325,56151,skip: top traders already selling,,,,yes,yes,12,yes
+ev_a155ee308e143c16,2026-12-23T00:03:18Z,2026-12-23T00:05:20Z,ATTUNE,HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump,_WhiteRay_,4,3,745,400,5287,5.395e-06,0,5396,skip: top traders already selling,,,,no,no,,no
+ev_ab0d1840cae2c511,2026-12-23T00:03:41Z,2026-12-23T00:05:20Z,QTC,Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu,dr_crypto_calls,6,2,4152,2338,0,1.879e-05,9000,18799,skip: top traders already selling,,,,no,yes,2,yes
+ev_a47d706316afdb27,2026-12-23T00:03:20Z,2026-12-23T00:05:20Z,IMAGINE,EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump,,4,3,6856,40,220339,0.0002466,42075,233796,skip: under 1 FOMO traders,,,,yes,yes,187508,no
