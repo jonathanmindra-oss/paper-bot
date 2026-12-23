@@ -12610,3 +12610,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T08:05:53Z,2026-12-23T08:05:42Z,Blood,XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump,jup_trend,6.541e+04,,13546,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T08:25:40Z,2026-12-23T08:25:29Z,DI,84eU2EZBkodVTSxB2Tz4fNhyqXXj7VCfYxA7pn8bpump,jup_trend,9.114,,50784,yes,,,skip,already graduated
 2026-12-23T08:25:40Z,2026-12-23T08:25:29Z,Treeman,E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump,jup_trend,21.18,,32640,yes,,,skip,already graduated
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,BLOOD,CN2zT9NFHnDwBE7h9Qrz3WB4bjrxzm4anQrGxGmHpump,soltracker,20.62,73.28,7691,no,,,skip,coin is 21 min old
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,anthrobbing,8wkjeKJ7LDY8yqhhTz2isNHKDKwmKGGLpAPc8AS6pump,soltracker,1.029,54.85,4549,no,,,skip,bonding curve only 54.85%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,Buck,C9gQmLaXJmmz56DXufKWMrgfn1Xkx7RATVDd3W5YJ5x3,soltracker,2.262,50.02,9630,no,,,skip,bonding curve only 50.02%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,MERS,FuAjrNqh86xMGQVXSd8ub8kt5JLb9JoP7VsrFtKvpump,soltracker,899,47.71,3950,no,,,skip,bonding curve only 47.71%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,DONUT,BPZwoyAXAuJZaqbtdn7Xu2wQ2XPzEWKrwPdx6yfggskC,soltracker,89.27,45.31,3758,no,,,skip,bonding curve only 45.31%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,ZINC,DoLSCMDy5PWPiaGVj844pbciTZWLH7Z33rNVo298pump,soltracker,84.7,44.77,6960,no,,,skip,bonding curve only 44.77%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,DEXP,9Jsh2evXP9T15XTj6PcbUddgpj9zqYhMFuzGqwoepump,soltracker,576.2,43.4,3588,no,,,skip,bonding curve only 43.4%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,INSECT,2bxTGJuLYo86W3AwzpTbNTNEAriBjoqj1oKavqwApump,soltracker,956.2,42.17,3445,no,,,skip,bonding curve only 42.17%
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,202⁶₇,813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump,soltracker,18.09,86.13,12880,no,1.287e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,Anthropic,jhCwaa9XW5bfszmjtW9k7aZK7awyJnqawkcR1CGpump,soltracker,4.539,81.32,10380,no,1.038e-05,0,skip,"market cap $10,380 outside range"
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,zChat,BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump,soltracker,4.122,75.4,8431,no,8.431e-06,0,skip,"market cap $8,431 outside range"
+2026-12-23T08:35:35Z,2026-12-23T08:35:26Z,Twitch,82YqJLMbtZ5WwwYVWt7bf4X6HizLmMs2RXj9oULYpump,soltracker,1.306,74.18,7966,no,7.965e-06,0,skip,"market cap $7,966 outside range"
