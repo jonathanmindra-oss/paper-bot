@@ -12585,3 +12585,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T06:50:44Z,2026-12-23T06:50:32Z,Monke,3CTgzeL3tDXLCwp4sLw73KZrhcKFvDaTPcorgp4jpump,soltracker,2.313,79.19,10790,no,1.079e-05,0,skip,"market cap $10,790 outside range"
 2026-12-23T06:50:44Z,2026-12-23T06:50:32Z,페페,3SwYyMFwziR5Pd6koPrpqDCvDxZhyzfEk5bstwP9pump,soltracker,3.113,77.06,8488,no,8.487e-06,0,skip,"market cap $8,488 outside range"
 2026-12-23T07:10:38Z,2026-12-23T07:10:27Z,Tempura,9VGwRQumG4ZSKv2vtk7swSEFBd1Y1Z2asGLxKrxdg8KV,jup_trend,2.473e+04,,18060,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T07:15:38Z,2026-12-23T07:15:28Z,⏹️,8g5DXfj3Y33S3pszsujEjg187MpPZjv4AYKd6qhWpump,jup_trend,9.456,,37280,yes,,,skip,already graduated
