@@ -13052,3 +13052,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T22:55:39Z,2026-12-23T22:55:24Z,QCHAIN,FEMiSfLk6gTSS6UYxDapf3G1hB4q2VdFK8jn3NAgpump,soltracker,7.632,72.81,6907,no,6.907e-06,0,skip,"market cap $6,907 outside range"
 2026-12-23T23:00:39Z,2026-12-23T23:00:31Z,Elijah,9FEXSdBiwgkXu3j9GAd489pGaPSMdpijp1gqvPmUpump,jup_trend,2.835,,17039,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T23:05:39Z,2026-12-23T23:05:31Z,Avon,GDTo46nFeJg1vRPRLVBbsMThQeWygPihQrN7Avfapump,jup_trend,1.169e+04,,6916,yes,,,skip,already graduated
+2026-12-23T23:10:40Z,2026-12-23T23:10:27Z,ZAT,3YPwFijf4VqZyCV3endmvDwaDgfztZd1N1XT4LvfLoat,jup_trend,4.996,,24607,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-23T23:10:40Z,2026-12-23T23:10:27Z,BuyBack,97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump,jup_trend,9.029,,31804,yes,,,skip,already graduated
+2026-12-23T23:10:40Z,2026-12-23T23:10:27Z,bobbles,6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump,jup_trend,6.629,,18650,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
