@@ -12997,3 +12997,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T21:30:54Z,2026-12-23T21:30:47Z,MemesAI,39qibQxVzemuZTEvjSB7NePhw9WyyHdQCqP8xmBMpump,jup_trend,1.153e+06,,63795,yes,,,skip,already graduated
 2026-12-23T21:35:52Z,2026-12-23T21:35:39Z,CEPHAL,4gvFq4RLkLDCbbh3JT5P4YdQidQs2eszPzvj87tmpump,jup_trend,13.6,,15577,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-23T21:45:37Z,2026-12-23T21:45:29Z,UNZIP,3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump,jup_trend,13.83,,50762,yes,,,skip,already graduated
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,Taylor,Ag6cXJq64AYHSWEdvpD2K6fBe8GQz8PyqK4dys1gZAF7,soltracker,44.8,96.29,19724,no,,,skip,coin is 45 min old
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,PumpStore,5CiKxnQfPSQPbua3Aaz6TXE2NaJKR53cwipvcsiPpump,soltracker,28.02,76.24,8429,no,,,skip,coin is 28 min old
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,Farmer,7XjhFAht56zToUa24TtS6hSBtt4gu9aP1CxQtuhsvk9Y,soltracker,1.633,71.65,6499,no,,,skip,bonding curve only 71.65%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,ROADMAP,3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump,soltracker,1.333,66.87,6996,no,,,skip,bonding curve only 66.87%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,AI,84dRH3QoZKQ1dMWY5bV3Ewuw5zaBfTfzHXccsG1Lpump,soltracker,1.4,63.63,6004,no,,,skip,bonding curve only 63.63%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,babynet,CrYJM3P4ta48ShnXqGk6vAkoXBCVQw4E1Xuvzp5Tpump,soltracker,57.95,51.04,4404,no,,,skip,bonding curve only 51.04%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,ALIGN,HHDy5abesYs3oHazXHsdmHBYvmvFH6xontUEjPUtpump,soltracker,28.27,49.48,4054,no,,,skip,bonding curve only 49.48%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,BAGHOLDER,D5nVDVWtCEVUm2so6mFuQ9fTqEDLcJwxvZUJFkXETKSY,soltracker,10.8,48.21,3980,no,,,skip,bonding curve only 48.21%
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,Farmer,4G74bu2c6CWQfWtLGm6GW6kV2r4qu6tETWQoCnfcpump,soltracker,4.409,97.43,16965,no,1.696e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,Sigil,CTjF8EEmjxmd9wRHJZXa8uNxEuftVzTDMRt5i2DnEJV5,soltracker,2.692,76.65,6934,no,6.933e-06,0,skip,"market cap $6,934 outside range"
+2026-12-23T21:50:36Z,2026-12-23T21:50:26Z,LCATS,3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH,soltracker,1.342,75.76,7802,no,7.802e-06,0,skip,"market cap $7,802 outside range"
