@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 12:10 UTC. Fake money only.
+Updated 2026-12-23 12:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-23 12:10 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17453 FOMO alerts logged, 329 bought; 6856 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17454 FOMO alerts logged, 329 bought; 6857 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,12 +69,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6856 | -16% | -27% | +230% | -57% | -38% | -76% |
+| skip: under … FOMO traders | 6857 | -16% | -27% | +230% | -57% | -38% | -76% |
 | skip: only … top traders still holding | 5038 | -39% | -60% | -51% | -78% | -54% | -86% |
 | skip: top traders already selling | 5033 | -17% | -40% | -37% | -67% | +710% | -81% |
 | skip: coin is … min old | 3205 | -4% | -8% | -12% | -23% | -24% | -47% |
 | skip: market cap $… outside range | 1471 | -5% | -2% | +320% | -8% | +337% | -24% |
-| skip: liquidity only $… | 920 | -43% | -100% | -58% | -100% | -31% | -100% |
+| skip: liquidity only $… | 921 | -43% | -100% | -58% | -100% | -31% | -100% |
 | skip: no DEX Screener price yet | 648 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 576 | -20% | -7% | -22% | -15% | -31% | -40% |
 | skip: already holding it | 134 | -1% | -31% | -27% | -65% | -3% | -86% |
