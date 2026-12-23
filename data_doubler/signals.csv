@@ -12547,3 +12547,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T04:30:40Z,2026-12-23T04:30:32Z,EVERETT,3FHuors9symJcJVCdEbqvBg8JAmRjLCh3Keg4J1spump,soltracker,9.106,83.1,9684,no,9.683e-06,0,skip,"market cap $9,684 outside range"
 2026-12-23T04:30:40Z,2026-12-23T04:30:32Z,DCAT,3Q9UQe3euuUQmSrK6wLyM3SCcK1PtstvkAosvAu3zw5s,soltracker,14.97,78.83,4027,no,4.026e-06,0,skip,"market cap $4,027 outside range"
 2026-12-23T05:00:37Z,2026-12-23T05:00:31Z,19,6UmWzmUy1RFa4eRGqpCL9Rat7oY4xXNV5Lt6pa84pump,jup_trend,7.523e+05,,46449,yes,,,skip,already graduated
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,FFI,FdDkJEcb8Fzbq2Q9ntPW7WsWGP5Rm6JibBEn4uLxpump,soltracker,22.53,67.71,6587,no,,,skip,bonding curve only 67.71%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,SPAWN,2VH7Ux2LZaUDNb4HVbxhjeHSVvDNxrrb8ks4jXhDpump,soltracker,32.81,67.22,6462,no,,,skip,bonding curve only 67.22%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,cncallah,DVVecDSdzUo5yuCCoqre47QpwMSZ52QN2jgkJB5xpump,soltracker,33.94,60.03,5264,no,,,skip,bonding curve only 60.03%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,ZECG,DS2Be8TgSve2TXqCpajoxnZ6s55BXAoAcsv5fW58pump,soltracker,13.39,44.8,6820,no,,,skip,bonding curve only 44.8%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,BLOOD,FQdvTLrURYZ6LvNpb4Dumde7PbbLS8ZwvUUTy9Ahpump,soltracker,28.79,41.46,3425,no,,,skip,bonding curve only 41.46%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,toly,4qFkgAPsWx2hWJJTd2W1iQ7UPpwoxn48cmNnSv49pump,soltracker,23.59,40.88,3401,no,,,skip,bonding curve only 40.88%
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,Bull,kzuQ653pSKWB8UmQehrzWJnABX5HQbJCCyLhv4cpump,jup_trend+soltracker,11.39,91.05,16326,no,1.632e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-23T05:05:32Z,2026-12-23T05:05:24Z,FOOD,EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump,soltracker,3.039,90.33,16383,no,1.638e-05,0,skip,bet $0.08 is under the $2 minimum buy
