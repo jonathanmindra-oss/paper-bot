@@ -12707,3 +12707,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T12:30:53Z,2026-12-23T12:30:40Z,SANTA FORCE,5EXEFTXkmvFceqDHP5t1N1xnMdhGvvjztsaRVRMHpump,soltracker,32.23,41.63,3452,no,,,skip,bonding curve only 41.63%
 2026-12-23T12:30:53Z,2026-12-23T12:30:40Z,Cachou,4r3qheFm2CU71gMbtZjSH9wtuBiErhnAVdBF6HgeADRB,soltracker,4.448,83.64,10047,no,1.004e-05,0,skip,"market cap $10,047 outside range"
 2026-12-23T12:30:53Z,2026-12-23T12:30:40Z,ADM,Bs9YbyyVMhH413UxaivPvTof3me9GwhutgEKCKecpump,soltracker,9.314,76.73,7550,no,7.549e-06,0,skip,"market cap $7,550 outside range"
+2026-12-23T12:45:35Z,2026-12-23T12:45:25Z,Cachou,4U46LFdxRo5oH45UF53GCzcaPh4qsaVuxGjfWZBgpump,jup_trend,16.44,,16123,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)

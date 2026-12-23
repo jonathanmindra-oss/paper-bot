@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 12:40 UTC. Fake money only.
+Updated 2026-12-23 12:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,12 +27,12 @@ Updated 2026-12-23 12:40 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17462 FOMO alerts logged, 329 bought; 6860 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17462 FOMO alerts logged, 329 bought; 6864 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 15849 | -20% | -28% | 26% | +3% | -21% |
-| 6 hours | 15691 | -3% | -53% | 19% | -17% | -3% |
+| 1 hour | 15850 | -20% | -28% | 26% | +3% | -21% |
+| 6 hours | 15694 | -3% | -53% | 19% | -17% | -3% |
 | 24 hours | 14602 | +210% | -72% | 15% | -16% | +215% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,13 +41,13 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 6243 | -11% | -18% | 29% |
+| 1 hour | Trending | 6244 | -11% | -18% | 29% |
 | 1 hour | Not trending | 9583 | -27% | -39% | 24% |
-| 1 hour | Graduated | 12420 | -10% | -16% | 30% |
+| 1 hour | Graduated | 12421 | -10% | -16% | 30% |
 | 1 hour | Still bonding | 3425 | -58% | -100% | 10% |
-| 6 hours | Trending | 6183 | -27% | -42% | 20% |
-| 6 hours | Not trending | 9485 | +13% | -61% | 18% |
-| 6 hours | Graduated | 12301 | +14% | -38% | 22% |
+| 6 hours | Trending | 6184 | -27% | -42% | 20% |
+| 6 hours | Not trending | 9487 | +13% | -61% | 18% |
+| 6 hours | Graduated | 12304 | +14% | -39% | 22% |
 | 6 hours | Still bonding | 3386 | -67% | -100% | 8% |
 | 24 hours | Trending | 5670 | -28% | -64% | 17% |
 | 24 hours | Not trending | 8909 | +361% | -77% | 13% |
@@ -58,10 +58,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 5112 | -11% | -18% | 30% |
+| 1 hour | Copycat | 5113 | -11% | -18% | 30% |
 | 1 hour | Not copycat | 10737 | -25% | -34% | 24% |
 | 6 hours | Copycat | 5076 | -25% | -42% | 22% |
-| 6 hours | Not copycat | 10615 | +7% | -60% | 18% |
+| 6 hours | Not copycat | 10618 | +7% | -60% | 18% |
 | 24 hours | Copycat | 4704 | -34% | -68% | 12% |
 | 24 hours | Not copycat | 9898 | +325% | -75% | 16% |
 
@@ -69,7 +69,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6860 | -16% | -27% | +229% | -57% | -37% | -76% |
+| skip: under … FOMO traders | 6864 | -16% | -27% | +229% | -57% | -37% | -76% |
 | skip: only … top traders still holding | 5039 | -39% | -59% | -51% | -78% | -54% | -86% |
 | skip: top traders already selling | 5034 | -17% | -40% | -37% | -67% | +709% | -81% |
 | skip: coin is … min old | 3208 | -4% | -8% | -12% | -23% | -24% | -47% |
@@ -80,7 +80,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | skip: already holding it | 134 | -1% | -31% | -27% | -65% | -3% | -86% |
 | skip: bought it recently | 32 | -3% | -30% | -39% | -52% | -45% | -76% |
 | skip: already up …% since the alert | 30 | -16% | -37% | -68% | -75% | -84% | -92% |
-| skip: bet $… is under the $… minimum buy | 21 | -32% | -40% | -50% | -71% | - | - |
+| skip: bet $… is under the $… minimum buy | 21 | -32% | -40% | -52% | -76% | - | - |
 | skip: big-name copycat (…) | 10 | -50% | -69% | -91% | -92% | -87% | -95% |
 | skip: coin launch time unknown | 6 | -40% | -39% | -48% | -49% | -58% | -62% |
 
