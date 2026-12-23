@@ -1,10 +1,10 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-23 10:40 UTC. Fake money only.
+Updated 2026-12-23 10:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $3.38 (-96.6%) = cash $1.80 + open coins $1.58 (started $100.00)
+- Account value: $3.37 (-96.6%) = cash $1.80 + open coins $1.57 (started $100.00)
 - Closed trades: 328 | wins 83 | open 1
 - Profit: -$96.20 | average win +$3.83 | average loss -$1.69
 - Profit without the single best trade: -$108.84
@@ -27,7 +27,7 @@ Updated 2026-12-23 10:40 UTC. Fake money only.
 | 12-22 22:45 | Anikura | -$0.90 | stop loss (-44%) |
 | 12-22 23:30 | LUG | -$0.98 | stop loss (-48%) |
 
-**Alert scorecard** (17418 FOMO alerts logged, 329 bought; 6839 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (17420 FOMO alerts logged, 329 bought; 6842 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -69,10 +69,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6839 | -16% | -27% | +230% | -57% | -38% | -76% |
-| skip: only … top traders still holding | 5028 | -39% | -59% | -52% | -78% | -54% | -86% |
+| skip: under … FOMO traders | 6842 | -16% | -27% | +230% | -57% | -38% | -76% |
+| skip: only … top traders still holding | 5029 | -39% | -59% | -52% | -78% | -54% | -86% |
 | skip: top traders already selling | 5027 | -17% | -40% | -36% | -67% | +712% | -81% |
-| skip: coin is … min old | 3193 | -4% | -8% | -12% | -23% | -24% | -47% |
+| skip: coin is … min old | 3194 | -4% | -8% | -12% | -23% | -24% | -47% |
 | skip: market cap $… outside range | 1471 | -5% | -2% | +320% | -8% | +338% | -24% |
 | skip: liquidity only $… | 920 | -43% | -100% | -58% | -100% | -31% | -100% |
 | skip: no DEX Screener price yet | 644 | - | - | - | - | - | - |
