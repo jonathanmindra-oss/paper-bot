@@ -12546,3 +12546,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T04:30:40Z,2026-12-23T04:30:32Z,BUDDY,GYydpqieGsWoEWXuQFUizEqZJRSYQz5roVVSbuE6pump,soltracker,2.157,40.94,1909,no,,,skip,bonding curve only 40.94%
 2026-12-23T04:30:40Z,2026-12-23T04:30:32Z,EVERETT,3FHuors9symJcJVCdEbqvBg8JAmRjLCh3Keg4J1spump,soltracker,9.106,83.1,9684,no,9.683e-06,0,skip,"market cap $9,684 outside range"
 2026-12-23T04:30:40Z,2026-12-23T04:30:32Z,DCAT,3Q9UQe3euuUQmSrK6wLyM3SCcK1PtstvkAosvAu3zw5s,soltracker,14.97,78.83,4027,no,4.026e-06,0,skip,"market cap $4,027 outside range"
+2026-12-23T05:00:37Z,2026-12-23T05:00:31Z,19,6UmWzmUy1RFa4eRGqpCL9Rat7oY4xXNV5Lt6pa84pump,jup_trend,7.523e+05,,46449,yes,,,skip,already graduated
