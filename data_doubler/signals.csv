@@ -12473,3 +12473,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-23T02:00:45Z,2026-12-23T02:00:32Z,SOLG,GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump,jup_trend,7.328,,46868,yes,,,skip,already graduated
 2026-12-23T02:00:45Z,2026-12-23T02:00:32Z,ZECTARDIO,3ERKoiBvBXNtggXPcXWNVzqbzER2KT4MkK4qkBbHpump,jup_trend,6.227e+05,,23194,yes,,,skip,already graduated
 2026-12-23T02:00:45Z,2026-12-23T02:00:32Z,AURA,AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe,jup_trend,6.168e+04,,96405,yes,,,skip,already graduated
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,ZUG,DF2m5NvZpL514jLuegQDYYcqxUN9qNx72vt8cPk5pump,soltracker,193.1,73.73,8397,no,,,skip,coin is 193 min old
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,Clint,CcACEMvMcW9aGwXKMoyqPgQALzorsx3swLu1m1Mrpump,soltracker,6.004,71.14,6305,no,,,skip,bonding curve only 71.14%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,BORO,CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump,soltracker,0.9043,68.52,6927,no,,,skip,bonding curve only 68.52%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,EASTWOOD,iKt6WkbQLXNjSSAokDVCpTGYsgM6qJBBic3qJB7pump,soltracker,6.321,55.31,4504,no,,,skip,bonding curve only 55.31%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,zc1,6FSoC7ZGEsTXtoqqDWfV5c6Ea3mVFrWsTjPTAGTppump,soltracker,2.004,53.1,4423,no,,,skip,bonding curve only 53.1%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,Mbapigeon,6vx1GmKBbkb8YJFp1khoomF5U2qPMai83nPxHvfwpump,soltracker,262.7,52.9,4388,no,,,skip,bonding curve only 52.9%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,ONBOARDMAS,AJKKt2mQn522YGsnehHBCW5obrUD8PNrf1ax4awgpump,soltracker,9.754,49.87,4348,no,,,skip,bonding curve only 49.87%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,mega,AH5pc9zaQmehgWrSi8UA9kHmWmQQuKZsngH7pZHDpump,soltracker,13.85,41.48,1750,no,,,skip,bonding curve only 41.48%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,STRATO,5ybXUjxXe5uStbm869jBFykPXts93gBrC44Vx9gxpump,soltracker,0.821,40.98,1662,no,,,skip,bonding curve only 40.98%
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,DarkZec,K7dcSQttvTixEzay3hWkXPCcj251jAE3KneTnj5pump,soltracker,7.403,73.51,8477,no,8.477e-06,0,skip,"market cap $8,477 outside range"
+2026-12-23T02:20:40Z,2026-12-23T02:20:27Z,ZECVIRUS,7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump,soltracker,3.103,73.09,8763,no,8.763e-06,0,skip,"market cap $8,763 outside range"
