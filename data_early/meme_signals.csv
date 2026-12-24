@@ -25490,3 +25490,6 @@ ev_f5ef5062f2ae14aa,2026-12-24T09:31:51Z,2026-12-24T09:35:20Z,$T800,3M4EPrHdBxxR
 ev_2f5f41f40dcf632a,2026-12-24T09:32:08Z,2026-12-24T09:35:20Z,Monkey,56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump,Eefsm,2,2,657,16,169562,0.0001651,30112,164983,skip: coin is 2523 min old,,,,yes,yes,2519,no
 ev_13fe6c152d877976,2026-12-24T09:33:00Z,2026-12-24T09:35:20Z,zMiner,AHhyzmoTUnjjfewJxJtbfxLHHNhzKPhLaZ24TJBFpump,playboisniper,2,2,1967,980,13553,1.355e-05,0,13553,skip: liquidity only $0,,,,no,no,,no
 ev_344d9cfcb62fc983,2026-12-24T09:35:40Z,2026-12-24T09:40:37Z,NICHOLAS,Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump,,3,3,1362,420,21046,2.172e-05,8577,21698,skip: under 1 FOMO traders,,,,no,yes,-4,no
+ev_b4cc6df154fa6e7e,2026-12-24T09:42:13Z,2026-12-24T09:45:22Z,SPC,6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH,Aurelius godwilling,2,1,3825,1321,130767,0.0001242,30473,124232,skip: only 1 top traders still holding,,,,yes,yes,892,no
+ev_349551bef435b468,2026-12-24T09:44:56Z,2026-12-24T09:45:22Z,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,Aurelius Abemoney alterig,2,0,10846,11046,146589,7.65e-05,23615,75940,skip: only 0 top traders still holding,,,,yes,yes,39,no
+ev_ddb957d6dfcba1d1,2026-12-24T09:41:58Z,2026-12-24T09:45:22Z,SANTA,3JHrZ3jacqEnqHk5joNAdHo5fqz87dkAgjwPfF8ipump,,2,2,99,0,40127,4.451e-05,18435,44433,skip: under 1 FOMO traders,,,,no,yes,7623,yes
