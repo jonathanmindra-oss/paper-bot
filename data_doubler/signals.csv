@@ -13643,3 +13643,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T21:10:39Z,2026-12-24T21:10:26Z,SKYNETMAS,AWj4EBkAhtNjqrMcJewmUNuXjqMTbbRZSggzoxD3pump,jup_trend,5.159,,19894,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-24T21:10:39Z,2026-12-24T21:10:26Z,PAPER,3gfnL7empYxRm8G9R8cGttB3GPKecECMCU1caXAupump,jup_trend,10.23,,17228,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-24T21:15:35Z,2026-12-24T21:15:24Z,Christmas,Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump,jup_trend,5.719,,13854,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Jenna,2tWYrydG3vuA8SMLgxibdSTtxHRLgN7sJ2ygkGYJpump,soltracker,761.9,92.87,13501,no,,,skip,coin is 762 min old
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,1M XMAS,HBYMi3RGKkG7K6FbWZVcMG7vVQbAQHVhAErGnQZspump,soltracker,34.77,90.7,15488,no,,,skip,coin is 35 min old
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Staking,8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump,soltracker,35.06,81.38,10329,no,,,skip,coin is 35 min old
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,BRFK,G3G9ZEokeuFd6gmhMuBogixTyiGsiToSgbQUGbNRpump,soltracker,36.29,73.35,8318,no,,,skip,coin is 36 min old
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Punk,2yJRr1RYiuv9gSwCq5J5u4gEHXpz88QCQs2Eu66Lpump,soltracker,9.327,66.72,6357,no,,,skip,bonding curve only 66.72%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,T800,4GLgrxNEjgi77jwZWLuBx3pgpCfFWu86ozKx1o2apump,soltracker,8.977,65.9,3972,no,,,skip,bonding curve only 65.9%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,CLAWS,9NkfGdHJv9gPVC7D8fv8tbyapsuzsyAixHykNNqppump,soltracker,1.76,64.49,6645,no,,,skip,bonding curve only 64.49%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,blesshim,AbK4Vnmsf9u84nWBsVMdbfaDUP1cT8nYMj4XKoRopump,soltracker,52.01,55.53,4940,no,,,skip,bonding curve only 55.53%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,ORDOK,44oatpvuTBcF5PPmXYEQdjQPMwqKKa9CGpwr95LWpump,soltracker,4.577,52.41,4138,no,,,skip,bonding curve only 52.41%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,ORDOK,6qNvrQynXESroGT2nSCCvDkFjSpyFPSVAZJMz2uipump,soltracker,1.677,48.4,5181,no,,,skip,bonding curve only 48.4%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,TECH,DwSsXp4ua2g8nGTtqurQeuTNTJYe8HTS1fpTUvogpump,soltracker,26.61,45.33,3822,no,,,skip,bonding curve only 45.33%
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Cheesemas,EJxDuzqzy4AGLi8RgFRYh7PcWu7yDC4hRyhLr8tKZMgK,soltracker,7.865,96.41,20410,no,2.04e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,log(x)ball,D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump,soltracker,1.932,81.98,10637,no,1.063e-05,0,skip,"market cap $10,637 outside range"
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Fuck,2mXwck4uPE7zYSSJ9D92x5zxt7S9EKeYpRVw4nbM5xBn,soltracker,10.23,81.8,10834,no,1.083e-05,0,skip,"market cap $10,834 outside range"
+2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,페페,3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump,soltracker,14.75,72.56,8147,no,8.147e-06,0,skip,"market cap $8,147 outside range"
