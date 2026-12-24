@@ -13689,3 +13689,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,Christmas,8abkE18aE7mFnWgng9tsvz5FBvFV9fK7enLb3yqppump,soltracker,2.29,95.08,19721,no,1.972e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,EIM1,8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump,soltracker,6.991,84.68,27541,no,,,skip,no DEX Screener price yet
 2026-12-24T22:40:36Z,2026-12-24T22:40:28Z,JellyJelly,HVZdZiBNWHwU7Are97xBxHjeFgJKHx6j7CiBA7Rcpump,jup_trend,3.138,,16114,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T22:45:32Z,2026-12-24T22:45:24Z,JellyJelly,99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR,jup_trend,3.294,,75719,yes,,,skip,already graduated
