@@ -13520,3 +13520,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T17:20:38Z,2026-12-24T17:20:25Z,Alilo,4tbTBcZ8SW2SdhhSjK2L7tL6MkdpWXLTjp8f6HC5pump,soltracker,18.15,79.66,12054,no,1.205e-05,0,skip,"market cap $12,054 outside range"
 2026-12-24T17:20:38Z,2026-12-24T17:20:25Z,TRENCHRING,AQA1Q28XiNvhGZZtkJr41A9wgY91cQPQ8j39raXCpump,soltracker,4.499,74.96,9805,no,9.805e-06,0,skip,"market cap $9,805 outside range"
 2026-12-24T17:35:35Z,2026-12-24T17:35:24Z,Elonmas,vZynVWrQh48QvRSaCKNt3UuMfXWGpQR5REE7LmLpump,jup_trend,7.268,,40796,yes,,,skip,already graduated
+2026-12-24T17:45:33Z,2026-12-24T17:45:23Z,Yobu,4RF2k3ay9KzmUCZ332g3W3kttByYzLHR81eJTQYSpump,jup_trend,5.919,,35442,yes,,,skip,already graduated
