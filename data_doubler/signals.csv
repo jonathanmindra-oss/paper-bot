@@ -13416,3 +13416,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,OPENAI,3yUrZ4Dbc9khoT2uqMJbud5o4nfxv1rasH2BSHmHpump,soltracker,1.406,40.05,1765,no,,,skip,bonding curve only 40.05%
 2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,BIT,569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit,jup_trend,45.82,,85709,yes,,,skip,already graduated
 2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,ZEAL,B7k17iepxqKKAwNTUrW51LLUqF6uLkz7Sj1f1eUBSTNK,jup_trend,18.19,,42012,yes,,,skip,already graduated
+2026-12-24T14:10:38Z,2026-12-24T14:10:27Z,P27,dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump,jup_trend,4860,,50034300,yes,,,skip,already graduated
