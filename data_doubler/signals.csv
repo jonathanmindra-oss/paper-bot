@@ -13658,3 +13658,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,log(x)ball,D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump,soltracker,1.932,81.98,10637,no,1.063e-05,0,skip,"market cap $10,637 outside range"
 2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,Fuck,2mXwck4uPE7zYSSJ9D92x5zxt7S9EKeYpRVw4nbM5xBn,soltracker,10.23,81.8,10834,no,1.083e-05,0,skip,"market cap $10,834 outside range"
 2026-12-24T21:30:43Z,2026-12-24T21:30:30Z,페페,3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump,soltracker,14.75,72.56,8147,no,8.147e-06,0,skip,"market cap $8,147 outside range"
+2026-12-24T21:45:33Z,2026-12-24T21:45:27Z,Desk,3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump,jup_trend,11.9,,53579,yes,,,skip,already graduated
+2026-12-24T21:45:33Z,2026-12-24T21:45:27Z,CI,GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump,jup_trend,9.073,,21027,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T21:45:33Z,2026-12-24T21:45:27Z,REVERIE,EGaDffs3h9HhDGAftGhJ1J36uEzA7CMcG7RL9jVa3Mud,jup_trend,5459,,26464,yes,,,skip,already graduated
