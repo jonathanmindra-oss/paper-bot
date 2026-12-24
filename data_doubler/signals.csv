@@ -13263,3 +13263,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T05:50:34Z,2026-12-24T05:50:25Z,RIZZMAS3,4vHpcQkio3BYhugh3WUTJyareeNgvAHqj3Mi8Pg5pump,soltracker,14.49,86.17,13954,no,1.395e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-24T05:50:34Z,2026-12-24T05:50:25Z,TOGI,E1WRBJb2svAYBY76Q2zGi4q5FbyL4b6eRYfLTwH8pump,soltracker,12.31,75.38,15630,no,,,skip,no DEX Screener price yet
 2026-12-24T05:50:34Z,2026-12-24T05:50:25Z,WW,QMtAjtobpWbWdStNCFzsaYanEVASKtdUYntzUpJpump,soltracker,9.386,72.93,6456,no,6.456e-06,0,skip,"market cap $6,456 outside range"
+2026-12-24T06:20:36Z,2026-12-24T06:20:27Z,LYNX,F1m5xQWRScy2EdeThEMmSoFHhsJ5bJPd7exqBjxbpump,soltracker,27.09,67.93,6600,no,,,skip,bonding curve only 67.93%
+2026-12-24T06:20:36Z,2026-12-24T06:20:27Z,CA,Du9AYi2ogoUP83ndGuzzCqNw4fSGT9NJ7KefzuwmGuv5,soltracker,11.08,45.55,3784,no,,,skip,bonding curve only 45.55%
+2026-12-24T06:20:36Z,2026-12-24T06:20:27Z,PUMPBOOK,B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book,soltracker,16.74,80.19,9876,no,9.875e-06,0,skip,"market cap $9,876 outside range"
