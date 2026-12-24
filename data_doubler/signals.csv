@@ -13674,3 +13674,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T22:00:44Z,2026-12-24T22:00:31Z,GOD IS GOOD,Cmb8BvfhqpAFF7FMbLa7zi2xLqzNLHVgNVYENNvGpump,soltracker,3.872,91.33,15960,no,1.596e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-24T22:00:44Z,2026-12-24T22:00:31Z,PENG,5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump,soltracker,16.87,90.45,15354,no,1.535e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-24T22:00:44Z,2026-12-24T22:00:31Z,GIFT,CqNzgqbXBU4MTujoaX34kdC6ogqUSLBxhj3TVRxRpump,soltracker,10.36,73.45,8223,no,8.223e-06,0,skip,"market cap $8,223 outside range"
+2026-12-24T22:05:38Z,2026-12-24T22:05:25Z,FACTORY,7536qC4LEs3W2GtSKbhVGNJSiRfuXJhKVthxsgfkpump,jup_trend,1.087e+05,,22297,yes,,,skip,already graduated
