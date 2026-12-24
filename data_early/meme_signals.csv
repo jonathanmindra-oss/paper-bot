@@ -25574,7 +25574,7 @@ ev_a7245b6764ca8ba7,2026-12-24T11:59:41Z,2026-12-24T12:00:32Z,Honke,3hTJn6zs7A3Q
 ev_0718cf0c6fa6b93f,2026-12-24T12:01:58Z,2026-12-24T12:05:23Z,Honke,3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump,grau66,6,3,896,402,25686,2.934e-05,10157,29346,skip: bet $0.10 is under the $2 minimum buy,8.299e-05,8.294e-06,,no,yes,2,yes
 ev_d47dda7a6552af43,2026-12-24T12:03:36Z,2026-12-24T12:05:23Z,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,playboisniper danthebear,3,3,3424,120,89777,9.477e-05,20056,94771,skip: coin is 222 min old,0.0001524,9.604e-05,,no,yes,220,no
 ev_7ef1092caaab8702,2026-12-24T12:07:20Z,2026-12-24T12:10:22Z,DAVINCI,EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH,playboisniper,3,2,5980,2043,0,,,,skip: no DEX Screener price yet,,,,no,yes,13,no
-ev_2ffd5fc23a0b4276,2026-12-24T12:06:47Z,2026-12-24T12:15:22Z,Honke,3hTJn6zs7A3QKyhnbfC5Fk4SYrvyuJ4i1BNfhMbKpump,dr_crypto_calls,6,0,2521,2225,3351,3.4e-06,0,3401,skip: only 0 top traders still holding,0,,,no,no,,yes
+ev_2ffd5fc23a0b4276,2026-12-24T12:06:47Z,2026-12-24T12:15:22Z,Honke,3hTJn6zs7A3QKyhnbfC5Fk4SYrvyuJ4i1BNfhMbKpump,dr_crypto_calls,6,0,2521,2225,3351,3.4e-06,0,3401,skip: only 0 top traders still holding,0,0,,no,no,,yes
 ev_f456610d7401b666,2026-12-24T12:10:51Z,2026-12-24T12:15:22Z,GPRO,CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump,SaiyanCryptoZ 0xSilver,2,2,5419,694,0,,,,skip: no DEX Screener price yet,,,,yes,yes,914,yes
 ev_4a76797bb84cd966,2026-12-24T12:13:04Z,2026-12-24T12:15:22Z,DAVINCI,EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH,playboisniper,4,3,7522,3106,0,,,,skip: no DEX Screener price yet,,,,no,yes,19,no
 ev_27265b3749f37d03,2026-12-24T12:14:00Z,2026-12-24T12:15:22Z,Honke,3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump,grau66,6,4,960,1362,58452,6.241e-05,15712,62415,skip: top traders already selling,0.0001458,9.62e-06,,yes,yes,14,yes
@@ -25757,7 +25757,7 @@ ev_93dce0f1be0773bc,2026-12-24T17:01:52Z,2026-12-24T17:10:22Z,KEKIUS,5bJb9LTTogD
 ev_22e9b1270a6ed143,2026-12-24T17:07:55Z,2026-12-24T17:10:22Z,KEKIUS,7HhwG3HU52RCz4RMf3LB5RKJxZhSCzUW4T8bfiJFYL3W,,6,6,3469,3440,36661,4.483e-05,13603,40578,skip: under 1 FOMO traders,1.458e-05,,,yes,yes,143621,yes
 ev_6f8abdada99c79a3,2026-12-24T17:10:59Z,2026-12-24T17:15:21Z,Ethchy,HcjxFgRTW6qZhUgsMinmSor84i62nFLkeX3swgLWpump,ANIMEGEMSS,2,2,2078,1357,12912,,,,skip: top traders already selling,,,,no,no,,no
 ev_61c8f51240aa100d,2026-12-24T17:11:32Z,2026-12-24T17:15:21Z,Ultron,rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13,grau66,6,4,5785,3623,29625,1.856e-05,9136,18564,skip: top traders already selling,0.0001862,,,yes,yes,13,yes
-ev_ac70f6708318ff68,2026-12-24T17:13:45Z,2026-12-24T17:15:21Z,Maximusk,AuJwr3535UZvHZpvD58nZaehEA44Cucnh4ieAtFjpump,0dds,2,2,3756,1625,10498,1.443e-05,0,14432,skip: liquidity only $0,,,,no,no,,no
+ev_ac70f6708318ff68,2026-12-24T17:13:45Z,2026-12-24T17:15:21Z,Maximusk,AuJwr3535UZvHZpvD58nZaehEA44Cucnh4ieAtFjpump,0dds,2,2,3756,1625,10498,1.443e-05,0,14432,skip: liquidity only $0,0,,,no,no,,no
 ev_8fd990a62e4f7c6e,2026-12-24T17:14:15Z,2026-12-24T17:15:21Z,BINGUS,GAo9ub9K5UpUcZ4aDPRRuHisTiGE7xmEqm4rGSzS4g8L,surgz,2,2,634,0,0,,,,skip: no DEX Screener price yet,,,,no,no,,no
 ev_840115fe021db18d,2026-12-24T17:09:50Z,2026-12-24T17:15:21Z,JESUS,5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump,,4,3,7351,3402,66224,8.052e-05,17814,80432,skip: under 1 FOMO traders,7.928e-05,,,yes,yes,26,no
 ev_f22d8fb679027feb,2026-12-24T17:13:11Z,2026-12-24T17:15:21Z,KEKIUS,7HhwG3HU52RCz4RMf3LB5RKJxZhSCzUW4T8bfiJFYL3W,,6,6,4000,5085,41913,4.855e-05,14313,43941,skip: under 1 FOMO traders,1.587e-05,,,yes,yes,143627,yes
@@ -25815,3 +25815,6 @@ ev_2dc0ef916fe9e1a5,2026-12-24T18:13:49Z,2026-12-24T18:20:21Z,Ultron,rvDRpebKGa5
 ev_da949b39257159e5,2026-12-24T18:15:19Z,2026-12-24T18:20:21Z,VAPOR,DjUNWtkd13X9WArBXYnS4qjpRw5hic95665ZWcKvpump,grau66,2,2,1934,1106,8175,9.03e-06,0,9031,skip: top traders already selling,,,,no,no,,no
 ev_416772debb0bf107,2026-12-24T18:20:32Z,2026-12-24T18:25:35Z,Ultron,rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13,tiptoes RZDxbt retardedgains,3,3,15430,3063,202357,0.0001998,30014,199820,skip: coin is 88 min old,,,,yes,yes,82,yes
 ev_6013418eaa52f59e,2026-12-24T18:21:21Z,2026-12-24T18:25:35Z,HYPE,98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g,RichardParker,2,1,618,48,46289448,68.45,35867,46289448,skip: only 1 top traders still holding,,,,no,yes,,no
+ev_9cfe2bb8e665f088,2026-12-24T18:27:53Z,2026-12-24T18:30:25Z,Maximusk,4i3YcSjwMwBeeJA7ezzWuU4S4TZbXWzpMvPbJyvZpump,1928,2,0,2559,1738,7772,7.772e-06,0,7772,skip: only 0 top traders still holding,,,,no,no,,yes
+ev_eea8b4e6b0a6bbed,2026-12-24T18:28:28Z,2026-12-24T18:30:25Z,VAPOR,DjUNWtkd13X9WArBXYnS4qjpRw5hic95665ZWcKvpump,grau66,2,2,1949,1106,16163,2.034e-05,0,20340,skip: top traders already selling,,,,no,yes,-2,no
+ev_810e96ce872a916d,2026-12-24T18:25:10Z,2026-12-24T18:30:25Z,Yobu,HSg428sinDGdp1LyEvDUdPypKEMCRWq6QG9LvRsRMkXS,,11,4,16318,10614,23484,2.413e-05,9311,24132,skip: under 1 FOMO traders,,,,no,yes,41,yes
