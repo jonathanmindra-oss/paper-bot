@@ -13519,3 +13519,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T17:20:38Z,2026-12-24T17:20:25Z,TRENCHWAR,BwmnDtmYes9HNJN6Zna4gjcxMah1WimSdY2sXFAHpump,soltracker,2.198,40.72,2891,no,,,skip,bonding curve only 40.72%
 2026-12-24T17:20:38Z,2026-12-24T17:20:25Z,Alilo,4tbTBcZ8SW2SdhhSjK2L7tL6MkdpWXLTjp8f6HC5pump,soltracker,18.15,79.66,12054,no,1.205e-05,0,skip,"market cap $12,054 outside range"
 2026-12-24T17:20:38Z,2026-12-24T17:20:25Z,TRENCHRING,AQA1Q28XiNvhGZZtkJr41A9wgY91cQPQ8j39raXCpump,soltracker,4.499,74.96,9805,no,9.805e-06,0,skip,"market cap $9,805 outside range"
+2026-12-24T17:35:35Z,2026-12-24T17:35:24Z,Elonmas,vZynVWrQh48QvRSaCKNt3UuMfXWGpQR5REE7LmLpump,jup_trend,7.268,,40796,yes,,,skip,already graduated
