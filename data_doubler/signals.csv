@@ -13676,3 +13676,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T22:00:44Z,2026-12-24T22:00:31Z,GIFT,CqNzgqbXBU4MTujoaX34kdC6ogqUSLBxhj3TVRxRpump,soltracker,10.36,73.45,8223,no,8.223e-06,0,skip,"market cap $8,223 outside range"
 2026-12-24T22:05:38Z,2026-12-24T22:05:25Z,FACTORY,7536qC4LEs3W2GtSKbhVGNJSiRfuXJhKVthxsgfkpump,jup_trend,1.087e+05,,22297,yes,,,skip,already graduated
 2026-12-24T22:30:39Z,2026-12-24T22:30:29Z,Butny,Cx3onEtJqfzfqbVG1mnveskpvA7uMWpq31hhZx2jpump,jup_trend,2.812e+05,,92757,yes,,,skip,already graduated
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,Gemini,BrU2XujMARUhGaDP267DaaC3fLpkgP7Tobt473VF7FF,soltracker,52.07,96.68,21764,no,,,skip,coin is 52 min old
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,SOLEVE,A4Rk8bJG2fDZE98HEVtTJZW7x9C4XhTxbqKMdeogpump,soltracker,17.24,71.31,7639,no,,,skip,bonding curve only 71.31%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,FIBONACCI,6vHYv8Cw2SVP9ssHE9CeDiZnywnvbWtPony1DocPpump,soltracker,3.991,70.08,8183,no,,,skip,bonding curve only 70.08%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,eˣmas,DaY2PgYn2kjTDNZziHy2eM8YGXnK6orcHXsPWqv2pump,soltracker,8.708,70.06,7665,no,,,skip,bonding curve only 70.06%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,HER0N,51HK23WQ2cw5yq8PQidjx9MsWy7LL47ZANBJjrewpump,soltracker,27.89,67.54,6702,no,,,skip,bonding curve only 67.54%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,cabals,Cg6gAbmMqTx7tXq4fMNFH5bw2JEcbQzTRVTWPz7Ypump,soltracker,22.75,59.18,5487,no,,,skip,bonding curve only 59.18%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,LifeOS,2qXBPnCJqx63gy4jEsf3Sa7Lamw15aAY2ScF4CW2pump,soltracker,19.87,57.75,3943,no,,,skip,bonding curve only 57.75%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,lock,92yA67aFQDiPqXbZGBcktVWx4WRDUwtQUtjGAj41pump,soltracker,1.408,56.45,5130,no,,,skip,bonding curve only 56.45%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,PEPEMAS,9G3ecXB95aAAHDvQMQ2KYYVyDQ6zfbZDWtGA575wxf8F,soltracker,0.8414,47.99,4103,no,,,skip,bonding curve only 47.99%
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,SANTA,A1RWA36h7L5Q7fnaqcBk365JgvPaYSSVNTrFdn9ipump,soltracker,16.31,95.74,20040,no,2.003e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,Christmas,8abkE18aE7mFnWgng9tsvz5FBvFV9fK7enLb3yqppump,soltracker,2.29,95.08,19721,no,1.972e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-24T22:35:38Z,2026-12-24T22:35:25Z,EIM1,8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump,soltracker,6.991,84.68,27541,no,,,skip,no DEX Screener price yet
