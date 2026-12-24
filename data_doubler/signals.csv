@@ -13281,3 +13281,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T06:50:41Z,2026-12-24T06:50:33Z,INMU,4FDtAagigMuFcPp36rbd9bzcYTJgQah2qLMYcYtfpump,jup_trend,4.923e+05,,15774,yes,,,skip,already graduated
 2026-12-24T06:50:41Z,2026-12-24T06:50:33Z,T&M,9GCQ45MLjFWA9cvhQrT7P1FRWoc8g6LEbNeDUVdPfVfp,jup_trend+soltracker,13.14,90.45,14412,no,1.441e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-24T07:15:29Z,2026-12-24T07:15:23Z,Christmas,3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump,jup_trend,11.92,,18084,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,ZECT,699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump,soltracker,24.5,89.89,30166,no,,,skip,coin is 24 min old
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,Larpmas,CtQN74nv4UHeYhjThEzauhU7SKAK4a6J8Hrsvxjpump,soltracker,1.934,64.54,6262,no,,,skip,bonding curve only 64.54%
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,TRUST,EPDCoHmuav72c6k3XRbdaNvmFz3xw9GFzdZKTFiEpump,soltracker,90.07,56.53,5955,no,,,skip,bonding curve only 56.53%
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,STRESSA,EhQ4YtVJqXrsZag8ptt6KGwhbC1SAcmesAY47EMUpump,soltracker,916.8,46.07,3815,no,,,skip,bonding curve only 46.07%
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,TOYS,2hEcefp9V6sKrFEY9NUtcFnBWDxNvzqcoVbwADP9pump,soltracker,9.351,43.74,3073,no,,,skip,bonding curve only 43.74%
+2026-12-24T07:25:38Z,2026-12-24T07:25:25Z,VOYAGER1A,CbQWnuAKDGuqbnTLSBZSbXawS5Rp7p2MjMAcCsBGpump,soltracker,804,42.49,3547,no,,,skip,bonding curve only 42.49%
