@@ -13164,3 +13164,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T02:05:31Z,2026-12-24T02:05:21Z,smileybones,AM7DT5fxXpaaeJDSfzjwH7CqT8jad9AcA39ti3qzpump,soltracker,46.71,40.67,3092,no,,,skip,bonding curve only 40.67%
 2026-12-24T02:05:31Z,2026-12-24T02:05:21Z,Takework,4VraAi7WDTUHpzigJbdA9Weroa4Ry9Ga8xsxZjjbpump,soltracker,17.96,40.66,3315,no,,,skip,bonding curve only 40.66%
 2026-12-24T02:05:31Z,2026-12-24T02:05:21Z,Eden,8ZwrkFHynKpKJqV4Te2oM9nvFS14KPWcgfYXwRV7pump,soltracker,4.483,87.38,15117,no,1.511e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-24T02:20:58Z,2026-12-24T02:20:45Z,JUNE,9Uq9V2KYoAuXCa2xuQkNesLNJNFJ3WoczxJvhEjjpump,jup_trend,3.124,,38661,yes,,,skip,already graduated
+2026-12-24T02:20:58Z,2026-12-24T02:20:45Z,JUNE,F3ada67PgcMUBLpzpemrkRSDtfeV6x7tyZV6pb6FmXht,jup_trend,3.591,,39838,yes,,,skip,already graduated
+2026-12-24T02:20:58Z,2026-12-24T02:20:45Z,PELICAN,AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq,jup_trend,36.84,,34905,yes,,,skip,already graduated
