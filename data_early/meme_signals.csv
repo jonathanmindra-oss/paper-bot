@@ -26058,3 +26058,5 @@ ev_a837cbbca78c02a2,2026-12-24T23:14:13Z,2026-12-24T23:15:24Z,EIM1,8weaJZTsf5FnH
 ev_205074aeafafe033,2026-12-24T23:16:08Z,2026-12-24T23:20:35Z,GATEAWAY,2TChDAa4jHhdW9WGZmn4ZSDcsfdpjAUGt9LTAjZpndwE,dr_crypto_calls,10,3,1769,852,12976,9.309e-06,0,9309,skip: liquidity only $0,,,,no,no,,no
 ev_9e4022e94252e303,2026-12-24T23:16:58Z,2026-12-24T23:20:35Z,JA,C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump,jotagezin fauni,9,2,26660,22765,116044,0.0001106,21975,110535,skip: top traders already selling,,,,yes,yes,34,yes
 ev_395ec4006f32c5ec,2026-12-24T23:17:45Z,2026-12-24T23:20:35Z,EIM1,8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump,fauni,6,3,11159,4761,30026,,,,skip: no DEX Screener price yet,,,,yes,yes,-0,no
+ev_ecdd18ffbb1576b1,2026-12-24T23:19:24Z,2026-12-24T23:25:19Z,JA,C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump,jotagezin fauni,9,2,30869,25426,123855,0.0001137,22448,113632,skip: top traders already selling,,,,yes,yes,37,yes
+ev_4b9355fb32013e4a,2026-12-24T23:23:42Z,2026-12-24T23:25:19Z,FACTORY,7536qC4LEs3W2GtSKbhVGNJSiRfuXJhKVthxsgfkpump,Hirambe,2,2,3678,1284,18562,1.948e-05,9270,18610,"skip: market cap $18,610 outside range",,,,no,yes,108717,no
