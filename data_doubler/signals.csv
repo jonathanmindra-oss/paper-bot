@@ -13135,3 +13135,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T01:00:46Z,2026-12-24T01:00:31Z,BALLSCOIN,9h7qPDG3xa6mLCSAmUP9quvYzF1q6iDgpWxDEjchpump,soltracker,3.732,76.27,7072,no,7.072e-06,0,skip,"market cap $7,072 outside range"
 2026-12-24T01:00:46Z,2026-12-24T01:00:31Z,BURNBALL,56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump,soltracker,1.632,75.75,8440,no,8.44e-06,0,skip,"market cap $8,440 outside range"
 2026-12-24T01:05:30Z,2026-12-24T01:05:22Z,67,2MH6MBeXKsTyzcssmgGuFfXYnt3uST8N92aqZvEcpump,jup_trend,3.33,,21475,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T01:20:39Z,2026-12-24T01:20:26Z,Antitype,Fzf2DLfGWMW4agByVhH7gjDhZAKHWdRoZ1bm9P6Kpump,jup_trend,5.633,,13159,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
