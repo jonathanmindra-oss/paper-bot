@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-24 04:40 UTC. Fake money only.
+Updated 2026-12-24 04:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-24 04:40 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (18085 FOMO alerts logged, 337 bought; 7242 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (18086 FOMO alerts logged, 337 bought; 7244 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,12 +65,12 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 7242 | -17% | -28% | +215% | -58% | -35% | -76% |
+| skip: under … FOMO traders | 7244 | -17% | -28% | +215% | -58% | -35% | -76% |
 | skip: top traders already selling | 5256 | -17% | -40% | -38% | -69% | +637% | -82% |
 | skip: only … top traders still holding | 5211 | -39% | -59% | -52% | -77% | -53% | -85% |
 | skip: coin is … min old | 3295 | -4% | -8% | -13% | -23% | -25% | -47% |
 | skip: market cap $… outside range | 1508 | -5% | -2% | +313% | -9% | +316% | -23% |
-| skip: liquidity only $… | 973 | -46% | -100% | -60% | -100% | -33% | -100% |
+| skip: liquidity only $… | 974 | -46% | -100% | -60% | -100% | -33% | -100% |
 | skip: no DEX Screener price yet | 676 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 592 | -20% | -7% | -23% | -16% | -31% | -40% |
 | skip: already holding it | 135 | -1% | -32% | -27% | -65% | -10% | -87% |
