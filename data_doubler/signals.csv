@@ -13605,3 +13605,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T19:55:37Z,2026-12-24T19:55:24Z,HUNCH,DLr6H3ZgeRFnRaiVVKeShq66vNNujnfrLoNv7P4MskoH,soltracker,17.87,80.44,10491,no,1.049e-05,0,skip,"market cap $10,491 outside range"
 2026-12-24T19:55:37Z,2026-12-24T19:55:24Z,f/R00m,5Ktsn52SLNB3Dh3xybT7CEJnNb47ZzrmFo1QNsytpump,soltracker,4.573,77.71,8636,no,8.636e-06,0,skip,"market cap $8,636 outside range"
 2026-12-24T19:55:37Z,2026-12-24T19:55:24Z,TETSUOMAS,8YFEoSYhN124fpwwmb6xFwj6gsve8FjL3F5Pj7ftpump,soltracker,9.361,75.32,9038,no,,,skip,no DEX Screener price yet
+2026-12-24T20:00:37Z,2026-12-24T20:00:31Z,MOBIUS,6Ge1JZT9bcVKmMNvCsVv4MrbFdT3TbXFwakvqve3pump,jup_trend,1.721,,12487,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
