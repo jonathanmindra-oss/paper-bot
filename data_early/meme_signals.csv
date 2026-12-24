@@ -25470,3 +25470,5 @@ ev_d951413f83990274,2026-12-24T08:56:22Z,2026-12-24T09:00:31Z,PARTY,5T9YnDW64hib
 ev_d0ef0a57b0abce01,2026-12-24T08:57:46Z,2026-12-24T09:00:31Z,KIN,47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump,fuhyu,4,2,3440,2527,15013,1.441e-05,0,14416,skip: top traders already selling,,,,yes,no,,no
 ev_aa0ba44fcf4e6046,2026-12-24T08:58:00Z,2026-12-24T09:00:31Z,STUMBLE,9X24WstTsMy537sc9VkWvBbJRhv5JojvCAoVraBapump,fuhyu troublemakersss1,2,1,1552,965,13331,1.215e-05,0,12158,skip: only 1 top traders still holding,,,,no,no,,yes
 ev_3cae0698b4d1ae73,2026-12-24T08:58:02Z,2026-12-24T09:00:31Z,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,Aurelius,8,5,21852,16445,83169,8.159e-05,18228,81593,skip: top traders already selling,,,,yes,yes,34,no
+ev_2799f9b7dfa0d40f,2026-12-24T09:04:20Z,2026-12-24T09:05:18Z,GOAT,6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump,Aurelius,10,4,22181,18536,81483,7.12e-05,16842,71207,skip: top traders already selling,,,,yes,yes,41,no
+ev_1492d34760be8db5,2026-12-24T09:04:26Z,2026-12-24T09:05:18Z,FoodCoin,23oiKePzWWaTyQbUCWGNoMfR4bQTfHtzeREAfqKKpump,,4,4,2735,1277,14830,2.372e-05,9080,23722,skip: under 1 FOMO traders,,,,no,yes,0,no
