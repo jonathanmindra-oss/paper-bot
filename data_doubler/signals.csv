@@ -13406,3 +13406,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-24T13:30:39Z,2026-12-24T13:30:29Z,STABLEHOUSE,GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump,jup_trend,12.42,,30241,yes,,,skip,already graduated
 2026-12-24T13:45:36Z,2026-12-24T13:45:26Z,Christ,AYNAVUrUywyGCfJNX5iwexBtsZLkFtWXgAUYpVFhpump,jup_trend,9.666,,56891,yes,,,skip,already graduated
 2026-12-24T13:50:52Z,2026-12-24T13:50:42Z,GPT,GHQoRZtZqffZ5xeH1tbBu9t4mayAPns4tQoQxVJHpump,jup_trend,20.23,,17097,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,MACHINE,FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump,soltracker,4.222,69.75,7001,no,,,skip,bonding curve only 69.75%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,MACHINE,Anef16mCh5gjuCAoPdmA2WTuSYjYhofR1t4XPoVHpump,soltracker,3.439,68.26,7277,no,,,skip,bonding curve only 68.26%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,Santa,7JmwNNDMsn4ffKmEtz7pSSHTJpPsxDzRW39SHZzXpump,soltracker,0.9388,63.9,7079,no,,,skip,bonding curve only 63.9%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,Clippy,G9Dhf1oF5N7vujXNxjTyZ6rptQJ6gccARGCUxTUEpump,soltracker,14.31,59.35,5396,no,,,skip,bonding curve only 59.35%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,ZIBI,b8pgWi6TUxfnncPdRUrpkYRPP6oGDUaGixuPUMtwsfa,soltracker,5.889,57.07,4221,no,,,skip,bonding curve only 57.07%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,ZASINO,ALTYRuyfVzKfZsnTMhNR1d9DQ38C2oefoUTZsxuLpump,soltracker,15.44,54.22,4515,no,,,skip,bonding curve only 54.22%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,HamPacino,AJKqXNKF7D5C5Hr7aM9mhhTefKu1ZhQvUwH19UeHQpuZ,soltracker,5.772,52.62,5274,no,,,skip,bonding curve only 52.62%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,OPENAI,3yUrZ4Dbc9khoT2uqMJbud5o4nfxv1rasH2BSHmHpump,soltracker,1.406,40.05,1765,no,,,skip,bonding curve only 40.05%
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,BIT,569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit,jup_trend,45.82,,85709,yes,,,skip,already graduated
+2026-12-24T14:00:47Z,2026-12-24T14:00:34Z,ZEAL,B7k17iepxqKKAwNTUrW51LLUqF6uLkz7Sj1f1eUBSTNK,jup_trend,18.19,,42012,yes,,,skip,already graduated
