@@ -25485,3 +25485,7 @@ ev_137b2c409d63dce9,2026-12-24T09:20:14Z,2026-12-24T09:25:19Z,GOAT,6bctRewKLjwwx
 ev_13be3752b1007c6e,2026-12-24T09:21:44Z,2026-12-24T09:25:19Z,Harvo,4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump,,2,2,297,235,25922,2.595e-05,9860,25922,skip: under 1 FOMO traders,,,,no,yes,882,yes
 ev_78ee29a53bf51252,2026-12-24T09:24:06Z,2026-12-24T09:25:19Z,RSI,JCxFhuty4sUFmESvBYZaxmxdZBh5ZaxUEA9K5uNQT4tr,,6,3,5289,3654,0,2.07e-05,9406,20702,skip: under 1 FOMO traders,,,,no,yes,-0,yes
 ev_ec6114c7b10831be,2026-12-24T09:28:06Z,2026-12-24T09:30:28Z,JYNX,23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump,Aurelius playboisniper,4,2,6346,3328,36597,3.489e-05,11523,34854,skip: top traders already selling,,,,yes,yes,554,no
+ev_c357890235f3b70c,2026-12-24T09:29:52Z,2026-12-24T09:35:20Z,BCAT,AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH,LingonBerry,2,2,282,0,1342532,0.001342,79233,1342532,skip: top traders only bought $282,,,,yes,yes,15146,yes
+ev_f5ef5062f2ae14aa,2026-12-24T09:31:51Z,2026-12-24T09:35:20Z,$T800,3M4EPrHdBxxRDCb8q2RTDQ3oDTi3QGi3iMgVxifqpump,aibaldking,2,1,329,7,54319,5.705e-05,15372,54319,skip: only 1 top traders still holding,,,,yes,yes,115772,no
+ev_2f5f41f40dcf632a,2026-12-24T09:32:08Z,2026-12-24T09:35:20Z,Monkey,56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump,Eefsm,2,2,657,16,169562,0.0001651,30112,164983,skip: coin is 2523 min old,,,,yes,yes,2519,no
+ev_13fe6c152d877976,2026-12-24T09:33:00Z,2026-12-24T09:35:20Z,zMiner,AHhyzmoTUnjjfewJxJtbfxLHHNhzKPhLaZ24TJBFpump,playboisniper,2,2,1967,980,13553,1.355e-05,0,13553,skip: liquidity only $0,,,,no,no,,no
