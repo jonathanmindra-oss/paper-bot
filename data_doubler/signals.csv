@@ -13736,3 +13736,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T01:00:48Z,2026-12-25T01:00:37Z,ステラ,6xYGi3u6cCW6LdhEJTrTpAKaxpoXUMVmt9ARpUYwpump,jup_trend,6.699,,32135,yes,,,skip,already graduated
 2026-12-25T01:00:48Z,2026-12-25T01:00:37Z,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,jup_trend,123.7,,25005,yes,,,skip,already graduated
 2026-12-25T01:05:32Z,2026-12-25T01:05:26Z,Christmas,3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump,jup_trend,10.69,,18865,yes,,,skip,already graduated
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,Claude AI,EdmG3WCwvJB6emHUd9HJUpcbLw5v2ctsnbFRkdDjKTJm,soltracker,229.2,97.06,21523,no,,,skip,coin is 229 min old
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,MERRYXMAS,4WzrJvDF6XwtLwehyaLd2uec4JhcQ4ENKvgjPFuxpump,soltracker,21.95,92.41,17087,no,,,skip,coin is 22 min old
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,FARTMAS,3ipmGnzFpDzya7m67nqp35wFawp2CGo2gw2FDmAmpump,soltracker,1.257,58.54,7811,no,,,skip,bonding curve only 58.54%
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,Grinch,6HJnmPMbJwSp8raJUtGiCe7p2YbX1eNz7A77FCwGpump,soltracker,6.323,51.62,5657,no,,,skip,bonding curve only 51.62%
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,Neuron,6PBfdWjRAvGWey51hCwxFdyf7KuTo9To22WeQhaRpump,soltracker,3.14,50.97,4359,no,,,skip,bonding curve only 50.97%
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,PS5,7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump,soltracker,1.048,94.86,19258,no,1.925e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,BLUEY,FH9pybdKEwTSULaRswcg3wDaWaDNrJrccq5kXuWwpump,soltracker,2.282,93.5,17055,no,1.705e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,TRUMPXMAS,AMJRhKST6Fg6nA3YbRtpQkEnGZ5FzxCQuN5oNMNVpump,soltracker,16.45,90.98,15979,no,1.597e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,FARTMAS,Gx1gRWw46CPHT7wrQpnbDG6taETEYVXgBfx6cmYjFART,soltracker,6.415,75.74,9325,no,9.324e-06,0,skip,"market cap $9,325 outside range"
