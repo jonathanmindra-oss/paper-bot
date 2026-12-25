@@ -13774,3 +13774,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T02:15:45Z,2026-12-25T02:15:32Z,SANTA FORCE,5g4PSS29mCK9yU1rr1cBVb5tbW2QHyy57be8y6Fipump,soltracker,12.54,93.45,17942,no,1.794e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T02:15:45Z,2026-12-25T02:15:32Z,Workshop,B1XAUt4hCM632GghBEiyTBExPXqPcpSiZYNWw4iepump,soltracker,10.93,75.65,12002,no,1.2e-05,0,skip,"market cap $12,002 outside range"
 2026-12-25T02:45:33Z,2026-12-25T02:45:27Z,alivo,DZGZbES7fZ42dUH1cS76oF2956U6JqGRYUjBEfMTpump,jup_trend,4.09,,52337,yes,,,skip,already graduated
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,NeeDoh,DAGRKCP3JJLuBhaTxP1R5TWwJUoYYbo2MiFxS2v1pump,soltracker,24.19,96.07,14834,no,,,skip,coin is 24 min old
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,MarsCoin,3jsF2CWutPkTfCUuygVE78ZE3MuNvA6PgGppR5w7pump,soltracker,31.69,68.53,6770,no,,,skip,bonding curve only 68.53%
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,CODA,WEbyDPAHKqS7gr359pdUuCWCJDV2S8hBks52NJjpump,soltracker,3.027,66.21,8520,no,,,skip,bonding curve only 66.21%
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,BTERM,GUHiV8pQb73QFd7PEFfXrEUBsimAZudgjdTsxrPUHdpw,soltracker,4.994,64.65,5826,no,,,skip,bonding curve only 64.65%
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,lp²,DuFBdXmvys9FSJbcgRRsDQx82uJeDB8XU15viDZRpump,soltracker,18.54,62.86,5412,no,,,skip,bonding curve only 62.86%
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,NeeDoh,uxaAN1dfEZScDDQUy8Wa9qbPXf5d29Ab9eFSooVpump,soltracker,24.56,44.45,3789,no,,,skip,bonding curve only 44.45%
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,MrBeast,DV5AAqUSATJRSYhDhYmxrkvcR7Hget1mFWbYJHM1pump,soltracker,3.981,95.61,19993,no,1.999e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,JELLYT,FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump,soltracker,12,92.33,17864,no,1.786e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T02:50:38Z,2026-12-25T02:50:25Z,lp²,2nFjDDoCdPk13ZLi6grYhZBv6m6rDecpUmvEYTk8pump,soltracker,5.431,76.03,9268,no,9.267e-06,0,skip,"market cap $9,268 outside range"
