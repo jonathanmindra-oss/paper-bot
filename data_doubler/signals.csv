@@ -14022,3 +14022,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,JELLYPAY,FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump,jup_trend,5.261,,40466,yes,,,skip,already graduated
 2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,STRATEGY,9ZowMgidZbrmUKfnj6VYCBCbVMjEHXezSQuZrXKEpump,soltracker,2.254,77.65,8838,no,8.837e-06,0,skip,"market cap $8,838 outside range"
 2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,Solmas,DRbHy6aK3g7YQE2yTjqNP6CefcPc84L58x3SAaUNpump,soltracker,5.704,74.35,8290,no,8.29e-06,0,skip,"market cap $8,290 outside range"
+2026-12-25T14:30:41Z,2026-12-25T14:30:30Z,REPL,EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL,jup_trend,12.28,,37511,yes,,,skip,already graduated
