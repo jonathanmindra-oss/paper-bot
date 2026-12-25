@@ -13830,3 +13830,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T04:55:42Z,2026-12-25T04:55:35Z,PEPE2099,3izEFYzJNNeMgUnB4azXbsx5G6Qt4no86guzEBwgpump,soltracker,7.432,77.23,9270,no,9.27e-06,0,skip,"market cap $9,270 outside range"
 2026-12-25T05:15:36Z,2026-12-25T05:15:25Z,RACCT,8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt,jup_trend,78.23,,26978,yes,,,skip,already graduated
 2026-12-25T05:20:35Z,2026-12-25T05:20:29Z,DSI,4yZr4A3M9XCJCuCvbQLiqo3BtZ8EFQp7St7SdQ7iaZDM,jup_trend,1.163e+05,,21585,yes,,,skip,already graduated
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,3000,HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump,soltracker,13.04,98.32,19208,yes,,,skip,already graduated
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,neuron,G5CYtmsjqsLraTL93Wb7BW2mXoX9ywg9caZuHiU2pump,soltracker,4.074,61.27,5214,no,,,skip,bonding curve only 61.27%
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,MCEARLY,ESwJPQNpuEhpmBJjRVk82w4pzjm3rh4Bz22HDCWepump,soltracker,2.958,58.33,5902,no,,,skip,bonding curve only 58.33%
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,CHIRITTO,BC7iSR3BzkmSDga1zRJvQYGDeLwDRC3iiZ8FHN8apump,soltracker,2.558,51.9,4545,no,,,skip,bonding curve only 51.9%
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,bCAT,9QAqC7oZmCoscZC1v3qwHGMxU1BwBmfAVp4uU5RWc6Tv,soltracker,40.56,43.44,3734,no,,,skip,bonding curve only 43.44%
+2026-12-25T05:30:39Z,2026-12-25T05:30:30Z,SolarCity,9fbUFE97cyVq1LcYdbQ4UQEnG6iCxUnqUbiTZqmgpump,soltracker,3.65,72.47,10435,no,1.043e-05,0,skip,"market cap $10,435 outside range"
