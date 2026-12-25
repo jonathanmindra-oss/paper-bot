@@ -13919,3 +13919,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,CATS,4YnvXPEVPYXj9MRB1my5e9uf4TAwPRWn9Qnkwskkpump,jup_trend,9.457,,63514,yes,,,skip,already graduated
 2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,STAMP,DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v,jup_trend,17.99,,15682,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-25T09:45:37Z,2026-12-25T09:45:26Z,USDF,DRMnFyekQiCTMrajtgsTycqp4ie6r1tZnh6qpAGjpump,jup_trend,1.472e+05,,36815,yes,,,skip,already graduated
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,TRANSPARENCY,AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump,soltracker,24.82,90.03,15396,no,,,skip,coin is 25 min old
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,me(me),3ay3eMYBM5Qg9gRjHg4vk3QYduRZtb8U95pnzuWcpump,soltracker,21.36,82.22,11213,no,,,skip,coin is 21 min old
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,Life,DC4tv6Q7BWJiR8grxgfwgj5DjbcrHs8Q4roiJ7Y9pump,soltracker,11.84,69.32,7322,no,,,skip,bonding curve only 69.32%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,Mootoo,3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump,soltracker,31.94,57.62,5254,no,,,skip,bonding curve only 57.62%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,QSOLC,pUynJuk55SJYcB16SRB4ixGVkNjkgU8Q2wRKuq3pump,soltracker,0.5189,54.95,4413,no,,,skip,bonding curve only 54.95%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,DOGS,5k2x4B4VqC71afXot1Dp1pJwM5kAhGTEELxAoVZapump,soltracker,19.11,50.97,4235,no,,,skip,bonding curve only 50.97%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,zecdog,2micGm3LiEiUDHpPhorLfaKHZp78DkDHbtWCqse2pump,soltracker,40.51,48.68,6427,no,,,skip,bonding curve only 48.68%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,THUMB3,GyQtX8cytAMyZCPh4uZKm2DPZqdPjEWoCuYrppLLpump,soltracker,405.4,45.16,3904,no,,,skip,bonding curve only 45.16%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,6,2PqvVKAssc6A6GtNY14n5RCeESnLfQriKK1tE3mRpump,soltracker,74.19,45.04,3892,no,,,skip,bonding curve only 45.04%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,Bagheera,HXF6FFePMGmUUsdEb6eXM7kGQAYinoXTq6C8J9fPpump,soltracker,1248,42.2,3710,no,,,skip,bonding curve only 42.2%
+2026-12-25T09:55:33Z,2026-12-25T09:55:25Z,DOPE,QZg9emwNGR8n7ewtVWzg2TruCEcVz8PWVnWows5pump,soltracker,7.295,74.66,10430,no,1.042e-05,0,skip,"market cap $10,430 outside range"
