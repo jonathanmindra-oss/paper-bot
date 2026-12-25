@@ -14013,3 +14013,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T13:55:26Z,2026-12-25T13:55:21Z,DHC,DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ,jup_trend,7.659e+05,,6921621,yes,,,skip,already graduated
 2026-12-25T13:55:26Z,2026-12-25T13:55:21Z,riffborn,4k3MLHiUJ5yg2ka2ieQ9zRSjB53GTZfngEQv9j2zpump,jup_trend,2.365,,12704,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-25T14:10:37Z,2026-12-25T14:10:26Z,JELLYPAY,6Y2zL5ZmZrmvQENLDyoWQ2cxusj35WM23Nes8H62ZmJg,jup_trend,9.916,,49718,yes,,,skip,already graduated
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,rudolph,4ga8hfs3weoemq1M3TDeyfd5bJJ2NGAE652NrDj6pump,soltracker,3.211,60.77,2720,no,,,skip,bonding curve only 60.77%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,COLOSSUS,DaxsmVhFhtARNfoDAjAdwds3WaEyjRjsAuBBezyupump,soltracker,6.928,59.37,4811,no,,,skip,bonding curve only 59.37%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,JSANTA,AHX65MzFYX7mKvx5XLg9jAfFDZgPqq1xokd6pxfftPwr,soltracker,406,57.33,5267,no,,,skip,bonding curve only 57.33%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,JELLYDOG,Aq1H83TQzR8Zd8qcaFVbkvnXF6ifvdjGB4BxpiVhoLsu,soltracker,6.078,54.91,4550,no,,,skip,bonding curve only 54.91%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,NPC,H2XvvMPYP5Nbq6pKFmG87XeHVh3zLaxWDbCLtwLYpump,soltracker,11.96,42.03,3272,no,,,skip,bonding curve only 42.03%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,BABYKING,GA7NxJmZG93boHcvjfQmX8v8naHVAxsAGpdeQjWwpump,soltracker,103.9,41.83,2266,no,,,skip,bonding curve only 41.83%
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,JELLYPAY,FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump,jup_trend,5.261,,40466,yes,,,skip,already graduated
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,STRATEGY,9ZowMgidZbrmUKfnj6VYCBCbVMjEHXezSQuZrXKEpump,soltracker,2.254,77.65,8838,no,8.837e-06,0,skip,"market cap $8,838 outside range"
+2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,Solmas,DRbHy6aK3g7YQE2yTjqNP6CefcPc84L58x3SAaUNpump,soltracker,5.704,74.35,8290,no,8.29e-06,0,skip,"market cap $8,290 outside range"
