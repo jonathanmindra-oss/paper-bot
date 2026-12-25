@@ -1,14 +1,18 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-25 15:40 UTC. Fake money only.
+Updated 2026-12-25 15:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
-- Account value: $57.71 (-42.3%) = cash $57.71 + open coins $0.00 (started $100.00)
-- Closed trades: 23 | wins 4 | open 0
+- Account value: $57.63 (-42.4%) = cash $51.94 + open coins $5.69 (started $100.00)
+- Closed trades: 23 | wins 4 | open 1
 - Profit: -$42.29 | average win +$10.04 | average loss -$4.34
 - Profit without the single best trade: -$66.74
 - How trades ended: stop loss 17, take profit 3, time limit 3
+
+| Holding | Bought (UTC) | In | Now |
+|---|---|---|---|
+| KEKIUS | 12-25 15:45 | $5.77 | -1% |
 
 | Sold (UTC) | Coin | P&L | Why |
 |---|---|---|---|
@@ -23,7 +27,7 @@ Updated 2026-12-25 15:40 UTC. Fake money only.
 | 12-16 23:15 | XingXing | -$5.26 | stop loss (-91%) |
 | 12-20 18:50 | RUNES | +$5.97 | take profit (+120%) |
 
-**Alert scorecard** (7543 FOMO alerts logged, 23 bought; 4698 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (7544 FOMO alerts logged, 24 bought; 4698 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -81,7 +85,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $43.73 (-12.5%)
+- Buy and hold: $43.60 (-12.8%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
