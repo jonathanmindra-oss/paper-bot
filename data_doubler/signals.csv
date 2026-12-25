@@ -13859,3 +13859,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T06:35:36Z,2026-12-25T06:35:23Z,LiteLLM,9w5zVkwG1prHBW7wV6AtYht17TpCUFNebNfa7EhSpump,soltracker,9.21,92.14,18376,no,1.837e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T06:40:32Z,2026-12-25T06:40:26Z,2027,GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump,jup_trend,8.826e+05,,12527,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-25T06:55:26Z,2026-12-25T06:55:21Z,Fronke,3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump,jup_trend,11.47,,35114,yes,,,skip,already graduated
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,cca,66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump,soltracker,30.99,76.59,11239,no,,,skip,coin is 31 min old
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,tumble,Ar2sM1r3rcvdXWED5ybZZsrjhhH17cdMcFVzgW8Rpump,soltracker,22.71,69.46,7543,no,,,skip,bonding curve only 69.46%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,Deer,4SscwjfXnfiMgN87wd1YRTXQkPA1ZgniZDDdCyee3F9x,soltracker,6.874,61.24,7546,no,,,skip,bonding curve only 61.24%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,CLAWDY,CkU6YTCvMrn3Qf2dAPqdyauAqpjJqERkkpUb2NhKpump,soltracker,44.01,56.52,9108,no,,,skip,bonding curve only 56.52%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,CIDER,Exv2QE1qsRQJjpkv3tBFtWBqwV4Rpi9wGsuAzFZXpump,soltracker,37.94,51.84,2159,no,,,skip,bonding curve only 51.84%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,ZHILL,8Vrqfyd8XsFiP4fE56YspaKiS6LXyVquTdpxg1MNpump,soltracker,666.8,48.3,7908,no,,,skip,bonding curve only 48.3%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,INMULION,72CToEofLsBPVdAvQqXZrxjgH11usqjWtzbu6DGSpump,soltracker,30.94,45.26,3869,no,,,skip,bonding curve only 45.26%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,CALL,FNnaX9LDNXRYLn1Yx2KrkZ8p4Fi7Qm1PcPtjwxM7pump,soltracker,11.67,41.5,3586,no,,,skip,bonding curve only 41.5%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,deer,3WqC6UTQHZ4vNPjW3o4PCfyjJqn3h5i3NCkfzcGepump,soltracker,924.2,41.43,3620,no,,,skip,bonding curve only 41.43%
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,Deer,4tf5GEXU1dt7Vfj21oCu4P96ZEKEm3zMYqpzZsoCDeer,jup_trend,1.008e+05,,4988,yes,,,skip,already graduated
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,nousball,Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump,soltracker,2.457,79.96,11078,no,1.107e-05,0,skip,"market cap $11,078 outside range"
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,ˣPair,9vDrnfS4LZFX3mePsF2jSGdchjCYKB4qzjS7ncropump,soltracker,2.857,78.58,7582,no,7.581e-06,0,skip,"market cap $7,582 outside range"
+2026-12-25T07:05:39Z,2026-12-25T07:05:25Z,GAZELLE,H7RFMEhUQbWjFohNMQ1AZkvudibxTbtMTuWCYL1pump,soltracker,13.41,78.3,10029,no,1.002e-05,0,skip,"market cap $10,029 outside range"
