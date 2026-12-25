@@ -13939,3 +13939,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T10:25:49Z,2026-12-25T10:25:36Z,HELP,69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP,soltracker,8.273,90.72,16643,no,1.664e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T10:25:49Z,2026-12-25T10:25:36Z,REFUND,BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump,soltracker,16.79,77.25,8944,no,8.943e-06,0,skip,"market cap $8,944 outside range"
 2026-12-25T10:25:49Z,2026-12-25T10:25:36Z,SANTA,FqVZ5qMpPEURefUFygQXZtuGwbyCRE9P3yjhKU95pump,soltracker,7.535,75.01,3762,no,,,skip,no DEX Screener price yet
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,WOBBLES,9nCuRZvZVyzrLWpir6vtcEroRUXb67AviZXc3YaAtquQ,soltracker,31.18,71.15,7533,no,,,skip,bonding curve only 71.15%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,sir,ALz71sTPSxnHQ3petYoUe2vk6vsfhkynFQvzcfuWpump,soltracker,1.977,58.72,3809,no,,,skip,bonding curve only 58.72%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,SW96,CMSh3b2jGUJ8aCtMSnJoErbbsLjsZkit2rhiNuD9pump,soltracker,190,55.29,5089,no,,,skip,bonding curve only 55.29%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,GEMI,AAkL8omiF2xMgvBtatRDqUmvCncngpoBsbiGv1jDpump,soltracker,8.71,55.27,4920,no,,,skip,bonding curve only 55.27%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,HOPE,Bw4GRKAHnaw9uAhPHsoFwapgpCu8jbVWLpX7pTFRpump,soltracker,17.11,46.6,4206,no,,,skip,bonding curve only 46.6%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,RACCOON,78jVSGJn1m19zitiBRPuyA4gaBxw5aP44MAqkzXhDSCb,soltracker,124.4,46.4,3586,no,,,skip,bonding curve only 46.4%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,REBOUND,G1iQGJCBUW1RVPD3fn2XZDJcGq72pyKq5raXwt3spump,soltracker,7.694,45.64,3111,no,,,skip,bonding curve only 45.64%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,LZEC,3d7ozeiWMh5hVUFkire1Devttyrs3iMPbch55rV4pump,soltracker,651.5,43.86,6579,no,,,skip,bonding curve only 43.86%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,WOWO,H9oUKiKZStHmUmQEWHe7QuBdgGA8ygpnYXFdaRtxpump,soltracker,1010,43.4,3847,no,,,skip,bonding curve only 43.4%
+2026-12-25T11:01:13Z,2026-12-25T11:01:00Z,RNWP,Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump,soltracker,15.3,80.81,10644,no,1.064e-05,0,skip,"market cap $10,644 outside range"
