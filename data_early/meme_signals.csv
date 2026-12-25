@@ -26230,8 +26230,8 @@ ev_d11c0a715d40adc4,2026-12-25T03:16:02Z,2026-12-25T03:20:23Z,wobbles,FEw2LaQKPi
 ev_392e66f27585fb45,2026-12-25T03:19:02Z,2026-12-25T03:20:23Z,NEOPETS,5mWDDumWv6axCjLjbPsnxhTV3cpMgrf7CY2LzS9Kpump,Eefsm paperhandcosmic,2,2,489,37,6005,6.668e-06,0,6669,skip: top traders only bought $489,0,0,,no,no,,no
 ev_1907768e8e478092,2026-12-25T03:19:36Z,2026-12-25T03:20:23Z,JELLYT,FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump,fauni,6,2,4026,2277,25171,2.517e-05,0,25171,skip: top traders already selling,0,0,,no,yes,10,no
 ev_cf5d1f221f0affba,2026-12-25T03:19:33Z,2026-12-25T03:20:23Z,NeeDoh,DAGRKCP3JJLuBhaTxP1R5TWwJUoYYbo2MiFxS2v1pump,,4,0,5253,5976,33774,3.439e-05,11324,34347,skip: under 1 FOMO traders,1.913e-05,7.258e-06,,yes,yes,21,no
-ev_17febac33d9a2201,2026-12-25T03:20:16Z,2026-12-25T03:25:19Z,SantaHat,DHVt1SpJxwZQ9so6SxWw3FzyPvTatGVBckxYzGKLpump,Eefsm,4,3,1003,164,10983,1.022e-05,0,10228,skip: liquidity only $0,0,,,no,no,,no
-ev_7fe50e698bb0fe6a,2026-12-25T03:23:06Z,2026-12-25T03:25:19Z,Charlie,GgyhoBmaM3BRPbQtDFbVWL5d4QSdojXrAn6bRrutpump,SuperSaiyanMode,2,0,655,498,3929,4.461e-06,0,4461,skip: only 0 top traders still holding,0,,,no,no,,no
+ev_17febac33d9a2201,2026-12-25T03:20:16Z,2026-12-25T03:25:19Z,SantaHat,DHVt1SpJxwZQ9so6SxWw3FzyPvTatGVBckxYzGKLpump,Eefsm,4,3,1003,164,10983,1.022e-05,0,10228,skip: liquidity only $0,0,0,,no,no,,no
+ev_7fe50e698bb0fe6a,2026-12-25T03:23:06Z,2026-12-25T03:25:19Z,Charlie,GgyhoBmaM3BRPbQtDFbVWL5d4QSdojXrAn6bRrutpump,SuperSaiyanMode,2,0,655,498,3929,4.461e-06,0,4461,skip: only 0 top traders still holding,0,0,,no,no,,no
 ev_ff82648af5be46d7,2026-12-25T03:23:18Z,2026-12-25T03:25:19Z,NeeDoh,DAGRKCP3JJLuBhaTxP1R5TWwJUoYYbo2MiFxS2v1pump,,4,0,5807,7016,36003,3.849e-05,12171,38441,skip: under 1 FOMO traders,1.913e-05,7.258e-06,,yes,yes,25,no
 ev_0f945e63b18b86f7,2026-12-25T03:25:34Z,2026-12-25T03:30:22Z,FKFS,CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump,,2,2,378,0,42673,4.345e-05,12818,43412,skip: under 1 FOMO traders,4.151e-05,9.399e-05,,no,yes,775,no
 ev_66ddccaca2a83987,2026-12-25T03:25:44Z,2026-12-25T03:30:22Z,2099,GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump,,3,3,1762,194,28040,3.528e-05,11595,35219,skip: under 1 FOMO traders,0.0002195,0.0002014,,yes,yes,-3,no
@@ -26475,3 +26475,7 @@ ev_642ba517501c7798,2026-12-25T09:27:29Z,2026-12-25T09:30:25Z,RACCT,8RXajqePTQcc
 ev_588b569210f3c5e4,2026-12-25T09:29:31Z,2026-12-25T09:35:30Z,Mootoo,3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump,CryptoHood55,2,2,1464,676,7847,7.122e-06,0,7123,skip: liquidity only $0,,,,no,no,,no
 ev_ba5be145f439e3ae,2026-12-25T09:33:54Z,2026-12-25T09:35:30Z,Tessel,En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump,wabs,2,1,2136,2030,21956,1.533e-05,7093,15315,skip: only 1 top traders still holding,,,,no,yes,2,no
 ev_481aa391d3cc4fc2,2026-12-25T09:34:04Z,2026-12-25T09:35:30Z,RACCT,8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt,,9,1,7815,5220,112105,0.0001122,23060,112081,skip: under 1 FOMO traders,,,,no,yes,332,no
+ev_a1b8e57e98f161b0,2026-12-25T09:34:59Z,2026-12-25T09:40:23Z,JELLYT,FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump,its_phobia,4,2,15627,3642,25171,2.517e-05,0,25171,skip: liquidity only $0,,,,no,yes,386,no
+ev_45e08c31db7d2457,2026-12-25T09:36:42Z,2026-12-25T09:40:23Z,IQRAM,F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump,dr_crypto_calls,3,2,3111,1668,11817,,,,skip: top traders already selling,,,,no,no,,yes
+ev_841c690f743bfabb,2026-12-25T09:37:01Z,2026-12-25T09:40:23Z,Tessel,En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump,wabs,2,0,2148,2056,22524,2.309e-05,8988,23066,skip: only 0 top traders still holding,,,,no,yes,5,no
+ev_405d625448641419,2026-12-25T09:36:37Z,2026-12-25T09:40:23Z,RACCT,8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt,,9,1,5308,5022,137057,0.0001309,25100,130748,skip: under 1 FOMO traders,,,,no,yes,334,no

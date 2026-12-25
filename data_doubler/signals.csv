@@ -13916,3 +13916,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T09:20:38Z,2026-12-25T09:20:25Z,Haaland,edf6Fx72BcDewNd3SernuY7o3bMHw95ibLH8kL1pump,soltracker,19.9,95.38,19855,no,1.985e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T09:20:38Z,2026-12-25T09:20:25Z,IQRAM,F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump,soltracker,10.62,90.83,7898,no,,,skip,no DEX Screener price yet
 2026-12-25T09:20:38Z,2026-12-25T09:20:25Z,Tessel,En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump,soltracker,9.65,77.24,8572,no,8.572e-06,0,skip,"market cap $8,572 outside range"
+2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,CATS,4YnvXPEVPYXj9MRB1my5e9uf4TAwPRWn9Qnkwskkpump,jup_trend,9.457,,63514,yes,,,skip,already graduated
+2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,STAMP,DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v,jup_trend,17.99,,15682,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
