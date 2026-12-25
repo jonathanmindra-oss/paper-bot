@@ -14215,3 +14215,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T20:50:40Z,2026-12-25T20:50:26Z,JellyCard,4Z8y6XbFMZo8voZzP9XcSZ8HZq3iP61ywUBaACNnpump,soltracker,6.036,72.07,6713,no,6.712e-06,0,skip,"market cap $6,713 outside range"
 2026-12-25T21:00:44Z,2026-12-25T21:00:34Z,BROOD,73kHgX4SwpoWCPXwcs51nQma9otu6oNWziWYTndXpump,jup_trend,9.355e+04,,35998,yes,,,skip,already graduated
 2026-12-25T21:05:36Z,2026-12-25T21:05:24Z,OpenBot,MzUxrgP4k6huTD415pA9bKzBA8BvCgyu15TfbEnpump,jup_trend,8.435e+04,,34468,yes,,,skip,already graduated
+2026-12-25T21:15:40Z,2026-12-25T21:15:29Z,Daughter,2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump,jup_trend,9.895,,24049,yes,,,skip,already graduated
