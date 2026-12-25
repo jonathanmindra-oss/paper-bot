@@ -13735,3 +13735,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,Divvy,9LQrzZ3s9Qhg4zrQqvYE35wn6SVDvZbEuAtiWFkUpump,soltracker,11.31,77.17,9327,no,9.326e-06,0,skip,"market cap $9,327 outside range"
 2026-12-25T01:00:48Z,2026-12-25T01:00:37Z,ステラ,6xYGi3u6cCW6LdhEJTrTpAKaxpoXUMVmt9ARpUYwpump,jup_trend,6.699,,32135,yes,,,skip,already graduated
 2026-12-25T01:00:48Z,2026-12-25T01:00:37Z,SMITH,AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o,jup_trend,123.7,,25005,yes,,,skip,already graduated
+2026-12-25T01:05:32Z,2026-12-25T01:05:26Z,Christmas,3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump,jup_trend,10.69,,18865,yes,,,skip,already graduated
