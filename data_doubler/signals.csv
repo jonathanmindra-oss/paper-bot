@@ -14023,3 +14023,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,STRATEGY,9ZowMgidZbrmUKfnj6VYCBCbVMjEHXezSQuZrXKEpump,soltracker,2.254,77.65,8838,no,8.837e-06,0,skip,"market cap $8,838 outside range"
 2026-12-25T14:15:37Z,2026-12-25T14:15:29Z,Solmas,DRbHy6aK3g7YQE2yTjqNP6CefcPc84L58x3SAaUNpump,soltracker,5.704,74.35,8290,no,8.29e-06,0,skip,"market cap $8,290 outside range"
 2026-12-25T14:30:41Z,2026-12-25T14:30:30Z,REPL,EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL,jup_trend,12.28,,37511,yes,,,skip,already graduated
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,Gift,5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump,soltracker,22.11,74.75,8912,no,,,skip,coin is 22 min old
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,FDB,FfrNCvZE5az3kyBZufZWZpKzqRi9c3D9gCLiymE3pump,soltracker,13.82,68.49,6943,no,,,skip,bonding curve only 68.49%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,ZTRADE,EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump,soltracker,7.627,67.84,6595,no,,,skip,bonding curve only 67.84%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,Solmas,8bMQ9ZRRFKqjQiEhvLTkqGa2AFL5wzdgKYj3yUK4pump,soltracker,3.544,63.98,1793,no,,,skip,bonding curve only 63.98%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,CHIK,9jiWXmqrYGofp7mLUmtSm93oVfJgEzCryyEPGaq4pump,soltracker,11.64,63.24,2843,no,,,skip,bonding curve only 63.24%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,crypt,9DeiZfoeaHZsGEoLM9t6V2Q38TZ8yVXpuUf5SfQqpump,soltracker,30.01,58.12,4895,no,,,skip,bonding curve only 58.12%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,Fuku,2Vg84Sxk5Mqf3k8o5shKRzgLRqA7DeQLiYbBDiSspump,soltracker,5.177,51.08,4162,no,,,skip,bonding curve only 51.08%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,Fuku,AGMr1hDvjMBpfMXL1BKZxFnKGaBEzCsG6MociKtSpump,soltracker,4.894,49.92,4641,no,,,skip,bonding curve only 49.92%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,CLEAREDA,B3za7G5Q9FkLG9PWQhjyrzZMLWyYCvbBMJdHNvAdpump,soltracker,550,43.4,3614,no,,,skip,bonding curve only 43.4%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,ZEAL,LPmoKtUCQ26sHDwX9tYQHf34rFk5vnh9PNvX9AUvzec,soltracker,4.644,43.01,6513,no,,,skip,bonding curve only 43.01%
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,JELLYDEX,HneMPRYobcfYJNWvYQAqKJnbXv3HLGtBhSa8qkPyrAee,soltracker,5.794,90.35,15569,no,1.556e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T14:50:31Z,2026-12-25T14:50:23Z,ZCASHCAT,FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump,soltracker,15.56,75.14,8670,no,8.67e-06,0,skip,"market cap $8,670 outside range"
