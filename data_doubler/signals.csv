@@ -14119,3 +14119,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T17:26:00Z,2026-12-25T17:25:46Z,Xmas Feast,2Rso64qjeVAADWeGe2sghrs6i39yvU11jWmYiAT4pump,soltracker,4.354,91.13,15947,no,1.594e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T17:26:00Z,2026-12-25T17:25:46Z,Rome,bABacwVAsBv7c8quGXZ7dRkFXcaymDUkARCTK3Ypump,soltracker,13.52,88.84,12226,no,1.222e-05,0,skip,"market cap $12,226 outside range"
 2026-12-25T17:26:00Z,2026-12-25T17:25:46Z,PUMPMAS,GSveSro6Xg3Jghi44E9bdxLG6wGwfdjNy2Efd8wcpump,soltracker,9.771,88.06,14002,no,1.4e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T17:35:34Z,2026-12-25T17:35:23Z,OFFICIAL™,7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL,jup_trend,4.565,,17358,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-25T17:35:34Z,2026-12-25T17:35:23Z,2017,B8qrvpGZBHFg8hYACRiKywiMy73Qu6oY9xWgeTKqBYAt,jup_trend,3.294e+04,,20643,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-25T17:35:34Z,2026-12-25T17:35:23Z,POLARIS,48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump,jup_trend,6.651e+04,,5740,yes,,,skip,already graduated
