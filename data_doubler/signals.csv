@@ -13964,3 +13964,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T11:35:32Z,2026-12-25T11:35:24Z,CYGNUS,A6bwXxXbZSWLW2EtN6yHmaBze6SiQSLk5kqvex5bXKdq,soltracker,4.339,73.12,8941,no,8.941e-06,0,skip,"market cap $8,941 outside range"
 2026-12-25T11:40:48Z,2026-12-25T11:40:38Z,SOULGUY,FsXJHch6cj9TyZGm1kfMwt8S8oATCEr6ccqWFp3Xpump,jup_trend,5.789e+05,,9402,yes,,,skip,already graduated
 2026-12-25T12:00:41Z,2026-12-25T12:00:35Z,お粥,FkAXu1AscnR8SGaKfErWgiET3nzS1fSxJ53Hxg2Bpump,jup_trend,9.633,,13784,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,Blood Sol,DHQbYPvvJEaZ4KJrVU1YKGNsSfK2rK9ZEA5yHyk9pump,soltracker,1214,73.19,8834,no,,,skip,coin is 1214 min old
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,CATSOCK,2ZAaf3V4rG23Dvd956Dc7tx2DeovcinEQ7Nd1Cbtpump,soltracker,3.62,53.57,4839,no,,,skip,bonding curve only 53.57%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,Stare,2L3qjHwpMDk7X91Uj4zkR5P4ohSLSC94PMwmE5jLpump,soltracker,4.47,49.96,4498,no,,,skip,bonding curve only 49.96%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,MOVERSE,F4v8Z7Nb5q8higFJXPwWXFRFkPSenrKHYZj6Gfakpump,soltracker,10.54,49.14,5698,no,,,skip,bonding curve only 49.14%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,FORGETA,6WgbtSdkkPw7K9NM4H2JK8onDtEy9Fe63QZVPXfLpump,soltracker,1202,45.52,3953,no,,,skip,bonding curve only 45.52%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,JKEKIUS,B6TZSbYjEznbrQiz6CgsPRZUDEFHJ4hDokGRf7XRvs2d,soltracker,35.67,43.33,3728,no,,,skip,bonding curve only 43.33%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,BEACHBALL,4xBRoJqyMdzgiHsrW3j83ci3vAEycsmQk8gh3soHpump,soltracker,2.704,42.56,3339,no,,,skip,bonding curve only 42.56%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,Artisan,6h2jyYp4k64QgLFhZZyEoAvyeoVaNrbkeiK6jEfFpump,soltracker,3.387,40.02,3111,no,,,skip,bonding curve only 40.02%
+2026-12-25T12:05:37Z,2026-12-25T12:05:24Z,Bonke,3nEZ7GgKwxrsQM9zqUHQViy8skEjCc8UM2GYpAAMpump,soltracker,1.337,73.78,6834,no,,,skip,no DEX Screener price yet
