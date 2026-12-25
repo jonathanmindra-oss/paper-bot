@@ -13918,3 +13918,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T09:20:38Z,2026-12-25T09:20:25Z,Tessel,En4ioGzUhYRnk3i5BSAs5ovBHTwrby48C8BnajQRpump,soltracker,9.65,77.24,8572,no,8.572e-06,0,skip,"market cap $8,572 outside range"
 2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,CATS,4YnvXPEVPYXj9MRB1my5e9uf4TAwPRWn9Qnkwskkpump,jup_trend,9.457,,63514,yes,,,skip,already graduated
 2026-12-25T09:40:37Z,2026-12-25T09:40:26Z,STAMP,DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v,jup_trend,17.99,,15682,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-25T09:45:37Z,2026-12-25T09:45:26Z,USDF,DRMnFyekQiCTMrajtgsTycqp4ie6r1tZnh6qpAGjpump,jup_trend,1.472e+05,,36815,yes,,,skip,already graduated
