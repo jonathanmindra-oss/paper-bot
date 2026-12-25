@@ -14213,3 +14213,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T20:50:40Z,2026-12-25T20:50:26Z,Mithril,2NUzKgGSzo19kswgcvvhDndhkwsbDjWvoJvVZ4uwpump,soltracker,2.119,82.19,11032,no,1.103e-05,0,skip,"market cap $11,032 outside range"
 2026-12-25T20:50:40Z,2026-12-25T20:50:26Z,Sofía,C2Hu5eFkvFVa4YgifZw2XvU4vA6KiAWMu2XkaGCV9F2e,soltracker,4.952,78.57,10598,no,1.059e-05,0,skip,"market cap $10,598 outside range"
 2026-12-25T20:50:40Z,2026-12-25T20:50:26Z,JellyCard,4Z8y6XbFMZo8voZzP9XcSZ8HZq3iP61ywUBaACNnpump,soltracker,6.036,72.07,6713,no,6.712e-06,0,skip,"market cap $6,713 outside range"
+2026-12-25T21:00:44Z,2026-12-25T21:00:34Z,BROOD,73kHgX4SwpoWCPXwcs51nQma9otu6oNWziWYTndXpump,jup_trend,9.355e+04,,35998,yes,,,skip,already graduated
