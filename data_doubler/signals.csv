@@ -13745,3 +13745,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,BLUEY,FH9pybdKEwTSULaRswcg3wDaWaDNrJrccq5kXuWwpump,soltracker,2.282,93.5,17055,no,1.705e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,TRUMPXMAS,AMJRhKST6Fg6nA3YbRtpQkEnGZ5FzxCQuN5oNMNVpump,soltracker,16.45,90.98,15979,no,1.597e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T01:15:39Z,2026-12-25T01:15:26Z,FARTMAS,Gx1gRWw46CPHT7wrQpnbDG6taETEYVXgBfx6cmYjFART,soltracker,6.415,75.74,9325,no,9.324e-06,0,skip,"market cap $9,325 outside range"
+2026-12-25T01:35:44Z,2026-12-25T01:35:33Z,COINCHAIN,Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump,jup_trend,17.47,,34868,yes,,,skip,already graduated
