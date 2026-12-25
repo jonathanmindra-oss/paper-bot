@@ -12208,3 +12208,5 @@ ev_6c5a0e6b37aaad75,2026-12-25T13:28:47Z,2026-12-25T13:30:23Z,FKFS,CFDzXqtLz8dPQ
 ev_01cf5e23549c4ee5,2026-12-25T13:32:19Z,2026-12-25T13:35:17Z,NETCHY,2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv,GoldmanSharts BrotherMKT,2,2,8614,627,177663,0.0001883,29531,188372,skip: coin is 2708 min old,,,,yes,yes,2705,no
 ev_6869c3017f9b4551,2026-12-25T13:37:00Z,2026-12-25T13:40:19Z,offline,CvT9dpozPvJqdAaRbW2GLbfvwqcx3fPpTysQwCRFNnHp,0xHT pointfarmcap,2,1,300,205,0,,,,skip: only 1 top traders still holding,,,,yes,no,,no
 ev_12b6dfd21d29d948,2026-12-25T13:39:01Z,2026-12-25T13:40:19Z,HIVE,x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z,Sookz Numerooo0,3,2,5412,2478,39550,4.037e-05,12618,40308,"skip: liquidity only $12,618",,,,no,yes,74,no
+ev_517cc8ee8f8e54b7,2026-12-25T13:39:40Z,2026-12-25T13:45:18Z,HIVE,x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z,Sookz Numerooo0,3,2,5492,2634,46472,4.602e-05,13621,45945,"skip: liquidity only $13,621",,,,yes,yes,75,no
+ev_a367e5d4a297297f,2026-12-25T13:40:36Z,2026-12-25T13:45:18Z,JELLYT,FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump,tiptoes humanoidrob godwilling,2,2,11590,2773,25171,2.517e-05,0,25171,skip: liquidity only $0,,,,yes,yes,631,no
