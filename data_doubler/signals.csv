@@ -13723,3 +13723,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T00:10:37Z,2026-12-25T00:10:28Z,Kekius,G882EDKkuJmg379Qey6BSr79bNP1SqxVxruWPNcfpump,soltracker,1.815,87.25,1751,no,,,skip,no DEX Screener price yet
 2026-12-25T00:30:41Z,2026-12-25T00:30:30Z,MAS,3vdv3oJEzWzPKETjRUsxPhxqSboqVEqPjRhHYfV5pump,jup_trend,17.8,,13020,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-25T00:35:33Z,2026-12-25T00:35:22Z,STONKD,DAJ1zdRoFjtv2qQkN4dVmnzvVDKF6UEy83wXELYNSTNK,jup_trend,20.8,,23576,yes,,,skip,already graduated
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,SANTIA,fw36Zrmf9bZqsaqmNrBWLhzdNthqL5oc8CU8BRppump,soltracker,5.874,69.56,7415,no,,,skip,bonding curve only 69.56%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,Alma,Byds8SD7PRvfrFqzNiWx4fwD2BveKt9hRArCBYskpump,soltracker,39.78,64.68,5844,no,,,skip,bonding curve only 64.68%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,CATMAS,2GreMY9aFyzvUFgzDiQQcfArT6MhisdHzq6893rqpump,soltracker,8.241,64.28,6157,no,,,skip,bonding curve only 64.28%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,Riko,E2mAKyhwVPVqt3knMRmS4METMP2gjBNwAzLg1vwsowAf,soltracker,2.124,64.26,5535,no,,,skip,bonding curve only 64.26%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,BabyKek,Dn2JAozrHuoZZJrmThEiSDx5oQykafHqK647u4PQpump,soltracker,29.23,52.62,4057,no,,,skip,bonding curve only 52.62%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,KEK,AvpDszYJSPXbn8Uu1zPLtVpe1NyGJko5FyqCMebFpump,soltracker,25.71,45.2,6907,no,,,skip,bonding curve only 45.2%
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,ANTIOCH,GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump,soltracker,18.71,93.32,16137,no,1.613e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,1M XMAS,7646gicRV7rD2vgYbfzZaxD2QwWMiRu6hgBWfmX9pump,soltracker,5.939,91.15,16092,no,1.609e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,entropy,5ZCEyzNcQzmeDcTofrVRvyVyBcxzRTg7pTwpEBtPpump,soltracker,2.822,77.59,9171,no,9.171e-06,0,skip,"market cap $9,171 outside range"
+2026-12-25T00:45:33Z,2026-12-25T00:45:25Z,Divvy,9LQrzZ3s9Qhg4zrQqvYE35wn6SVDvZbEuAtiWFkUpump,soltracker,11.31,77.17,9327,no,9.326e-06,0,skip,"market cap $9,327 outside range"
