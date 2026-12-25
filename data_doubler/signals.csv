@@ -13962,3 +13962,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-25T11:35:32Z,2026-12-25T11:35:24Z,HOLLY,96mCsu25SaQvHfDJDWyyGWKXJz7P1bWNt5ccRNS2pump,soltracker,1.456,79.13,6575,no,6.574e-06,0,skip,"market cap $6,575 outside range"
 2026-12-25T11:35:32Z,2026-12-25T11:35:24Z,ZOTC,Asda97kEJw9FApbmgqRFy8QM2LuW8gtAVJmEDcWTpump,soltracker,18.17,77.73,16408,no,1.64e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-25T11:35:32Z,2026-12-25T11:35:24Z,CYGNUS,A6bwXxXbZSWLW2EtN6yHmaBze6SiQSLk5kqvex5bXKdq,soltracker,4.339,73.12,8941,no,8.941e-06,0,skip,"market cap $8,941 outside range"
+2026-12-25T11:40:48Z,2026-12-25T11:40:38Z,SOULGUY,FsXJHch6cj9TyZGm1kfMwt8S8oATCEr6ccqWFp3Xpump,jup_trend,5.789e+05,,9402,yes,,,skip,already graduated
