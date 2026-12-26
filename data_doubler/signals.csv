@@ -14492,3 +14492,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T09:10:55Z,2026-12-26T09:10:42Z,FU,qc21fNuA8mdsxRn2sWMrqxvyUCpFSua9jJk2xUCpump,jup_trend+soltracker,7.95,94.55,19169,no,1.916e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-26T09:10:55Z,2026-12-26T09:10:42Z,Kakapo,EHHuUB4WEC4hVRnYeXxbnEyr249vDQtGdKuy7rjFpump,soltracker,17.67,85.42,12387,no,1.238e-05,0,skip,"market cap $12,387 outside range"
 2026-12-26T09:10:55Z,2026-12-26T09:10:42Z,JBALL,9uJvqLefhWcQBhhuPtT4g1iarGaXwEQ7abj2Mtwzpump,soltracker,7.916,74,7011,no,7.01e-06,0,skip,"market cap $7,011 outside range"
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,TAPPBALL,CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump,soltracker,30.69,80.03,9844,no,,,skip,coin is 31 min old
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,UNCENSORED,AXMP86YbjyP8yuTXWL3digbAZWrb8mgDbTXsqqcGpump,soltracker,1.794,63.5,5469,no,,,skip,bonding curve only 63.5%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,AI,9kUp8GeK43kQr4gcAgXDhKFNnuHPxfGt2zpgVWjVpump,soltracker,3.41,59.44,2953,no,,,skip,bonding curve only 59.44%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,UNCENSORED,6dTeDLjWmhRAX3qaNb91jGtLZASZWCmwiQZmTNg6pump,soltracker,1.294,53.44,4760,no,,,skip,bonding curve only 53.44%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,FREENET,3T7rhvrmiteaq8jdtMiwDjVwQ1w1xtxbTTrkxd1mETCH,soltracker,32.42,47.09,7627,no,,,skip,bonding curve only 47.09%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,Trump,5rJQqVQMB2eW32TDUvJT7ew34KxWmYNYRNp55dyNpump,soltracker,102.1,46.7,1794,no,,,skip,bonding curve only 46.7%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,Hops,BPimLQPDYuxofd12mdUpBmgQQQiwPB2NUvFQmTDHK22S,soltracker,54.84,45.88,3927,no,,,skip,bonding curve only 45.88%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,Hops,3kwc4EAQdGBYW3fizYDraZdXwRKmqntTGpSCCye5pump,soltracker,47.77,43.2,3618,no,,,skip,bonding curve only 43.2%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,AI/ACC,GsijpSSg9p9FM2ZWJZ3w3KLcQTDLgrfVKk5dBxtWpump,soltracker,63.52,40.89,1842,no,,,skip,bonding curve only 40.89%
+2026-12-26T09:45:40Z,2026-12-26T09:45:27Z,Accel,GEdnk8f6yVNM9T5UefJ2HpBuZLp4JBAj356MwFgJpump,soltracker,3.941,84.72,10438,no,1.043e-05,0,skip,"market cap $10,438 outside range"
