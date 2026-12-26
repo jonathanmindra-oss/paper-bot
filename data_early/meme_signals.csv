@@ -27425,8 +27425,8 @@ ev_2bf055fd6fe67d67,2026-12-26T02:46:19Z,2026-12-26T02:50:35Z,Pyon,75di7CCrMEZCu
 ev_4f501c6ab23b6cdd,2026-12-26T02:53:08Z,2026-12-26T02:55:18Z,ATLAS,3MRMqTpaH1warLB91obvZhrsERQbfMsDgGydNPx8pump,maxxbiid,2,0,4121,3246,8053,8.069e-06,0,8069,skip: only 0 top traders still holding,0,0,,no,no,,no
 ev_bdc5eac2c4591413,2026-12-26T02:51:47Z,2026-12-26T02:55:18Z,ARC,GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn,,2,2,1066,245,24441,2.447e-05,9393,24441,skip: under 1 FOMO traders,2.724e-05,1.59e-05,,no,yes,30789,no
 ev_2ca7b7fd0ba0a1e9,2026-12-26T02:55:23Z,2026-12-26T03:00:40Z,EIM1,8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump,Yogchill Paco420_ apoph3nic,2,2,225,0,0,,,,skip: top traders only bought $225,,,,yes,yes,1657,no
-ev_1975517039bfe79a,2026-12-26T02:57:58Z,2026-12-26T03:00:40Z,ATLAS,3MRMqTpaH1warLB91obvZhrsERQbfMsDgGydNPx8pump,maxxbiid,2,0,4362,3631,6635,5.505e-06,0,5506,skip: only 0 top traders still holding,0,,,no,no,,no
-ev_70887d4102d5f41b,2026-12-26T02:58:53Z,2026-12-26T03:05:18Z,ratio,uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump,fauni,2,1,6897,4657,23188,2.318e-05,0,23188,skip: only 1 top traders still holding,0,,,no,yes,23,no
+ev_1975517039bfe79a,2026-12-26T02:57:58Z,2026-12-26T03:00:40Z,ATLAS,3MRMqTpaH1warLB91obvZhrsERQbfMsDgGydNPx8pump,maxxbiid,2,0,4362,3631,6635,5.505e-06,0,5506,skip: only 0 top traders still holding,0,0,,no,no,,no
+ev_70887d4102d5f41b,2026-12-26T02:58:53Z,2026-12-26T03:05:18Z,ratio,uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump,fauni,2,1,6897,4657,23188,2.318e-05,0,23188,skip: only 1 top traders still holding,0,0,,no,yes,23,no
 ev_3aa149852c038499,2026-12-26T03:04:14Z,2026-12-26T03:05:18Z,Pyon,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,,5,0,6196,3811,41947,3.411e-05,12214,34054,skip: under 1 FOMO traders,3.651e-05,6.836e-05,,no,yes,108,no
 ev_75468cf99577def8,2026-12-26T03:06:11Z,2026-12-26T03:10:21Z,ratio,uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump,GerardGamba fauni,3,2,7309,3604,23188,2.318e-05,0,23188,skip: liquidity only $0,0,,,yes,yes,30,no
 ev_03b714eda9d7fb5c,2026-12-26T03:06:15Z,2026-12-26T03:10:21Z,ATLAS,3MRMqTpaH1warLB91obvZhrsERQbfMsDgGydNPx8pump,maxxbiid,2,0,4587,3942,4746,4.697e-06,0,4697,skip: only 0 top traders still holding,0,,,no,no,,no
@@ -27713,3 +27713,4 @@ ev_39c1dd2dbcd67a10,2026-12-26T09:06:33Z,2026-12-26T09:10:39Z,Freenet,4fLuSiBTiM
 ev_59a9793aee0eea66,2026-12-26T09:05:41Z,2026-12-26T09:10:39Z,CC,catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq,,2,0,3580,1678,34003,3.299e-05,11114,32964,skip: under 1 FOMO traders,,,,no,yes,115,no
 ev_1ec072b76b34c9b8,2026-12-26T09:09:04Z,2026-12-26T09:15:33Z,CC,catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq,,3,1,1049,656,34809,3.612e-05,11687,36090,skip: under 1 FOMO traders,,,,no,yes,118,no
 ev_5a1daa0bc08566d9,2026-12-26T09:14:04Z,2026-12-26T09:15:33Z,Freenet,E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL,,4,2,2091,1336,21213,2.028e-05,8381,20261,skip: under 1 FOMO traders,,,,no,yes,10,yes
+ev_48b97ada7bd27e7c,2026-12-26T09:18:55Z,2026-12-26T09:20:19Z,Freenet,E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL,,4,2,2767,1939,27614,2.208e-05,8643,22064,skip: under 1 FOMO traders,,,,no,yes,15,yes
