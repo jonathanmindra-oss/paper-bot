@@ -14512,3 +14512,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T10:15:47Z,2026-12-26T10:15:34Z,River,8URBcKQSzh7NR55DAS58rzJnmocA4SdHntYiSu3Bpump,soltracker,1.518,87.72,13541,no,1.354e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-26T10:15:47Z,2026-12-26T10:15:34Z,DEXLESS,3r1x5qtvvhRFekfuFVvmgWBTagmMntNsHV5f4EV8pump,soltracker,7.184,82.99,10397,no,1.039e-05,0,skip,"market cap $10,397 outside range"
 2026-12-26T10:15:47Z,2026-12-26T10:15:34Z,Dexless,56sA9yginbSeJsr63zW5uJyj3mboZ6FHDPdYNAbcMLay,soltracker,9.218,75.66,7885,no,7.885e-06,0,skip,"market cap $7,885 outside range"
+2026-12-26T10:20:32Z,2026-12-26T10:20:26Z,Dux,CZAGwykmWpETusFTDYdDR8xqWa9NNjErEZL7JD9Jpump,jup_trend,4.024,,40441,yes,,,skip,already graduated
