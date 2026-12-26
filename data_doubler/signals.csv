@@ -14429,3 +14429,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T06:25:30Z,2026-12-26T06:25:22Z,LIBRE,FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump,jup_trend,14.63,,45790,yes,,,skip,already graduated
 2026-12-26T06:25:30Z,2026-12-26T06:25:22Z,Catstro,CqWwmMxBtu7UD8w3tDTKaJP5FADhjE8k4xXmQAaKpump,soltracker,11.41,85.36,7921,no,7.92e-06,0,skip,"market cap $7,921 outside range"
 2026-12-26T06:25:30Z,2026-12-26T06:25:22Z,Prompt,FwyEQ4t3mVYja1ZmjpktmiWAtEEv3uQKgTQc1YWBpump,soltracker,7.961,83.55,14672,no,1.467e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T06:40:35Z,2026-12-26T06:40:24Z,LOOMI,9otfjFJZJTYSVDx1ZLtU4o5imtqYGaVKWZLK9Bjmpump,jup_trend,4583,,33146,yes,,,skip,already graduated
