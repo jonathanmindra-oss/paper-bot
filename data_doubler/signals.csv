@@ -14331,3 +14331,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T02:00:37Z,2026-12-26T02:00:31Z,openbot,82k3NhZA3gccdc5bSJgyt5nzEqbDGMbyyzGaj6zcpump,jup_trend,1.82e+05,,12886,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-26T02:00:37Z,2026-12-26T02:00:31Z,CTO,HEU3Gb66S6wAa3S2bByB6gV5snQoNLsbXQmLPnrRpump,jup_trend,1.015e+06,,28979,yes,,,skip,already graduated
 2026-12-26T02:05:33Z,2026-12-26T02:05:23Z,mmm,7dTjN4doDa5CecY5BQcUqGncTcGCZUpevn6p9RBfpump,jup_trend,7.621,,44779,yes,,,skip,already graduated
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,Pyon,mtDZGB3C2CPRbN8Gdf3j1C7SZgkeaHyhdDhpJ6vpump,soltracker,40.27,77.78,12456,no,,,skip,coin is 40 min old
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,MESH,AtTsUgHCcH34Ly7MjRAY3ogMUkPfyRQD3vNKy3CudQFM,soltracker,40.11,63.72,5886,no,,,skip,bonding curve only 63.72%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,MICHAEL,989JudMS9zWD3Y6M2CRwumNvN2KhyzoEaRm4emMUpump,soltracker,19.02,60.95,5743,no,,,skip,bonding curve only 60.95%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,Retro,5RfukrzvBYsEjunwqwiMudLrha1ecPPqcWGuPXUkpump,soltracker,82.97,60.53,5617,no,,,skip,bonding curve only 60.53%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,Groyper,GzVr2Q7Uu8PWmiLtzFfvpYtZmjpZofv2AUxfc64Zpump,soltracker,8.562,52.12,7988,no,,,skip,bonding curve only 52.12%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,P,2CrmhB1PBHdGL1v6dbhm1J57LHjXG5ZHtqs4VdQpSQP5,soltracker,4.779,51.07,5154,no,,,skip,bonding curve only 51.07%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,MMMCAT,5XcjZtoek3x85zV6KvxJ27Az3Hhaizbnyw7fFXtjaaiR,soltracker,3.596,50.91,4359,no,,,skip,bonding curve only 50.91%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,Forge,EME8X5QnmEu8RVHwvYGnZjLWD2GeDxeiPLYfZMn4pump,soltracker,7.946,47.89,5856,no,,,skip,bonding curve only 47.89%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,CHONKLAUS,5e6Cfyh9Tmr1TD2gdMKdvXxHCqfCjNNUgeTvtL9Ppump,soltracker,1.596,47.86,2196,no,,,skip,bonding curve only 47.86%
+2026-12-26T02:10:37Z,2026-12-26T02:10:24Z,sunta,21rEfJPpNvR59Yfo7cPC8xAKM5VdwczjPELKTSd2pump,soltracker,29.87,43.02,3625,no,,,skip,bonding curve only 43.02%
