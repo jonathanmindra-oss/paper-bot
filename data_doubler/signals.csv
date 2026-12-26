@@ -14625,3 +14625,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T15:30:42Z,2026-12-26T15:30:31Z,INFR,AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech,jup_trend,30.18,,109257,yes,,,skip,already graduated
 2026-12-26T15:40:33Z,2026-12-26T15:40:27Z,SMM,FtqpnxaVRN2BoiCJKWNzpgBiiZZSD1kEcQg6Eer1pump,jup_trend,7.21,,20239,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-26T15:50:37Z,2026-12-26T15:50:27Z,IQ276,8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump,jup_trend,7.172,,43104,yes,,,skip,already graduated
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,CHIP LOCK,LooNPLTP3QbB5sY7eSVufeXpKHPeW2jJBU7euX8pump,soltracker,21.69,90.58,15361,no,,,skip,coin is 22 min old
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,LEVY,GmkNK11Q9n234FsL46ghAPBJFySBDuYYEjxUwr1ppump,soltracker,28.29,76.22,7988,no,,,skip,coin is 28 min old
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,GrokPod,5fx9WYRDsFEYwEWdkUzoG4UDDiHEQo32HoNqoqoapump,soltracker,15.89,58.96,5218,no,,,skip,bonding curve only 58.96%
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,MARK,6rNWzL2bfNuMo3iHnnJsgtHTdhBbFdYGY2sSWpA1pump,soltracker,3.522,55.91,4728,no,,,skip,bonding curve only 55.91%
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,DOG,4mNHNp8kuQ7UT3X6DnuZJcXRT8PAprirTBCb8XdDXTKv,soltracker,3.322,54.65,7905,no,,,skip,bonding curve only 54.65%
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,Moppy,GjzkjVca6exyHmSfbAa8t2JoBSEjk32sQJ8fYchSpump,soltracker,25.29,49.54,4178,no,,,skip,bonding curve only 49.54%
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,QUORUM,BvmY6aqB1bAzcEuejyeqATRvgZFwvDgsMKBTwtNk7fCC,soltracker,17.47,42.59,4133,no,,,skip,bonding curve only 42.59%
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,Happyfeet,DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump,jup_trend,10.37,,38412,yes,,,skip,already graduated
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,Happyfeet,8TWCNViQ9ZA4kmp4VAgX7j631VdrEu8Wyf5PcJsgpump,soltracker,1.264,94.88,18812,no,1.881e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,Happyfeet,GBCKtxq34HUdJxyXRZYdSWERcd3P4EEF4eRpd6XenFEj,soltracker,8.348,94.43,15413,no,1.541e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T15:55:37Z,2026-12-26T15:55:24Z,fomo,7eFfKD12CgGFUhvL4vuGcvj1sa2CMxtqWkahXEd8vqBa,soltracker,11.91,85.42,12252,no,1.225e-05,0,skip,"market cap $12,252 outside range"
