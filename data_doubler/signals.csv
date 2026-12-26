@@ -14392,3 +14392,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T04:45:51Z,2026-12-26T04:45:38Z,FMM,CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump,jup_trend,12.09,,76580,yes,,,skip,already graduated
 2026-12-26T04:45:51Z,2026-12-26T04:45:38Z,Dendrite,5UjkpsmoYDvTu5iTFCJVjT7VKcahw86PtTqfRwMrcp7Q,soltracker,4.836,86.62,13373,no,1.337e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-26T04:45:51Z,2026-12-26T04:45:38Z,FUNDED,Knkj2g3FjUfDm1KiqrxEJwGkawoGppwwjLa6nqwpump,soltracker,2.386,73.91,7210,no,7.209e-06,0,skip,"market cap $7,210 outside range"
+2026-12-26T05:15:32Z,2026-12-26T05:15:26Z,FLYTRADER,9jkoimuf6zKzYJLMGp3GpXDQwGgJ4E6HoijJDWz1pump,jup_trend,9.915e+04,,52340,yes,,,skip,already graduated
