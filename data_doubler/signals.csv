@@ -14513,3 +14513,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T10:15:47Z,2026-12-26T10:15:34Z,DEXLESS,3r1x5qtvvhRFekfuFVvmgWBTagmMntNsHV5f4EV8pump,soltracker,7.184,82.99,10397,no,1.039e-05,0,skip,"market cap $10,397 outside range"
 2026-12-26T10:15:47Z,2026-12-26T10:15:34Z,Dexless,56sA9yginbSeJsr63zW5uJyj3mboZ6FHDPdYNAbcMLay,soltracker,9.218,75.66,7885,no,7.885e-06,0,skip,"market cap $7,885 outside range"
 2026-12-26T10:20:32Z,2026-12-26T10:20:26Z,Dux,CZAGwykmWpETusFTDYdDR8xqWa9NNjErEZL7JD9Jpump,jup_trend,4.024,,40441,yes,,,skip,already graduated
+2026-12-26T10:30:41Z,2026-12-26T10:30:30Z,unpaid,JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump,jup_trend,8.505,,43079,yes,,,skip,already graduated
