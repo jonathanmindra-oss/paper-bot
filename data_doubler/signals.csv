@@ -14478,3 +14478,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,SEET,ByR1awMm3wCqmZJv8wMx12oDX6qiC2oXvk4CnxAupump,soltracker,18.52,85.83,12510,no,1.251e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,Regaleira,6uoKw7fqrmi7hyqioJScCSvi4gn2PByuzUZwPWFMpump,soltracker,12.98,84.03,11661,no,1.166e-05,0,skip,"market cap $11,661 outside range"
 2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,Madify,k8BcsA7hYMncgGRWMrVdmmnM3Nme4uM9bp8GjxApump,soltracker,1.599,73.96,7772,no,7.772e-06,0,skip,"market cap $7,772 outside range"
+2026-12-26T08:50:36Z,2026-12-26T08:50:26Z,Freenet,4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump,jup_trend,3.813,,39989,yes,,,skip,already graduated
