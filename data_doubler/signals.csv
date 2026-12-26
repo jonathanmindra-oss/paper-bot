@@ -14554,3 +14554,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T12:30:49Z,2026-12-26T12:30:41Z,FOMOBALL,fomoqFLaYjRngEnJTUToetSDgzkFZ3TokuBHjxtUbVZ,soltracker,2.007,41.55,2536,no,,,skip,bonding curve only 41.55%
 2026-12-26T12:30:49Z,2026-12-26T12:30:41Z,gloss,dTN2zozhrwXuhRmM2H77PwvpfBgeUmmCA6pTsLCpump,jup_trend,8.224,,45409,yes,,,skip,already graduated
 2026-12-26T12:30:49Z,2026-12-26T12:30:41Z,aDOG,3Fk8xvBg1fmcxNgsxgJB9xTAK81a8dNebp1jZYjQpump,soltracker,3.24,78.76,16967,no,,,skip,no DEX Screener price yet
+2026-12-26T12:40:33Z,2026-12-26T12:40:27Z,BTC3,3BYsH9QPhkdfwgWrT8xpwBC9Qc5XnF1xeyh9gaMV5dp9,jup_trend,10.41,,38607,yes,,,skip,already graduated
