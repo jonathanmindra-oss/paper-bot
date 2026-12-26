@@ -14680,3 +14680,19 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T17:00:42Z,2026-12-26T17:00:32Z,TOMMY,F89M6upPNNHm1T96SqTeDApMCrLskf4HtuDnWUfHhigh,jup_trend,280.4,,40031,yes,,,skip,already graduated
 2026-12-26T17:05:34Z,2026-12-26T17:05:23Z,ATTENTION,BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump,jup_trend,7.296,,39137,yes,,,skip,already graduated
 2026-12-26T17:15:37Z,2026-12-26T17:15:27Z,TEHC,3mTqyvxZiEB7stf4NpAh8BcZifTEEyzzxd4F7dCap929,jup_trend,1.364e+05,,33786,yes,,,skip,already graduated
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,XPAY,EKvrjTULsDWC3HN3HqYSDsSUXs8zB27NjStYXK8pump,soltracker,83.24,96.37,20291,no,,,skip,coin is 83 min old
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,HELP,P2ijn96SKqe9jLJ2HenM2UmTTY43HnVVnXiqgYBpump,soltracker,30.54,95.39,19299,no,,,skip,coin is 31 min old
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,WIN,BsZoox56dTyBeYgAf1Yw5Fyz5yhSLfcYnyn41M5hcoCc,jup_trend+soltracker,20.17,88.42,15825,no,,,skip,coin is 20 min old
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,YIELD,6fi9hgLWCz4prRhFu9Avd5yZNoewZgB5zyqHV4Fppump,soltracker,3.834,66.74,6979,no,,,skip,bonding curve only 66.74%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,LINE,DB6amwuHXDEPuND5ULr5HtHgkfzh8gPFGq6qx99Vpump,soltracker,20.89,63.11,3457,no,,,skip,bonding curve only 63.11%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,HELP,RXRgVii7N68fiHbydXudXiDJheTDcQtaLrPofRypump,soltracker,8.451,47.95,3865,no,,,skip,bonding curve only 47.95%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,Surreal,FQ3KVaGrZhuVEY2NSFwTk8T2g3N9pk3vEYUiC4636ne1,soltracker,28.8,47.91,1947,no,,,skip,bonding curve only 47.91%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,WIN,5V85xXCcA9Shtyn4oFizssKxAWSTbWcJVBtYp84Bpump,soltracker,2.518,46.58,2372,no,,,skip,bonding curve only 46.58%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,U.S.CUBA,Ed1gJ2yo9iUtLCpaXCEWyfxwQhrsAQ6ZgPXqc4zqpump,soltracker,16.17,46.53,3906,no,,,skip,bonding curve only 46.53%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,RES,HLE7ktXa1iEC3hE2fjcjWCfSV3WPEw2zBRY7wpHgpump,soltracker,565.7,45,3752,no,,,skip,bonding curve only 45%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,LOCKEDIN,EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump,soltracker,1137,44.87,3788,no,,,skip,bonding curve only 44.87%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,HUM,2bbcwDozPdDAKYj9QFpeqxovMBJLJmxDEgQ8iaFNpump,soltracker,1.968,42.91,11632,no,,,skip,bonding curve only 42.91%
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,U.S.CUBA,E5eQtEZTVLYUz3xP9ty81NVr6ZuBiDAFmBDBdGC3pump,soltracker,14.85,97.6,21650,no,2.165e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,RatGPT,4ur75CVaNc79zNGA7aTXn7bg431NmXmiViD9tzoLpump,soltracker,1.518,89.15,13723,no,,,skip,no DEX Screener price yet
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,Polytap,6pJAsFqhRee4CMphFyUyQGXzpbLky496Aeh7saeMpoLy,soltracker,1.682,87.28,8833,no,8.833e-06,0,skip,"market cap $8,833 outside range"
+2026-12-26T17:25:37Z,2026-12-26T17:25:29Z,2027,2pwErTRr9aa3A8RMAT1byPQYkC6hcduRHbXANtAGpump,soltracker,19.61,79.1,9605,no,9.605e-06,0,skip,"market cap $9,605 outside range"
