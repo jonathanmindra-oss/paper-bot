@@ -14524,3 +14524,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T10:50:39Z,2026-12-26T10:50:26Z,Stare,9t61DsMFK6ncmqA9HhvWkEMSCHs93QEyUPkG1vQcpump,soltracker,982.8,47.81,3965,no,,,skip,bonding curve only 47.81%
 2026-12-26T10:50:39Z,2026-12-26T10:50:26Z,DRIFT,FtyAJqG4MZLuiS3i6PDhcd4iEVdB4VtS65HyTYsopump,soltracker,33.77,43.85,3671,no,,,skip,bonding curve only 43.85%
 2026-12-26T11:15:45Z,2026-12-26T11:15:34Z,GROK,FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ,jup_trend,56.37,,23705,yes,,,skip,already graduated
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,SC,2zU7tZ3PexuSxnFLQhsyt2XL2PPEnq11FhoNiqHTpump,soltracker,56.72,92.29,16543,no,,,skip,coin is 57 min old
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,Trenchnet,HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump,soltracker,1.066,69.94,6768,no,,,skip,bonding curve only 69.94%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,SC,8xYhsAeudaQwp61M66d2t3nhYCxqERAdxhZHYdF7pump,soltracker,4.966,49.3,4144,no,,,skip,bonding curve only 49.3%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,DexPaid,HBJ9f7QY2i395CeG8SvR32tQxYtHz9mVKCKU2tPnpump,soltracker,26.32,47.66,3879,no,,,skip,bonding curve only 47.66%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,GI,AZLhyfhmujdGTtuqeZiwh35aepoKPFMBpLsea3Kxpump,soltracker,4.35,43.49,3108,no,,,skip,bonding curve only 43.49%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,elnino,H9cLcKncVK68fMEubqD117YchH7hqaS9rKk3wsnfpump,soltracker,20.53,43.31,3009,no,,,skip,bonding curve only 43.31%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,BOAT,HDB538gCdd3U1CmNSwkchJRz8sk6xcjdknvuYxrLCJy4,soltracker,12.13,41.65,3593,no,,,skip,bonding curve only 41.65%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,SOLARA,5vZJ3WMLGtomgQGbGswocH6P7cRzoreTfAnnmEXnpump,soltracker,5.883,41.15,3474,no,,,skip,bonding curve only 41.15%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,UCAT,4wTaAFMruUWWbTsvwY3MxRPWf7aESqb5hYHot5Asav4R,soltracker,56.72,40.36,3379,no,,,skip,bonding curve only 40.36%
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,IFRG,4LLH6fRCHvGH4Dq1A97q3jdGYhtWnbrPetSBf67fpump,jup_trend,3.716,,39850,yes,,,skip,already graduated
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,Freenet,3r6ehBp19ynDPh5nyecbhUkqpL29epr5Kcj5uBFEpump,soltracker,12.72,83.78,8746,no,,,skip,no DEX Screener price yet
+2026-12-26T11:20:39Z,2026-12-26T11:20:31Z,DEXD,3nh7beKZPHPHER4ZjK7B4EKR9YURBKZTugd8Sfprpump,soltracker,17.22,80.83,9026,no,,,skip,no DEX Screener price yet
