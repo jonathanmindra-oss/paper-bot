@@ -14751,3 +14751,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T19:10:37Z,2026-12-26T19:10:27Z,Buckazoids,BQQzEvYT4knThhkSPBvSKBLg1LEczisWLhx5ydJipump,jup_trend,9.197e+05,,220882,yes,,,skip,already graduated
 2026-12-26T19:15:36Z,2026-12-26T19:15:25Z,250,BUG9jJ6MZcxbXaDVqq199HvWafMSP4pYHVFrZfLmpump,jup_trend,3.057e+05,,8569,yes,,,skip,already graduated
 2026-12-26T19:35:35Z,2026-12-26T19:35:25Z,IMP,Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9,jup_trend,16.15,,20774,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,ADVENTURER,55QC2k88yjDNJoQGPc1KUpGLx53ZHEvHkzJb4Hkpump,soltracker,60.74,63.24,6574,no,,,skip,bonding curve only 63.24%
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,Chairman,C918iuQEuWpie7S93Zxxw5wtWU7c7tbkeU46K7pApump,soltracker,28.97,54.83,3058,no,,,skip,bonding curve only 54.83%
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,TAPP,9yJjqbfe6HMRbRkZHvVf4X7VWueD4ChRcfKT9zZHdWyA,soltracker,36.42,46.74,3839,no,,,skip,bonding curve only 46.74%
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,Squirtle,BtMsZmHeahzUw1ZAgsGPaxyCDozfptqFUngwWMhpump,soltracker,60.79,44.97,3731,no,,,skip,bonding curve only 44.97%
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,BULLCASH,JE4kugJj8hXAtkkuXFtcsmBDZ1dtskj7N2T4qCu3pump,soltracker,39,42.39,3593,no,,,skip,bonding curve only 42.39%
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,HEY GROK,oPkvEgwMCtN4eNNLSq8stk8ByVeeh5QKDPxWt76pump,soltracker,10.74,97.89,22029,no,2.202e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,TRUMPCUBA,9UBDigNJsoNYpzkAyDwGUyk5Tz1htjoxu4H9EDpvpump,soltracker,13.91,97.48,21555,no,2.155e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,TRUMPCUBA,6ecKpebULBmKpGDcx326AcU65P3THybPMV6eWoXrpump,soltracker,10.83,96.83,20832,no,2.083e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,SPACE,CA5Q3cKenVhPEmvvZ5BSEkm57MJyzWBLKFESrZCypump,soltracker,6.128,85.27,7763,no,7.763e-06,0,skip,"market cap $7,763 outside range"
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,manifest,DbLYMYj7Cn9fikzbGTsia1y8to6a6dwEUQPnPdWtpump,soltracker,18.63,82.07,10736,no,1.073e-05,0,skip,"market cap $10,736 outside range"
+2026-12-26T19:40:40Z,2026-12-26T19:40:27Z,jacket,4fQCvksefzXoM1jUXrkJsWfYvQkCdZnBsJo7TjvTpump,soltracker,2.228,75.4,6681,no,6.681e-06,0,skip,"market cap $6,681 outside range"
