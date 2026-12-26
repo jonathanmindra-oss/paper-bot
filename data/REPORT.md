@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-26 19:50 UTC. Fake money only.
+Updated 2026-12-26 19:55 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-26 19:50 UTC. Fake money only.
 | 12-20 18:50 | RUNES | +$5.97 | take profit (+120%) |
 | 12-25 16:10 | KEKIUS | -$2.93 | stop loss (-50%) |
 
-**Alert scorecard** (8000 FOMO alerts logged, 24 bought; 4924 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8002 FOMO alerts logged, 24 bought; 4924 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -68,8 +68,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: under … FOMO traders | 4924 | -7% | -11% | -18% | -27% | -33% | -55% |
 | skip: top traders already selling | 2009 | -13% | -28% | -36% | -58% | -46% | -77% |
 | skip: only … top traders still holding | 1765 | -30% | -39% | -41% | -62% | -41% | -76% |
-| skip: coin is … min old | 1383 | -2% | -5% | -11% | -17% | -21% | -42% |
-| skip: liquidity only $… | 1334 | -29% | -41% | -42% | -64% | +5% | -72% |
+| skip: coin is … min old | 1384 | -2% | -5% | -11% | -17% | -21% | -42% |
+| skip: liquidity only $… | 1335 | -29% | -41% | -42% | -64% | +5% | -72% |
 | skip: market cap $… outside range | 901 | -3% | -1% | +533% | -5% | +531% | -16% |
 | skip: no DEX Screener price yet | 327 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 237 | -10% | -3% | -10% | -5% | -16% | -19% |
@@ -81,7 +81,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $43.77 (-12.5%)
+- Buy and hold: $43.80 (-12.4%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
