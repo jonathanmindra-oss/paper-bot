@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-26 14:45 UTC. Fake money only.
+Updated 2026-12-26 14:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-26 14:45 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 7202 | -16% | -15% | 30% | -34% | -16% |
+| 1 hour | 7205 | -16% | -15% | 30% | -34% | -16% |
 | 6 hours | 7154 | +39% | -36% | 22% | -55% | +39% |
 | 24 hours | 6901 | +43% | -58% | 18% | -67% | +44% |
 
@@ -37,10 +37,10 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 3202 | -10% | -13% | 31% |
-| 1 hour | Not trending | 3995 | -20% | -18% | 29% |
+| 1 hour | Trending | 3203 | -10% | -13% | 31% |
+| 1 hour | Not trending | 3997 | -20% | -18% | 29% |
 | 1 hour | Graduated | 6200 | -9% | -11% | 33% |
-| 1 hour | Still bonding | 998 | -56% | -100% | 14% |
+| 1 hour | Still bonding | 1001 | -56% | -100% | 14% |
 | 6 hours | Trending | 3175 | -26% | -33% | 22% |
 | 6 hours | Not trending | 3974 | +91% | -40% | 22% |
 | 6 hours | Graduated | 6168 | +55% | -30% | 24% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1405 | -3% | -10% | 33% |
-| 1 hour | Not copycat | 5797 | -19% | -17% | 29% |
+| 1 hour | Not copycat | 5800 | -19% | -17% | 29% |
 | 6 hours | Copycat | 1389 | -20% | -29% | 23% |
 | 6 hours | Not copycat | 5765 | +53% | -39% | 22% |
 | 24 hours | Copycat | 1377 | -39% | -59% | 10% |
@@ -69,7 +69,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: top traders already selling | 1956 | -13% | -28% | -36% | -58% | -46% | -77% |
 | skip: only … top traders still holding | 1749 | -29% | -38% | -41% | -62% | -43% | -77% |
 | skip: coin is … min old | 1365 | -2% | -5% | -10% | -16% | -21% | -42% |
-| skip: liquidity only $… | 1302 | -28% | -39% | -42% | -64% | +4% | -72% |
+| skip: liquidity only $… | 1302 | -28% | -40% | -42% | -64% | +4% | -72% |
 | skip: market cap $… outside range | 899 | -3% | -1% | +533% | -5% | +533% | -16% |
 | skip: no DEX Screener price yet | 326 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 232 | -10% | -3% | -10% | -5% | -16% | -19% |
