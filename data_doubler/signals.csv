@@ -14467,3 +14467,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T08:00:43Z,2026-12-26T08:00:35Z,McDonald's,9u3tsxsz2Cm3uJ7pqH17jSLfoFB4gsoL8rVPC5DMyms6,soltracker,47.71,45.5,3794,no,,,skip,bonding curve only 45.5%
 2026-12-26T08:00:43Z,2026-12-26T08:00:35Z,HARD,28xZEyvhuDAvW867pvrXmASVM2qJL19EybynGMiAETCH,soltracker,341.3,42.25,6310,no,,,skip,bonding curve only 42.25%
 2026-12-26T08:00:43Z,2026-12-26T08:00:35Z,BENDSWAP,7LGZXxyoehMMooJrnoKa4gb9frGDeBZJjW5M3o3Ypump,soltracker,19.12,77.8,9479,no,9.478e-06,0,skip,"market cap $9,479 outside range"
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,MCAP,GU5Hbqo1kAKzUqA3Mwwi4L6LJqf1vYWvYegsTwJopump,soltracker,18.61,64.82,6117,no,,,skip,bonding curve only 64.82%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,HOLD,Eyn6SDdTbe1X8LUor7yKmrFs4Puad8KkvVc4q3Bzpump,soltracker,4.595,61.34,1952,no,,,skip,bonding curve only 61.34%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,EPYH,EHfYaQFUNxrqCDj5spXXwEBb7c1A3SZLNpaDZ4Qipump,soltracker,8.978,58.47,3679,no,,,skip,bonding curve only 58.47%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,OPSIM,9cEfM3EU5aZXnKY9YefgMX5H8KNVoqVkqHc4frvTpump,soltracker,2.345,49.85,4531,no,,,skip,bonding curve only 49.85%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,BABYZOGE,7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump,soltracker,61.74,42.04,6503,no,,,skip,bonding curve only 42.04%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,EER,HvSZvS5FM1RPEiimjJWun6MqMGriH49hCpzn4ghYpump,soltracker,103.5,40.99,3437,no,,,skip,bonding curve only 40.99%
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,Higher,31Ysvgz7YXcVVswsf9MqXm5B5B57PivVSQZQfEGgpump,soltracker,3.715,92.7,16852,no,1.685e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,ZERPS,EYGE7E6c1wrYLUWo68G5fNdgZwAWbvxy8f7sNiojpump,soltracker,10.3,88.74,14122,no,1.412e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,SEET,ByR1awMm3wCqmZJv8wMx12oDX6qiC2oXvk4CnxAupump,soltracker,18.52,85.83,12510,no,1.251e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,Regaleira,6uoKw7fqrmi7hyqioJScCSvi4gn2PByuzUZwPWFMpump,soltracker,12.98,84.03,11661,no,1.166e-05,0,skip,"market cap $11,661 outside range"
+2026-12-26T08:35:47Z,2026-12-26T08:35:34Z,Madify,k8BcsA7hYMncgGRWMrVdmmnM3Nme4uM9bp8GjxApump,soltracker,1.599,73.96,7772,no,7.772e-06,0,skip,"market cap $7,772 outside range"
