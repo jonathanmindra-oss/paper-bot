@@ -14439,3 +14439,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-26T06:55:48Z,2026-12-26T06:55:35Z,AATS,8QEfZ1aj9hdaN6hv5dahKeLvxJNVGBP2xdH3benQKaUf,soltracker,3.362,75.16,7934,no,7.933e-06,0,skip,"market cap $7,934 outside range"
 2026-12-26T07:00:40Z,2026-12-26T07:00:34Z,AATS,CzPf1XX2izj7gNUwoxVKeAMNnzbqfMhnW12VDDeipump,jup_trend,19.72,,30795,yes,,,skip,already graduated
 2026-12-26T07:10:32Z,2026-12-26T07:10:26Z,CC,catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq,jup_trend,15.37,,15366,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,JELLYBRAIN,9gU5G5Jt6XDaKo9dP5kx3BwoxUFVZXMymtvjvqjWpump,soltracker,0.7202,58.37,5000,no,,,skip,bonding curve only 58.37%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,come,nFjwR5Pz71R5xMgvFSTfjBDzDP4su5pMHDVeJ2dpump,soltracker,7.42,58.21,5166,no,,,skip,bonding curve only 58.21%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,TFLY,H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump,soltracker,14.42,55.45,4802,no,,,skip,bonding curve only 55.45%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,NUKE,8pAToyhtfTAwwiknMurd2t8UgCdTFijuWebGzQ9xpump,soltracker,7.587,51.46,4730,no,,,skip,bonding curve only 51.46%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,USEDCHEVY,339oE68hGmm31Zujsso9XhL2TKKXDQ3vGH8P4HvMpump,soltracker,2.054,50.1,3577,no,,,skip,bonding curve only 50.1%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,xQc,DiLmYpWLuQ4hyzENKuY1iYNgdQEjf47GdsBwHYuZQHpz,soltracker,3.604,49.94,7107,no,,,skip,bonding curve only 49.94%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,CLAVICULAR,ACkUnYitofxWtPq7QrDTGNYtgM5srvJrUT93GTdApump,soltracker,33.5,48.79,4523,no,,,skip,bonding curve only 48.79%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,Cuba,DJrbaoBb1QZegaqrbbDTMkMxi4tGwxmyr3isKputpump,soltracker,101.1,42.23,4385,no,,,skip,bonding curve only 42.23%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,TEXEAG,7fcFwADy8sd4NSqY8pdQtydFF69RjBtQznK4Woihpump,soltracker,1003,41.36,3478,no,,,skip,bonding curve only 41.36%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,alibi,FVSRz8kVCeNXFEpytyJhA22hRZPzLK6QcWgJWJZ5pump,soltracker,8.07,41.07,3456,no,,,skip,bonding curve only 41.07%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,dogbat,7FHf8kb4KSd1AK5HiJRm26FtbUZ5neaSwGEFHCeHpump,soltracker,15.9,40.11,3089,no,,,skip,bonding curve only 40.11%
+2026-12-26T07:30:34Z,2026-12-26T07:30:26Z,MEGACOOK,FyonXwRGuRamMgNDm53J3NDUh6Fa3gdJbkbcySxN4pUy,soltracker,6.154,85.99,23232,no,,,skip,no DEX Screener price yet
