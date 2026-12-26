@@ -27785,3 +27785,9 @@ ev_becda3d390e33ce7,2026-12-26T10:49:13Z,2026-12-26T10:50:23Z,unpaid,JBfA7XS64uQ
 ev_c6e8bc4261da6397,2026-12-26T10:51:08Z,2026-12-26T10:55:35Z,Freenet,4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump,Torso its_phobia,14,4,40132,24372,193657,0.0002156,32791,215624,skip: top traders already selling,,,,yes,yes,123,yes
 ev_7873658e03c10295,2026-12-26T10:53:41Z,2026-12-26T10:55:35Z,Hops,BPimLQPDYuxofd12mdUpBmgQQQiwPB2NUvFQmTDHK22S,ALPHATRAZ,2,2,249,0,6091,6.091e-06,0,6091,skip: top traders only bought $249,,,,no,no,,no
 ev_d12f232df9b92389,2026-12-26T10:51:06Z,2026-12-26T10:55:35Z,Freenet,E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL,,7,1,5500,4770,26209,2.708e-05,10386,27060,skip: under 1 FOMO traders,,,,no,yes,107,yes
+ev_5ae6754c6ebf52c5,2026-12-26T10:54:54Z,2026-12-26T11:00:28Z,Hops,BPimLQPDYuxofd12mdUpBmgQQQiwPB2NUvFQmTDHK22S,ALPHATRAZ,3,2,494,227,6091,6.091e-06,0,6091,skip: top traders only bought $494,,,,no,no,,no
+ev_51cff8b78aff8da9,2026-12-26T10:55:32Z,2026-12-26T11:00:28Z,Freenet,4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump,Torso its_phobia,11,4,38866,21006,225626,0.000296,38645,296079,skip: top traders already selling,,,,yes,yes,127,yes
+ev_c1946e849083418a,2026-12-26T10:57:53Z,2026-12-26T11:00:28Z,Signal,H1ewA9DpbkBkoUyumxA7wJapTwFAUJaa8gMviX1dCtAx,Thiccdaddy,2,1,888,703,0,,,,skip: only 1 top traders still holding,,,,no,no,,no
+ev_5d3c57721871f40a,2026-12-26T10:56:59Z,2026-12-26T11:00:28Z,Freenet,E7id4fruXvvXmkrKiFQ5a8yBs6xVxg1iasj1p86ZXbAL,,7,0,5468,4444,28906,3.279e-05,11798,32760,skip: under 1 FOMO traders,,,,yes,yes,113,yes
+ev_007a80e0cf7c8221,2026-12-26T10:57:26Z,2026-12-26T11:00:28Z,unpaid,JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump,,12,5,10934,7153,68753,6.813e-05,16457,67236,skip: under 1 FOMO traders,,,,yes,yes,29,no
+ev_c6d988ddc823dfef,2026-12-26T10:58:06Z,2026-12-26T11:00:28Z,CTO,8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC,,3,2,534,20,56803,5.734e-05,15448,57346,skip: under 1 FOMO traders,,,,no,yes,27999,yes
