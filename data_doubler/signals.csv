@@ -15189,3 +15189,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T14:40:48Z,2026-12-27T14:40:35Z,IShowSnape,FaDpCNipGf6Bn3QxjK2kJunc3AJ5Bu7Gj7rKYgHdpump,soltracker,518.3,47.73,3832,no,,,skip,bonding curve only 47.73%
 2026-12-27T14:40:48Z,2026-12-27T14:40:35Z,KOUQUAD,8QvGkqSJdD1meJVBnYkWmusScotjCAzrZfB2w9Topump,soltracker,33.81,46.44,3549,no,,,skip,bonding curve only 46.44%
 2026-12-27T14:40:48Z,2026-12-27T14:40:35Z,XTERMINAL,39pDCpBPdmVCZ1udxNJ19FbEXPDomfw3nyKJ19Yzpump,soltracker,16.83,77.38,11846,no,1.184e-05,0,skip,"market cap $11,846 outside range"
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,Bitcoiners,ExWe2mBLedt1ySHDG527XVCoDBm98Cvmrg6h3GExEgSU,soltracker,474.2,75.16,8486,no,,,skip,coin is 474 min old
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,nynm,42F4T6M8WBEY4ngpPE4LpFpS9baQ9em81HU6boz4pump,soltracker,12.83,69.88,6646,no,,,skip,bonding curve only 69.88%
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,Token,HW6WvppP7rvn2w8V18vQwXZAoyWeYY5vD6yJRhVqpump,soltracker,66.78,64.97,6268,no,,,skip,bonding curve only 64.97%
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,Ember,Sp4yLT6iJCuo3pEd3YYbZrLDTgwbRBzSbZGxF4pWEmb,soltracker,19.18,57.27,4698,no,,,skip,bonding curve only 57.27%
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,Snape,EEqjNqYnYjxG5Wdk9EKvxgn3mx9jTWJxi2hy9FJtpump,soltracker,25.5,49.66,4123,no,,,skip,bonding curve only 49.66%
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,SI,5bEi2tVGhSdgxz3xDSU3fCVfHvKvE5idxKQbwJrmaBSg,soltracker,17.11,45.62,3843,no,,,skip,bonding curve only 45.62%
+2026-12-27T15:15:36Z,2026-12-27T15:15:27Z,SI,G5x5eQcGYxovDNXHV1xQyqpw5HUbcEW18eZPZgQw5d9M,soltracker,44.06,41.41,3489,no,,,skip,bonding curve only 41.41%
