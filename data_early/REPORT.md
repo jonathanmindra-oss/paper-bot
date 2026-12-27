@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-27 03:55 UTC. Fake money only.
+Updated 2026-12-27 04:00 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,9 +27,9 @@ Updated 2026-12-27 03:55 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 18755 | -23% | -31% | 25% | +2% | -23% |
-| 6 hours | 18551 | -10% | -56% | 18% | -18% | -10% |
-| 24 hours | 17843 | +168% | -73% | 15% | -20% | +172% |
+| 1 hour | 18759 | -23% | -31% | 25% | +2% | -23% |
+| 6 hours | 18556 | -10% | -56% | 18% | -18% | -10% |
+| 24 hours | 17847 | +168% | -73% | 15% | -20% | +172% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,29 +37,29 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 7410 | -12% | -19% | 29% |
-| 1 hour | Not trending | 11322 | -30% | -43% | 23% |
-| 1 hour | Graduated | 14666 | -12% | -18% | 30% |
-| 1 hour | Still bonding | 4085 | -61% | -100% | 10% |
-| 6 hours | Trending | 7344 | -29% | -44% | 20% |
-| 6 hours | Not trending | 11184 | +2% | -66% | 17% |
-| 6 hours | Graduated | 14510 | +6% | -42% | 21% |
-| 6 hours | Still bonding | 4037 | -70% | -100% | 7% |
+| 1 hour | Trending | 7412 | -12% | -19% | 29% |
+| 1 hour | Not trending | 11324 | -30% | -43% | 23% |
+| 1 hour | Graduated | 14669 | -12% | -18% | 30% |
+| 1 hour | Still bonding | 4086 | -61% | -100% | 10% |
+| 6 hours | Trending | 7345 | -29% | -44% | 20% |
+| 6 hours | Not trending | 11188 | +2% | -66% | 17% |
+| 6 hours | Graduated | 14513 | +6% | -42% | 21% |
+| 6 hours | Still bonding | 4039 | -70% | -100% | 7% |
 | 24 hours | Trending | 7083 | -25% | -65% | 17% |
-| 24 hours | Not trending | 10737 | +296% | -78% | 13% |
-| 24 hours | Graduated | 13967 | +11% | -62% | 17% |
-| 24 hours | Still bonding | 3872 | +735% | -100% | 7% |
+| 24 hours | Not trending | 10741 | +296% | -78% | 13% |
+| 24 hours | Graduated | 13970 | +11% | -62% | 17% |
+| 24 hours | Still bonding | 3873 | +735% | -100% | 7% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 5839 | -12% | -20% | 29% |
-| 1 hour | Not copycat | 12916 | -27% | -37% | 23% |
-| 6 hours | Copycat | 5805 | -27% | -46% | 20% |
-| 6 hours | Not copycat | 12746 | -2% | -63% | 17% |
+| 1 hour | Not copycat | 12920 | -27% | -37% | 23% |
+| 6 hours | Copycat | 5806 | -27% | -46% | 20% |
+| 6 hours | Not copycat | 12750 | -2% | -63% | 17% |
 | 24 hours | Copycat | 5599 | -35% | -69% | 12% |
-| 24 hours | Not copycat | 12244 | +261% | -75% | 16% |
+| 24 hours | Not copycat | 12248 | +261% | -75% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
