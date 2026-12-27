@@ -15170,3 +15170,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T13:35:40Z,2026-12-27T13:35:26Z,Kenworth,5mhvehamtpVxvT8GW2fRttF9z8zye1HbuMYg9e8dpump,soltracker,40.45,46.11,3875,no,,,skip,bonding curve only 46.11%
 2026-12-27T13:35:40Z,2026-12-27T13:35:26Z,TAPP,5UsFZLia9suawGYytzDazPzXdQhgZkDwxzTT77VEx179,soltracker,8.234,45.64,3821,no,,,skip,bonding curve only 45.64%
 2026-12-27T13:35:40Z,2026-12-27T13:35:26Z,HNY2027,HhRhbCntwWQDcsx3Kdgr39mzZcNL1zNSn6oVcKgbpump,soltracker,45.44,43.62,3683,no,,,skip,bonding curve only 43.62%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,FORMA,1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump,soltracker,23.16,74.11,8214,no,,,skip,coin is 23 min old
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,Techball,GR1zEPfCSsaKpv3N1yFqiK6vjXWHzQrJtDmFLzu1pump,soltracker,9.308,70.48,3206,no,,,skip,bonding curve only 70.48%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,AI,eoSWEzW1vvb4rD41ovoh6TJgWk8Ja85jCdqzdoVpump,soltracker,3.241,69.55,6505,no,,,skip,bonding curve only 69.55%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,Law,Fs33UzCDUgaJGuL1GyFfcLLhcjjERGvM11o4U67Qpump,soltracker,3.925,67.89,7007,no,,,skip,bonding curve only 67.89%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,Spiral,5tKNXk89mZR1xFwkXrPzK1gUhGXJAEWFF9JYhmcGpump,soltracker,1.141,59.15,8322,no,,,skip,bonding curve only 59.15%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,HNY2027,7MwRRd1YcnUCxnhSfKdFuxrtrUGGWMTafp4oZrNRrDSX,soltracker,3.541,55.71,4873,no,,,skip,bonding curve only 55.71%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,BARK,83twmWJgCMGVWAXMtaxsECudkpRBjDSyijwuGAPE8VF,soltracker,1.641,53.76,4298,no,,,skip,bonding curve only 53.76%
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,SOLC,FWG3kyiSPmCDFm8e5dgz9UbHRt7SgBu6FsskBGkNHwsV,soltracker,6.954,93.96,18023,no,1.802e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,EPOCH,4Y79fRunxhwWRTCS9qrjTzH1o8Mca7QVmNxn4quWpump,soltracker,4.604,80.35,10707,no,1.07e-05,0,skip,"market cap $10,707 outside range"
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,MOZAK,AciVY2HN2Gf6yfuRsjxxNUfERC9ricD981yTonipump,soltracker,6.788,79.49,9228,no,9.227e-06,0,skip,"market cap $9,228 outside range"
+2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,$1,2ZtvoCyaujXXHUTZrQPEcYoUBWiE16CNHkVaUqxApump,soltracker,13.34,76.67,8847,no,8.847e-06,0,skip,"market cap $8,847 outside range"
