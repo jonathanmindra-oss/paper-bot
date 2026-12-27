@@ -15381,3 +15381,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T20:50:39Z,2026-12-27T20:50:26Z,bacteria,6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd,soltracker,12.76,78.3,9485,no,9.484e-06,0,skip,"market cap $9,485 outside range"
 2026-12-27T20:50:39Z,2026-12-27T20:50:26Z,Pumpdit,GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump,soltracker,9.99,77.49,13511,no,1.351e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T20:50:39Z,2026-12-27T20:50:26Z,NYC,DMtPc2RoBZDshVai9X5s78AVdLXVL2S1Uk5aGdRkpump,soltracker,19.72,75.47,8723,no,8.722e-06,0,skip,"market cap $8,723 outside range"
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,CATEYEAR,45AWgnt69eFfBjM2rQg6dbV4FNdiK8qzTPs7LQFWpump,soltracker,15.86,65.19,5755,no,,,skip,bonding curve only 65.19%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,TOBY,A4qBiodACj6Gw6dffofoFwWXV6MWmBZQVjF7a982pump,soltracker,3.861,63.69,5514,no,,,skip,bonding curve only 63.69%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,Chester,45E8paTx3yx3BFGN7VrfHZk61LejHfAHtSUFX5BUpump,soltracker,8.577,49.27,5634,no,,,skip,bonding curve only 49.27%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,solvex,C5jXkbw4PmSvSpnTHPaguMzGPCjCMjy1nCviRAZrpump,soltracker,16.96,46.28,4004,no,,,skip,bonding curve only 46.28%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,ZZ,GNo3D7HfP9vDgs94sQenYFMhiEjHHfLXBfHcBknhpump,soltracker,7.261,45.52,4420,no,,,skip,bonding curve only 45.52%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,2027,3CAvXR7ifufKq2Fj79GowzZ5v6svC6V3NJJLHUUApump,soltracker,38.42,42.22,6294,no,,,skip,bonding curve only 42.22%
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,SCOOP,3vb79g8pBveJfApWrRaSPvSziYkq7U2HLs7U9LHUpump,jup_trend,14.29,,35647,yes,,,skip,already graduated
+2026-12-27T21:25:51Z,2026-12-27T21:25:36Z,/g/,39QKbs9owUhtj1MiDx4YAoE4rK8URdjqv5k91kGKpump,soltracker,9.621,77.93,9820,no,9.82e-06,0,skip,"market cap $9,820 outside range"
