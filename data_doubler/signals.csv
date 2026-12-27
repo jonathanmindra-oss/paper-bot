@@ -14989,3 +14989,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T04:00:33Z,2026-12-27T04:00:27Z,KOL,8Ubw7T61GSKk4qXMnkrkWNMGm5Pjjjs1Yz6gh6oHpump,jup_trend,4.447,,53836,yes,,,skip,already graduated
 2026-12-27T04:15:37Z,2026-12-27T04:15:27Z,SOCIAL,3BZ1XZe4s4n1y4oyg9SW3WsM36kV6en4JCUQL6mgpump,jup_trend,5.117,,48622,yes,,,skip,already graduated
 2026-12-27T04:15:37Z,2026-12-27T04:15:27Z,DOGE-1,9BFw5KMWpBfzbEKh7qtp5U6hXRVZ6DqykZGV1BkFpump,jup_trend,2.187e+05,,22333,yes,,,skip,already graduated
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,REPE,3pZPGQLQaumWWXmcK4vUk9bkgxSqCgtTYDk79hPopump,soltracker,1.974,63.87,6612,no,,,skip,bonding curve only 63.87%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,soltracker,452,57.28,4968,no,,,skip,bonding curve only 57.28%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,REFUND,Fa3YhzQEUArBeD6nPL198yc88uG8jxcRzgJvbvsVpump,soltracker,2.924,54.55,4603,no,,,skip,bonding curve only 54.55%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,Snitchmaxxing,8qdEr5n3bZnoL9FBaFnNJb2aJzusqGe6RLh8qm72pump,soltracker,36.57,51.76,3844,no,,,skip,bonding curve only 51.76%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,Claude AI,8ySTqsPtViBWGyvXpAAqH5PWmQEwBH9gr8yzYJw1qvDS,soltracker,2.757,49.56,3821,no,,,skip,bonding curve only 49.56%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,CLAVXBT,B9zFg84Fv1CTHbnkuHC3qnzUwWQJqvKkHizdjNHxpump,soltracker,19.82,47.25,3845,no,,,skip,bonding curve only 47.25%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,FMM,8TU3Uuos6vgwx9j973WajRoQKUGcBnYn8EXDUgECnjcy,soltracker,11.37,45.63,3814,no,,,skip,bonding curve only 45.63%
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,Moonscope,AM9vE9P29UxMSojFSYDh8bNjM7yvjXyVR3yYoKJ1pump,jup_trend+soltracker,12.43,88.67,15166,no,1.516e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,PERQ,3KW9fRC1TLCBX6aRTVBUJcWMwFC3NB5Frqkjp6H3pump,jup_trend+soltracker,7.379,83.77,16378,no,1.637e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,ZECC,7NoU8DCD4yHWkmrL4zRFZqFonWKnAjmnz2yBNh5ipump,soltracker,18.26,78.18,17657,no,1.765e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,Artcoin,rU7SfPncjmspNigtUSRKNBp4SZJxfQW5zK1YgJMcART,soltracker,7.029,74.17,6639,no,6.638e-06,0,skip,"market cap $6,639 outside range"
