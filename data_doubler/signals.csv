@@ -15252,3 +15252,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T17:10:39Z,2026-12-27T17:10:28Z,PERC,2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc,jup_trend,9.663,,23858,yes,,,skip,already graduated
 2026-12-27T17:15:54Z,2026-12-27T17:15:44Z,ADIT,14ewQbPx11xvtDAbc2MU2PfZUTEB2HDgrMgTJJP6adit,jup_trend,62.5,,90907,yes,,,skip,already graduated
 2026-12-27T17:20:35Z,2026-12-27T17:20:25Z,KOKO,5nZJK8S4jWi3oC2KGLCcjJpbEidPqbi1iwJ61m7MyMGa,jup_trend,7.034,,15240,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,FALCON9,3Vr82Pf5tJmY5XKnypTE3w97pSQF3JHCRRBHaxeqpump,soltracker,30.66,95.5,19589,no,,,skip,coin is 31 min old
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,pengi,ECgR18dSvDBaTbpem1gKtdPhya57toszbyvSuifzpump,soltracker,6.51,68.74,7161,no,,,skip,bonding curve only 68.74%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,SOFTSPACE,6BX1R119oEzXbjWPQiLampLYELCqrzY9LXnD7t1GETCH,soltracker,88.28,57.3,9049,no,,,skip,bonding curve only 57.3%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,Xterminal,TzFk3TZbiRc37oQCAMa914AG571ZwCjNWg1bDBMpBCX,soltracker,10.4,50.35,7768,no,,,skip,bonding curve only 50.35%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,X-Grok,6rpJuKqBFz6kShwByC3A7Wt7ufjcTZ3iAs8wsekHqCYJ,soltracker,15.8,47.35,4002,no,,,skip,bonding curve only 47.35%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,TOAD,4zkDC2V98NqBomriSPkhTqbKm9CohToBwtowCme5pump,soltracker,739.4,47.15,3956,no,,,skip,bonding curve only 47.15%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,TikTok US,8Ddbt81BYLJTz6cH2As2Kjjp4hfA2T2ETD91LCpkDq79,soltracker,35.43,44.11,3725,no,,,skip,bonding curve only 44.11%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,QwenDive,9UohE1hPGzbEtbiPLnxuo6EQgw4pCqZK2PvwUkDupump,soltracker,38.1,41.42,3533,no,,,skip,bonding curve only 41.42%
+2026-12-27T17:25:46Z,2026-12-27T17:25:34Z,BULLON,52dB1Eg6gZpUtbH7JjwGNEPDdSvp2sguYxMiLq4Ppump,soltracker,13.88,84.26,11286,no,1.128e-05,0,skip,"market cap $11,286 outside range"
