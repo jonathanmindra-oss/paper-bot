@@ -15054,3 +15054,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T07:10:34Z,2026-12-27T07:10:26Z,Elon,F7EYQv1EFxeGrX547ZAV6z1x7gzXtQxDp6vSKAH8bfa7,soltracker,2.64,41.7,6644,no,,,skip,bonding curve only 41.7%
 2026-12-27T07:10:34Z,2026-12-27T07:10:26Z,HOMIE,BhYT4wk883aAsPDxx5XHEGGcxgLzFExrT5c5VEy3M3KP,soltracker,8.457,95.24,13595,no,1.359e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T07:10:34Z,2026-12-27T07:10:26Z,babycoin,CRRG7D8qZphGx96pgs6cwSQTXn7Wtdbnkxo8Y4dJpump,soltracker,5.707,75.85,10540,no,1.053e-05,0,skip,"market cap $10,540 outside range"
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,Phytolepis,5VG4rXzLu5rgvGr5VGXZbQFPJUR9YGC23so6HuHRAT71,soltracker,289.4,67.25,7324,no,,,skip,bonding curve only 67.25%
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,QTP,9rqgg1hfuCdpitvfMH5Q1XjHj2NBTuD9HkNUYAQ7pump,soltracker,8.144,56.83,4064,no,,,skip,bonding curve only 56.83%
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,root,FWi8E8DK191oPmvok5EM4wx4JqAnXsjV6cPAPbL3pump,soltracker,2.694,51.74,4402,no,,,skip,bonding curve only 51.74%
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,Peabody,6Q1Pp2XmxqVhYR8DS4cryoft9DVYuvrSDyQ8dvRpump,soltracker,22.02,41.68,3432,no,,,skip,bonding curve only 41.68%
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,EcoGPT,93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF,soltracker,12.25,80.05,11330,no,1.132e-05,0,skip,"market cap $11,330 outside range"
+2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,SULLY,9BatgsvRTYaRrEFwAZ8Cd8GXSuHNGs2fimtJrRbeSzR4,soltracker,2.187,75.46,8981,no,8.98e-06,0,skip,"market cap $8,981 outside range"
