@@ -15060,3 +15060,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,Peabody,6Q1Pp2XmxqVhYR8DS4cryoft9DVYuvrSDyQ8dvRpump,soltracker,22.02,41.68,3432,no,,,skip,bonding curve only 41.68%
 2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,EcoGPT,93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF,soltracker,12.25,80.05,11330,no,1.132e-05,0,skip,"market cap $11,330 outside range"
 2026-12-27T07:40:35Z,2026-12-27T07:40:26Z,SULLY,9BatgsvRTYaRrEFwAZ8Cd8GXSuHNGs2fimtJrRbeSzR4,soltracker,2.187,75.46,8981,no,8.98e-06,0,skip,"market cap $8,981 outside range"
+2026-12-27T08:00:43Z,2026-12-27T08:00:32Z,KNS,CVfniqNEj2f4Yd8Z4TEtaTU49gWNTwUyCiDDUbsZpump,jup_trend,5.519e+05,,177218,yes,,,skip,already graduated
