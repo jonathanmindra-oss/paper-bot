@@ -28965,3 +28965,7 @@ ev_8b9ba54cf81abbf2,2026-12-27T12:11:02Z,2026-12-27T12:15:23Z,BridgePad,6oC6iDrZ
 ev_8fe1e06862a4e428,2026-12-27T12:17:05Z,2026-12-27T12:20:32Z,GALLEON,3ysfn4DVK5tCLuiVTMsjiqHL9An57rKKKENy5acApump,mickeymantled,2,0,1155,515,10924,,,,skip: only 0 top traders still holding,,,,no,no,,no
 ev_fac190a4e34dfeb5,2026-12-27T12:14:23Z,2026-12-27T12:20:32Z,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,,2,1,1659,181,69268,7.092e-05,17321,70608,skip: under 1 FOMO traders,,,,no,yes,359,no
 ev_1aeebfb89842b871,2026-12-27T12:14:47Z,2026-12-27T12:20:32Z,BridgePad,6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump,,6,0,3367,2628,58563,6.683e-05,16392,66838,skip: under 1 FOMO traders,,,,yes,yes,60,no
+ev_c6e1eda99f458797,2026-12-27T12:21:59Z,2026-12-27T12:25:18Z,HOGWARTS,KLuEmxubUFs1eK4UPRCJwDEL7bbp35RLtEB6jhMpump,playboisniper,4,4,913,502,9985,1.341e-05,0,13419,skip: top traders already selling,,,,no,no,,no
+ev_ba42dff55e55c57b,2026-12-27T12:22:51Z,2026-12-27T12:25:18Z,GALLEON,3ysfn4DVK5tCLuiVTMsjiqHL9An57rKKKENy5acApump,mickeymantled,2,0,1258,515,9629,,,,skip: only 0 top traders still holding,,,,no,no,,no
+ev_5b4969101cb4a19a,2026-12-27T12:23:37Z,2026-12-27T12:25:18Z,QC,6Von6Y1qKPPZArAvghADiW95vfZ2SvVZtbp3utWJ1qse,notzigod,2,1,746,347,8276,8.046e-06,4799,8046,skip: only 1 top traders still holding,,,,no,yes,30023,no
+ev_2540940a782656f2,2026-12-27T12:23:38Z,2026-12-27T12:25:18Z,Hedwig,Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump,,2,0,291,132,394069,0.0003697,42692,369727,skip: under 1 FOMO traders,,,,no,yes,502,yes
