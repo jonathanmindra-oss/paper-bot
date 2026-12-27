@@ -14978,3 +14978,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T03:25:29Z,2026-12-27T03:25:23Z,ROLLY,AZwKWqafZH36Pm5sveYPhFyXknZeGVviZjjAyLb4pump,jup_trend,4.471,,16045,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-27T03:40:30Z,2026-12-27T03:40:24Z,ROLLY,3Rz3eFeRay8ojURw1VqqBW4JTHVHk8Ui9243Zvg8pump,jup_trend,6018,,17124,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-27T03:45:30Z,2026-12-27T03:45:24Z,drosophila,7axfAkftr1hpqgzfnf4zLKxYDfd8kimt8Erz6Ap2pump,jup_trend,5.126,,15699,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,AKD,9utpkjx27BiPwbozaGzyWM8bfVc5Jp1C4TWFyp8rpump,soltracker,493.1,74.78,8142,no,,,skip,coin is 493 min old
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,GMM,SdDq9mZWComZQ36ng1GNkhPNiAqGnXP9HfmJejtpump,soltracker,17.32,57.38,4453,no,,,skip,bonding curve only 57.38%
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,MOSS,5i5Vr5mZwTn5yae1SxJamFMBAh9q5CvC4WxvyiTrpump,soltracker,11.24,56.94,2723,no,,,skip,bonding curve only 56.94%
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,DEFIDO,FfPjmxkiwAScErqNt4oaZNkvvR59Xz8atinvBnWhpump,soltracker,15.75,55.87,4538,no,,,skip,bonding curve only 55.87%
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,EPAD,4KJ6YRWvhgpQeFgGFFV1s3jExLiNzrxHXPDwBzWwpump,soltracker,7.621,51.3,1673,no,,,skip,bonding curve only 51.3%
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,SEALED,CpLpHwLMDZfaDtaYenAgGvEuhZZsWptbGYnr7XPTpump,soltracker,105.9,42.52,3293,no,,,skip,bonding curve only 42.52%
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,PLUG,6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump,jup_trend,27.42,,36158,yes,,,skip,already graduated
+2026-12-27T03:55:32Z,2026-12-27T03:55:23Z,PATENT,AhMzfGB4zfcvKEjzqvmrzhsoCxPkm1MZ9oeqvSsKpump,soltracker,9.261,80.26,8144,no,8.143e-06,0,skip,"market cap $8,144 outside range"
