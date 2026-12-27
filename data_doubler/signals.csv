@@ -15092,3 +15092,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,DOOMGROK,CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump,soltracker,86.31,47.03,4194,no,,,skip,bonding curve only 47.03%
 2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,김호섭,581313qJ1EmDet2rhZ8M8Vhk6P71S3yVMRStetWjpump,soltracker,7.883,77.39,10961,no,1.096e-05,0,skip,"market cap $10,961 outside range"
 2026-12-27T10:00:38Z,2026-12-27T10:00:32Z,UPT,UPTx1d24aBWuRgwxVnFmX4gNraj3QGFzL3QqBgxtWQG,jup_trend,1.35e+06,,1262090,yes,,,skip,already graduated
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,Hedwig,4tEE3KigLWy9ibehCAtXT6VyNTfcezc2wwBQ9c8ZRwNs,soltracker,27.28,97.41,21441,no,,,skip,coin is 27 min old
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,Catzilla,7wMZFwP3jxRaMGQ4pc6izhH7jZWcJqRjrR5Lw7mopump,soltracker,1142,86.11,12674,no,,,skip,coin is 1142 min old
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,QRCOW,93PEXgkvXEP8uDZH1EJRQSvGqa9YJ1UqJVf939NYqrcw,soltracker,17.48,62.58,4630,no,,,skip,bonding curve only 62.58%
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,NOCRYING,J9oXDNmM1ttVuueBPrjTfREH3YjF76A5qSKCmtFupump,soltracker,3.948,61.53,6910,no,,,skip,bonding curve only 61.53%
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,BOGOTOWN,9fRpTHfdAG7LY2957r4XGbPM23gAfshQ71ehoh3Mpump,soltracker,30.9,56.18,4952,no,,,skip,bonding curve only 56.18%
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,TAPP,4f8ra25ZQtkEx6kXfttYYdACvzYQ5orDtx5wn55xjkyR,soltracker,18.07,49.19,4163,no,,,skip,bonding curve only 49.19%
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,APPBACK,4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump,soltracker,2.231,45.58,3663,no,,,skip,bonding curve only 45.58%
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,HOLDERS,5nQHUUVwzRsdvmnykBkiwCaKe4w8qpX4x2vBNDFtpump,soltracker,7.463,90.68,15643,no,1.564e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T10:20:34Z,2026-12-27T10:20:26Z,NeMo,2VtF6PefHroVsZecYVo9UP5Pzp5GLcemCLiVbndDpump,soltracker,11.55,87.77,26616,no,2.661e-05,0,skip,bet $0.08 is under the $2 minimum buy
