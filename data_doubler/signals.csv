@@ -15086,3 +15086,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T09:20:33Z,2026-12-27T09:20:25Z,TAPP,FRyWnX6mnjhLktRdbrsqfDVohQ6NhwC3iz8xm2hrpump,soltracker,16.04,41.45,3511,no,,,skip,bonding curve only 41.45%
 2026-12-27T09:20:33Z,2026-12-27T09:20:25Z,FLYWHEEL,EpBNS9X4VcXnn5utkfW7RuMqCBDrY4cahsWkc4eppump,jup_trend+soltracker,10.71,88.68,14732,no,1.473e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T09:45:35Z,2026-12-27T09:45:24Z,호섭,5uLBmYkwsQnvUuB5u9vQwjprSENUEqQETup7zedipump,jup_trend,12.72,,39264,yes,,,skip,already graduated
+2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,Flytrap,SCLsn1VdcAhKyZPxDb3va5dgMtABpTAbjbz2egcpump,soltracker,9.44,61.67,7473,no,,,skip,bonding curve only 61.67%
+2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,hoseobi,4hM9mz9zLidmibgSCG2Byyi9tovtVsvyJHfXGQBBpump,soltracker,4.273,60.62,5086,no,,,skip,bonding curve only 60.62%
+2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,호섭,HPRkMvStipk9AL8wVgMh2VyhBrQ6QwKPZNhXWiZJJaFJ,soltracker,836.5,60.43,5088,no,,,skip,bonding curve only 60.43%
+2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,DOOMGROK,CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump,soltracker,86.31,47.03,4194,no,,,skip,bonding curve only 47.03%
+2026-12-27T09:50:34Z,2026-12-27T09:50:25Z,김호섭,581313qJ1EmDet2rhZ8M8Vhk6P71S3yVMRStetWjpump,soltracker,7.883,77.39,10961,no,1.096e-05,0,skip,"market cap $10,961 outside range"
