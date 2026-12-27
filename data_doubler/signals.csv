@@ -15137,3 +15137,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T11:55:33Z,2026-12-27T11:55:22Z,SOLTIP,9ePFzTmQ6wrTCyuvVS7vVcizkyqVRsFs74phFWh7pump,soltracker,7.531,40.24,3140,no,,,skip,bonding curve only 40.24%
 2026-12-27T11:55:33Z,2026-12-27T11:55:22Z,mewzilla,AXQBgRBPrbjpS2XMe6eWypByfLrgA2hXS2VrNs4oDr8t,soltracker,2.699,97.85,21681,no,2.168e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T11:55:33Z,2026-12-27T11:55:22Z,AFTERPAD,EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump,soltracker,7.399,78.62,9883,no,9.882e-06,0,skip,"market cap $9,883 outside range"
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,btc,DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump,soltracker,25.05,94.49,18574,no,,,skip,coin is 25 min old
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,GALLEON,3ysfn4DVK5tCLuiVTMsjiqHL9An57rKKKENy5acApump,soltracker,340.6,73.53,10218,no,,,skip,coin is 341 min old
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,デカキン,7qwYyYZHdn2kffXk1V5kZjZoL1pMZXwamuwALkTopump,soltracker,154.3,53,4401,no,,,skip,bonding curve only 53%
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,Erosion,CYvvxiBBFicRF5SEghA8gohj683i2rYnGVH1NB8npump,soltracker,9.836,51.59,4376,no,,,skip,bonding curve only 51.59%
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,SOLC,DNL62D6UbStZEDuUgjyErxLy67vcWo5iJEi5A4P9EDEb,soltracker,1.802,48.88,4077,no,,,skip,bonding curve only 48.88%
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,HNY2027,6Zck9B3xvF4xfVhk184tYQow3ktPBHUikTiU7i6vpump,soltracker,27.39,40.5,3441,no,,,skip,bonding curve only 40.5%
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,AMM,8DGgBq1SVKxLiC2NRACSyYVkEpXoKgkusuKHGCtdpump,soltracker,11.2,81.78,12677,no,1.267e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-27T12:30:44Z,2026-12-27T12:30:30Z,Radiant,89dSgKLgt1A459wzvmszYgHF8uZHfij9F5HmnDh9RDw3,soltracker,3.988,73.28,10248,no,1.024e-05,0,skip,"market cap $10,248 outside range"
