@@ -15045,3 +15045,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T06:35:34Z,2026-12-27T06:35:25Z,Tesla,C9rCqbH5YzBaxbswF4sYdBUSgVyFNPbb66JG7VDgpump,soltracker,18.98,95.84,19697,no,1.969e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T06:35:34Z,2026-12-27T06:35:25Z,ACAT,55QRhwS215g75jzcEPZidTDYz1Nr82eJBxznGqFkpump,soltracker,7.633,72.05,7894,no,7.893e-06,0,skip,"market cap $7,894 outside range"
 2026-12-27T06:55:34Z,2026-12-27T06:55:23Z,TrumpIRA,3fEhGJT8Py4ro8af4pJjGRrc5D5uohVPtxshGeMJpump,jup_trend,7.758,,22261,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-27T07:05:35Z,2026-12-27T07:05:24Z,AtomicRune,9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE,jup_trend,9790,,22796,yes,,,skip,already graduated
