@@ -15452,3 +15452,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T23:40:35Z,2026-12-27T23:40:27Z,NatGeo,1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump,soltracker,13.29,95.08,18769,no,1.876e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T23:40:35Z,2026-12-27T23:40:27Z,Scabbers,F8unSS8MMEffANZYqZ6xEi2YmFixh3RizUGgg9hwpump,soltracker,3.793,79.95,10836,no,1.083e-05,0,skip,"market cap $10,836 outside range"
 2026-12-27T23:40:35Z,2026-12-27T23:40:27Z,ROOTED,4CxZziW8w8QgM5eLQ8AXEm7cXfbXLrJoXtQY7bqspump,soltracker,9.276,76.36,7713,no,7.712e-06,0,skip,"market cap $7,713 outside range"
+2026-12-27T23:45:37Z,2026-12-27T23:45:25Z,FOBO,L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM97hkiwfobo,jup_trend,46.12,,52528,yes,,,skip,already graduated
