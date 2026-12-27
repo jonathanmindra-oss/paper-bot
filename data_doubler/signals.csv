@@ -15182,3 +15182,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,MOZAK,AciVY2HN2Gf6yfuRsjxxNUfERC9ricD981yTonipump,soltracker,6.788,79.49,9228,no,9.227e-06,0,skip,"market cap $9,228 outside range"
 2026-12-27T14:05:43Z,2026-12-27T14:05:30Z,$1,2ZtvoCyaujXXHUTZrQPEcYoUBWiE16CNHkVaUqxApump,soltracker,13.34,76.67,8847,no,8.847e-06,0,skip,"market cap $8,847 outside range"
 2026-12-27T14:20:37Z,2026-12-27T14:20:26Z,BTCs,j9mzYU58xFCyqLQKbjMBghpg9E66HKEbC92e9SV3A2i,jup_trend,1.28e+05,,44773199,yes,,,skip,already graduated
+2026-12-27T14:30:29Z,2026-12-27T14:30:24Z,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,jup_trend,30.29,,34316,yes,,,skip,already graduated
