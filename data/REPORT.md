@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-27 03:25 UTC. Fake money only.
+Updated 2026-12-27 03:30 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -28,7 +28,7 @@ Updated 2026-12-27 03:25 UTC. Fake money only.
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 7501 | -17% | -16% | 29% | -35% | -17% |
-| 6 hours | 7392 | +36% | -37% | 22% | -55% | +36% |
+| 6 hours | 7395 | +36% | -37% | 22% | -55% | +36% |
 | 24 hours | 7095 | +42% | -58% | 18% | -68% | +43% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,9 +41,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | 1 hour | Not trending | 4172 | -21% | -19% | 28% |
 | 1 hour | Graduated | 6455 | -10% | -12% | 32% |
 | 1 hour | Still bonding | 1042 | -58% | -100% | 14% |
-| 6 hours | Trending | 3276 | -27% | -34% | 22% |
-| 6 hours | Not trending | 4111 | +86% | -42% | 22% |
-| 6 hours | Graduated | 6358 | +52% | -31% | 24% |
+| 6 hours | Trending | 3278 | -27% | -34% | 22% |
+| 6 hours | Not trending | 4112 | +86% | -42% | 22% |
+| 6 hours | Graduated | 6361 | +52% | -31% | 24% |
 | 6 hours | Still bonding | 1030 | -65% | -100% | 10% |
 | 24 hours | Trending | 3148 | -23% | -54% | 19% |
 | 24 hours | Not trending | 3942 | +95% | -61% | 17% |
@@ -56,8 +56,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1448 | -4% | -11% | 33% |
 | 1 hour | Not copycat | 6053 | -20% | -18% | 29% |
-| 6 hours | Copycat | 1431 | -20% | -30% | 22% |
-| 6 hours | Not copycat | 5961 | +49% | -40% | 22% |
+| 6 hours | Copycat | 1432 | -20% | -30% | 22% |
+| 6 hours | Not copycat | 5963 | +49% | -40% | 22% |
 | 24 hours | Copycat | 1387 | -39% | -59% | 10% |
 | 24 hours | Not copycat | 5708 | +62% | -58% | 20% |
 
