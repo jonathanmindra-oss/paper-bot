@@ -14910,3 +14910,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T00:40:34Z,2026-12-27T00:40:26Z,NBA,HRwtoGqeNEMqjAQaVZH2UUNPt64ixmfTzNhd4cHwpump,soltracker,2.575,97.45,18915,no,1.891e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-27T00:40:34Z,2026-12-27T00:40:26Z,sapijiju,FcAJuKWUfN4usNfaM9CfpBDw5SRpSzbaeTpqaj35pump,jup_trend+soltracker,3.042,85.28,8836,no,8.835e-06,0,skip,"market cap $8,836 outside range"
 2026-12-27T00:40:34Z,2026-12-27T00:40:26Z,CANDLE,x6B2t8ihsnEvwQ6eaXDqxnMfmpLWAWhySuWCaiSpump,soltracker,1.542,74,12030,no,1.202e-05,0,skip,"market cap $12,030 outside range"
+2026-12-27T00:45:37Z,2026-12-27T00:45:26Z,DINO,2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R,jup_trend,469.5,,118012,yes,,,skip,already graduated
