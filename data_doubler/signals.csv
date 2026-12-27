@@ -15002,3 +15002,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-27T04:30:36Z,2026-12-27T04:30:27Z,Artcoin,rU7SfPncjmspNigtUSRKNBp4SZJxfQW5zK1YgJMcART,soltracker,7.029,74.17,6639,no,6.638e-06,0,skip,"market cap $6,639 outside range"
 2026-12-27T04:50:36Z,2026-12-27T04:50:25Z,Hedwig,2Mvmm8KicY1aQNdvS2HWhgLkHXLXiL535FPyvZNEpump,jup_trend,12.91,,14060,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-27T04:55:32Z,2026-12-27T04:55:26Z,Whale,GxEG1tsNAdvwJhoudhd4Fzeyf19HpnQ5nkcgHQshpump,jup_trend,2.874,,15523,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,SCOUTRA,DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump,soltracker,7.992,95.6,24756,yes,,,skip,already graduated
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,cfrog,6LqgMnKkUFZEpuJBw9AtoUyzD7FLChDF51xtRoU7pump,soltracker,22.21,72.97,5387,no,,,skip,coin is 22 min old
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,REWIND,3qmyQ3qJZiE1HYjDwNnqKob2cYAkTsFm6mtozKyupump,soltracker,2.276,64.33,4147,no,,,skip,bonding curve only 64.33%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,Jawmothy,4jD4SrVmRQ19EV5JLJQzYafwJHe3xq1yDhC6GSAVrKea,soltracker,24.36,63.92,5717,no,,,skip,bonding curve only 63.92%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,Norbert,GrjZiKDRN9251S86NA5r94eiZyZVNcKhfQQQXSPCpump,soltracker,198.4,63.36,5420,no,,,skip,bonding curve only 63.36%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,Jimoteeth,4uLkeSVHYGpC7u4bWxCbvC8RoGBVD9dkFnmQqM8urEYn,soltracker,20.54,62.83,5751,no,,,skip,bonding curve only 62.83%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,ATH,Eeqotowuyke2Yce4YPhCyr8QzCgMUzWPcnLGuCfMpump,soltracker,3.076,58.27,5119,no,,,skip,bonding curve only 58.27%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,量子猫,EKQ5a2f1nVq28qadxGDYxfDPniktqwTXEDWLwHQvpump,soltracker,8.059,40.59,3417,no,,,skip,bonding curve only 40.59%
+2026-12-27T05:00:44Z,2026-12-27T05:00:35Z,WTF,AwwuWP7QLvnLVBzqJDZAD9scpswjmTFSYaxWX9D9pump,soltracker,1216,40.56,3429,no,,,skip,bonding curve only 40.56%
