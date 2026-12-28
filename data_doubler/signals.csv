@@ -15629,3 +15629,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,SOSCuba,E1i9sQoNQcopJghTB3MsfarP9XkKAWa4u8TtQMawzr7q,soltracker,3.591,74.37,7097,no,7.096e-06,0,skip,"market cap $7,097 outside range"
 2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,CIGARS,2H3oWMkNTeqCKeCTf4GR9d63TaJKTpmsTpGrMyNapump,soltracker,15.21,72.64,7067,no,7.066e-06,0,skip,"market cap $7,067 outside range"
 2026-12-28T08:10:40Z,2026-12-28T08:10:35Z,popferret,eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump,jup_trend,1.964e+05,,4844823,yes,,,skip,already graduated
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,PERP,CM8HcX494omKc54prqD9FqB8bz9KCYbWRa8LPitvpump,soltracker,15.86,69.09,5389,no,,,skip,bonding curve only 69.09%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,snorp,FmhkeMekcrFnnLLiF4VXSt8bu4BNBUWczrzCDtN1pump,soltracker,4.573,58.77,4877,no,,,skip,bonding curve only 58.77%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,BONNIE,5P3UshQ7vYFjvgmq49NLwePq82tXY6MTgUfw69VSsw7d,soltracker,30.84,55.02,4707,no,,,skip,bonding curve only 55.02%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,DREAM,sb2YyxGRHjEBQdRkjV5vLRX4utFQGGy9M3DxWVZpump,soltracker,16.56,54.51,8429,no,,,skip,bonding curve only 54.51%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,EQUA,6RKRToQV9MoqsaaJVXgtFJzQ6aFMgDMGPpsFhhh7pump,soltracker,181.6,51.57,4451,no,,,skip,bonding curve only 51.57%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,BAMBI,GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump,soltracker,12.21,48.74,5165,no,,,skip,bonding curve only 48.74%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,2027,9epw8bA2TJwZ1DcuTAKvL3LCKmxQAaM8BAxKL98RJLwm,soltracker,2.14,48.45,1667,no,,,skip,bonding curve only 48.45%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,2027,DguRc95Kt83G6ENXFhYLJngzw6E186RPj99CRxQTpump,soltracker,22.19,46.83,3830,no,,,skip,bonding curve only 46.83%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,FASTFOREVER,48YNSYKqLczYbvo9jdQhcV4y3QJpFw8D2HmuWuvcpump,soltracker,47.84,41.28,6293,no,,,skip,bonding curve only 41.28%
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,BAMBI,6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump,jup_trend,57.62,,36419,yes,,,skip,already graduated
+2026-12-28T08:20:41Z,2026-12-28T08:20:27Z,CALY,Hq4cAMHfSKR4sVPB4wed39TuGxdPcoCC3jZUBZCNpump,soltracker,8.123,77.18,9135,no,9.134e-06,0,skip,"market cap $9,135 outside range"
