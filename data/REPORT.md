@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-28 04:30 UTC. Fake money only.
+Updated 2026-12-28 04:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-28 04:30 UTC. Fake money only.
 | 12-27 00:25 | DmGzd5vT | -$2.90 | stop loss (-52%) |
 | 12-27 19:50 | CONK | -$2.67 | stop loss (-50%) |
 
-**Alert scorecard** (8476 FOMO alerts logged, 26 bought; 5088 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8477 FOMO alerts logged, 26 bought; 5089 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 7791 | -17% | -17% | 29% | -35% | -17% |
-| 6 hours | 7707 | +32% | -38% | 22% | -55% | +33% |
+| 1 hour | 7796 | -17% | -17% | 29% | -35% | -17% |
+| 6 hours | 7708 | +32% | -38% | 22% | -55% | +33% |
 | 24 hours | 7510 | +37% | -59% | 18% | -69% | +38% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -37,13 +37,13 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 3458 | -11% | -14% | 30% |
-| 1 hour | Not trending | 4328 | -22% | -20% | 28% |
-| 1 hour | Graduated | 6690 | -11% | -12% | 32% |
+| 1 hour | Trending | 3461 | -11% | -14% | 30% |
+| 1 hour | Not trending | 4330 | -22% | -20% | 28% |
+| 1 hour | Graduated | 6695 | -11% | -12% | 32% |
 | 1 hour | Still bonding | 1097 | -59% | -100% | 13% |
 | 6 hours | Trending | 3429 | -27% | -34% | 22% |
-| 6 hours | Not trending | 4273 | +80% | -43% | 21% |
-| 6 hours | Graduated | 6616 | +49% | -31% | 24% |
+| 6 hours | Not trending | 4274 | +80% | -43% | 21% |
+| 6 hours | Graduated | 6617 | +49% | -31% | 24% |
 | 6 hours | Still bonding | 1087 | -67% | -100% | 10% |
 | 24 hours | Trending | 3330 | -24% | -55% | 19% |
 | 24 hours | Not trending | 4175 | +86% | -63% | 17% |
@@ -55,9 +55,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1451 | -4% | -11% | 33% |
-| 1 hour | Not copycat | 6340 | -20% | -19% | 28% |
+| 1 hour | Not copycat | 6345 | -20% | -19% | 28% |
 | 6 hours | Copycat | 1451 | -21% | -30% | 22% |
-| 6 hours | Not copycat | 6256 | +45% | -41% | 22% |
+| 6 hours | Not copycat | 6257 | +45% | -41% | 22% |
 | 24 hours | Copycat | 1448 | -40% | -60% | 10% |
 | 24 hours | Not copycat | 6062 | +56% | -59% | 19% |
 
@@ -65,8 +65,8 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 5088 | -6% | -10% | -17% | -27% | -33% | -55% |
-| skip: top traders already selling | 2133 | -15% | -30% | -39% | -61% | -48% | -78% |
+| skip: under … FOMO traders | 5089 | -6% | -10% | -17% | -27% | -33% | -55% |
+| skip: top traders already selling | 2134 | -15% | -30% | -39% | -61% | -48% | -78% |
 | skip: only … top traders still holding | 1912 | -32% | -40% | -42% | -63% | -43% | -77% |
 | skip: liquidity only $… | 1445 | -29% | -40% | -42% | -64% | +5% | -71% |
 | skip: coin is … min old | 1433 | -2% | -5% | -11% | -17% | -22% | -42% |
@@ -82,7 +82,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $42.94 (-14.1%)
+- Buy and hold: $42.92 (-14.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
