@@ -15744,3 +15744,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T13:15:41Z,2026-12-28T13:15:28Z,WORLDCLASS,5JzY19VBDqJKRJHwm8XTfZURqdQXCH8Ubk19KJgopump,soltracker,39.45,43.31,3479,no,,,skip,bonding curve only 43.31%
 2026-12-28T13:15:41Z,2026-12-28T13:15:28Z,NORA,ASAUd3CWEXJmgU3nXwowreLNxX1RqzsbL8DGDMZgTf1w,soltracker,33.36,42.29,3402,no,,,skip,bonding curve only 42.29%
 2026-12-28T13:15:41Z,2026-12-28T13:15:28Z,ELPIDIO,4jEQbQvx7ESyStaiKWdYpXZGFM4vY4Yuxx8kVCfMpump,soltracker,273.7,40.98,3641,no,,,skip,bonding curve only 40.98%
+2026-12-28T13:35:29Z,2026-12-28T13:35:23Z,GIGA,ZBaJmdF5Ct7vm51FDfVG3vVPTSNUnPenXNrQBTygiga,jup_trend,15.22,,17622,yes,,,skip,already graduated
+2026-12-28T13:35:29Z,2026-12-28T13:35:23Z,METADEX,9Nv34KpKWiyHUdhGbHjfa8eMRNgekJZidmNexDf6pump,jup_trend,5.104,,14216,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-28T13:35:29Z,2026-12-28T13:35:23Z,HAWK,HAWKThXRcNL9ZGZKqgUXLm4W8tnRZ7U6MVdEepSutj34,jup_trend,1.098e+06,,742915,yes,,,skip,already graduated
+2026-12-28T13:35:29Z,2026-12-28T13:35:23Z,GAL,J2pH9Uz5P4qQF3uUPR8d2tazxRDh3iJHKWos9ZVKNVwa,jup_trend,1.421e+05,,31779,yes,,,skip,already graduated
