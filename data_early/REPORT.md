@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-28 12:40 UTC. Fake money only.
+Updated 2026-12-28 12:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-28 12:40 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (21718 FOMO alerts logged, 337 bought; 8383 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (21722 FOMO alerts logged, 337 bought; 8384 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,19 +65,19 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 8383 | -18% | -28% | +180% | -58% | -38% | -76% |
-| skip: only … top traders still holding | 6527 | -40% | -61% | -52% | -78% | -52% | -85% |
+| skip: under … FOMO traders | 8384 | -18% | -28% | +180% | -58% | -38% | -76% |
+| skip: only … top traders still holding | 6529 | -40% | -61% | -52% | -78% | -52% | -85% |
 | skip: top traders already selling | 6287 | -19% | -42% | -41% | -70% | +508% | -83% |
 | skip: coin is … min old | 3794 | -5% | -9% | -14% | -24% | -25% | -47% |
 | skip: market cap $… outside range | 1651 | -7% | -3% | +281% | -10% | +284% | -25% |
-| skip: liquidity only $… | 1262 | -54% | -100% | -62% | -100% | +20% | -100% |
+| skip: liquidity only $… | 1263 | -54% | -100% | -62% | -100% | +20% | -100% |
 | skip: no DEX Screener price yet | 742 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 734 | -24% | -8% | -24% | -19% | -32% | -47% |
 | skip: bet $… is under the $… minimum buy | 144 | -14% | -54% | -41% | -83% | -50% | -92% |
 | skip: already holding it | 135 | -1% | -32% | -28% | -65% | -10% | -87% |
 | skip: already up …% since the alert | 39 | -6% | -42% | -44% | -71% | -73% | -91% |
 | skip: bought it recently | 33 | -3% | -27% | -39% | -49% | -46% | -74% |
-| skip: coin launch time unknown | 23 | -5% | -9% | +20% | +27% | +171% | +231% |
+| skip: coin launch time unknown | 24 | -5% | -9% | +20% | +27% | +171% | +231% |
 | skip: big-name copycat (…) | 10 | -50% | -69% | -91% | -92% | -89% | -96% |
 
 ## Coinbase trend rules
