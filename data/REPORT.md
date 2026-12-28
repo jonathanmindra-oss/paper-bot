@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-28 18:45 UTC. Fake money only.
+Updated 2026-12-28 18:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-28 18:45 UTC. Fake money only.
 | 12-27 00:25 | DmGzd5vT | -$2.90 | stop loss (-52%) |
 | 12-27 19:50 | CONK | -$2.67 | stop loss (-50%) |
 
-**Alert scorecard** (8601 FOMO alerts logged, 26 bought; 5215 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (8602 FOMO alerts logged, 26 bought; 5215 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: coin is … min old | 1454 | -2% | -5% | -11% | -17% | -23% | -42% |
 | skip: market cap $… outside range | 919 | -3% | -2% | +521% | -5% | +523% | -16% |
 | skip: no DEX Screener price yet | 331 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 265 | -11% | -4% | -12% | -7% | -20% | -24% |
+| skip: top traders only bought $… | 266 | -11% | -4% | -12% | -7% | -20% | -24% |
 | skip: already holding it | 16 | -22% | -16% | -36% | -41% | -43% | -65% |
 | skip: coin launch time unknown | 7 | +24% | +24% | +61% | +63% | +261% | +259% |
 | skip: already up …% since the alert | 3 | -17% | -66% | -70% | -70% | -88% | -86% |
