@@ -15470,3 +15470,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T00:10:37Z,2026-12-28T00:10:28Z,Pumba,3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump,soltracker,9.194,91.65,17220,no,1.721e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-28T00:30:36Z,2026-12-28T00:30:30Z,AFKHERO,9kwT8gUEMKQhnmc4mVb2iUAybfjzvVMM5LwffKFcpump,jup_trend,2.754e+05,,109502,yes,,,skip,already graduated
 2026-12-28T00:35:36Z,2026-12-28T00:35:25Z,GOLDRUSH,HpCEM74Tn4LNTfwLDAJK5TnC8umqj28UXPbZuQ2CHsM8,jup_trend,34.65,,37816,yes,,,skip,already graduated
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,PCAT,GcrUrYZ8Cjm9p2nycPAE8pNSjKJBPnYuWQX2WGB9Y9TE,soltracker,135.6,83.83,8493,no,,,skip,coin is 136 min old
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,CE,FBNTvU71Rdk1JdaAxxhb4LkWKGQtZJCtFoodpqU5mmDy,soltracker,3.156,67.61,8742,no,,,skip,bonding curve only 67.61%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,Clavicular,DnS7M5mcNHAwyE1ywkH842BE3GtggEw4RVBbx7Zcpump,soltracker,2.973,56.56,3846,no,,,skip,bonding curve only 56.56%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,rot.fun,BKy3GJucpMLzvrkTW4JkTDnDhgTx6pUnhgx6otE4pump,soltracker,24.27,49.37,4185,no,,,skip,bonding curve only 49.37%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,Chris,4o6ABJT38YgeZhKs4mCnCEy9bZ6QNpmUivGj5vCYpump,soltracker,26.69,47.78,4247,no,,,skip,bonding curve only 47.78%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,GOAT,CGR3ekMmuSMiux8VVo64YDuB83hKTd1X6pWbZufjpump,soltracker,14.32,47.18,1716,no,,,skip,bonding curve only 47.18%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,Scooter,31h6Y18VfqEL41LSZHYAZ45bo9DZuhrEqY58pdP478p2,soltracker,115.2,40.95,3788,no,,,skip,bonding curve only 40.95%
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,DSI,J9F2rXoyP9cvP5jNo529pThYT65n7oobKFRRaTuQpump,soltracker,12.04,93.53,17484,no,1.748e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T00:40:48Z,2026-12-28T00:40:33Z,CE,2Hr5UsYLPr2jUExXe4GZE9DzNgy9KXxRyoDiwKVtpump,jup_trend+soltracker,3.411,85.19,19022,no,1.902e-05,0,skip,bet $0.08 is under the $2 minimum buy
