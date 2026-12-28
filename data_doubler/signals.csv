@@ -16005,3 +16005,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,SosCuba,7esEpVU6AYgFRgAqcoyp6fCexbiPoaYGcKDUT8pNyemn,soltracker,5.62,95.36,19067,no,1.906e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,SOLANA,A3fPus5VHaGcqMLQfoXURN1ewrpFjGtQHXfm2p45pump,soltracker,9.15,84.14,6934,no,,,skip,no DEX Screener price yet
 2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,divvy,GBSN8SG6VbxzMFVF1nEu1dfwVfVVQTtTUVdrJWFapump,soltracker,18.9,74.92,7751,no,7.751e-06,0,skip,"market cap $7,751 outside range"
+2026-12-28T20:55:36Z,2026-12-28T20:55:27Z,MASK001,7fmahnkzJNG9b9pxAmwWMBX9QzkzAAixt1f6KRpXzqZp,jup_trend,77.28,,20976,yes,,,skip,already graduated
