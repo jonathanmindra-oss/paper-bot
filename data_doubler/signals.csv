@@ -15550,3 +15550,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T03:55:50Z,2026-12-28T03:55:37Z,ECHO,GCnAA9wrquBy9qvitQvxaZBaJ2s28bgE8pBJ4VrJpump,jup_trend+soltracker,9.114,84.77,11265,no,1.126e-05,0,skip,"market cap $11,265 outside range"
 2026-12-28T04:05:36Z,2026-12-28T04:05:25Z,Eidos,7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump,jup_trend,3.064e+04,,31225,yes,,,skip,already graduated
 2026-12-28T04:20:33Z,2026-12-28T04:20:27Z,SBORN,3VNSmRLTvS54LWnynJNqEege21nzdjy1rEsPhsNxpump,jup_trend,3.619e+05,,35900,yes,,,skip,already graduated
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,Starknet,78NqERVNvxaHrNuDxWAMPeeRoAXZ21g4Wp5bMJqumxTG,soltracker,21.49,92.72,16651,no,,,skip,coin is 21 min old
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,SPYALTMAN,Bt25iyb1nfDyjeWnJrKuwKYywWjhZriqiawsXs9sXTSh,soltracker,40.86,79.7,10074,no,,,skip,coin is 41 min old
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,HIRENOVA,41NKPQsTeDcbveWFkN29U8BqdDdsEdN6yCLbf192pump,soltracker,19.11,64.96,7397,no,,,skip,bonding curve only 64.96%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,Umber,GCY13qSbg2PJiSct22xTNLwThDbnQxuTaVEpbwYukkGV,soltracker,172,64.76,7373,no,,,skip,bonding curve only 64.76%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,Cubecast,E1Cz59Adit2AYZxxPoh7kjxD8HPdcNSXb5kEZH74pump,soltracker,8.712,63.08,4594,no,,,skip,bonding curve only 63.08%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,Brinehallow,E8DAz4FYeNsM1kCaheARSHfbJAPbA9pc8xA1qZ3ZVbmu,soltracker,25.19,61.41,5131,no,,,skip,bonding curve only 61.41%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,UMBERFINCH,2XXNdiPvrSm6YWJZ7hyVQfebdRYaw8Fmeqziy3uupump,soltracker,10.49,48.95,4288,no,,,skip,bonding curve only 48.95%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,SPYAMODEI,G7Gfw4kUHdyRv5jZm3CHwZUZuG5tjcmqxYyACajgpump,soltracker,4.929,47.89,4001,no,,,skip,bonding curve only 47.89%
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,PERPI,JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump,jup_trend,642,,34192,yes,,,skip,already graduated
+2026-12-28T04:30:41Z,2026-12-28T04:30:32Z,VECT,Ha4cb2p9s4pFwL9ns8nh1u6mytSJprqNM2nsFmfbpump,soltracker,16.33,93.73,17430,no,1.743e-05,0,skip,bet $0.08 is under the $2 minimum buy
