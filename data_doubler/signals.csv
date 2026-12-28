@@ -15488,3 +15488,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T01:15:38Z,2026-12-28T01:15:24Z,FLYWAY,5SUgtLjgnvNpEs3kmj1rTmdGrQcJ4krM4CozJba4pump,soltracker,6.886,42.62,5165,no,,,skip,bonding curve only 42.62%
 2026-12-28T01:15:38Z,2026-12-28T01:15:24Z,Recorder,3XL9WswJs5TQ6ZymPSDLnKWKyiaW4avxb4uPftvPpump,soltracker,40.7,41.83,3508,no,,,skip,bonding curve only 41.83%
 2026-12-28T01:15:38Z,2026-12-28T01:15:24Z,Samsung,JAU5CNWQttiSMhkbkdMrLCRuRwT8G4R5pDXnh7VSLEX2,soltracker,12.53,40.23,3396,no,,,skip,bonding curve only 40.23%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,NOVA,9NxrSCxmPL4YhQ3t3hAnhtzvnJ8jA27WZEY3WrqWpump,soltracker,34.59,80.36,5320,no,,,skip,coin is 35 min old
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,WIGGLES,45WDpcUseH9K4GSpG8g25ERUq9b3qhV2dQPgVCu8pump,soltracker,209.2,57.24,5046,no,,,skip,bonding curve only 57.24%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,Percy,BUfvLxi8vA7hnHNPiJmQUjLY5dPMS2qwdqXk86hUpump,soltracker,15.58,55.8,4831,no,,,skip,bonding curve only 55.8%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,CUBA,GtepH4yjefhPdaqJpJY7GDDHsipNQrpHwWNVpJivpump,soltracker,37.63,53.15,8230,no,,,skip,bonding curve only 53.15%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,CLOT,B1oVSfLJRfzSKZavrmdLsUT29En4GGNUrQaQFU27pump,soltracker,2.444,47.03,3555,no,,,skip,bonding curve only 47.03%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,Genie,4YtavurgAHE3G7iwqop4hVanbKAJZ6BPRN4xKSLzpump,soltracker,11.68,46.7,3855,no,,,skip,bonding curve only 46.7%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,STOODA,35TkQQ5ZxkVUyoMxMNvxLhv62Zr5ontw4FydHKvopump,soltracker,189.5,45.47,3770,no,,,skip,bonding curve only 45.47%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,GROK VS AI,FgnYf61Bcd3jdZwNXDdU52732N9rzgP6ohgJooNTpump,soltracker,9.344,43.83,3633,no,,,skip,bonding curve only 43.83%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,NKP,CsLFGUcFTu7Ck59U34jbkVWNSjqy3bihSPUEbEYQpump,soltracker,35.18,42.29,4336,no,,,skip,bonding curve only 42.29%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,SUSSY,8MV9XhAPW8f3HvgqrewxoEZLZtmhtuvCBu5tTgxbpump,soltracker,10.29,41.01,3460,no,,,skip,bonding curve only 41.01%
+2026-12-28T01:50:35Z,2026-12-28T01:50:22Z,ROLLBACK,Fe2FDNKc8dFGkzc6cRQkqoYnipokUvqothwNR1xwpump,soltracker,7.597,75.86,11877,no,1.187e-05,0,skip,"market cap $11,877 outside range"
