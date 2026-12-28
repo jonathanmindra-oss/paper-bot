@@ -15938,3 +15938,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T18:45:35Z,2026-12-28T18:45:27Z,DEPLOY,DSqCxHCT4iNTuH8yqDBUquCfRsvuZRBtTauJygHGpump,jup_trend,8.778,,15853,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-28T19:00:44Z,2026-12-28T19:00:36Z,GOAT,DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump,jup_trend,16.86,,19076,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-28T19:05:30Z,2026-12-28T19:05:23Z,HS,9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump,jup_trend,9,,97624,yes,,,skip,already graduated
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,WagTheDog,HDCQfmPuyZdofTPiALxQncTwD34AAeFhhHsWSZF4pump,soltracker,242.9,60.25,4749,no,,,skip,bonding curve only 60.25%
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,Mia,4FkzygqjxeLySNgAUc9ZyJNXqaNoH8tDYLLtgAPTpump,soltracker,29.74,58.56,2183,no,,,skip,bonding curve only 58.56%
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,feebert,95EEUZZWwruz8UjwJPf3TUosWr5vcHEDRN8Q62MApump,soltracker,9.466,56.93,5897,no,,,skip,bonding curve only 56.93%
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,CC,5NHPbqrQT1W8vsmzkHibbhtKJnXuaBU1egt85Lspump,soltracker,4.316,52.07,3206,no,,,skip,bonding curve only 52.07%
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,MrBeast,BSMyiTYGt7QUqaJ7vrRjYuXtQxdeRJqVi1yeoBSqpump,soltracker,10.76,96.78,20358,no,2.035e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,CUBA,ERiAx6Wbphb6kHvNJNA8soc5H5knmHi1ui7D73WSpump,soltracker,15.04,94.93,18597,no,1.859e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,2027BULL,7G3j2xZ7rNGgZeHvoTTgpN6yFZNaUPaGzpre25gPpump,jup_trend+soltracker,4.976,82.45,16342,no,1.634e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T19:10:37Z,2026-12-28T19:10:27Z,NEFAS,7EbQAerwkvRtRy6fYpjwbVQaHcByY5L1a8WGqevqpump,soltracker,9.242,80.58,11911,no,1.191e-05,0,skip,"market cap $11,911 outside range"
