@@ -15879,3 +15879,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T16:55:49Z,2026-12-28T16:55:37Z,OAIIAIAIA,7jzZ1Q2GFw4VupvW6w1y9rnCfB5uAQ2rxPW6WQtgpump,soltracker,3.832,79.99,7439,no,7.438e-06,0,skip,"market cap $7,439 outside range"
 2026-12-28T17:10:32Z,2026-12-28T17:10:26Z,MARVIN,4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump,jup_trend,6.109,,33632,yes,,,skip,already graduated
 2026-12-28T17:15:41Z,2026-12-28T17:15:29Z,Burt,GDBbYR7bbcHHjNcRTWFcQuSJ3M2ArypHFbd2FmFzpump,jup_trend,6.965,,17382,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-28T17:25:36Z,2026-12-28T17:25:25Z,V100,7CAimwwK6NHFpN5bkBfktasj1f45z8nAmCvWi3fEws3u,jup_trend,5.745e+04,,37471,yes,,,skip,already graduated
