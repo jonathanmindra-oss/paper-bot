@@ -15618,3 +15618,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,Swan,FMvEXxEwDPg6X7mnLpy2QkakRmEBwXHcjNURUy7Gpump,soltracker,2.448,75.33,7344,no,7.344e-06,0,skip,"market cap $7,344 outside range"
 2026-12-28T07:35:33Z,2026-12-28T07:35:22Z,MarketCat,tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump,jup_trend,7.87,,15168,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-28T07:40:37Z,2026-12-28T07:40:26Z,Peace,atVjZ7uM8sVrLFi5Xe1JiLGW6mW9pvQdTCWzhNFpump,jup_trend,4.363e+05,,22648,yes,,,skip,already graduated
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,CUBA,FpHhVb2CSW79tm432ZfTjRtZsvoS7s16ogDHenmgpump,soltracker,22.69,82.71,11071,no,,,skip,coin is 23 min old
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,ROUNDUSK,7J6hxzyst47uqeY9ZfB98Kbp4KcErSVVpkd22y2Npump,soltracker,35.83,69.68,6007,no,,,skip,bonding curve only 69.68%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,2027,GtfCG1faBsYnoJEnvgmG4isH3WF3GmqSp9x5vTVtNriA,soltracker,5.178,55.01,4619,no,,,skip,bonding curve only 55.01%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,BONNIE,9ZUUGd9pC9o53ZcR8L7AzCwqBm3JdVPAyfWUkt94YZxb,soltracker,2.395,54.77,1658,no,,,skip,bonding curve only 54.77%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,XLAYERPAD,GAa5wE8akUYX7N2MGNUbtp2NyxWXhR9nVyYw4sPmpump,soltracker,13.38,42.79,3590,no,,,skip,bonding curve only 42.79%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,SI,7eHcCnH12daJK6gHF6ittbkGjQEonKtPzTpqPg4kpump,soltracker,37.16,41.79,3408,no,,,skip,bonding curve only 41.79%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,SLOPLESS,8jmw7WdajNUCKeaw8S2XAnegnoQYTFX1GZcKCBxvpump,soltracker,6.795,41.33,5431,no,,,skip,bonding curve only 41.33%
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,2027,BmftropFqDdZ9XEVWkwQgkhmsbN7kN5MKB253zj9AVnz,soltracker,5.541,97,20180,no,2.018e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,SOSCuba,E1i9sQoNQcopJghTB3MsfarP9XkKAWa4u8TtQMawzr7q,soltracker,3.591,74.37,7097,no,7.096e-06,0,skip,"market cap $7,097 outside range"
+2026-12-28T07:50:34Z,2026-12-28T07:50:26Z,CIGARS,2H3oWMkNTeqCKeCTf4GR9d63TaJKTpmsTpGrMyNapump,soltracker,15.21,72.64,7067,no,7.066e-06,0,skip,"market cap $7,067 outside range"
