@@ -15992,3 +15992,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T20:40:39Z,2026-12-28T20:40:30Z,SWARM,9yLrHRJj3UTztorG2FEPHsTQWH75erXkPAJZrrWLpump,jup_trend,21.34,,18372,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-28T20:40:39Z,2026-12-28T20:40:30Z,PUPPYBOWL,4C1jo59g5AUQuVig4tukwyHWL5kyszbYsD7h9CYEpump,jup_trend,46.38,,35885,yes,,,skip,already graduated
 2026-12-28T20:40:39Z,2026-12-28T20:40:30Z,Gusano,FvDySXeoTfBp4XpprP3NziR4o2hB7scD9H1VM9Zwpump,jup_trend,27.59,,17611,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,dap,HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump,jup_trend+soltracker,21.5,95.22,20382,no,,,skip,coin is 22 min old
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,DEPTH,HC3STdAf56oioK7xnyeiHKSvCFrJvHuEBAMH3yu6Kmht,soltracker,40.15,60.97,5199,no,,,skip,bonding curve only 60.97%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,PBD,5twhnSsdnV1K6utXpke2RXMK8msxBCVR2AY2zR6Rpump,soltracker,11.11,56.59,3410,no,,,skip,bonding curve only 56.59%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,FRENS,HwU5B5N9zDGpBQoqY76rmWQJb6KpnVsXuoMrxohbpump,soltracker,15.6,54.73,4849,no,,,skip,bonding curve only 54.73%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,NVIDIA,5U9FQtqXJwcA3GYk9Uw3ezE5dD3MPKraMvp7VGdjpump,soltracker,8.45,54.19,4608,no,,,skip,bonding curve only 54.19%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,CHATPCT,F2BTP6TL24jE1A1kDDga4FWMt5iq47bq1CNn37Fppump,soltracker,7.35,48.87,4289,no,,,skip,bonding curve only 48.87%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,TRALALERO,dmcgwfMUyXxVjKwvHgigcRtVdRePfp1XJwBpMWQpump,soltracker,34.15,47.58,3946,no,,,skip,bonding curve only 47.58%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,RUSHPAD,TvxEg8unxCjSjH1f2nyeCFxRce6f2ZH6f1A85kJpump,soltracker,78.33,47.32,3921,no,,,skip,bonding curve only 47.32%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,GHOSTS,F5E35cSxV3WfNcDrPM5kmcYjajJyAWHuuxQ6zAXQpump,soltracker,34.46,45.83,7027,no,,,skip,bonding curve only 45.83%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,DOOMSDAY,ExajUPxQ2o34mmYRTzpcgdnvqXiKfgLvcEMw5TN6pump,soltracker,6.4,40.02,2890,no,,,skip,bonding curve only 40.02%
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,SosCuba,7esEpVU6AYgFRgAqcoyp6fCexbiPoaYGcKDUT8pNyemn,soltracker,5.62,95.36,19067,no,1.906e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,SOLANA,A3fPus5VHaGcqMLQfoXURN1ewrpFjGtQHXfm2p45pump,soltracker,9.15,84.14,6934,no,,,skip,no DEX Screener price yet
+2026-12-28T20:45:42Z,2026-12-28T20:45:30Z,divvy,GBSN8SG6VbxzMFVF1nEu1dfwVfVVQTtTUVdrJWFapump,soltracker,18.9,74.92,7751,no,7.751e-06,0,skip,"market cap $7,751 outside range"
