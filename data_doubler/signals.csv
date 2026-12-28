@@ -15682,3 +15682,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T10:25:38Z,2026-12-28T10:25:25Z,PERCPAD,BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump,soltracker,8.899,81.23,10624,no,1.062e-05,0,skip,"market cap $10,624 outside range"
 2026-12-28T10:25:38Z,2026-12-28T10:25:25Z,VOID,14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump,soltracker,16.42,76.94,8074,no,8.074e-06,0,skip,"market cap $8,074 outside range"
 2026-12-28T10:50:36Z,2026-12-28T10:50:30Z,BUFFET,EaaQWRmkmzLyAkLDS6KhTTj1FCRuCEBkR6MYSfP3bKRe,jup_trend,4.681,,15955,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,TRADE WAR,9dJCQX4tetgjbyqCG8g3AvpmiinrNvajFN8WpgjTDD8T,soltracker,34.84,97.64,21140,no,,,skip,coin is 35 min old
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,Warhol,6mpf8qHtCZE8FDgRAug7qFwwx5MZswxV9ewooGjqpump,soltracker,10.76,94.94,21020,yes,,,skip,already graduated
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,CRABSTRO,3XHNart5tMRadfg5bEXFb17icszsCDicT8LAjpN5pump,soltracker,24.54,72.56,7265,no,,,skip,coin is 25 min old
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,QAUTH,fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump,soltracker,16.53,69.7,6918,no,,,skip,bonding curve only 69.7%
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,Nomark,49Fu113976JfbXN4wgrMcjtwhb2K9bXXXnBEJStxpump,soltracker,5.49,60.16,7600,no,,,skip,bonding curve only 60.16%
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,FFUN,9vtJCgqzVeMbK4JsTioBLvLCExXJ8sXQHYT7MDaSFLAP,soltracker,3.923,58.1,4937,no,,,skip,bonding curve only 58.1%
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,WARTERM,26EAnB5jhbtHH9L6vnBRdsPAtFo4iqmqpX2Njmeapump,soltracker,21.76,50,3507,no,,,skip,bonding curve only 50%
+2026-12-28T11:00:58Z,2026-12-28T11:00:46Z,War,7sdUeRBkBgU3oa2SDDBN8x4hGLQBidF2sYjD1f5Npump,soltracker,47.06,45.4,3701,no,,,skip,bonding curve only 45.4%
