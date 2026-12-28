@@ -15606,3 +15606,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-28T06:45:39Z,2026-12-28T06:45:31Z,VECT,2M5NWJzgD2vsg9UgJtq74nW1Z98avCNMeXsVyVHnpump,soltracker,5.466,94.94,18490,no,1.848e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-28T06:45:39Z,2026-12-28T06:45:31Z,Q1,8nvHrfsENajWRZZR9yuYAoMH836rwMRVWPrUk7R4pump,soltracker,6.666,82.6,11678,no,1.167e-05,0,skip,"market cap $11,678 outside range"
 2026-12-28T06:45:39Z,2026-12-28T06:45:31Z,manifest,F3mmnW7QPH47SWMxnkm2YHQ5sKbw8EKgpKCZihy9pump,soltracker,7.616,73.96,7894,no,7.893e-06,0,skip,"market cap $7,894 outside range"
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,noah,613w3AVZJB6GAAvmKYQMSLQi5ASi6n6K7F19y8ajpump,soltracker,4.56,64.79,5869,no,,,skip,bonding curve only 64.79%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,PEEP,DzjwjZrWQzsu4G99w9oAW58Y2CXMb4mbfSMG45iVKdvQ,soltracker,126.3,53.74,4506,no,,,skip,bonding curve only 53.74%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,SONA,E8iGQ6kw93kP3UBCRiD7EkqQ5p2MTR7E5JKJJvjhpump,soltracker,35.38,50.7,4152,no,,,skip,bonding curve only 50.7%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,PEACE,BBk5aqUrHdpQfE1K6rL1c9Ta6Kn8A7FgiQ8daqb4pump,soltracker,1.744,49.07,4460,no,,,skip,bonding curve only 49.07%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,JoomTle,9ZBiN2pT25Hdb9MQ7kek7GwWJX38odgsPSAAYoxCpump,soltracker,22.24,46.79,4005,no,,,skip,bonding curve only 46.79%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,pigeon,46rRGoz7NxXZ5RqtSMNDRVQhB5bKpjFRGtCYfUBZpump,soltracker,629.1,46.27,3751,no,,,skip,bonding curve only 46.27%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,SMM,FYnbDViBBs6ku2rSy5K1ZVYjAmiuu9hK2TtuzzuRsoup,soltracker,13.09,44.84,4912,no,,,skip,bonding curve only 44.84%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,Peace,BmSvfrYaLSCxU5LPc3ypwzbK6VNndJq2HKgXoEGVGNbk,soltracker,8.477,44.39,4047,no,,,skip,bonding curve only 44.39%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,FUCK2026,Bhkzvs2H79xJNakXiu8SEakbavvq5XmgzxKMQwmHpump,soltracker,12.89,41.45,2323,no,,,skip,bonding curve only 41.45%
+2026-12-28T07:20:38Z,2026-12-28T07:20:25Z,Swan,FMvEXxEwDPg6X7mnLpy2QkakRmEBwXHcjNURUy7Gpump,soltracker,2.448,75.33,7344,no,7.344e-06,0,skip,"market cap $7,344 outside range"
