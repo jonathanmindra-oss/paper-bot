@@ -30831,7 +30831,7 @@ ev_7a6812daf1e7acd7,2026-12-29T03:11:45Z,2026-12-29T03:15:22Z,MOLLOP,6HYrjth4ppi
 ev_e83ee1079c79243b,2026-12-29T03:14:00Z,2026-12-29T03:15:22Z,Charlie,BTTSJRs7kvrS1tqAJiFHdKDZ124EHHsvFyTiejZPpump,glabuz,2,1,872,321,0,5.892e-06,0,5892,skip: only 1 top traders still holding,0,0,,no,no,,no
 ev_72e4cae2018aeef7,2026-12-29T03:16:11Z,2026-12-29T03:20:23Z,MOLLOP,6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump,ily2,7,4,14893,11074,0,,,,skip: top traders already selling,,,,yes,yes,10,no
 ev_81ad221965713222,2026-12-29T03:23:17Z,2026-12-29T03:25:18Z,MOLLOP,6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump,ily2,8,4,16366,11338,0,,,,skip: top traders already selling,,,,yes,yes,17,no
-ev_9bb49ecb88c8c345,2026-12-29T03:30:26Z,2026-12-29T03:35:21Z,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,pointfarmcap funkii,2,1,2879,2349,3136883,0.003136,149118,3136883,skip: only 1 top traders still holding,0.003069,,,no,yes,159122,no
+ev_9bb49ecb88c8c345,2026-12-29T03:30:26Z,2026-12-29T03:35:21Z,SKYNET,2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC,pointfarmcap funkii,2,1,2879,2349,3136883,0.003136,149118,3136883,skip: only 1 top traders still holding,0.003069,0.002877,,no,yes,159122,no
 ev_893ce99abaeec51c,2026-12-29T03:32:08Z,2026-12-29T03:35:21Z,MOLLOP,6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump,ily2,9,5,19897,12043,0,,,,skip: top traders already selling,,,,yes,yes,26,no
 ev_3b93c1fc63e746d7,2026-12-29T03:33:33Z,2026-12-29T03:35:21Z,CallBall,HmgtRxy9t35Qpy3ETXLBXQW4RbwkzzYb2kKLjChspump,ragemode,2,1,1158,421,5693,4.904e-06,0,4905,skip: only 1 top traders still holding,0,,,no,no,,no
 ev_68d20367786ad766,2026-12-29T03:34:15Z,2026-12-29T03:40:25Z,MOLLOP,6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump,ily2,9,5,19961,13551,0,,,,skip: top traders already selling,,,,yes,yes,28,no
@@ -31015,9 +31015,9 @@ ev_4ab1ab8fbd3c1445,2026-12-29T07:54:07Z,2026-12-29T07:55:20Z,DITTMANN,2z1dKhQeN
 ev_3003176a19e092f3,2026-12-29T08:03:24Z,2026-12-29T08:05:24Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,Abemoney,3,2,14701,5116,362221,0.000358,41268,353594,skip: coin is 100 min old,0.0003552,,,yes,yes,98,no
 ev_aeda364d0c0b4b50,2026-12-29T08:05:04Z,2026-12-29T08:10:35Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,Abemoney,3,1,15439,1953,335133,0.0003313,39708,327266,skip: only 1 top traders still holding,0.0003834,,,yes,yes,100,no
 ev_4250592c35ad7aa9,2026-12-29T08:09:36Z,2026-12-29T08:10:35Z,Plex,J3TABR8TiDUASLjhfezpCzNNEf2rUszxkxUBkvLfpump,HimReaper,5,2,2814,1601,6187,7.347e-06,0,7348,skip: top traders already selling,0,,,no,no,,no
-ev_266fbeadd7c05e97,2026-12-29T08:13:26Z,2026-12-29T08:15:37Z,Plex,J3TABR8TiDUASLjhfezpCzNNEf2rUszxkxUBkvLfpump,HimReaper,5,3,3349,1772,7953,8.038e-06,0,8039,skip: top traders already selling,,,,no,no,,no
+ev_266fbeadd7c05e97,2026-12-29T08:13:26Z,2026-12-29T08:15:37Z,Plex,J3TABR8TiDUASLjhfezpCzNNEf2rUszxkxUBkvLfpump,HimReaper,5,3,3349,1772,7953,8.038e-06,0,8039,skip: top traders already selling,0,,,no,no,,no
 ev_83c366677f5a44d7,2026-12-29T08:12:35Z,2026-12-29T08:15:37Z,BLOOD,BK9AJo2XniS2av4Q8FppDcYce8cHcaBxmMCk1m4Gpump,,2,2,471,0,29217,3.267e-05,11210,31608,skip: under 1 FOMO traders,3.085e-05,,,yes,yes,8663,yes
-ev_5b66d83b570ca4b6,2026-12-29T08:16:09Z,2026-12-29T08:20:21Z,Plex,J3TABR8TiDUASLjhfezpCzNNEf2rUszxkxUBkvLfpump,HimReaper,5,3,3399,1772,8543,7.492e-06,0,7493,skip: top traders already selling,,,,no,no,,no
+ev_5b66d83b570ca4b6,2026-12-29T08:16:09Z,2026-12-29T08:20:21Z,Plex,J3TABR8TiDUASLjhfezpCzNNEf2rUszxkxUBkvLfpump,HimReaper,5,3,3399,1772,8543,7.492e-06,0,7493,skip: top traders already selling,0,,,no,no,,no
 ev_888be21897aefdb5,2026-12-29T08:17:27Z,2026-12-29T08:20:21Z,WUF,7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump,,3,2,2295,1165,30225,3.679e-05,11472,36792,skip: under 1 FOMO traders,8.05e-05,,,yes,yes,1,no
 ev_9518ee97e05daecd,2026-12-29T08:24:43Z,2026-12-29T08:25:20Z,DITTMANN,2z1dKhQeNfi5u11WF87isQ2uEWvzKaZdW2Qr3doGBAGS,,6,3,4191,3577,30432,5.937e-05,14779,59370,skip: under 1 FOMO traders,3.136e-05,,,yes,yes,65,yes
 ev_12a599062258c8d3,2026-12-29T08:33:38Z,2026-12-29T08:35:39Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,Abemoney,2,2,10655,2968,261795,0.0002566,35169,253410,skip: coin is 131 min old,,,,no,yes,129,no
@@ -31035,3 +31035,4 @@ ev_d43b741b02a01903,2026-12-29T09:14:11Z,2026-12-29T09:15:21Z,SN,4HHfbuYY3YBYnyk
 ev_5985bf0b268b0331,2026-12-29T09:20:21Z,2026-12-29T09:25:35Z,PAMP,48M84hTFiYj1PUUTrWHjLz1uWm5BTSMEWqBN1gxDpump,,6,6,5729,2700,24900,2.64e-05,9922,26384,skip: under 1 FOMO traders,,,,no,yes,10,no
 ev_74ae000604515b78,2026-12-29T09:24:52Z,2026-12-29T09:30:29Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,0x_kedegen Richi3Rich,2,1,10188,1378,418245,0.000413,45070,407874,skip: only 1 top traders still holding,,,,yes,yes,180,no
 ev_a22d76a0797db81b,2026-12-29T09:12:32Z,2026-12-29T09:30:29Z,DITTMANN,2z1dKhQeNfi5u11WF87isQ2uEWvzKaZdW2Qr3doGBAGS,,4,3,2569,1273,29193,2.853e-05,10481,28538,skip: under 1 FOMO traders,,,,no,yes,112,yes
+ev_b09a63f25a17aba3,2026-12-29T09:29:27Z,2026-12-29T09:35:21Z,ZEROUNI,UzbwMVNcGSurJ2uJm6Qh7PXjj6TMFKiDgEwZxNppump,SaiyanCryptoZ,6,0,2394,1905,5920,5.6e-06,0,5600,skip: only 0 top traders still holding,,,,no,no,,no
