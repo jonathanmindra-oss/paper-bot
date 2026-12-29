@@ -16234,3 +16234,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T06:00:48Z,2026-12-29T06:00:35Z,KIMCHI,AWpD39myXc7emw5M9cMCofkbo92x5FKWdGHWYpZFdoge,jup_trend,4.528e+05,,23099,yes,,,skip,already graduated
 2026-12-29T06:00:48Z,2026-12-29T06:00:35Z,SosCuba,6kvK9nufmjPQetHq36KScphj7Ry97d1bKZtLcB3w9jeG,soltracker,13.78,95.59,19501,no,1.95e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T06:00:48Z,2026-12-29T06:00:35Z,INERTIA,H5boDNpkRDBzKSP3seMGYdmo5QQrzZkpVJDTt6Jzpump,soltracker,6.826,79.7,9676,no,9.675e-06,0,skip,"market cap $9,676 outside range"
+2026-12-29T06:05:34Z,2026-12-29T06:05:23Z,DITTMANN,77zo7oxTq2HG4kecn5c1uQAoKK9t1LWJpTGEY757BAGS,jup_trend,26.22,,36583,yes,,,skip,already graduated
+2026-12-29T06:05:34Z,2026-12-29T06:05:23Z,Kimchi,Am8iBffqgaedfdK5XhtorbcRrKzwH9nyL3ySikQfpump,jup_trend,2.235e+05,,49946,yes,,,skip,already graduated
