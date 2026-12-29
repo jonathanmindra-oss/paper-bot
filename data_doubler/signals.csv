@@ -16152,3 +16152,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,CUBA,DGGhiB5E2TFQ2PLP5EzphguttyFvnDB43Xf4uJRopump,soltracker,14.45,42.96,3644,no,,,skip,bonding curve only 42.96%
 2026-12-29T02:25:46Z,2026-12-29T02:25:36Z,CR7,CR7ux8AY8a6pJD9ekLDPi19u2ujFNSvBFgUh36sBJU2W,jup_trend,1.013e+06,,15713,yes,,,skip,already graduated
 2026-12-29T02:35:29Z,2026-12-29T02:35:22Z,BABYPUMP,6w12CQQFkw2fRWhRxHuKULVE6QEuMzjyrcASq6NQpump,jup_trend,8.22e+04,,63019,yes,,,skip,already graduated
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,PumpFork,6atW3T6p7EVpkPrSfspnWHi33Cf3AxmKSdutQoZCpump,soltracker,20.55,76.62,7339,no,,,skip,coin is 21 min old
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,68,23z37Y65KTxhhi7Vg5izCLR1qSYvoRfeX8yNyufXpump,soltracker,43.64,75.35,7965,no,,,skip,coin is 44 min old
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,ZECLI,E3gixoezBMpb1Dr379cinkjrQepDAUDfMzfKtwovpump,soltracker,12.69,61.43,5345,no,,,skip,bonding curve only 61.43%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,WWIII,Eqqve6vZD8uWkdzQ6fPYWknG1q2bEgz9Ue19ERs1pump,soltracker,949.7,55.75,4865,no,,,skip,bonding curve only 55.75%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,PERCOLATOR,EuT7j2S1dwi2URTopcmwGGG7EgjosGYUH78qfQD3pump,soltracker,7.783,53.17,6324,no,,,skip,bonding curve only 53.17%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,Flow,AjCTvXVXNqvazRRqtiX7TxgqhG89HNxMKHTBL354pump,soltracker,381.9,52.44,3176,no,,,skip,bonding curve only 52.44%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,η₀RL,5fi6ESom7fevtEUJPLjS4jDewbiBxydCrvWM7XEtpump,soltracker,656.7,46.49,3329,no,,,skip,bonding curve only 46.49%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,FIREGOAT,CMzcB9Un7QCEaxgWqixy5DnwScXEsgwCDqQZ9vnxpump,soltracker,29.59,44.03,3945,no,,,skip,bonding curve only 44.03%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,YOLK,48SW2vgZf4x17KNFmbKjW1xp4vMNffzA2fydrgnapump,soltracker,11.49,43.97,5552,no,,,skip,bonding curve only 43.97%
+2026-12-29T02:40:37Z,2026-12-29T02:40:28Z,NFL,HhZSP92V6iBg1MMetq8zGMMxsKMKUMab2z9t4yBa3dq7,soltracker,9.889,74.67,2991,no,2.991e-06,0,skip,"market cap $2,991 outside range"
