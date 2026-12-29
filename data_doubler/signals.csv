@@ -16255,3 +16255,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T07:10:42Z,2026-12-29T07:10:28Z,BEB,CxW6d3LLjnP6eAw7egJ9iGEyoKZSMZx6cGTurSAHpump,soltracker,9.297,44.28,6973,no,,,skip,bonding curve only 44.28%
 2026-12-29T07:10:42Z,2026-12-29T07:10:28Z,fomo,5SNC6GJBFH737KCUHVPJ5k9obpEPxJFXncci4RBfpump,soltracker,3.88,40.4,3853,no,,,skip,bonding curve only 40.4%
 2026-12-29T07:10:42Z,2026-12-29T07:10:28Z,VECTARIS,AfLXKwtPLGrKw6Cz3jgmMF6pm8XczwRHb9ykchJF3Zb9,soltracker,3.269,74.25,6708,no,6.707e-06,0,skip,"market cap $6,708 outside range"
+2026-12-29T07:30:54Z,2026-12-29T07:30:43Z,DITTMANN,2z1dKhQeNfi5u11WF87isQ2uEWvzKaZdW2Qr3doGBAGS,jup_trend,40.46,,31796,yes,,,skip,already graduated
+2026-12-29T07:30:54Z,2026-12-29T07:30:43Z,2026,BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump,jup_trend,321.8,,279901,yes,,,skip,already graduated
