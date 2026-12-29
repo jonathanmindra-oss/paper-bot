@@ -16179,3 +16179,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T03:45:54Z,2026-12-29T03:45:41Z,Pumpshop,8qmD4X8JuVMyHo4geQthDUopTDZqGryYsaBC63GTshop,soltracker,37.15,49.03,4019,no,,,skip,bonding curve only 49.03%
 2026-12-29T03:45:54Z,2026-12-29T03:45:41Z,FIDEL,HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump,jup_trend,5.294,,148894,yes,,,skip,already graduated
 2026-12-29T04:10:40Z,2026-12-29T04:10:28Z,FIDEL,4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump,jup_trend,31.9,,48042,yes,,,skip,already graduated
+2026-12-29T04:15:38Z,2026-12-29T04:15:27Z,talemo,DUPkc7UxkjZkD3kiKaXPAZ4iQySQoy8vWxWorgCPpump,jup_trend,4.768,,66654,yes,,,skip,already graduated
+2026-12-29T04:15:38Z,2026-12-29T04:15:27Z,warcoin,65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump,jup_trend,400.5,,339472,yes,,,skip,already graduated
