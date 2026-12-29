@@ -16195,3 +16195,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T04:20:38Z,2026-12-29T04:20:29Z,REVENGE,93NeHnJgSUB8MGpm8sQqVSPYq6drCH4xTaNcN1FUpump,soltracker,18.84,84.14,11778,no,1.177e-05,0,skip,"market cap $11,778 outside range"
 2026-12-29T04:20:38Z,2026-12-29T04:20:29Z,NYNM,CimEiwHYZCuQ3V4JcJF3ze94TYUe6jpe7vsa2Apipump,soltracker,6.253,83.22,11354,no,1.135e-05,0,skip,"market cap $11,354 outside range"
 2026-12-29T04:20:38Z,2026-12-29T04:20:29Z,SnowBall,C9T1qq4bbCP3pcadbwbCwew1zWRTStSuEbZdQ1Lbpump,soltracker,5.653,77.82,6035,no,6.034e-06,0,skip,"market cap $6,035 outside range"
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,WEALTH,2UTypToBsUbXQZsHWuVYb5JXS2vBZgK3k2eYkszxpump,soltracker,48.86,73.28,7668,no,,,skip,coin is 49 min old
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,GOOGURA,D4KdpwBko4GjnqEc5RrTm1aWu7Wa8rd95FqKznnapump,soltracker,38.76,72.86,7638,no,,,skip,coin is 39 min old
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,FREQUENZA,GdT4AMD6UxieqUAUrWBRX4wkVXv84g2tXTyAFnhFpump,soltracker,5.787,70.72,7873,no,,,skip,bonding curve only 70.72%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,Mugel,9Ptt5UFmevR5HmBjz9bpT85GqDu5ipimAxt8Scw5pump,soltracker,23.41,58.74,5171,no,,,skip,bonding curve only 58.74%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,Fuel,DQyhzAhdy3hTT2xMr1KCdfGHS9aAQbrkYBZSEYQ9pump,soltracker,23.34,56.46,9151,no,,,skip,bonding curve only 56.46%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,CARBON,7Qd6JsVgiJAJNYZbsCVjHHKRuv1GDPho654wAPfTpump,soltracker,7.12,56.07,4740,no,,,skip,bonding curve only 56.07%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,FIDEL,txYcVScJM91d2u4i1tzBcLdai32Bjn371NoA9Hwpump,soltracker,3.42,40.56,2319,no,,,skip,bonding curve only 40.56%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,Woodoo,CwKzThXEybEGUGcHyniEHEUz2RMJJgxuMW6tUvempump,soltracker,517.8,40.31,3525,no,,,skip,bonding curve only 40.31%
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,cap,GRxGKkkDfuFjDsxX9VWXwdN8j25zKZJimQu7gowKpump,jup_trend,11.09,,62640,yes,,,skip,already graduated
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,HACKTRON,58rVtS9T2JTbtDApjhJ8LuvWZ2jLbG3cqoVTmpUzX3L7,soltracker,11.41,95.44,19423,no,1.942e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-29T04:55:34Z,2026-12-29T04:55:25Z,FUDEL,4DUJGr3f8bC3TzjWSB5VyYam65pZxLTSRKwfBhYppump,soltracker,6.657,84.5,13662,no,1.366e-05,0,skip,bet $0.08 is under the $2 minimum buy
