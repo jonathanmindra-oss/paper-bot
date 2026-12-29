@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-29 11:05 UTC. Fake money only.
+Updated 2026-12-29 11:10 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,13 +23,13 @@ Updated 2026-12-29 11:05 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (22359 FOMO alerts logged, 337 bought; 8715 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (22360 FOMO alerts logged, 337 bought; 8715 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 20255 | -23% | -31% | 25% | +2% | -24% |
+| 1 hour | 20257 | -23% | -31% | 25% | +2% | -24% |
 | 6 hours | 20186 | -13% | -57% | 18% | -18% | -13% |
-| 24 hours | 19719 | +148% | -74% | 15% | -20% | +151% |
+| 24 hours | 19721 | +148% | -74% | 15% | -20% | +151% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,36 +37,36 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 7945 | -12% | -19% | 29% |
-| 1 hour | Not trending | 12284 | -31% | -43% | 22% |
-| 1 hour | Graduated | 15795 | -12% | -18% | 29% |
+| 1 hour | Trending | 7946 | -12% | -19% | 29% |
+| 1 hour | Not trending | 12285 | -31% | -43% | 22% |
+| 1 hour | Graduated | 15797 | -12% | -18% | 29% |
 | 1 hour | Still bonding | 4456 | -63% | -100% | 9% |
 | 6 hours | Trending | 7922 | -29% | -44% | 20% |
 | 6 hours | Not trending | 12238 | -3% | -66% | 16% |
 | 6 hours | Graduated | 15746 | +4% | -42% | 21% |
 | 6 hours | Still bonding | 4436 | -71% | -100% | 6% |
 | 24 hours | Trending | 7771 | -25% | -65% | 17% |
-| 24 hours | Not trending | 11922 | +261% | -79% | 13% |
+| 24 hours | Not trending | 11924 | +261% | -79% | 13% |
 | 24 hours | Graduated | 15389 | +7% | -62% | 17% |
-| 24 hours | Still bonding | 4326 | +649% | -100% | 6% |
+| 24 hours | Still bonding | 4328 | +648% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 6215 | -13% | -21% | 29% |
-| 1 hour | Not copycat | 14040 | -28% | -37% | 23% |
+| 1 hour | Not copycat | 14042 | -28% | -37% | 23% |
 | 6 hours | Copycat | 6181 | -27% | -46% | 20% |
 | 6 hours | Not copycat | 14005 | -7% | -63% | 17% |
 | 24 hours | Copycat | 6082 | -37% | -70% | 12% |
-| 24 hours | Not copycat | 13637 | +230% | -76% | 16% |
+| 24 hours | Not copycat | 13639 | +230% | -76% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 8715 | -18% | -28% | +172% | -58% | -38% | -76% |
-| skip: only … top traders still holding | 6756 | -40% | -60% | -52% | -78% | -52% | -85% |
+| skip: only … top traders still holding | 6757 | -40% | -60% | -52% | -78% | -52% | -85% |
 | skip: top traders already selling | 6439 | -19% | -42% | -41% | -70% | +489% | -82% |
 | skip: coin is … min old | 3901 | -4% | -9% | -14% | -24% | -25% | -47% |
 | skip: market cap $… outside range | 1686 | -7% | -3% | +275% | -10% | +277% | -25% |
