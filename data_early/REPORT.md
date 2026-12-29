@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-29 02:40 UTC. Fake money only.
+Updated 2026-12-29 02:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-29 02:40 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (22210 FOMO alerts logged, 337 bought; 8606 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (22211 FOMO alerts logged, 337 bought; 8607 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,14 +65,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 8606 | -18% | -28% | +174% | -58% | -38% | -76% |
+| skip: under … FOMO traders | 8607 | -18% | -28% | +174% | -58% | -38% | -76% |
 | skip: only … top traders still holding | 6682 | -40% | -60% | -52% | -78% | -53% | -85% |
 | skip: top traders already selling | 6399 | -20% | -42% | -41% | -70% | +497% | -82% |
 | skip: coin is … min old | 3893 | -4% | -9% | -14% | -24% | -26% | -47% |
 | skip: market cap $… outside range | 1675 | -7% | -3% | +278% | -10% | +278% | -25% |
 | skip: liquidity only $… | 1295 | -55% | -100% | -62% | -100% | +19% | -100% |
 | skip: no DEX Screener price yet | 766 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 757 | -24% | -9% | -24% | -19% | -33% | -47% |
+| skip: top traders only bought $… | 758 | -24% | -9% | -24% | -19% | -33% | -47% |
 | skip: bet $… is under the $… minimum buy | 158 | -18% | -54% | -42% | -82% | -49% | -90% |
 | skip: already holding it | 135 | -1% | -32% | -28% | -65% | -10% | -87% |
 | skip: already up …% since the alert | 42 | -9% | -45% | -44% | -73% | -73% | -91% |
