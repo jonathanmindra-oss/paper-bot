@@ -16257,3 +16257,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T07:10:42Z,2026-12-29T07:10:28Z,VECTARIS,AfLXKwtPLGrKw6Cz3jgmMF6pm8XczwRHb9ykchJF3Zb9,soltracker,3.269,74.25,6708,no,6.707e-06,0,skip,"market cap $6,708 outside range"
 2026-12-29T07:30:54Z,2026-12-29T07:30:43Z,DITTMANN,2z1dKhQeNfi5u11WF87isQ2uEWvzKaZdW2Qr3doGBAGS,jup_trend,40.46,,31796,yes,,,skip,already graduated
 2026-12-29T07:30:54Z,2026-12-29T07:30:43Z,2026,BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump,jup_trend,321.8,,279901,yes,,,skip,already graduated
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,PACKDROP,3ztqtg5hKVsPt4pE8UAADDi85dpW2QHo9Wc9PKfgpump,soltracker,23.99,76.77,8894,no,,,skip,coin is 24 min old
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,MEMEBIT,6D36eSVWpHUhWVQj8Bz9GreKfXnpNNRfjfmk6ahrpump,soltracker,2.919,60.02,6983,no,,,skip,bonding curve only 60.02%
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,NUKE,ByThw8gn3RgGVrWif8BbuY5Wvx6hT5Xf3U49HEtcpump,soltracker,43.05,49.18,3890,no,,,skip,bonding curve only 49.18%
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,PUMP,Dw25fRNvfTimX4cpwaLskSLVv99oQLuddFaDT1YAZaQD,soltracker,14.04,43.18,5342,no,,,skip,bonding curve only 43.18%
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,SNOWFLAKES,EY5gijPCN96pgb486VRRzywsLfmQcRNhSLcFAxLDgDbM,soltracker,16.39,42.74,2429,no,,,skip,bonding curve only 42.74%
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,PUMP,6qJbeUWc3g8pyG85c4YFXo5AgEYRNQi4P78oWQxEpump,soltracker,14.42,88.69,13606,no,1.36e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-29T07:40:40Z,2026-12-29T07:40:31Z,SN,B9uwHVzU3F15qzPWjLDHWgzEnxj6A5jeq8dQ9RMSpump,soltracker,4.591,80.66,7190,no,7.189e-06,0,skip,"market cap $7,190 outside range"
