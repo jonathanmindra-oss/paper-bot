@@ -16151,3 +16151,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,USOL,72tJ859NptUEgmSyUMcPcKbKxnkDkPE5CESJEizLpump,soltracker,22.92,43.37,4014,no,,,skip,bonding curve only 43.37%
 2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,CUBA,DGGhiB5E2TFQ2PLP5EzphguttyFvnDB43Xf4uJRopump,soltracker,14.45,42.96,3644,no,,,skip,bonding curve only 42.96%
 2026-12-29T02:25:46Z,2026-12-29T02:25:36Z,CR7,CR7ux8AY8a6pJD9ekLDPi19u2ujFNSvBFgUh36sBJU2W,jup_trend,1.013e+06,,15713,yes,,,skip,already graduated
+2026-12-29T02:35:29Z,2026-12-29T02:35:22Z,BABYPUMP,6w12CQQFkw2fRWhRxHuKULVE6QEuMzjyrcASq6NQpump,jup_trend,8.22e+04,,63019,yes,,,skip,already graduated
