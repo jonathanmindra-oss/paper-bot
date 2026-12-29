@@ -16141,3 +16141,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T01:35:26Z,2026-12-29T01:35:18Z,HACKTRON,FMKF6PA4rQS8z8JbAx4h5wZuoNaGiW5Z86KvWTZpiDfk,soltracker,17.57,97.79,21818,no,2.181e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T01:35:26Z,2026-12-29T01:35:18Z,ONE,CNf9262VovHeLNfgpwUSE19367vuxnbKZLGFBoHfpump,soltracker,19.92,90.13,15911,no,1.591e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T01:35:26Z,2026-12-29T01:35:18Z,KimHaru,5z23jbr3pq8wZ7yV7hgbLvWndQSu3DzaXUa94nTfpump,soltracker,1.884,72.21,5196,no,5.195e-06,0,skip,"market cap $5,196 outside range"
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,ENERGEXIS,FjnqNq353vZK4iCfbr6ic147Zr6Ss2UXfTKYw9uGpump,soltracker,6.72,68.59,10471,no,,,skip,bonding curve only 68.59%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,Orangutan,4nVC2effhm8kp254o1AF5BXJdpv5JSfffzA5nKEfpump,soltracker,19.75,65.22,12385,no,,,skip,bonding curve only 65.22%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,$PEW,2CAU8U8CWT3KDpmNrYduiNuXFh82QmN7TN9Afj4Ppump,soltracker,79.6,64.66,1207,no,,,skip,bonding curve only 64.66%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,GC,FYhowTmiicZxBGKTzPyenqJNG1LWiTtSjKsbUHZNpump,soltracker,28.12,62.66,5389,no,,,skip,bonding curve only 62.66%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,Auranthe,EyCL6ddyBY7YnDmjWbQFhumkVxdyp3kZ3WPqsMcfpump,soltracker,7.053,62.53,7972,no,,,skip,bonding curve only 62.53%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,dih,9a8yXtiakZgXagdhqtReqPkLmTGDhcccH3889FrJpump,soltracker,4.47,57.39,6694,no,,,skip,bonding curve only 57.39%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,Titans,CqVhEeLu9Avhd4UoqGQua1mRUDNNJe1xNg8RCwN4pump,soltracker,10.1,48.28,3909,no,,,skip,bonding curve only 48.28%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,USOL,72tJ859NptUEgmSyUMcPcKbKxnkDkPE5CESJEizLpump,soltracker,22.92,43.37,4014,no,,,skip,bonding curve only 43.37%
+2026-12-29T02:05:38Z,2026-12-29T02:05:24Z,CUBA,DGGhiB5E2TFQ2PLP5EzphguttyFvnDB43Xf4uJRopump,soltracker,14.45,42.96,3644,no,,,skip,bonding curve only 42.96%
