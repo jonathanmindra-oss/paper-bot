@@ -16237,3 +16237,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T06:05:34Z,2026-12-29T06:05:23Z,DITTMANN,77zo7oxTq2HG4kecn5c1uQAoKK9t1LWJpTGEY757BAGS,jup_trend,26.22,,36583,yes,,,skip,already graduated
 2026-12-29T06:05:34Z,2026-12-29T06:05:23Z,Kimchi,Am8iBffqgaedfdK5XhtorbcRrKzwH9nyL3ySikQfpump,jup_trend,2.235e+05,,49946,yes,,,skip,already graduated
 2026-12-29T06:20:31Z,2026-12-29T06:20:25Z,DITTMANN,HBam5hGdKPSeb1FeBXcjtTsNga8YQoq8MTKpGE9FBAGS,jup_trend,6.685,,29137,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-29T06:25:28Z,2026-12-29T06:25:22Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,jup_trend,11.17,,83489,yes,,,skip,already graduated
