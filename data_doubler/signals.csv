@@ -16347,3 +16347,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T12:00:55Z,2026-12-29T12:00:47Z,HEDGE,2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump,soltracker,96.52,42.3,3444,no,,,skip,bonding curve only 42.3%
 2026-12-29T12:00:55Z,2026-12-29T12:00:47Z,PENGUINS,8imdYLYrBWwxMQK1NzHw2nwUAC6FfvUSbRMaRJ2Tpump,jup_trend,12.03,,34603,yes,,,skip,already graduated
 2026-12-29T12:00:55Z,2026-12-29T12:00:47Z,HACKTRON,4mWK1tYziJqtJZQQm18DxYApD8ucpTUBgk9Pm8Cp749N,soltracker,19.97,79.91,9920,no,9.919e-06,0,skip,"market cap $9,920 outside range"
+2026-12-29T12:30:34Z,2026-12-29T12:30:28Z,WHOLE,2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump,jup_trend,15.82,,17188,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-29T12:30:34Z,2026-12-29T12:30:28Z,RAT,3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump,jup_trend,1.001e+04,,13350,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
