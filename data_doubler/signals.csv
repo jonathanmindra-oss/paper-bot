@@ -16416,3 +16416,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T14:40:42Z,2026-12-29T14:40:28Z,Maths,4Ewji2uxi86ddsfc39auMCQUHmJuksCt1AuNeR6spump,soltracker,3.227,88.54,13583,no,1.358e-05,1,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T14:40:42Z,2026-12-29T14:40:28Z,BUIDL,9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump,soltracker,17.74,81.36,15003,no,1.5e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T15:05:37Z,2026-12-29T15:05:26Z,MoonCoin,F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump,jup_trend,9.207e+04,,19717,yes,,,skip,already graduated
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,GL𝓃,8RJBeGVuNYf3KPxBRR1DP8TZGKXwzehovD9EAsQMpump,soltracker,28.94,89.38,9125,no,,,skip,coin is 29 min old
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,Pawverty,G3Y5bAAwVAbwsQoQF2RqcNcTJr15ERsfmUwJVvP6pump,soltracker,375.5,66.37,12794,no,,,skip,bonding curve only 66.37%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,BUNKER,3yee2yMQacViqSYSCZuaMSqsjAtpVVvoGNnpZCGHqREV,soltracker,3.356,65.7,4752,no,,,skip,bonding curve only 65.7%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,Proton,FgsqwWdveMZZkD51V9efKnvBXGmcEqN6HVN6RqDBpump,soltracker,70.47,56.08,5937,no,,,skip,bonding curve only 56.08%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,Anthropig,A9jGoBxiQkYjn1xgeWuVRzVM6hz3QSeGFAnEMyZEQ9NE,soltracker,9.306,49.34,4129,no,,,skip,bonding curve only 49.34%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,GLₙ,CWCAYhr3PYor2EpYJrTRkXadZTMzW7ipvySGoTdkkM85,soltracker,28.84,46.26,3932,no,,,skip,bonding curve only 46.26%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,STONK,GMhQvL18eusUK5steJta34Jt2TNAT86X1uPgPHUCqEiH,soltracker,10.51,45.55,3783,no,,,skip,bonding curve only 45.55%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,PBob,J9jMALYXm9FVPT6x96aizSwwy1t7zaCKyDk3ZpXRpump,soltracker,8.756,42.87,2346,no,,,skip,bonding curve only 42.87%
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,REKT,vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump,jup_trend,6.806,,39224,yes,,,skip,already graduated
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,Anthropig,AGXaPuGjD8a4JxyAeDGZQ1PsbRJVSo6iy62RMAjD7iP5,soltracker,6.839,96.63,20405,no,,,skip,no DEX Screener price yet
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,Anthropig,5thkWytBDtvLDMKg4qDTZ2txeArKMsL2bqFKeTXbp8NR,soltracker,7.022,96.49,20349,no,,,skip,no DEX Screener price yet
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,CATCASH,3DEQ3Z71SzWm3cpDa3wC6XMNtqsugupFRC3vyovzpump,soltracker,15.54,89.33,14584,no,,,skip,no DEX Screener price yet
+2026-12-29T15:10:39Z,2026-12-29T15:10:30Z,TOKZ,7AjcwUksMfsG31Ta9yPqfY32LvWYCFuWys7SNVwRpump,soltracker,3.839,77.23,20825,no,,,skip,no DEX Screener price yet
