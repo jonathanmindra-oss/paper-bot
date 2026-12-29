@@ -16527,3 +16527,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T18:00:48Z,2026-12-29T18:00:40Z,CLAUDIO,6vW3LX5rqcvxLvLon84S1HPdzE6VwWahi5RyCi6Spump,soltracker,4.18,72.91,4188,no,,,skip,no DEX Screener price yet
 2026-12-29T18:15:44Z,2026-12-29T18:15:32Z,claudio,77PhAaMvWQggNucZQrHeGidF8geV7fp6qKUsRHknpump,jup_trend,3.213,,18098,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-29T18:15:44Z,2026-12-29T18:15:32Z,DOF,8HeKAKqyCHXvQMZnAiV56sS3wDp5Pqi7RuYqYs4Apump,jup_trend,3.876e+04,,55001,yes,,,skip,already graduated
+2026-12-29T18:20:37Z,2026-12-29T18:20:30Z,BILLY,aDMZjExA8TzVa3icbNCVDu9pnYKAxLcxwrgyywppump,jup_trend,9.155,,12138,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
