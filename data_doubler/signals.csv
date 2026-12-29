@@ -16238,3 +16238,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T06:05:34Z,2026-12-29T06:05:23Z,Kimchi,Am8iBffqgaedfdK5XhtorbcRrKzwH9nyL3ySikQfpump,jup_trend,2.235e+05,,49946,yes,,,skip,already graduated
 2026-12-29T06:20:31Z,2026-12-29T06:20:25Z,DITTMANN,HBam5hGdKPSeb1FeBXcjtTsNga8YQoq8MTKpGE9FBAGS,jup_trend,6.685,,29137,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-29T06:25:28Z,2026-12-29T06:25:22Z,QUANT,BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump,jup_trend,11.17,,83489,yes,,,skip,already graduated
+2026-12-29T06:35:41Z,2026-12-29T06:35:27Z,POOTER,5wB822gY4W6TucCzXoMfznDrfcSa2NbVStFxouKHpump,soltracker,2.643,64.88,7956,no,,,skip,bonding curve only 64.88%
+2026-12-29T06:35:41Z,2026-12-29T06:35:27Z,QuantPerp,2r71AogsRv57DV5Kp2uL91CtWm1hocbsND9zdpjSpump,soltracker,41.37,46.03,3758,no,,,skip,bonding curve only 46.03%
+2026-12-29T06:35:41Z,2026-12-29T06:35:27Z,Lucky,85T1CQLRX5biHb3BvijvCfbfNh5Zz6noMzR4fRrDpump,soltracker,3.81,42.81,1695,no,,,skip,bonding curve only 42.81%
+2026-12-29T06:35:41Z,2026-12-29T06:35:27Z,NIFE,2MmAjm6WQTdWDZAQSwhLH4WebxKug8NHP2AUb3Zm8bVQ,soltracker,15.12,95.7,19615,no,1.961e-05,0,skip,bet $0.08 is under the $2 minimum buy
