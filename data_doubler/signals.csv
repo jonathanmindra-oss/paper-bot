@@ -16699,3 +16699,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T23:00:47Z,2026-12-29T23:00:34Z,BUDDY,BFtu9cv5ittL3cH9ukhmXRbxtNXewatu47tjHyeupump,jup_trend,176.9,,15184,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-29T23:10:39Z,2026-12-29T23:10:31Z,OBL,Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump,jup_trend,4.84,,136489,yes,,,skip,already graduated
 2026-12-29T23:25:32Z,2026-12-29T23:25:24Z,GROK,taUpBCZr8Ak9TeuVmTbx1zfg6eYvnotbF5XH3cnpump,jup_trend,13.7,,31474,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,OG,9RGUnkcA5BvL85svERgEnTFTxN2yzQJeihRoYg1Nback,soltracker,20.01,89.44,14167,no,,,skip,coin is 20 min old
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,VICTORIA,GYAjfMiJcaN7WdA2pb5npmUWZ4iZk7mXHjrWncbMpump,soltracker,372.8,80.78,9910,no,,,skip,coin is 373 min old
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,ZECCA,4xT2QV6d32DfY5KmJGAZokUGBtzNH2GgA4v4dTCRpump,soltracker,30.38,76.37,15998,no,,,skip,coin is 30 min old
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,FEE,4uraqLajEmREGJwtaA4QW4FuwzowR413wc5zJJB8crau,soltracker,31.83,70.85,6631,no,,,skip,bonding curve only 70.85%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,TGVC,8UZ98KASE4x9QaUZFiT1hM6EdPjjRP96zCDYwxapump,soltracker,34.44,70.31,6956,no,,,skip,bonding curve only 70.31%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,Rot,6aWrsxQYbdGcz2riudfTUqb4Xdigpou5SfoktrSipump,soltracker,35.19,64.75,6246,no,,,skip,bonding curve only 64.75%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,DRYBONE,8K76nipjiDL9w2hjZTbT6weaHomaneGiqa2keVmKpump,soltracker,16.64,54.43,5799,no,,,skip,bonding curve only 54.43%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,Skunk,CFdYpXc7Dw8CG87kN6zge84UfYcJUUtw1xUXQWv6pump,soltracker,32.24,51.98,4404,no,,,skip,bonding curve only 51.98%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,Beary,9oGV6pacwDkWdvtJWJsBgAukbVf9TSrAWdk815yxpump,soltracker,4.771,49.53,3888,no,,,skip,bonding curve only 49.53%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,GROK,8f3eYondz7WjnNYRgBR6AAFH1FFHhzFbxQ8isG1Jpump,soltracker,179.6,48.18,7441,no,,,skip,bonding curve only 48.18%
+2026-12-29T23:30:43Z,2026-12-29T23:30:32Z,Reporter,6CmLXpDN41UbnjEPjo7RUpv1NreRjxiHHn6Wof5Dpump,soltracker,143.4,40.69,4040,no,,,skip,bonding curve only 40.69%
