@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-29 21:10 UTC. Fake money only.
+Updated 2026-12-29 21:15 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-29 21:10 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (22672 FOMO alerts logged, 337 bought; 8865 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (22677 FOMO alerts logged, 337 bought; 8868 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,14 +65,14 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 8865 | -17% | -28% | +169% | -58% | -38% | -77% |
+| skip: under … FOMO traders | 8868 | -17% | -28% | +169% | -58% | -38% | -77% |
 | skip: only … top traders still holding | 6855 | -40% | -60% | -52% | -77% | -52% | -85% |
-| skip: top traders already selling | 6517 | -20% | -42% | -41% | -70% | +484% | -82% |
+| skip: top traders already selling | 6520 | -20% | -42% | -41% | -70% | +484% | -82% |
 | skip: coin is … min old | 3952 | -4% | -9% | -14% | -24% | -24% | -47% |
 | skip: market cap $… outside range | 1716 | -7% | -3% | +274% | -10% | +274% | -25% |
-| skip: liquidity only $… | 1321 | -55% | -100% | -63% | -100% | +17% | -100% |
+| skip: liquidity only $… | 1322 | -55% | -100% | -63% | -100% | +17% | -100% |
 | skip: no DEX Screener price yet | 782 | - | - | - | - | - | - |
-| skip: top traders only bought $… | 775 | -24% | -8% | -24% | -19% | -32% | -46% |
+| skip: top traders only bought $… | 776 | -24% | -8% | -24% | -19% | -32% | -46% |
 | skip: bet $… is under the $… minimum buy | 165 | -15% | -54% | -41% | -83% | -29% | -91% |
 | skip: already holding it | 135 | -1% | -32% | -28% | -65% | -10% | -87% |
 | skip: already up …% since the alert | 43 | -9% | -42% | -44% | -73% | -74% | -91% |
