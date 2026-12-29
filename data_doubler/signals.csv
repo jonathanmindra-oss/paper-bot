@@ -16302,3 +16302,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T09:45:40Z,2026-12-29T09:45:33Z,CUBA,DzdK1iNzje5AxXakGzCjpVsA1ihsqcAcUXQ16xpwpump,soltracker,16.87,41.16,3455,no,,,skip,bonding curve only 41.16%
 2026-12-29T09:45:40Z,2026-12-29T09:45:33Z,GS 26,HzsYqn67gHkgRs7pqtf9nnNgn2AVAMx12xzBxuFEpump,soltracker,11.64,93.78,17857,no,1.785e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-29T09:50:42Z,2026-12-29T09:50:31Z,Anthropig,6nHFCFb6uRwhMvyFup5ifCxr1Kxi8YJ8f2gbdyf3HYya,jup_trend,20.15,,25134,yes,,,skip,already graduated
+2026-12-29T09:55:35Z,2026-12-29T09:55:24Z,펌펀코인,4E1mXBasMMVByWQE1rnLy8tZ3mSpKtWxQJ6ondRXpump,jup_trend,8.955,,13828,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
