@@ -16630,3 +16630,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-29T20:45:59Z,2026-12-29T20:45:47Z,SPUT,kAtDEKPwGrXX8TjDGgAjkgKKLrR1LQY2nCC7P5ipump,soltracker,3.611,92.26,15711,no,,,skip,no DEX Screener price yet
 2026-12-29T20:45:59Z,2026-12-29T20:45:47Z,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,soltracker,15.41,82.41,5666,no,,,skip,no DEX Screener price yet
 2026-12-29T20:45:59Z,2026-12-29T20:45:47Z,scribble,2GsJS3Mc5tRHZaU9Jcrz3orP7d5iTUhYz9L1kgqjpump,soltracker,4.161,78.6,1659,no,,,skip,no DEX Screener price yet
+2026-12-29T20:50:37Z,2026-12-29T20:50:29Z,CARE,BujvWUm1813pyWv63tmbAYN8oTRy8j2DkYpevC3Lpump,jup_trend,5.802,,34756,yes,,,skip,already graduated
