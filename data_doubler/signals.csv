@@ -17015,3 +17015,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T13:50:53Z,2026-12-30T13:50:40Z,MM,7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump,jup_trend,33.6,,60273,yes,,,skip,already graduated
 2026-12-30T13:50:53Z,2026-12-30T13:50:40Z,2027,EMp9aqKkJug4gvFFVPzZEfCQz7cFBvZoSpxH4Xytpump,soltracker,12.25,78.43,5195,no,5.195e-06,0,skip,"market cap $5,195 outside range"
 2026-12-30T14:20:39Z,2026-12-30T14:20:28Z,GEN,9QXHAisMsK9bAcWSLhPLBDhf4Y5rSJ37zh4gFbeypump,jup_trend,4.657,,14655,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,NIFE,4oYY6syDP4yr89guEXruyjCQCkHfGnKvy3DXfwqGRdpB,soltracker,29.81,97.05,21257,no,,,skip,coin is 30 min old
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,COLONY,Ed7MRurceBZxgvgiuZADTbFEkT3XZTRJ2uuLSoU2Z89K,soltracker,28.77,97,21230,no,,,skip,coin is 29 min old
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,CRAB,JDUACNXH3qLTUxFLqa5rUtGLLdarW1f3NsMRRZR6pump,soltracker,20.01,79,8445,no,,,skip,coin is 20 min old
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,FIBONACCI,HTVtxu6BHtqUC4Pssq9BcancUohrrqEvHMESL67Ypump,soltracker,26.67,64.36,6303,no,,,skip,bonding curve only 64.36%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,SATOSHI,4vgvcGDuD6ZGTUdcp6RdXmYGbvGtax9PxcJRb4vZETCH,soltracker,11.37,58.45,8468,no,,,skip,bonding curve only 58.45%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,FIDEL,5JZHhdfZowUWyS1hHDpvivnQ4jmH5Q2P6HmDaZ2e6uRZ,soltracker,21.84,48.94,4163,no,,,skip,bonding curve only 48.94%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,CJ,FrPyy6EYggPS7WupR2SEkCocLbYi5qDZR6AKFEjFpump,soltracker,178.8,48.73,4142,no,,,skip,bonding curve only 48.73%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,QUANTPERP,Ggqj7DBRtB9QtTGbNtXNUhoeLWLkxfSrMEQeeqw3aY6i,soltracker,14.59,43.03,3637,no,,,skip,bonding curve only 43.03%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,QUANTPERP,G7qbEp5YAkKrRDdvkxSH2GCbmk57C8SyN1JDyBBuyBFR,soltracker,14.76,43.03,3637,no,,,skip,bonding curve only 43.03%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,QUANTPERP,F7WYyfPKPQkAmwcC9yLY9zmsg2NxFDHsKAvksKT1n4Q4,soltracker,14.51,43.02,3652,no,,,skip,bonding curve only 43.02%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,KAP,9D6izdhyiLt9sgVcaN4eyp2TS6jEY2FEHAvVW1KDpump,soltracker,99.59,40.26,3310,no,,,skip,bonding curve only 40.26%
+2026-12-30T14:25:40Z,2026-12-30T14:25:27Z,QUANTPERP,AAWDS77vES84uRMFnnL2V9KtfAZNjc2s9b3xi43riQfh,soltracker,14.92,93.84,18092,no,1.809e-05,0,skip,bet $0.08 is under the $2 minimum buy
