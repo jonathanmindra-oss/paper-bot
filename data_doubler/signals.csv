@@ -17248,3 +17248,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T22:40:33Z,2026-12-30T22:40:27Z,STACC,ApnNvjHsbhtnpKWrRfjiALeDoacnY59WGcR7Cjvh4nEZ,jup_trend,6.075,,29842,yes,,,skip,already graduated
 2026-12-30T22:45:43Z,2026-12-30T22:45:33Z,PFN,6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump,jup_trend,9.533,,38106,yes,,,skip,already graduated
 2026-12-30T22:45:43Z,2026-12-30T22:45:33Z,SPARROW,5gpfd5AuEwYHMVm1ZrqchpDpkx7wfkfNhttg7yrupump,jup_trend,3.366,,17769,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,POOTIN,Ht6YUSsVQdd3vfMXBPXETAPJB57JhhgYStXhg4YTpump,soltracker,27.92,89.2,13365,no,,,skip,coin is 28 min old
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,DRONE,5wJvdTkCeGNu39q36riTTLHTgFecKtGWUfswyB2qpump,soltracker,25.19,64.7,1765,no,,,skip,bonding curve only 64.7%
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,Fig,7onq14xM1VXPeUQAsS4yfF4GjrP6Lqxx1ZwCVbfppump,soltracker,33.97,59.12,5225,no,,,skip,bonding curve only 59.12%
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,EVILMAX,GZton4U4nCqTWKoKteMndxr4i5BZZn6VnkCaGtpYpump,soltracker,137.6,47.86,2909,no,,,skip,bonding curve only 47.86%
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,HIRETURING,25iGwDyoiPdU3QMVARc8sVyTG9fj3KYUke8L2W7Mpump,soltracker,13.89,46.56,3868,no,,,skip,bonding curve only 46.56%
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,P27,5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump,jup_trend,1.883e+04,,721047,yes,,,skip,already graduated
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,Flexion,41P9bCn1BzvxyGcWcgUxnA4dikdvRBbKjf4EDbQ9pump,soltracker,7.074,86.76,13568,no,1.356e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,FWWC,4PW3daKH5b1jifNsh3FUagEcoifzp9HsAamRxfyfpump,soltracker,9.941,79.52,11818,no,1.181e-05,0,skip,"market cap $11,818 outside range"
+2026-12-30T22:55:34Z,2026-12-30T22:55:25Z,catwif2027,88iCdb2tDo3G5JrpiDkJT732cpUQf1Mc5tXHaY3fpump,soltracker,11.07,79.19,15846,no,1.584e-05,0,skip,bet $0.08 is under the $2 minimum buy
