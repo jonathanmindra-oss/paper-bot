@@ -17130,3 +17130,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T18:10:42Z,2026-12-30T18:10:28Z,VENDO,Gx74WiAnfWjyrYDPRvENcQMoFkHuqQAbg9rxEKfVpump,soltracker,18.38,43.31,1870,no,,,skip,bonding curve only 43.31%
 2026-12-30T18:10:42Z,2026-12-30T18:10:28Z,Tokenism,9zPJp7KBAasTemBdFEhSxcR7AB8N6iitqhDEPknXpump,jup_trend,3.982,,15099,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T18:10:42Z,2026-12-30T18:10:28Z,Bagwork,7HmABE4jpRPL4qaiHvorT4kGBAj8XYJoXgXKDPPKpump,soltracker,14.22,76.84,8009,no,8.008e-06,0,skip,"market cap $8,009 outside range"
+2026-12-30T18:15:39Z,2026-12-30T18:15:28Z,GOO,GWpLXKfUEjT9xZb9qKtcSwfvopvZVB66iGeVspHMpump,jup_trend,7.539,,16684,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T18:15:39Z,2026-12-30T18:15:28Z,ABTC,CM5ZLrUH1iTqeEn3Q23P6FGYwq9DprLiHZpNY53rboob,jup_trend,7.605e+04,,13269,yes,,,skip,already graduated
