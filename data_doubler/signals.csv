@@ -17272,3 +17272,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T23:30:56Z,2026-12-30T23:30:43Z,TRENCHTALK,DToAj8LGdGv5qN8YqZXyBjfqyMZmvMa8EAVxvpoRpump,soltracker,5.962,40.14,3443,no,,,skip,bonding curve only 40.14%
 2026-12-30T23:30:56Z,2026-12-30T23:30:43Z,MD,GWxyKDVcSq6w5atuTbnhrpaq4WPVCYU524ypMm9vpump,soltracker,13.67,80.82,7047,no,7.047e-06,0,skip,"market cap $7,047 outside range"
 2026-12-30T23:35:31Z,2026-12-30T23:35:25Z,土豆,AreqLGVYvwQQ63QdrgBdCBaAS9nfSs5pnjhuu2Zvpump,jup_trend,6.799,,31663,yes,,,skip,already graduated
+2026-12-30T23:55:35Z,2026-12-30T23:55:24Z,泵人生,3ncovMmTbzbHv2P9HYYuFpGHxyAG7My4b9cvSfDWSBjA,jup_trend,13.73,,66960,yes,,,skip,already graduated
+2026-12-30T23:55:35Z,2026-12-30T23:55:24Z,ORIGAMI,2aUh68kZn9CxLi4zhkBm9WEmGCAgZc7GrHX7y6tEmfun,jup_trend,420.9,,59533,yes,,,skip,already graduated
