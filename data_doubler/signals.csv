@@ -16889,3 +16889,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,LEMMA,BpJHSGavJtgmQ45s54xmxerMXqwP7ZfBtzNdJZWzpump,soltracker,7.555,85.82,9076,no,9.075e-06,0,skip,"market cap $9,076 outside range"
 2026-12-30T07:20:32Z,2026-12-30T07:20:27Z,Dittmann,XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump,jup_trend,6.64,,117340,yes,,,skip,already graduated
 2026-12-30T07:20:32Z,2026-12-30T07:20:27Z,פלסטין,H6DxQog43ttA1fCwMEzXySuKhLkG9X8jgez3F2D4qo8Z,jup_trend,14.06,,17457,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T07:35:36Z,2026-12-30T07:35:25Z,WRS,A7KkUHPj4KbVimjAPbJjcY7XZwNa3mETxHEPtcTpump,jup_trend,9.064,,32669,yes,,,skip,already graduated
