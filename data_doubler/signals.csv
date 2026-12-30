@@ -17085,3 +17085,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T16:50:41Z,2026-12-30T16:50:30Z,ok,EeJw4Ux5kGeUUpTWSUVN5F12QUjdWmgkjKvht7oSpump,jup_trend,8.555,,13206,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T17:00:43Z,2026-12-30T17:00:37Z,丁未,2nFsF46SsCDf63b6ZBQmG5RpFfwCjdDdjFAqKpeppump,jup_trend,50.31,,14313,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T17:05:34Z,2026-12-30T17:05:27Z,2050,HktpFJxGoeCadBSkdnREi6rZmMsBcfhdz4JBro2qpump,jup_trend,1512,,82525,yes,,,skip,already graduated
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,MeiMei,J3gCwE71Ch8yKX8aiNUtAbYTAJBm4gCPvuWTm4Wdpump,soltracker,12.31,60.25,1755,no,,,skip,bonding curve only 60.25%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,aliens,4YybVnJbPxPm8YoKoeGPuZAoo99YPdZXEE527yNRpump,soltracker,73.48,56.07,4865,no,,,skip,bonding curve only 56.07%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,Macacinho,CNC5Ts6ZLcRQq7NwXsGA5FKL437FdkECuVvcwSePpump,soltracker,20.13,52.5,4487,no,,,skip,bonding curve only 52.5%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,BARRY,3qTg6KYQPWncHYGtrFvismtszahpS2dbLDThaMmZpump,soltracker,17.73,51.78,8785,no,,,skip,bonding curve only 51.78%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,SOLI,87ksPY5geMBgPtKypErmVUkFGFJ6Xn1TcXjbEkMApump,soltracker,11.18,48.74,1771,no,,,skip,bonding curve only 48.74%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,FFG,2UayTjx9qwjgpVG1P9diiaVN1AMU6aSYHYcAzb5Rpump,soltracker,31.76,48.02,4051,no,,,skip,bonding curve only 48.02%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,AINN,j6abmCEaZrnKzrJAPYxm8bp12p6DQqNCjSSPo8Spump,soltracker,13.74,47.17,3914,no,,,skip,bonding curve only 47.17%
+2026-12-30T17:10:40Z,2026-12-30T17:10:27Z,Hato,6gZ2NnVBf1diYSXaC72AvpLxwhXsYdaM27EUGjhdpump,soltracker,13.63,82.25,4816,no,4.815e-06,0,skip,"market cap $4,816 outside range"
