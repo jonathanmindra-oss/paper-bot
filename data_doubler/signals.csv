@@ -16975,3 +16975,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T11:35:59Z,2026-12-30T11:35:50Z,fomo,BCbx7KmmxfAdGqEGg7WXSw9qXEDz4skMaDofx6HjNyLe,soltracker,24.31,46.88,3962,no,,,skip,bonding curve only 46.88%
 2026-12-30T11:35:59Z,2026-12-30T11:35:50Z,HASTE,orr5KU654EFv7RuykHMPBKgSG7XyEVsZMXTeGi4pump,soltracker,14.31,89.04,14372,no,1.437e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-30T12:05:37Z,2026-12-30T12:05:26Z,Pussy,DjogZNkPkirfXWRwdi1MJk1hkKAe2yo6FihAheMspump,jup_trend,18.53,,16904,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,D00M,CUURhF4QYuhj9tQioWLfxhuFfz4fiwuET3ix6QZpump,soltracker,11.78,55.95,8182,no,,,skip,bonding curve only 55.95%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,HACKTRON,BxqpiegfNs1Kcj2QnYdbQiniFGMVNj7H5S1tdzCWDJ5H,soltracker,38.34,54.22,4692,no,,,skip,bonding curve only 54.22%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,HACKTRON,8zijusoKETsi5moWzgNseqS6LLsTrsB3hizu1tLwNH2E,soltracker,38.24,54.2,4697,no,,,skip,bonding curve only 54.2%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,HACKTRON,FrNZs68n2dvp7tnKzfTjY3rPKWY4gv4QdAYbpGzHdxnQ,soltracker,38.44,54.15,4689,no,,,skip,bonding curve only 54.15%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,WORKBOT,ADb5FQWmU7ccDNnkWJpowjFD86w3UsSWKhk14cNSpump,soltracker,6.328,47.19,2766,no,,,skip,bonding curve only 47.19%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,Terminus,7qNAoEu94xZmE9TyRm2Hvv9BJXBAZ9fwVj86r24VoBpi,soltracker,113.3,43.45,3591,no,,,skip,bonding curve only 43.45%
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,Zoie,7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump,jup_trend,10.39,,26956,yes,,,skip,already graduated
+2026-12-30T12:10:48Z,2026-12-30T12:10:39Z,minds,FoEZYSAQeQmRoYrWCwQ2vpwy8ykMDxRegVoGFaWApump,soltracker,8.019,84.92,14576,no,1.457e-05,0,skip,bet $0.08 is under the $2 minimum buy
