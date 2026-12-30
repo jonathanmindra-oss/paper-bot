@@ -32131,7 +32131,7 @@ ev_bdb1d5e5cc5d169a,2026-12-30T06:10:35Z,2026-12-30T06:15:25Z,DITTMANN,2z1dKhQeN
 ev_434072eafe3257c6,2026-12-30T06:12:13Z,2026-12-30T06:15:25Z,22M,4jsoKVbHXgb2ywD9dnHUwwPXSGxTeSB81XmDSzx3pump,,5,1,5645,4014,28775,3.035e-05,10409,30351,skip: under 1 FOMO traders,1.651e-06,1.492e-06,,no,yes,2,no
 ev_4c4841a8630ec280,2026-12-30T06:14:21Z,2026-12-30T06:20:37Z,ALTANNAR,HDsAmRjk3op3Q7dduEwDmjrZrVsM49KeSdzJdSVVpump,leweegi,2,1,499,260,8613,8.613e-06,0,8613,skip: only 1 top traders still holding,0,3.751e-05,,no,no,,no
 ev_8b678b1a15508f02,2026-12-30T06:16:28Z,2026-12-30T06:20:37Z,Hovericius,8xab2xMFLCSVdAjTkACoCGb7Z8KSQRxgJnTK2aerpump,leweegi,5,1,4247,4548,6413,7.16e-06,4569,7160,skip: only 1 top traders still holding,7.705e-06,9.637e-06,,no,yes,13,no
-ev_7862d4cb8310544b,2026-12-30T06:17:11Z,2026-12-30T06:20:37Z,POOLS,9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump,leweegi,2,2,2886,943,18696,1.663e-05,0,16631,skip: liquidity only $0,0,,,no,no,,no
+ev_7862d4cb8310544b,2026-12-30T06:17:11Z,2026-12-30T06:20:37Z,POOLS,9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump,leweegi,2,2,2886,943,18696,1.663e-05,0,16631,skip: liquidity only $0,0,0,,no,no,,no
 ev_5f2a315e87601fe4,2026-12-30T06:17:25Z,2026-12-30T06:20:37Z,Dittmann,CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump,SuperSaiyanMode,9,2,28154,20642,115688,0.0001164,23459,113734,skip: top traders already selling,2.442e-05,9.128e-06,,yes,yes,173,yes
 ev_03f227c2c0e1168e,2026-12-30T06:15:24Z,2026-12-30T06:20:37Z,7M,6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump,,3,2,5618,4138,25957,2.623e-05,10076,25149,skip: under 1 FOMO traders,2.974e-05,1.14e-05,,no,yes,106,yes
 ev_8b3108be9f718be8,2026-12-30T06:22:44Z,2026-12-30T06:25:19Z,ALTANNAR,HDsAmRjk3op3Q7dduEwDmjrZrVsM49KeSdzJdSVVpump,leweegi,7,6,1383,481,16289,1.4e-05,0,14005,skip: liquidity only $0,0,3.478e-05,,yes,no,,no
@@ -32337,7 +32337,7 @@ ev_f8ad0746942231e0,2026-12-30T11:22:45Z,2026-12-30T11:25:35Z,PINHEAD,AutUfmKdqY
 ev_54ee445489bfb855,2026-12-30T11:23:53Z,2026-12-30T11:25:35Z,RETIRE,6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX,notzigod,2,0,826,1087,4287,4.341e-06,3245,4113,skip: only 0 top traders still holding,1.671e-06,,,no,yes,66,yes
 ev_c8d5bce9f2e02171,2026-12-30T11:25:56Z,2026-12-30T11:30:28Z,PQD,4VJym9NU2xFh3tJwCWV24D11co6AqKw7h92REyrKpump,BokLocks,3,2,1348,437,11529,9.306e-06,0,9307,skip: liquidity only $0,,,,no,no,,no
 ev_d68d9870dfae2c60,2026-12-30T11:26:55Z,2026-12-30T11:30:28Z,PINHEAD,AutUfmKdqYA4vsYZt7XQsz4NN9mLCM6mScYyDBkRNK1i,dr_crypto_calls gtsb,2,0,1071,761,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
-ev_cf59e150630260f8,2026-12-30T11:30:21Z,2026-12-30T11:35:46Z,INGOT,7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump,Doziaz,2,1,857,161,7934,4.282e-06,3258,3977,skip: only 1 top traders still holding,,,,no,yes,122,no
+ev_cf59e150630260f8,2026-12-30T11:30:21Z,2026-12-30T11:35:46Z,INGOT,7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump,Doziaz,2,1,857,161,7934,4.282e-06,3258,3977,skip: only 1 top traders still holding,1.616e-06,,,no,yes,122,no
 ev_c461f88157ddeaf0,2026-12-30T11:35:14Z,2026-12-30T11:40:23Z,PQD,4VJym9NU2xFh3tJwCWV24D11co6AqKw7h92REyrKpump,BokLocks,3,2,2038,729,12772,1.404e-05,0,14047,skip: liquidity only $0,,,,no,no,,no
 ev_69990fa78c3487a6,2026-12-30T11:35:49Z,2026-12-30T11:40:23Z,UniCVac,4KkqatAURE6JP8wLnTmoUdfks61sxdaemobhJQdbpump,dr_crypto_calls,2,0,2830,2464,3145,3.009e-06,0,3009,skip: only 0 top traders still holding,,,,no,no,,no
 ev_55e554f4dee4b15e,2026-12-30T11:37:35Z,2026-12-30T11:40:23Z,PINHEAD,AutUfmKdqYA4vsYZt7XQsz4NN9mLCM6mScYyDBkRNK1i,dr_crypto_calls gtsb Doziaz,2,0,1253,1032,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
@@ -32380,3 +32380,6 @@ ev_6cf14c91c9451f71,2026-12-30T12:28:22Z,2026-12-30T12:30:28Z,testosterone,AhXUa
 ev_3997fa2148965bbe,2026-12-30T12:31:02Z,2026-12-30T12:35:35Z,UPRUSH,4YMTFM7xstnRqUGFLwZURQ42wW737rbCMV5reG7sSJsf,fuhyu,2,0,1026,801,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
 ev_3bf06063a82f3376,2026-12-30T12:32:02Z,2026-12-30T12:35:35Z,1M,7uULvn1ySNuiKFf9eXJYHAdGouqXLmfqSNJpSGmdpump,,2,1,1205,442,23188,2.908e-05,10260,29082,skip: under 1 FOMO traders,,,,yes,yes,-0,yes
 ev_a414427a487e3d2d,2026-12-30T12:33:02Z,2026-12-30T12:35:35Z,Zoie,7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump,,8,4,13036,7592,33673,3.2e-05,11029,31954,skip: under 1 FOMO traders,,,,yes,yes,28,no
+ev_ff4bdf5ced957809,2026-12-30T12:34:55Z,2026-12-30T12:40:22Z,UPRUSH,4YMTFM7xstnRqUGFLwZURQ42wW737rbCMV5reG7sSJsf,fuhyu,2,0,763,709,0,,,,skip: only 0 top traders still holding,,,,no,no,,no
+ev_0226a710859e848d,2026-12-30T12:34:50Z,2026-12-30T12:40:22Z,testosterone,AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump,,2,2,275,206,24864,3.331e-05,10942,31712,skip: under 1 FOMO traders,,,,yes,yes,88,no
+ev_e3487c68ab0fcedd,2026-12-30T12:37:05Z,2026-12-30T12:40:22Z,1M,7uULvn1ySNuiKFf9eXJYHAdGouqXLmfqSNJpSGmdpump,,3,2,1955,1481,41784,4.454e-05,12930,44542,skip: under 1 FOMO traders,,,,yes,yes,5,yes
