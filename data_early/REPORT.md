@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-30 08:00 UTC. Fake money only.
+Updated 2026-12-30 08:05 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -28,7 +28,7 @@ Updated 2026-12-30 08:00 UTC. Fake money only.
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
 | 1 hour | 20945 | -23% | -31% | 25% | +2% | -24% |
-| 6 hours | 20755 | -13% | -57% | 18% | -18% | -13% |
+| 6 hours | 20757 | -13% | -57% | 18% | -18% | -13% |
 | 24 hours | 20240 | +143% | -74% | 15% | -20% | +146% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -41,9 +41,9 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | 1 hour | Not trending | 12709 | -31% | -43% | 22% |
 | 1 hour | Graduated | 16314 | -12% | -18% | 29% |
 | 1 hour | Still bonding | 4627 | -63% | -100% | 10% |
-| 6 hours | Trending | 8139 | -29% | -44% | 20% |
-| 6 hours | Not trending | 12590 | -3% | -66% | 16% |
-| 6 hours | Graduated | 16169 | +3% | -42% | 21% |
+| 6 hours | Trending | 8140 | -29% | -44% | 20% |
+| 6 hours | Not trending | 12591 | -3% | -66% | 16% |
+| 6 hours | Graduated | 16171 | +3% | -42% | 21% |
 | 6 hours | Still bonding | 4582 | -70% | -100% | 7% |
 | 24 hours | Trending | 7939 | -24% | -65% | 17% |
 | 24 hours | Not trending | 12275 | +252% | -79% | 13% |
@@ -56,8 +56,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 6456 | -13% | -20% | 29% |
 | 1 hour | Not copycat | 14489 | -28% | -38% | 23% |
-| 6 hours | Copycat | 6374 | -27% | -46% | 21% |
-| 6 hours | Not copycat | 14381 | -7% | -63% | 17% |
+| 6 hours | Copycat | 6375 | -27% | -46% | 21% |
+| 6 hours | Not copycat | 14382 | -7% | -63% | 17% |
 | 24 hours | Copycat | 6215 | -36% | -70% | 12% |
 | 24 hours | Not copycat | 14025 | +223% | -76% | 16% |
 
