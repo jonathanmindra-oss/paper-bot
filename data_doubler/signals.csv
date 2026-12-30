@@ -17233,3 +17233,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T21:50:39Z,2026-12-30T21:50:30Z,PNN,43PkDfXFSDV2L4ASMwRPVjEmJXz4PKFqXioKcaTapump,soltracker,28.56,40.09,3096,no,,,skip,bonding curve only 40.09%
 2026-12-30T21:50:39Z,2026-12-30T21:50:30Z,CLNN,3EZEEPMXExM1QApenDq5AuKw1TjSaPMf7LNjCSGUpump,jup_trend+soltracker,8.213,86.38,21653,no,2.165e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-30T21:50:39Z,2026-12-30T21:50:30Z,WAYSTONE,84vxbaAaUGtn5rFHnYtX7FMxNneU119ZgrmRY3h4ETCH,jup_trend+soltracker,14.1,78.42,10331,no,1.033e-05,0,skip,"market cap $10,331 outside range"
+2026-12-30T22:10:40Z,2026-12-30T22:10:29Z,pumployed,7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump,jup_trend,12.32,,56886,yes,,,skip,already graduated
