@@ -16804,3 +16804,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T03:20:40Z,2026-12-30T03:20:27Z,PS3,6SKAYYGGEoRTVouihLeHRoTGh72sAaDFTKr1QAXRETCH,soltracker,20.94,51.81,7196,no,,,skip,bonding curve only 51.81%
 2026-12-30T03:25:34Z,2026-12-30T03:25:24Z,Dittmann,CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump,jup_trend,1306,,32752,yes,,,skip,already graduated
 2026-12-30T03:25:34Z,2026-12-30T03:25:24Z,NAKAMOTO,4xKt5CsnP1NiP7TppyW6D7yMTUwsYmuuWDmLr62AETCH,jup_trend,16.83,,18523,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,ETHC,8LZvu3TZXNJgKPkbcEVjEBaGt3wFwhUh2KvRhdpppump,soltracker,27.8,71.45,7700,no,,,skip,bonding curve only 71.45%
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,OUTQUANT,outquEurxhpbEkZrRPzPJgGu14AGJbah5PHVLaJYsZm,soltracker,22.57,68.81,7096,no,,,skip,bonding curve only 68.81%
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,fomo,62ezdU8PrdJqJzjP7nLZ66w3mNas1P6jezCTmuswxJFK,soltracker,16.64,47.13,3903,no,,,skip,bonding curve only 47.13%
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,Dittmann,9wH4juZwRb6JnXeUWSyL44wZ8FZAPoPjre6cSkJvpump,soltracker,1327,40.92,2801,no,,,skip,bonding curve only 40.92%
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,BABYMAX,3DD8k6wXZNxymGKvmJPuxzX5ytdJ2cyivSqAdGCzpump,soltracker,215.4,40.47,3665,no,,,skip,bonding curve only 40.47%
+2026-12-30T03:51:00Z,2026-12-30T03:50:42Z,fomo,EpNa7WVm2Emkdd9eRvRiqe3fXh5YY8X8nfRSLigxpnk1,soltracker,16.71,94.55,18283,no,1.828e-05,0,skip,bet $0.08 is under the $2 minimum buy
