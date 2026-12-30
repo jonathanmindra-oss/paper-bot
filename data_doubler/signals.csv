@@ -16876,3 +16876,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T06:35:39Z,2026-12-30T06:35:24Z,Leedsichthys,5FB2gXj523sN8b2W7XzShEHpZWQn8um5Es2U5yGzpump,soltracker,1400,40.84,2091,no,,,skip,bonding curve only 40.84%
 2026-12-30T06:35:39Z,2026-12-30T06:35:24Z,Shou,Cy2fC4rV3Prtn2G8qFsXobp4wme2eb5VMaenoFmGpump,soltracker,19.85,73.35,9160,no,9.16e-06,0,skip,"market cap $9,160 outside range"
 2026-12-30T06:55:36Z,2026-12-30T06:55:25Z,KTF,6syn8G1prragpwGfinEXj3X2ECxKM7aeYRYBWCY9pump,jup_trend,5.418,,16603,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,COLONY,NjNVvnsVm9g16Ut1jtWEgA8Sn5cAb1pLzLdvWXHhYrG,soltracker,30.43,96.95,20886,no,,,skip,coin is 30 min old
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,68,BG1X5j9fwXLkwaBPQmNQ4aYhZtBkCjK7ZqxKQX1spump,soltracker,53.91,60.66,9045,no,,,skip,bonding curve only 60.66%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,7m,BeUA8brmg4heREZWBV2tFh3PkdPGoaqBntJVxAGupump,soltracker,16.91,60.66,4865,no,,,skip,bonding curve only 60.66%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,AINN,CaNbEwUDoLfHYLWaNnLjLuxSJoDzgnnKXKjX6dbbpump,soltracker,18.01,59.48,1678,no,,,skip,bonding curve only 59.48%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,FCR,5UrY5g47ZY71DkS8h3ikwhHFSaD3yckC316Z4AUppump,soltracker,7.907,54.35,4681,no,,,skip,bonding curve only 54.35%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,QUANT,Hek59Uox3cd3sEF1Psx5tzWSSyHCajftdoJGLNw6NxPv,soltracker,8.257,47.11,3949,no,,,skip,bonding curve only 47.11%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,GHOSTAI,3grnCbDfd28hVc8jbcFGd8eEpEu7u7S8htKzhSXvpump,soltracker,27.15,42.29,3108,no,,,skip,bonding curve only 42.29%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,IMITATION,3oBSowBSankWCX9UHRRJBJAosTudU8QXQhg8pXszpump,soltracker,24.08,42.18,4458,no,,,skip,bonding curve only 42.18%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,PUMPWALK,8vYZeVgDukY735VDzGgyRtE93rXRCu2YkRduS8R2pump,soltracker,8.907,40.26,3842,no,,,skip,bonding curve only 40.26%
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,STF,7QbkYmzbdfDVzoR1NKwYEr5mQdQ3FoUMqw1ChUjeNDyR,jup_trend,19.63,,28393,yes,,,skip,already graduated
+2026-12-30T07:05:40Z,2026-12-30T07:05:28Z,LEMMA,BpJHSGavJtgmQ45s54xmxerMXqwP7ZfBtzNdJZWzpump,soltracker,7.555,85.82,9076,no,9.075e-06,0,skip,"market cap $9,076 outside range"
