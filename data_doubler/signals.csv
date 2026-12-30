@@ -16898,3 +16898,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T07:40:37Z,2026-12-30T07:40:28Z,Orangutan,DZHgzEYyqgrfameEGY4v9oV9tYh7Fas2DSjFtAndpump,soltracker,29.56,41.44,3484,no,,,skip,bonding curve only 41.44%
 2026-12-30T07:40:37Z,2026-12-30T07:40:28Z,RUSH,HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump,soltracker,9.036,84.19,12863,no,1.286e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-30T07:40:37Z,2026-12-30T07:40:28Z,AMANDA,Gom4nV643S7XqusjHEQgctbGgiK9UmPzuN4tGwMJpump,soltracker,11.54,82.38,10202,no,1.02e-05,0,skip,"market cap $10,202 outside range"
+2026-12-30T07:50:32Z,2026-12-30T07:50:26Z,Liveslop,FMHkARw5rswmBMGqCqxP47YkFU1K6ZFyP7meaHZMpump,jup_trend,8.739,,33311,yes,,,skip,already graduated
