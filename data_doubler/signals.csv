@@ -16798,3 +16798,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T03:05:32Z,2026-12-30T03:05:26Z,bottomcoin,DyHY4qAg6dSmHNMgySiaRZF828H3mFFLPV6FqJnxpump,jup_trend,21.47,,16845,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T03:05:32Z,2026-12-30T03:05:26Z,Proton,DHf2axFfQCE3yHjE9U5upyjEnzGosSujPjityPzpump,jup_trend,5.898e+05,,34959,yes,,,skip,already graduated
 2026-12-30T03:15:39Z,2026-12-30T03:15:28Z,PS3,7L8yvqH9oNE4LajK7kuP9vEfe87j4EhvuFCTE5TSETCH,jup_trend,6.379,,17540,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T03:20:40Z,2026-12-30T03:20:27Z,MANPAGES,HMFznZ1cDQfnjRr6UcGcZxeh84rwANJncHrH9phrpump,soltracker,27.59,60.54,4235,no,,,skip,bonding curve only 60.54%
+2026-12-30T03:20:40Z,2026-12-30T03:20:27Z,PAWN,22RDMYGUmrV9355LUgg9uhPUwNqijCeVmFEos7h6pump,soltracker,31.94,57.34,4511,no,,,skip,bonding curve only 57.34%
+2026-12-30T03:20:40Z,2026-12-30T03:20:27Z,Manga,AzFLezynKK9VkLUYEUQcAxKgGzzPnzNTSVvxMuxipump,soltracker,61.17,54.58,4088,no,,,skip,bonding curve only 54.58%
+2026-12-30T03:20:40Z,2026-12-30T03:20:27Z,PS3,6SKAYYGGEoRTVouihLeHRoTGh72sAaDFTKr1QAXRETCH,soltracker,20.94,51.81,7196,no,,,skip,bonding curve only 51.81%
