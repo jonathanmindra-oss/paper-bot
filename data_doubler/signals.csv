@@ -17234,3 +17234,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T21:50:39Z,2026-12-30T21:50:30Z,CLNN,3EZEEPMXExM1QApenDq5AuKw1TjSaPMf7LNjCSGUpump,jup_trend+soltracker,8.213,86.38,21653,no,2.165e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-30T21:50:39Z,2026-12-30T21:50:30Z,WAYSTONE,84vxbaAaUGtn5rFHnYtX7FMxNneU119ZgrmRY3h4ETCH,jup_trend+soltracker,14.1,78.42,10331,no,1.033e-05,0,skip,"market cap $10,331 outside range"
 2026-12-30T22:10:40Z,2026-12-30T22:10:29Z,pumployed,7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump,jup_trend,12.32,,56886,yes,,,skip,already graduated
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,KagiBoy,51XNvpcnruRGVdJWat4vaedmbXEKo7Z7V5ficJGUpump,soltracker,27.7,79.55,9708,no,,,skip,coin is 28 min old
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,Kasper,7CuZUv6vXXWr2SD2jd6J8BdKTngeqGyg2G5YFc4Kpump,soltracker,34.91,68.95,6314,no,,,skip,bonding curve only 68.95%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,David,toKeB6VvkdhLqw4qR189sL39Jo8cF3PaKLf2v2Epump,soltracker,39.51,59.45,2606,no,,,skip,bonding curve only 59.45%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,Boyfriend,9CZDrGpJDScuy9vb3TWKahK57S9692Vm5cMbLujWpump,soltracker,9.551,58.67,2574,no,,,skip,bonding curve only 58.67%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,NOXEN,52H25NdVkAoJyn7TsNHaakc36gKNhcD7rZdP461epump,soltracker,31.25,57.97,4376,no,,,skip,bonding curve only 57.97%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,Alexis,27hB8UWpuaBHUXZVnvbtYavutCsdeT6QJtFpWWjWpump,soltracker,296.9,55.38,8019,no,,,skip,bonding curve only 55.38%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,LLMiners,JEFPxEfb8TrUtRx6T8grnrU7kD7hsA4P83wsSwRUpump,soltracker,8.734,51.31,2888,no,,,skip,bonding curve only 51.31%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,three,ydgRv7MQ3EjobAEqSywhPVxtqqDj4JWyZr85xz3pump,soltracker,5.451,47.69,4004,no,,,skip,bonding curve only 47.69%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,NYSM,MfsLw59msztav4fdx6TGHxjFDVGuWYgFE3kWy1Vpump,soltracker,14.16,43.5,4054,no,,,skip,bonding curve only 43.5%
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,Danny,J9x9SGNNnmu73LGgJidUYrDXtM3meBYk25ZZyudxpump,jup_trend+soltracker,8.118,95.68,15513,no,1.551e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-30T22:25:38Z,2026-12-30T22:25:24Z,BABYMAX,4jWBwWG6T4K99RbMtACWsXvmGVqsvSJmfDVBbF2Mpump,soltracker,12.58,74.95,15367,no,1.536e-05,0,skip,bet $0.08 is under the $2 minimum buy
