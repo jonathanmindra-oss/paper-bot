@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-30 11:40 UTC. Fake money only.
+Updated 2026-12-30 11:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2026-12-30 11:40 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 8293 | -17% | -17% | 29% | -35% | -17% |
+| 1 hour | 8294 | -17% | -17% | 29% | -35% | -17% |
 | 6 hours | 8266 | +28% | -38% | 22% | -57% | +29% |
 | 24 hours | 8040 | +33% | -60% | 18% | -69% | +33% |
 
@@ -38,9 +38,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 3660 | -11% | -13% | 31% |
-| 1 hour | Not trending | 4628 | -22% | -20% | 28% |
+| 1 hour | Not trending | 4629 | -22% | -20% | 28% |
 | 1 hour | Graduated | 7097 | -10% | -12% | 32% |
-| 1 hour | Still bonding | 1192 | -58% | -100% | 14% |
+| 1 hour | Still bonding | 1193 | -58% | -100% | 14% |
 | 6 hours | Trending | 3651 | -26% | -33% | 23% |
 | 6 hours | Not trending | 4610 | +71% | -43% | 21% |
 | 6 hours | Graduated | 7073 | +44% | -31% | 24% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1556 | -4% | -11% | 33% |
-| 1 hour | Not copycat | 6737 | -20% | -19% | 28% |
+| 1 hour | Not copycat | 6738 | -20% | -19% | 28% |
 | 6 hours | Copycat | 1552 | -20% | -29% | 23% |
 | 6 hours | Not copycat | 6714 | +40% | -41% | 22% |
 | 24 hours | Copycat | 1491 | -38% | -60% | 10% |
@@ -82,7 +82,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $43.73 (-12.5%)
+- Buy and hold: $43.71 (-12.6%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
