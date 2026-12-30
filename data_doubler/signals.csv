@@ -17168,3 +17168,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T19:35:35Z,2026-12-30T19:35:25Z,marsbear,3J6JpJf81oQmCdCix9MUA53BjMVJ3VC3thuUCP1Lpump,jup_trend,5.118,,21890,yes,,,skip,already graduated
 2026-12-30T19:35:35Z,2026-12-30T19:35:25Z,PNN,2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump,jup_trend,40.93,,32816,yes,,,skip,already graduated
 2026-12-30T19:35:35Z,2026-12-30T19:35:25Z,TaKO,Ct4pE5fsCRbMuHg6zfVx4tsob6i7WkqNzzSAurdXpump,jup_trend,24.2,,20516,yes,,,skip,already graduated
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,MogOffs,HAASnSYBt72BzUqty9eJi3Uy7uPFkHm16hjPkFUipump,soltracker,42.73,87.92,12872,no,,,skip,coin is 43 min old
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,KAGE,J7BGCkMKwzPC17pJG1aECigesWBht6c91TC9fgsJpump,soltracker,20.06,72.38,7559,no,,,skip,coin is 20 min old
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,OFFICE,EMKECESCrhUgs45judPhzq1pqMP5wSSHuiJ3t9Pfpump,soltracker,26.83,62.13,5957,no,,,skip,bonding curve only 62.13%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,$RTB,VjQMCgthmA9wjuSkGSGaahTQKtqPDzhtEFaofSspump,soltracker,277.8,59.03,4826,no,,,skip,bonding curve only 59.03%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,AFRICANS,2WqMVqYMvCbVERWxJLYih3rz2KXzo64hM9N3zp4ypump,soltracker,20.94,56.52,4498,no,,,skip,bonding curve only 56.52%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,KagiBoy,6xzjjmbMByGB55FxxrpQNGAe1qLe5uDAbPE4HiVMpump,soltracker,20.44,54.43,4440,no,,,skip,bonding curve only 54.43%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,BOTY,4waaLkWJdTy2jzsFSfJWTT8TGCno9PBwg8vtV5hcpump,soltracker,6.424,46.87,3830,no,,,skip,bonding curve only 46.87%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,PROMPT,4NZzy544dtJBAq3zuhaQdZy5pA82a7MWk99AULnspump,soltracker,9.591,45.76,7264,no,,,skip,bonding curve only 45.76%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,DIPPS,7vtKSAEUqNf1EBhxKsRwCxeTNHJAa3LUxqJLw7YRpump,soltracker,26.84,40.43,4767,no,,,skip,bonding curve only 40.43%
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,BabyMax,8Z8Yy5pp2vAGMpftEMfDU4vwzBT6UqLDtzhSgodqpump,jup_trend,3.674,,16791,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,ISLANDERS,2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump,soltracker,18.09,89.87,14448,no,1.444e-05,0,skip,bet $0.08 is under the $2 minimum buy
