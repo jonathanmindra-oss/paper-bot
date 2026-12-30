@@ -16794,3 +16794,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T02:50:35Z,2026-12-30T02:50:26Z,RECRUITER,GVh5q7ZyRw7VJwPYEHc4z2c2HiBXTSs1XmhupAuopump,soltracker,15.07,41.52,5831,no,,,skip,bonding curve only 41.52%
 2026-12-30T02:55:35Z,2026-12-30T02:55:24Z,NEBULA,GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump,jup_trend,10.36,,35130,yes,,,skip,already graduated
 2026-12-30T03:00:38Z,2026-12-30T03:00:32Z,PS3,5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH,jup_trend,1.081,,179146,yes,,,skip,already graduated
+2026-12-30T03:05:32Z,2026-12-30T03:05:26Z,PS3,5YziaFdyD47JhLyGancPWo38QErPBuYsqcvhoTm85Ycs,jup_trend,4.469,,32616,yes,,,skip,already graduated
+2026-12-30T03:05:32Z,2026-12-30T03:05:26Z,bottomcoin,DyHY4qAg6dSmHNMgySiaRZF828H3mFFLPV6FqJnxpump,jup_trend,21.47,,16845,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T03:05:32Z,2026-12-30T03:05:26Z,Proton,DHf2axFfQCE3yHjE9U5upyjEnzGosSujPjityPzpump,jup_trend,5.898e+05,,34959,yes,,,skip,already graduated
