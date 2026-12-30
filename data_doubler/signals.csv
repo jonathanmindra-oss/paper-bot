@@ -16772,3 +16772,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T01:40:40Z,2026-12-30T01:40:27Z,NIGER,3GvZQFxykyFombdQaeNCpbojT19kpwx5jdhTpXzikrJd,soltracker,18.17,82.53,13646,no,1.364e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-30T01:50:37Z,2026-12-30T01:50:26Z,EA,3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi,jup_trend,4.845,,85919,yes,,,skip,already graduated
 2026-12-30T02:05:28Z,2026-12-30T02:05:22Z,UHI,fGoB1ZqE1EsTK354wwRfzfafptFgNchwj4mXe6EybBy,jup_trend,17.71,,17912,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,SLOPLESS,G6PTsJo7EjJysfRkUgwBRpixLRUCSa4QSosPhZ2Apump,soltracker,71.66,77.04,15970,no,,,skip,coin is 72 min old
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,HUSH,AUf4zwgMbqbaZzWrUK1gf9huzqwaYqxUGS1jYscapump,soltracker,24.11,63.04,4525,no,,,skip,bonding curve only 63.04%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,Crownwrit,HJo4HNUE7GLhMWVKegkTcxyGvN2hxqiCtafoWJRGpump,soltracker,68.78,61.11,5885,no,,,skip,bonding curve only 61.11%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,HOLD,9HW99HY3iR3dib3b8D92paRJ34dfqRT21kCqux4jpump,soltracker,18.21,53.23,3623,no,,,skip,bonding curve only 53.23%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,SLOPAGENCY,Sv1g51pHRzpVmaSBRD5nnRAHZX82fmMpcaFezTmpump,soltracker,9.833,51.16,3793,no,,,skip,bonding curve only 51.16%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,DRAWDOWN,FY2rkrNRC5mW98pRYdYxympqLbtN2bVqHTfoy3gWpump,soltracker,37.31,45.08,3731,no,,,skip,bonding curve only 45.08%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,NB,9XP9UU8qoVRYJeuSq4SefCv1YbrWxWT8WQCmxfFGpump,soltracker,374.5,42.87,3744,no,,,skip,bonding curve only 42.87%
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,RTM,HHPTuQdht87hWevxUGekJM7k5vgxXY9T86PsBZDtpump,jup_trend,6.616,,54676,yes,,,skip,already graduated
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,RTM,memeoSPWs9M2YgjvT7Qbo936zK2pJKJn82ncRs384Sz,soltracker,7.586,82.46,10218,no,1.021e-05,0,skip,"market cap $10,218 outside range"
+2026-12-30T02:15:39Z,2026-12-30T02:15:27Z,AGENTS,5hA6zSNjFJpYHskw5Nrf73d99q1rNV38iEWfAS3tpump,soltracker,5.836,82.38,7395,no,7.394e-06,0,skip,"market cap $7,395 outside range"
