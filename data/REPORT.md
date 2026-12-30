@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-30 22:35 UTC. Fake money only.
+Updated 2026-12-30 22:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2026-12-30 22:35 UTC. Fake money only.
 | 12-27 19:50 | CONK | -$2.67 | stop loss (-50%) |
 | 12-30 04:10 | PS3 | -$2.11 | stop loss (-42%) |
 
-**Alert scorecard** (9266 FOMO alerts logged, 27 bought; 5679 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (9267 FOMO alerts logged, 27 bought; 5679 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 8510 | -17% | -16% | 29% | -35% | -17% |
-| 6 hours | 8364 | +28% | -38% | 22% | -57% | +28% |
+| 1 hour | 8511 | -17% | -16% | 29% | -35% | -17% |
+| 6 hours | 8366 | +28% | -38% | 22% | -57% | +28% |
 | 24 hours | 8188 | +32% | -60% | 18% | -69% | +32% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -38,13 +38,13 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 3752 | -11% | -13% | 31% |
-| 1 hour | Not trending | 4753 | -22% | -20% | 28% |
+| 1 hour | Not trending | 4754 | -22% | -20% | 28% |
 | 1 hour | Graduated | 7275 | -10% | -12% | 32% |
-| 1 hour | Still bonding | 1231 | -57% | -100% | 14% |
+| 1 hour | Still bonding | 1232 | -57% | -100% | 14% |
 | 6 hours | Trending | 3695 | -26% | -33% | 23% |
-| 6 hours | Not trending | 4664 | +71% | -43% | 21% |
-| 6 hours | Graduated | 7154 | +44% | -31% | 24% |
-| 6 hours | Still bonding | 1206 | -65% | -100% | 10% |
+| 6 hours | Not trending | 4666 | +71% | -43% | 21% |
+| 6 hours | Graduated | 7155 | +44% | -31% | 24% |
+| 6 hours | Still bonding | 1207 | -65% | -100% | 10% |
 | 24 hours | Trending | 3616 | -22% | -54% | 20% |
 | 24 hours | Not trending | 4567 | +75% | -64% | 16% |
 | 24 hours | Graduated | 7015 | +48% | -53% | 19% |
@@ -55,9 +55,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1622 | -4% | -10% | 34% |
-| 1 hour | Not copycat | 6888 | -20% | -19% | 28% |
+| 1 hour | Not copycat | 6889 | -20% | -19% | 28% |
 | 6 hours | Copycat | 1569 | -20% | -29% | 23% |
-| 6 hours | Not copycat | 6795 | +39% | -41% | 22% |
+| 6 hours | Not copycat | 6797 | +39% | -41% | 22% |
 | 24 hours | Copycat | 1524 | -37% | -59% | 11% |
 | 24 hours | Not copycat | 6664 | +48% | -60% | 19% |
 
@@ -70,7 +70,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: only … top traders still holding | 2201 | -30% | -36% | -40% | -60% | -42% | -76% |
 | skip: liquidity only $… | 1576 | -27% | -39% | -42% | -64% | +1% | -71% |
 | skip: coin is … min old | 1521 | -2% | -6% | -11% | -17% | -18% | -41% |
-| skip: market cap $… outside range | 978 | -3% | -1% | +497% | -4% | +500% | -17% |
+| skip: market cap $… outside range | 979 | -3% | -1% | +497% | -4% | +500% | -17% |
 | skip: no DEX Screener price yet | 347 | - | - | - | - | - | - |
 | skip: top traders only bought $… | 287 | -10% | -3% | -12% | -7% | -18% | -21% |
 | skip: already holding it | 19 | -24% | -20% | -45% | -52% | -43% | -65% |
@@ -82,7 +82,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $43.76 (-12.5%)
+- Buy and hold: $43.89 (-12.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
