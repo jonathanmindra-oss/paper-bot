@@ -17179,3 +17179,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,DIPPS,7vtKSAEUqNf1EBhxKsRwCxeTNHJAa3LUxqJLw7YRpump,soltracker,26.84,40.43,4767,no,,,skip,bonding curve only 40.43%
 2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,BabyMax,8Z8Yy5pp2vAGMpftEMfDU4vwzBT6UqLDtzhSgodqpump,jup_trend,3.674,,16791,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T19:45:54Z,2026-12-30T19:45:46Z,ISLANDERS,2JnCY9AYLXELdQufLeda2NCubNed5TbMEnUxugVipump,soltracker,18.09,89.87,14448,no,1.444e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-30T20:15:36Z,2026-12-30T20:15:30Z,NŪ,4bmZnaBT7wj1SbkdXo7ci2578r8KMdYFZQzcvovgpump,jup_trend,1.133,,31950,yes,,,skip,already graduated
