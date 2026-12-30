@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2026-12-30 20:35 UTC. Fake money only.
+Updated 2026-12-30 20:40 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2026-12-30 20:35 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (23609 FOMO alerts logged, 337 bought; 9282 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (23616 FOMO alerts logged, 337 bought; 9283 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,10 +65,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 9282 | -18% | -28% | +159% | -58% | -37% | -76% |
-| skip: only … top traders still holding | 7317 | -39% | -58% | -50% | -77% | -52% | -85% |
-| skip: top traders already selling | 6714 | -20% | -42% | -41% | -70% | +472% | -83% |
-| skip: coin is … min old | 4065 | -4% | -9% | -14% | -24% | -22% | -47% |
+| skip: under … FOMO traders | 9283 | -18% | -28% | +159% | -58% | -37% | -76% |
+| skip: only … top traders still holding | 7320 | -39% | -58% | -50% | -77% | -52% | -85% |
+| skip: top traders already selling | 6716 | -20% | -42% | -41% | -70% | +472% | -83% |
+| skip: coin is … min old | 4067 | -4% | -9% | -14% | -24% | -22% | -47% |
 | skip: market cap $… outside range | 1779 | -7% | -3% | +262% | -10% | +265% | -26% |
 | skip: liquidity only $… | 1376 | -56% | -100% | -59% | -100% | +14% | -100% |
 | skip: no DEX Screener price yet | 794 | - | - | - | - | - | - |
