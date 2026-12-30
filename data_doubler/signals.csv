@@ -16735,3 +16735,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T00:20:51Z,2026-12-30T00:20:39Z,INU,B15BeikanNLQ79HQUBYjFuUN3o4sfBtpHj4oSevHpump,jup_trend,16.35,,10799,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T00:25:57Z,2026-12-30T00:25:45Z,bub,12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump,jup_trend,9.868,,17232,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-30T00:25:57Z,2026-12-30T00:25:45Z,PRIVATE,ECkSvbU6pv7ZFFv3Nu1QiPx8gnfiefejsLD21wKnpump,jup_trend,11.27,,12536,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,GPROT,GuveTMRTokYLTJELGQvTW7wxTLzgc1ELsbzt7v3Bpump,soltracker,16.95,68.17,8471,no,,,skip,bonding curve only 68.17%
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,Mkay,AoJNXrFiJcKU2qGoZo3AJCPKbvFnGbcyaAq6Yg4Vpump,soltracker,8.439,55.91,4831,no,,,skip,bonding curve only 55.91%
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,米奇,C2PEmYd5N2fPzYGntMLBP1NqU9eFi7bJEJigQht9pump,soltracker,14.79,50.66,4177,no,,,skip,bonding curve only 50.66%
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,MONKEY,CmYCrYw71Pjsbn1jy24ddEHUaMxzBwpKyYt4ktNpump,soltracker,16.49,42.02,3245,no,,,skip,bonding curve only 42.02%
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,SosCuba,2KkVPzAYr4h8Q8U2R63KzYZmei1ysdckTP3z4JLmxpde,soltracker,11.98,95.62,19259,no,1.925e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,MAUSBOT,BJ8X5b9HjN3oinCupfNRyCJR7NQYKtZkGdPnK6m5pump,soltracker,10.58,93.44,15948,no,1.594e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-30T00:35:37Z,2026-12-30T00:35:26Z,Stream,AtKYAgsj87A1edX3LKMsLJ713pCapPELUemjx3x4pump,soltracker,7.767,92.62,10412,no,1.041e-05,0,skip,"market cap $10,412 outside range"
