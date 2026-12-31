@@ -17299,3 +17299,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T00:40:41Z,2026-12-31T00:40:33Z,AIAI,3Fyt2jsdgmGRA8Gn8GPwGUj5P5m8HjyXwVRBevenpump,soltracker,7.998,89.26,12578,no,1.257e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-31T00:40:41Z,2026-12-31T00:40:33Z,RESPAWN,ApfRRY6z6suNxkXetYZWtYSWJMXLHPG1FpDVKHhTpump,soltracker,8.881,81.3,7536,no,7.536e-06,0,skip,"market cap $7,536 outside range"
 2026-12-31T00:45:30Z,2026-12-31T00:45:24Z,YOTSUBA,HMUnXuzVepqfkN95nnsgbsVNQ6a51z66KQoWhW4Qpump,jup_trend,3.854e+04,,13237,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-31T01:00:43Z,2026-12-31T01:00:33Z,LIVI,2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6,jup_trend,2834,,70660,yes,,,skip,already graduated
