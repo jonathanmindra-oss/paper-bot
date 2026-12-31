@@ -17463,3 +17463,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T08:10:37Z,2026-12-31T08:10:28Z,Flood,HCYaw5MJJUbTEFq3rNTccfmf5kyHwBSSHSKnUqSpump,soltracker,4.754,88.7,13913,no,1.391e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-31T08:25:38Z,2026-12-31T08:25:26Z,ZOLO,HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC,jup_trend,10.6,,20081,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-31T08:30:37Z,2026-12-31T08:30:26Z,ZNUT,vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa,jup_trend,8.324,,63106,yes,,,skip,already graduated
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,Apollo,4UcMRgd11tqiobPeKr7C25vKeV7nXs8CRfoX7u2opump,soltracker,8.766,90.58,22253,yes,,,skip,already graduated
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,HOLDERS,3PDWgLPM3TyLz4hE1dbyTtTcymq55jAsmKw9HAC6hBR8,soltracker,33.95,70.63,9091,no,,,skip,bonding curve only 70.63%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,ALON,7ebBkkdkGDnvkaYxeCnswk2kzmyqwYZTxoBbVVPppump,soltracker,34.17,47.83,4138,no,,,skip,bonding curve only 47.83%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,NIFE,7Y3HAgnYqagTTkgKutXbW2xSDbjTGsiGHYB2ErUGvJtD,soltracker,30.65,46.99,3995,no,,,skip,bonding curve only 46.99%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,NIFE,32y6YxQQV9BGmKabJ3tfiFDRpZXaWD2TppD67WNQgW9j,soltracker,26.57,46.96,3994,no,,,skip,bonding curve only 46.96%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,FC,9ZYWM88rg7CmKiHsenMTiwjAaqmX4os8STEXwnK3pump,soltracker,621.7,42.63,3618,no,,,skip,bonding curve only 42.63%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,SUNNY,GUdi7ZAqpzJrCvPhApAXPdD7miuX4dTAcyfkkQffpump,soltracker,857.7,41.72,3560,no,,,skip,bonding curve only 41.72%
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,NIFE,HQjzC6QKLZBZRkdUUMYsk41T35C2fyhY7SwQqZ3YCf7B,soltracker,17.28,97.01,21222,no,2.122e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,NIFE,6zot1r6GyUjkWrNBrZMtonCjuLBqp3krPEDKcXv9MBX,soltracker,17.15,97.01,21257,no,2.125e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,REBIRTH,6kNonN7U2xEm5z3PumSHF3RTcnomZxbogCtQzn4kpump,jup_trend+soltracker,18.53,87.35,13853,no,1.385e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,DARSEY,JDsTuyQ7vsFRxVK9sncxBx6yY3MjEFB6m3we5G9Fpump,soltracker,8.013,84.66,4128,no,4.128e-06,0,skip,"market cap $4,128 outside range"
