@@ -17707,3 +17707,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T19:40:30Z,2026-12-31T19:40:22Z,ARGUMENT,Db72aCJ8SDrq2NcAYoEmtDS895QrQSVM7iHTcRC8pump,soltracker,39.16,40.81,3234,no,,,skip,bonding curve only 40.81%
 2026-12-31T19:40:30Z,2026-12-31T19:40:22Z,zCATS,ARYNYn5AHP6ULGB5rvDxVufNMPAStt4z82qftKyZ1fWC,jup_trend,12.96,,46777,yes,,,skip,already graduated
 2026-12-31T19:40:30Z,2026-12-31T19:40:22Z,Q1,GV1UDtLyBeHhuhVTKqGf9VuQw3AgoVcVDJ2Q5xUFpump,soltracker,8.975,96.76,16817,no,1.681e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T19:55:34Z,2026-12-31T19:55:23Z,10M,C29tJH12Szo6bCCeRvbXecsk9wNofcAsQW1As6Rspump,jup_trend,2553,,37441,yes,,,skip,already graduated
+2026-12-31T19:55:34Z,2026-12-31T19:55:23Z,MMM,3wtRVLRevW3pywp3WNHQQcdbGpXoyqaXiDusTYU7pump,jup_trend,5.941,,16045,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-31T19:55:34Z,2026-12-31T19:55:23Z,CHIIKAWA,DHoadXCbf6TcadkcMGJ8kFRdDa2sXPQ1KrgodUDRpump,jup_trend,1.179e+06,,37374,yes,,,skip,already graduated
