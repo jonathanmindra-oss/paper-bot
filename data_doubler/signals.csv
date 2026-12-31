@@ -17394,3 +17394,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T05:00:43Z,2026-12-31T05:00:34Z,COIN,DqEbVBUM2YEfoDjmKV14bgJE9M5bWzQMUea19GNEpump,soltracker,27.44,46.13,3690,no,,,skip,bonding curve only 46.13%
 2026-12-31T05:05:32Z,2026-12-31T05:05:26Z,zappy,FYFssdstEUkd4iHWvKs6ndXjPPc1gRJ9vaqrXXXYpump,jup_trend,1.08e+04,,29451,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-31T05:30:38Z,2026-12-31T05:30:28Z,Chungus,CTBeQNqSekkBDU4hWHd3ohoaaMvovAF6bDt4kLNCpump,jup_trend,11.07,,32801,yes,,,skip,already graduated
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,Anthropic,DfFx4HqBvchDGmGgtJHn6yzM2HFaPtgoADdNARCyD3BA,soltracker,27.73,95.5,19777,no,,,skip,coin is 28 min old
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,HERMIT,BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump,soltracker,39.82,72.95,6599,no,,,skip,coin is 40 min old
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,OONI,CU6S9NdmKP4vK38XchaB2BdpVeT2utfFUSeCGQW9pump,soltracker,19.7,71.75,5760,no,,,skip,bonding curve only 71.75%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,BIGCHUNGUS,BBgAtHmS6xjnUMdRTnNSnF3qwePLrQMVvEsEizUrpump,soltracker,12.7,70.84,7048,no,,,skip,bonding curve only 70.84%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,Chungus,F6Br1sTx8qonp4x4taC6dMTYq2DbTYdFX5FsHeBApump,soltracker,13.4,62.4,5327,no,,,skip,bonding curve only 62.4%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,PNN,NW6BY2iphTg4AXic6gd75cSaUvgRY9AwD54ZTEUpump,soltracker,11.25,59.25,2206,no,,,skip,bonding curve only 59.25%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,NEO,AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump,soltracker,84.72,52.19,9373,no,,,skip,bonding curve only 52.19%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,fomo,HzCvoePof2VJc9eMVWYU2qu2cYMMBjdhYpxZtrLr4Gpj,soltracker,21.63,46.76,3990,no,,,skip,bonding curve only 46.76%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,MONKE,CpXJv5Pep6nb4GAgegoKH8bX3WUTpMwPNQB65fD7pump,soltracker,1236,42.56,234.776,no,,,skip,bonding curve only 42.56%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,HASHTER,Ew6JBMc4L7MwXxNCV749bmFhoKwd6jqPmVEaLFTppump,soltracker,30.87,41.1,2912,no,,,skip,bonding curve only 41.1%
+2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,CLAUDE,6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump,jup_trend,6.551,,20993,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
