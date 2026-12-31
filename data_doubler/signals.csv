@@ -17274,3 +17274,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-30T23:35:31Z,2026-12-30T23:35:25Z,土豆,AreqLGVYvwQQ63QdrgBdCBaAS9nfSs5pnjhuu2Zvpump,jup_trend,6.799,,31663,yes,,,skip,already graduated
 2026-12-30T23:55:35Z,2026-12-30T23:55:24Z,泵人生,3ncovMmTbzbHv2P9HYYuFpGHxyAG7My4b9cvSfDWSBjA,jup_trend,13.73,,66960,yes,,,skip,already graduated
 2026-12-30T23:55:35Z,2026-12-30T23:55:24Z,ORIGAMI,2aUh68kZn9CxLi4zhkBm9WEmGCAgZc7GrHX7y6tEmfun,jup_trend,420.9,,59533,yes,,,skip,already graduated
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,REDACTED,REDAFNa4CfBBdCTxdEbMgNL8xQvyqydgaR6CX1z8LqK,soltracker,11.87,70.25,8910,no,,,skip,bonding curve only 70.25%
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,CURIE,Dn1rZ15qQ9bM2e212MZBVFe6bXptZDThozVetkAE4E5b,soltracker,21.45,64.98,5942,no,,,skip,bonding curve only 64.98%
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,JACKI,9XvQLqqhLvxaqDmmo7Kvc4LE6BScbtdNp2k84RCUpump,soltracker,20.6,61.53,5642,no,,,skip,bonding curve only 61.53%
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,PumpBank,HxKTggRx4YVpqFPBH6YT4SRcq8B3wrWSpxET4n1Ypump,soltracker,34.89,54.63,5031,no,,,skip,bonding curve only 54.63%
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,GIVE2027,FoM13D9K3DV2jKfke8gik7zA1Gr8uVa4YXH8E5TTpump,soltracker,37.8,50.83,5495,no,,,skip,bonding curve only 50.83%
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,bot,AvbQPxJqXhi7btA87LggTdnvVaeKhQHChpScqULwP9WW,jup_trend,11.65,,35730,yes,,,skip,already graduated
+2026-12-31T00:05:40Z,2026-12-31T00:05:27Z,GENESIS,6BwSVCnWy4nLjqejPskNphcZaBreeirTMU9yZubZpump,soltracker,7.831,73.29,7146,no,7.146e-06,0,skip,"market cap $7,146 outside range"
