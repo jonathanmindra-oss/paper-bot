@@ -17407,3 +17407,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T05:35:36Z,2026-12-31T05:35:27Z,CLAUDE,6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump,jup_trend,6.551,,20993,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-31T05:45:49Z,2026-12-31T05:45:38Z,Tradition,Ep2cVniW7Y6Z3JeJh3VGY6jDq32AAav4DjeapsRHijQG,jup_trend,18.7,,28046,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2026-12-31T06:05:31Z,2026-12-31T06:05:25Z,AIFN,FZaB3kTyWb55k1oosn56GciGjgFXunXgP6LvwJzmpump,jup_trend,7.548,,13084,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,AMM,6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA,soltracker,6.107,59,6305,no,,,skip,bonding curve only 59%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,MC,4dEJ65wMTKNaBhhzveqDpgyRcWYNj7ygs5c1Rs4hpump,soltracker,34.36,51.07,7952,no,,,skip,bonding curve only 51.07%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,GOOGLE,3atxdE8Pw1uyGwBLoNrVmbXb9mKnebpRaZ4u4MTGpump,soltracker,27.51,49.76,3412,no,,,skip,bonding curve only 49.76%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,TOKENMAXXING,sheYh2wEwrE7wKpvXbFzHEVs4usFPKWz67qPCfKpump,soltracker,723,47.62,4867,no,,,skip,bonding curve only 47.62%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,Terminus,3qGKsJthLtY6jsAcUciPRWwRvviHsJK5VQSbhUnBawiz,soltracker,7.574,45.67,3904,no,,,skip,bonding curve only 45.67%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,CLM,CW2Vywo7Ecsq9pbYYkSENNeivpr9BCBRX1drByC9pump,soltracker,5.057,41.35,3570,no,,,skip,bonding curve only 41.35%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,GOOGLE,4MmgQCcczf9QhbcYKGQbAdpKRFKNQqgdq5axzUkspump,soltracker,723.2,40.31,5464,no,,,skip,bonding curve only 40.31%
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,QUANT,3QZN3LeVFZwav29yPVxEqbSufqTAMKkpeSEhoXuewtiY,soltracker,5.898,95.92,20236,no,2.023e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,MMA,QwXBhYQY38RZDy25jxJZoDgpGPV5cnpppQaKrYVpump,jup_trend+soltracker,5.664,94.9,20719,no,2.071e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,goat,3fX1NGXnBvnb7tYtF9PVFNt5KseyKepVq8aygTq9pump,soltracker,10.26,87.57,16177,no,1.617e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T06:10:34Z,2026-12-31T06:10:26Z,faucet,6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump,soltracker,7.514,79.88,12991,no,1.299e-05,0,skip,bet $0.08 is under the $2 minimum buy
