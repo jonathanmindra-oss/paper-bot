@@ -17505,3 +17505,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T09:50:31Z,2026-12-31T09:50:23Z,TENEO,5YsFn3NgHDDmCPsxRaQUEzDMe5aRPyXbjQk1atjDQZdh,soltracker,18.66,92.8,17135,no,1.713e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-31T09:50:31Z,2026-12-31T09:50:23Z,RESERVOIR,7ZKnSHb5j7VtEszzwyvzrk1XZUojEKQ8rjHeypwpump,soltracker,16.91,77.47,8667,no,8.666e-06,0,skip,"market cap $8,667 outside range"
 2026-12-31T09:55:27Z,2026-12-31T09:55:21Z,MAXINE,FPmKgooWbMu2XUSrNPquzsxBTg7T8DeZ5ep5ucWRpump,jup_trend,1.1e+06,,33736,yes,,,skip,already graduated
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,Candy,4FfH9jymZ4Bq5WsmxfJQuAmJwSKgYfJonHoHSWHdpump,soltracker,10.7,69.36,9675,no,,,skip,bonding curve only 69.36%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,AISC,HvU2XpRx9bfwtWypZonDRP1MgG5ueLDBCgY3Nwsports,soltracker,7.563,64.52,6283,no,,,skip,bonding curve only 64.52%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,LAMBS,4nGxR8trhmpHZ4miZ7t9rdcuuHMivyBQnQWRVBWZpump,soltracker,3.297,60.02,5428,no,,,skip,bonding curve only 60.02%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,MARIO,GD5rZmFnmQmSoHUnquRSGC8F85CZCZQKxSUpVbNFo7N,soltracker,104.3,54.81,4375,no,,,skip,bonding curve only 54.81%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,365,D8XfPLVEmBFHfFqZHnvi2xBK6Q8T6y9GYtqiNQHEpump,soltracker,4.93,52.57,2307,no,,,skip,bonding curve only 52.57%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,ELEPHANT,CvSvUCXYeDC3TMU6DYEk8bQnCmXjafhWtNn5Z91x4NEE,soltracker,3.713,47.92,4740,no,,,skip,bonding curve only 47.92%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,COLONY,J5yCHS6MaitBrZuS59N6nWNmqfrnhpY4gzYzZUfcgqEc,soltracker,9.98,47.05,3990,no,,,skip,bonding curve only 47.05%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,ORE,F4GLeFgPDJdDQQTBt2ZwjfaxWfSPaQQhBSpWq9iqpump,soltracker,22.77,45.15,3825,no,,,skip,bonding curve only 45.15%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,BILLY,6CyjQW2B7RcVMx1rCe1PyVyxJ8ADGwBBAP4cbTxSpump,soltracker,2.513,42.72,4547,no,,,skip,bonding curve only 42.72%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,Zarafa,HHP1eE1FfXFT7zJqtPpasQa8tpNFqMdevPTZzhvkE1mz,soltracker,770,41.6,3550,no,,,skip,bonding curve only 41.6%
+2026-12-31T10:20:42Z,2026-12-31T10:20:34Z,SAM,7WRX5QGuRLhGCJszpQjYmw6ihb6z8KRdAEHQUhGJpump,jup_trend,3.635e+05,,9699,yes,,,skip,already graduated
