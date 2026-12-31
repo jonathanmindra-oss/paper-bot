@@ -33567,3 +33567,6 @@ ev_0ce4eaa1e369b421,2026-12-31T08:00:07Z,2026-12-31T08:05:23Z,bob,C2gnMi4ZEhRmgt
 ev_c13d4e005dea6976,2026-12-31T08:06:05Z,2026-12-31T08:10:24Z,CLAUDE,6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump,MichaelLerro,2,2,1640,0,44593,4.666e-05,13730,46597,skip: coin is 131 min old,,,,no,yes,126,no
 ev_cfc175e5d31bedf6,2026-12-31T08:08:36Z,2026-12-31T08:10:24Z,VIRUS,4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ,dr_crypto_calls,2,1,4442,4426,10870,1.107e-05,5908,11057,skip: only 1 top traders still holding,,,,no,yes,42,no
 ev_82a2bc7bd219d8a6,2026-12-31T08:09:17Z,2026-12-31T08:10:24Z,CL,HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn,vascodicaprio fauni,3,2,1949,749,17974,1.661e-05,7504,16596,"skip: market cap $16,596 outside range",,,,no,yes,79,no
+ev_b3df8b657692cdb0,2026-12-31T08:12:32Z,2026-12-31T08:15:19Z,PONZI,H5gXHgkPGwNvDUAL2s75nyzgyJexc77RyHGPFeUBLvnU,nftimm,3,3,675,0,11802,1.18e-05,1,11802,skip: liquidity only $1,,,,no,yes,,no
+ev_b0b75a416b534ef6,2026-12-31T08:13:40Z,2026-12-31T08:15:19Z,CL,HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn,fauni vascodicaprio,3,2,2834,982,19288,1.733e-05,7588,17316,"skip: market cap $17,316 outside range",,,,no,yes,84,no
+ev_f40d5612425603fb,2026-12-31T08:10:45Z,2026-12-31T08:15:19Z,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,,6,0,5769,8087,230463,0.0002354,31661,223445,skip: under 1 FOMO traders,,,,yes,yes,1903,no
