@@ -17622,3 +17622,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T15:20:35Z,2026-12-31T15:20:27Z,LEANBOY,5ZSfGpzVFxnLP25X3C38XoEGfRh6pPL4eNpD3McLqyGG,jup_trend,7.337,,43573,yes,,,skip,already graduated
 2026-12-31T15:20:35Z,2026-12-31T15:20:27Z,Colony,3E3zxBfR6jdptg2nRE9adVA4xRNzJNLAzZdFjup8pump,soltracker,9.266,78.89,7480,no,7.48e-06,0,skip,"market cap $7,480 outside range"
 2026-12-31T15:25:34Z,2026-12-31T15:25:23Z,$LEANBOY,5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump,jup_trend,7.401,,110335,yes,,,skip,already graduated
+2026-12-31T15:35:36Z,2026-12-31T15:35:25Z,ARRR,5u83eeMKS5drqAdchhJQeUpt7x4DNaU7ZBnaMZjUpump,jup_trend,2.598e+05,,28470,yes,,,skip,already graduated
