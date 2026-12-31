@@ -17751,3 +17751,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T21:15:36Z,2026-12-31T21:15:27Z,AMM,9yE2NMjBAApvNcser8qkGcdQxy8RRa5vo6SCyLTgpump,soltracker,7.584,72.22,19853,no,1.985e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-31T21:30:41Z,2026-12-31T21:30:30Z,BAH,FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump,jup_trend,10.44,,60645,yes,,,skip,already graduated
 2026-12-31T21:45:31Z,2026-12-31T21:45:25Z,VGBP,5H4voZhzySsVvwVYDAKku8MZGuYBC7cXaBKDPW4YHWW1,jup_trend,1.083e+06,,112122,yes,,,skip,already graduated
+2026-12-31T21:50:32Z,2026-12-31T21:50:19Z,FLV,8psaDEc1itLM53QZ2uc2SS2uxY2PDVzfU1xyR6pSpump,soltracker,11.05,93.97,43149,yes,,,skip,already graduated
+2026-12-31T21:50:32Z,2026-12-31T21:50:19Z,UNPLUG,D9mtSACaPur8cucpgdNyMt5piB3S1WrmG1xeg3Egpump,soltracker,34.58,56.39,4894,no,,,skip,bonding curve only 56.39%
+2026-12-31T21:50:32Z,2026-12-31T21:50:19Z,AMM,HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump,jup_trend,16.33,,37303,yes,,,skip,already graduated
+2026-12-31T21:50:32Z,2026-12-31T21:50:19Z,INFLATE,CFmS7QsHz5PVoqutAmPVyKN9bMPWjHytsrrsWv3Epump,soltracker,7.645,96.85,13677,no,1.367e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2026-12-31T21:50:32Z,2026-12-31T21:50:19Z,FrontierRSI,2xjFN1GukPcTLmprA2KAjRuWMbyrb9WMReooA5xipump,soltracker,10.39,83.1,6074,no,6.074e-06,0,skip,"market cap $6,074 outside range"
