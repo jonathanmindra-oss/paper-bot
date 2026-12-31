@@ -17475,3 +17475,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,REBIRTH,6kNonN7U2xEm5z3PumSHF3RTcnomZxbogCtQzn4kpump,jup_trend+soltracker,18.53,87.35,13853,no,1.385e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2026-12-31T08:40:41Z,2026-12-31T08:40:33Z,DARSEY,JDsTuyQ7vsFRxVK9sncxBx6yY3MjEFB6m3we5G9Fpump,soltracker,8.013,84.66,4128,no,4.128e-06,0,skip,"market cap $4,128 outside range"
 2026-12-31T09:00:56Z,2026-12-31T09:00:50Z,New year,m53ZCH5qb8qScrKadRNZLRPwZm8KQBnygj94dJrpump,jup_trend,10.99,,36467,yes,,,skip,already graduated
+2026-12-31T09:10:36Z,2026-12-31T09:10:26Z,Candy,2cs3EsLqmePyM2MjLrJzDJM2uXdyWtaUQ3zdUNxVpump,jup_trend,5.097,,55125,yes,,,skip,already graduated
