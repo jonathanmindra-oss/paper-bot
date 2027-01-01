@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2027-01-01 12:30 UTC. Fake money only.
+Updated 2027-01-01 12:35 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,12 +23,12 @@ Updated 2027-01-01 12:30 UTC. Fake money only.
 | 12-27 19:50 | CONK | -$2.67 | stop loss (-50%) |
 | 12-30 04:10 | PS3 | -$2.11 | stop loss (-42%) |
 
-**Alert scorecard** (9649 FOMO alerts logged, 27 bought; 6037 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (9651 FOMO alerts logged, 27 bought; 6037 'skip: under 2 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 8905 | -17% | -16% | 29% | -35% | -17% |
-| 6 hours | 8891 | +25% | -38% | 22% | -57% | +25% |
+| 1 hour | 8906 | -17% | -16% | 29% | -35% | -17% |
+| 6 hours | 8893 | +25% | -38% | 22% | -57% | +25% |
 | 24 hours | 8676 | +28% | -60% | 18% | -70% | +29% |
 
 Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
@@ -38,12 +38,12 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 3895 | -11% | -13% | 31% |
-| 1 hour | Not trending | 5005 | -22% | -20% | 29% |
-| 1 hour | Graduated | 7590 | -10% | -12% | 32% |
+| 1 hour | Not trending | 5006 | -22% | -20% | 29% |
+| 1 hour | Graduated | 7591 | -10% | -12% | 32% |
 | 1 hour | Still bonding | 1311 | -58% | -100% | 14% |
 | 6 hours | Trending | 3893 | -26% | -32% | 23% |
-| 6 hours | Not trending | 4993 | +64% | -44% | 21% |
-| 6 hours | Graduated | 7580 | +40% | -31% | 24% |
+| 6 hours | Not trending | 4995 | +64% | -44% | 21% |
+| 6 hours | Graduated | 7582 | +40% | -31% | 24% |
 | 6 hours | Still bonding | 1307 | -66% | -100% | 11% |
 | 24 hours | Trending | 3816 | -23% | -54% | 20% |
 | 24 hours | Not trending | 4855 | +69% | -64% | 17% |
@@ -55,9 +55,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1675 | -4% | -10% | 34% |
-| 1 hour | Not copycat | 7230 | -20% | -19% | 28% |
+| 1 hour | Not copycat | 7231 | -20% | -19% | 29% |
 | 6 hours | Copycat | 1675 | -22% | -29% | 22% |
-| 6 hours | Not copycat | 7216 | +35% | -41% | 22% |
+| 6 hours | Not copycat | 7218 | +35% | -41% | 22% |
 | 24 hours | Copycat | 1652 | -37% | -59% | 12% |
 | 24 hours | Not copycat | 7024 | +44% | -60% | 20% |
 
@@ -65,9 +65,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 6037 | -7% | -10% | -17% | -28% | -28% | -55% |
+| skip: under … FOMO traders | 6037 | -7% | -11% | -17% | -28% | -28% | -55% |
 | skip: only … top traders still holding | 2352 | -30% | -36% | -39% | -60% | -42% | -76% |
-| skip: top traders already selling | 2345 | -15% | -30% | -39% | -61% | -48% | -78% |
+| skip: top traders already selling | 2346 | -15% | -30% | -39% | -61% | -48% | -78% |
 | skip: liquidity only $… | 1632 | -28% | -40% | -42% | -64% | +0% | -71% |
 | skip: coin is … min old | 1566 | -2% | -6% | -11% | -17% | -19% | -41% |
 | skip: market cap $… outside range | 1049 | -3% | -1% | +457% | -4% | +464% | -15% |
@@ -77,6 +77,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | skip: coin launch time unknown | 9 | +19% | +22% | +44% | +62% | +105% | +21% |
 | skip: already up …% since the alert | 3 | -17% | -66% | -70% | -70% | -88% | -86% |
 | skip: bought it recently | 3 | -12% | -10% | -53% | -49% | -90% | -92% |
+| skip: big-name copycat (…) | 1 | - | - | - | - | - | - |
 
 ## Coinbase trend rules
 
