@@ -17853,3 +17853,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T02:10:32Z,2027-01-01T02:10:23Z,XPAY,SZjTMrwzycfGxZuvWwVgcpLVPMzK1CUgyWcH4m9pump,soltracker,8.307,87.91,15195,no,1.519e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T02:10:32Z,2027-01-01T02:10:23Z,free,no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump,soltracker,5.89,84.46,11410,no,1.141e-05,0,skip,"market cap $11,410 outside range"
 2027-01-01T02:25:35Z,2027-01-01T02:25:24Z,BCAT,CbWDkEuDz4hyC7A7zezJ8AjBAiXfouVUuYFHWhwEpump,jup_trend,87.28,,12508,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,飞羊,J2yzT7opsg9rLiRJz9tt6LbHMpUyH44quPAKHPS9pump,soltracker,109.7,80.63,10165,no,,,skip,coin is 110 min old
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,JKIM,4FUwmEi3oS2bFhzcVSzr7ePWBsmTMFo4vVmnCE98pump,soltracker,407.7,56.45,2150,no,,,skip,bonding curve only 56.45%
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,Woodcock,9MotjwJtb677cXvyamvkRmi56QKwkpUWpjeXcf4Dpump,soltracker,1223,55.82,3096,no,,,skip,bonding curve only 55.82%
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,RONALDO,9X9pqJjgF12bo2fuforuWz7Cqi1QdXMZ5tX3SpDnpump,soltracker,94.57,53.04,5133,no,,,skip,bonding curve only 53.04%
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,OPM,4Y4H7iut7LirMTmKhRChoPvWirGWMdFzhrimiD9Dpump,soltracker,14.62,45.18,8309,no,,,skip,bonding curve only 45.18%
+2027-01-01T02:40:34Z,2027-01-01T02:40:24Z,OOMBLU,2qUyLX1NzfPugobfgP5nABYyB62Dm9xjV55eCu4Lpump,soltracker,73.68,41.72,3608,no,,,skip,bonding curve only 41.72%
