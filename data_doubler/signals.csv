@@ -18199,3 +18199,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T18:50:33Z,2027-01-01T18:50:22Z,NEMOTRON,FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5,jup_trend,29.01,,30587,yes,,,skip,already graduated
 2027-01-01T18:55:32Z,2027-01-01T18:55:21Z,CREATE,8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump,jup_trend,8.455,,46496,yes,,,skip,already graduated
 2027-01-01T18:55:32Z,2027-01-01T18:55:21Z,cryptokoin,4BsMbFy6d3R3oSDht5QvdLhtSmq43QdRd1MLVsWzpump,jup_trend,9.021,,20936,yes,,,skip,already graduated
+2027-01-01T19:05:31Z,2027-01-01T19:05:20Z,yang,4yMeyarBkne8wN3CNbb4GWGXQx1gk3yGKNDb5D3pump,jup_trend,7.192,,16376,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
