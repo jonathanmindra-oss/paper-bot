@@ -17923,3 +17923,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,faucat,8T91zSzzmxayDEng56bCtRvuiQDgXoQK9KJY5Gm9pump,soltracker,6.354,76.23,8668,no,8.667e-06,0,skip,"market cap $8,668 outside range"
 2027-01-01T06:50:26Z,2027-01-01T06:50:20Z,Dex,7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump,jup_trend,10.34,,49763,yes,,,skip,already graduated
 2027-01-01T06:55:28Z,2027-01-01T06:55:22Z,DEX,2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump,jup_trend,7.266e+05,,19947,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,snowball,7qN4CXDnJFWvyo92YjDdMcBBwdbSRn77P4ThrZ4ypump,soltracker,34.48,66.99,6057,no,,,skip,bonding curve only 66.99%
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,HER,FAXTtQiLoDhQA7HgRt7i9oP1u2PRy7f5pGTsr1hHiML9,soltracker,154.1,64.85,5070,no,,,skip,bonding curve only 64.85%
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,MITOSIS,GEPzbCXgxQoeWBBtnh1MFF9nZB7StpLmMLLh32da6Xzn,soltracker,177.8,46.22,3219,no,,,skip,bonding curve only 46.22%
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,R.I.S,BSkuqpdNpNnFQ6tigeF1Rc8opH4waa6aYpEZRYBapump,soltracker,34.7,45.35,4154,no,,,skip,bonding curve only 45.35%
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,Dex,HsrtqR3ryTjBXwRD4yinsj3JqpbpmNidbzaLgEnepump,soltracker,123.8,44.13,2473,no,,,skip,bonding curve only 44.13%
+2027-01-01T07:10:32Z,2027-01-01T07:10:24Z,CB,FG53WF6VGMb3eg19A76p4x6Ht267q2kze89h79MhZ9CB,jup_trend,4.76e+05,,1205953,yes,,,skip,already graduated
