@@ -17812,3 +17812,10 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T00:10:28Z,2027-01-01T00:10:22Z,2027,G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T,jup_trend,10.31,,40148,yes,,,skip,already graduated
 2027-01-01T00:10:28Z,2027-01-01T00:10:22Z,ARIA,GhBPHgnNF99EThYxt4bxUfPX1hCPyAS72RCBgLjLpump,jup_trend,1.036e+06,,53497,yes,,,skip,already graduated
 2027-01-01T00:20:48Z,2027-01-01T00:20:38Z,SF,Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY,jup_trend,3.435,,28533,yes,,,skip,already graduated
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,Depth,GTegRokBqPR9xfxi3ibPUbEn2YLF4ezL6dN1NkSnpump,soltracker,21.16,79.74,12077,no,,,skip,coin is 21 min old
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,INU2027,3YCd3Br2MyGw6eFmAnA2teH3RUu6pRLW8Gh8W739pump,soltracker,28.32,63.27,3252,no,,,skip,bonding curve only 63.27%
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,42027,3WedmnaiNcikytg6SQjZin1ukzozju6syPEdjj2wpump,soltracker,27.82,59.96,7199,no,,,skip,bonding curve only 59.96%
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,GPTMM,3xDsqD8FzVMjA1KDArD5cHHogUEVTEcwr1FXjQchpump,soltracker,19.87,57.79,8553,no,,,skip,bonding curve only 57.79%
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,NIFE,27yQ1bM2cUXyheuQusrxMY2amVtepgt6vi91SxVBchf5,soltracker,9.202,47,3935,no,,,skip,bonding curve only 47%
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,SF,Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS,jup_trend,12.99,,118270,yes,,,skip,already graduated
+2027-01-01T00:30:54Z,2027-01-01T00:30:42Z,PUMPGU,HppB5rMgVsUqua42N2TEDcjwy7gLuAm6dq5qMSLZpump,jup_trend,7.737e+05,,38581,yes,,,skip,already graduated
