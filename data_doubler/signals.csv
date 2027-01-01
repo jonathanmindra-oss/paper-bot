@@ -18258,3 +18258,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T20:20:33Z,2027-01-01T20:20:24Z,BUDDHA,C67LE43FJcM9VkZJV1sqnPAZupZTkbNttftZCZpzpump,jup_trend+soltracker,6.171,77.07,14111,no,1.411e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T20:20:33Z,2027-01-01T20:20:24Z,PUMPOS,8sXX2spQsTpHcVtMPSSDAgQDq9gd5CZBRtCYGkGxpump,jup_trend+soltracker,13.37,73.09,12022,no,1.202e-05,0,skip,"market cap $12,022 outside range"
 2027-01-01T20:20:33Z,2027-01-01T20:20:24Z,PUMP,8BVd6XVwu18MdLGYBUvt1ccnosa5tY3NZzT8Bf8jpump,soltracker,7.221,72.19,10859,no,1.085e-05,0,skip,"market cap $10,859 outside range"
+2027-01-01T20:25:53Z,2027-01-01T20:25:41Z,XP,9spN3Lrz4tnFXaXfR9QzKdiMd2hE4AUbAJntui21pump,jup_trend,2.896e+05,,13285,yes,,,skip,already graduated
+2027-01-01T20:25:53Z,2027-01-01T20:25:41Z,ZEC,DGkDTsThZPwa7ppVqXtLSzQw9GDW5AkeYXFDsgSppump,jup_trend,8.003e+04,,20142,yes,,,skip,already graduated
