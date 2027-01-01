@@ -18265,3 +18265,16 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T20:35:31Z,2027-01-01T20:35:22Z,POOP,59J589fFuVXWobgfSSdBYEYVpKqrsmGL6VaG41Yfpump,jup_trend,12.41,,28149,yes,,,skip,already graduated
 2027-01-01T20:40:32Z,2027-01-01T20:40:24Z,SIRCAT,EcWZCR8MMpeqFbC9DmK9V7AVEvx86Wj9bRaeq7XmZzh1,jup_trend,4101,,13070,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-01T20:45:48Z,2027-01-01T20:45:36Z,SI,3EYpTE51a4bQD49njUmJ4ZHEwiWiyndEsx3aC2ixpump,jup_trend,2.599,,18051,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,fomo,Br67ZwuqR7n7VZJUs4gcmJ1rHu9t3dc5NWes5vha5EoX,soltracker,25.77,95.47,19692,no,,,skip,coin is 26 min old
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,fomo,DUoKuiZqiEksn5yFnmEUxwThEeeznJdB24XSDikQK5Y4,soltracker,24.05,95.2,19295,no,,,skip,coin is 24 min old
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,PARASITE,6VUJWoqxukNZW5LUiH9xLiTyKTqeeZAGWsjrQtmo1bnF,soltracker,785.6,72.93,5522,no,,,skip,coin is 786 min old
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,COOKIE,ETWbPR7eQfS8ie8BsTGNGABifgR6n6qCipBH72ncpump,soltracker,9.107,60.92,4923,no,,,skip,bonding curve only 60.92%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,SIMP,2zwsfKQvJo3BcdNmGjamuuvrs4h6r5tp9prm6tEEpump,soltracker,8.557,58.65,6502,no,,,skip,bonding curve only 58.65%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,MGA,5YCPkwYMe6GxPRvXvcxYfSkCuLjzNG2BmH4DpJTppump,soltracker,12.55,57.2,5156,no,,,skip,bonding curve only 57.2%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,Parasite,AYLkbX3v7E68JhancK2d8CHnVRNYGGzaKoWkaNETpump,soltracker,876.6,54.99,4181,no,,,skip,bonding curve only 54.99%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,ser,2UFJDWiBZ1oAtMg2LNUPBsTLSvDcZM2Brj2KmVTgpump,soltracker,3.691,54.03,4371,no,,,skip,bonding curve only 54.03%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,HEDGED,4cNgRcj92giordcLCcrTcedH9rQiBTPnodjyXMRLpump,soltracker,7.441,53.49,3115,no,,,skip,bonding curve only 53.49%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,SadCat,FJkha2jRkM42abcTix2Su41gpVwBAgpfsmdmwVccpump,soltracker,11.55,50.44,3982,no,,,skip,bonding curve only 50.44%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,SIMP,9ubN7HQJ216rv2BnQWFqciGUcaFsKk2Y4DiUesj6pump,soltracker,7.741,49.33,6537,no,,,skip,bonding curve only 49.33%
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,Parasite,GnGaZsLecmcPBcNNR9HHxZiaH6Xow1qCU8teio2Vpump,soltracker,9.404,81.58,9192,no,9.192e-06,0,skip,"market cap $9,192 outside range"
+2027-01-01T20:55:32Z,2027-01-01T20:55:23Z,srs,FAoCAU1EdYaf7ZaZcL6BAgnKYqVCvib3khGiVH8Upump,soltracker,4.287,79.73,6453,no,6.452e-06,0,skip,"market cap $6,453 outside range"
