@@ -17982,3 +17982,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T09:50:49Z,2027-01-01T09:50:37Z,SPAR,BvPXkJMrnM46EJST8ZZ4L9Aj4rB5qKP3ydgRQz3Cpump,soltracker,2.902,40.95,1849,no,,,skip,bonding curve only 40.95%
 2027-01-01T09:50:49Z,2027-01-01T09:50:37Z,EtherFolld,FVo8ePXPcDxw9LG9QQrBcbVQqaGrGedEdJVq83VZpump,soltracker,5.616,84.53,12051,no,1.205e-05,0,skip,"market cap $12,051 outside range"
 2027-01-01T09:50:49Z,2027-01-01T09:50:37Z,Goober,9J5uzuAMawcBgeHqeSkkXFEBkY89FfuEv6TBGEwgpump,soltracker,12.28,73.4,8460,no,8.46e-06,0,skip,"market cap $8,460 outside range"
+2027-01-01T10:15:25Z,2027-01-01T10:15:19Z,Pawson,5n7k6K4jw5hwnyaHCWPNH6SM4aRxj62eAsGNRWgWpump,jup_trend,6.161,,14257,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
