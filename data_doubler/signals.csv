@@ -18129,3 +18129,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T16:30:36Z,2027-01-01T16:30:27Z,GAPE,DX9vJPtawgmMaxjQC5CC4cJ7D9Rn7T86mEZCJfVHpump,soltracker,9.804,80.46,13330,no,1.332e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T16:30:36Z,2027-01-01T16:30:27Z,INSANE,G3id9jm4fWeWcwhA8fyPPJr7nMbFWJbBFGeUL1iVpump,soltracker,8.637,78.34,9460,no,9.459e-06,0,skip,"market cap $9,460 outside range"
 2027-01-01T16:35:26Z,2027-01-01T16:35:20Z,KERMIT,F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW,jup_trend,17.96,,36657,yes,,,skip,already graduated
+2027-01-01T16:50:44Z,2027-01-01T16:50:33Z,Volume,D7UmaKGPsVLit1tv2hAAFsK7gaTfcp3ew3KAfFnrpump,jup_trend,8.568e+04,,235637,yes,,,skip,already graduated
