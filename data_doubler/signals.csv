@@ -18072,3 +18072,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T14:50:31Z,2027-01-01T14:50:23Z,$LEANBOY,FrmeFUwcCsPm685e3q3hahk97MdyBBw8ffy3PTqX2nFZ,soltracker,8.166,96.95,21008,no,2.1e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T14:50:31Z,2027-01-01T14:50:23Z,SRP,AecaPAmB9r6hRaLV44sVCjLo5vdzpXC5vuJXs2Fhpump,soltracker,7.799,93.66,18245,no,1.824e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T14:50:31Z,2027-01-01T14:50:23Z,HIVE,GcVnX8fZTeAi5dZDEUMqykmm6wUGiFg8fSdrkL6y4Y95,soltracker,13.78,88.77,14345,no,1.434e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-01T15:05:30Z,2027-01-01T15:05:19Z,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,jup_trend,12.57,,17715,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
