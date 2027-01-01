@@ -18024,3 +18024,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T12:35:30Z,2027-01-01T12:35:21Z,MOE,DFFZsiwwbRLdW665wavkEF1j7UFKYV8N7JbQdBeRpump,soltracker,19.15,88.22,13986,no,1.398e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T12:35:30Z,2027-01-01T12:35:21Z,OSAI,HVLFGmJTHLqPdQXxRKTmU6fV5M5kx5F9FdoCY311pump,soltracker,8.346,77.81,9500,no,9.5e-06,0,skip,"market cap $9,500 outside range"
 2027-01-01T12:50:28Z,2027-01-01T12:50:22Z,SRF,7faZHtqsLvbAzMZaHM6Yi4qXrKQEAU5eMjBt4Ftrpump,jup_trend,3.803,,13625,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,goatbrain,FZE3KBbVbpFUUEm3XcXfi57hfaHgVHaZwHgrv2iopump,soltracker,49.14,74.59,7966,no,,,skip,coin is 49 min old
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,BONZI,DC9o2QStNGFrrt2DH4w4x1J5L6uYDnapSoaNdWBFpump,soltracker,4.235,63.07,8429,no,,,skip,bonding curve only 63.07%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,orb,EFKQD1wyvosn3tEJHBLgMVkGYESHk37PJLoYEsLQpump,soltracker,7.135,62.75,4145,no,,,skip,bonding curve only 62.75%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,MOLEY,4ZyTUPPSsRkKAE2VvhhgDGZP7m1ndFeo3uZGp6cPpump,soltracker,6.868,60.23,6887,no,,,skip,bonding curve only 60.23%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,EROSION,5JLDnR1CpmYytkJE4uoQQ4LqegZ3fyTFFYJNf4Jnpump,soltracker,6.152,58.34,5058,no,,,skip,bonding curve only 58.34%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,Moe,4ZmiXufe732pQKGMVHW6VA4voDjyp2QPpzX4esPSpump,soltracker,36.34,55.67,4930,no,,,skip,bonding curve only 55.67%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,OskelDrift,V9aTG6cGk5Vwb3CSda1PBHxkKji5WpURziVpiRqkHGf,soltracker,60.57,53.85,5989,no,,,skip,bonding curve only 53.85%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,Cosmo,3yE2nYtdsYeCp9QbbYWNkQfxaDM1Bzyg9gqd6D4U4NuA,soltracker,40.24,51.52,4459,no,,,skip,bonding curve only 51.52%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,ALLKOLS,2wmH5J9Menw12XJ6rPETwmdeSXPkiS18iPQbSdYSpump,soltracker,13.4,49.08,3555,no,,,skip,bonding curve only 49.08%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,CINDERWAKE,NE7qvMd2KbDxwgNZeqV1hq349JNyZU45LmZaV5Npump,soltracker,25.07,45.02,7477,no,,,skip,bonding curve only 45.02%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,SANCTUARY,ARUe8DEBV2YFsVJg74BoznXVWXo4p4aSywY29maWpump,soltracker,489.9,41.74,3780,no,,,skip,bonding curve only 41.74%
+2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,Zero,FSFmMps51NDM4EK97aXg9JJ6TZw99xvcopitkynXpump,soltracker,3.206,82.9,10147,no,1.014e-05,0,skip,"market cap $10,147 outside range"
