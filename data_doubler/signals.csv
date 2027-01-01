@@ -18214,3 +18214,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T19:10:33Z,2027-01-01T19:10:25Z,XPAY,atSvrnLdnega3VxSJw4udt3Cy2izTp3Rt2xicjMpump,soltracker,3.48,94.79,19254,no,1.925e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T19:10:33Z,2027-01-01T19:10:25Z,Kittles,5yXN8EZY4eLoW3zJLefnC9K31RBYjAnEFEcAFnu2pump,soltracker,19.03,76.75,9047,no,9.046e-06,0,skip,"market cap $9,047 outside range"
 2027-01-01T19:10:33Z,2027-01-01T19:10:25Z,COT,CEWQUzGFyt1Whfdm51eRzeqGZqBRy1DfqpN8iXJ3pump,soltracker,10.25,72.95,7417,no,7.417e-06,0,skip,"market cap $7,417 outside range"
+2027-01-01T19:15:47Z,2027-01-01T19:15:41Z,LeanBadge,BHsARKkC9e8R2o18Kk1AXs644mEbQ1BAb7xF5L7hfcrv,jup_trend,15.66,,42308,yes,,,skip,already graduated
