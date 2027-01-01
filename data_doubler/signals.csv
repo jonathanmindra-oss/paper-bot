@@ -17942,3 +17942,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T07:45:26Z,2027-01-01T07:45:19Z,RENTR,GLNrSZ1fnL6z7oT1ZbGQHcCuDRhcatzKdJ6aE9Cjpump,soltracker,10.24,44.98,2220,no,,,skip,bonding curve only 44.98%
 2027-01-01T07:45:26Z,2027-01-01T07:45:19Z,DSI,B5oSSQEiAeoHsCYViybuw8Finiik4kqFScE2QEqvJxo6,soltracker,38.35,40.54,3103,no,,,skip,bonding curve only 40.54%
 2027-01-01T07:45:26Z,2027-01-01T07:45:19Z,MOODENG,J4PrmpZHYAtA5Th8T91VxcQh1N88be4oSie7Wx8tpump,soltracker,12.45,73.01,3844,no,3.844e-06,0,skip,"market cap $3,844 outside range"
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,ACC,5y1bsMyYqbAHYyGi12Ud1iH35ncjRnMVBtWeEPYxHZAu,soltracker,16.76,98.56,19192,yes,,,skip,already graduated
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,BUTTCOIN,3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump,soltracker,47.76,65.06,7544,no,,,skip,bonding curve only 65.06%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,HIPPOX,2ztR2K9eQVbCWvsQb8ZhuhQTA5YAxT27PSGnTziBoVL5,soltracker,30.3,52.29,3796,no,,,skip,bonding curve only 52.29%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,ANTICANCER,4YwZvUz8P1nKaPdbYqn73zNBpDZYbGqHnEiySa7Apump,soltracker,13.86,51.13,6347,no,,,skip,bonding curve only 51.13%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,Zoe,CUYsxad5CR2ZzbWLAqkqnoB7UsfV5YXek8374bVLJcQy,soltracker,18.26,51,3330,no,,,skip,bonding curve only 51%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,EARTH2,GcZfXi7dpNyADaWMuLz7bGtELs3zy7FZTnWLNqCbpump,soltracker,13.26,45.46,4148,no,,,skip,bonding curve only 45.46%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,ANTICANCER,A449k8GTYy1U8YiLQj3t65rJeFt1bmcrwvVEDhpPpump,soltracker,8.229,41.5,2069,no,,,skip,bonding curve only 41.5%
+2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,scat,F76XWFL6yANQSfaue1CXjCWC88uj8uUyLrWapgQUUe2j,soltracker,98.85,40.71,3451,no,,,skip,bonding curve only 40.71%
