@@ -18185,3 +18185,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,SX3,E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump,jup_trend,3.981,,143615,yes,,,skip,already graduated
 2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,GROK5,8bJephN9u9mx3S1VRZrDQLxvKhWijAWzQxZYHNurpump,soltracker,6.959,93.76,18054,no,1.805e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T18:20:50Z,2027-01-01T18:20:39Z,Blastar,LoGifFVBSooo3rZR9Vcmau24kxGEEHP6miF567Spump,jup_trend,3.558,,10774,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T18:30:33Z,2027-01-01T18:30:27Z,F/ACC,4dFruNYpdUu7tJXCLrApABrEagD5RUBVkNrL2fLtiv28,jup_trend,5.886,,26563,yes,,,skip,already graduated
