@@ -18294,3 +18294,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T21:30:35Z,2027-01-01T21:30:26Z,SOLTA,SoLTAtkGhH8x3vKHs1Si4i49aiVU8iCqCRqPAo14K7R,soltracker,6.648,44.86,3738,no,,,skip,bonding curve only 44.86%
 2027-01-01T21:30:35Z,2027-01-01T21:30:26Z,PFRAME,HVmAuZjqwEhgaBZgvFjksLESH3xPgeKvnTjwGK4ya4R,soltracker,25.57,43.74,3623,no,,,skip,bonding curve only 43.74%
 2027-01-01T21:30:35Z,2027-01-01T21:30:26Z,Canons,5M5T8fJdktjopmQEbp6rCSkwYMiFqJVoHC2oy4eGpump,soltracker,46.45,41.05,3447,no,,,skip,bonding curve only 41.05%
+2027-01-01T21:40:33Z,2027-01-01T21:40:24Z,ECC,2V4HFhsR29XhAKT4xfPutv7VwKLn6ZZemJ4ShN9Gpump,jup_trend,2.069,,36640,yes,,,skip,already graduated
