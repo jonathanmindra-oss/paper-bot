@@ -18075,3 +18075,19 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T15:05:30Z,2027-01-01T15:05:19Z,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,jup_trend,12.57,,17715,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-01T15:10:34Z,2027-01-01T15:10:22Z,LUNARIANS,HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump,jup_trend,5.389e+04,,105585,yes,,,skip,already graduated
 2027-01-01T15:15:36Z,2027-01-01T15:15:24Z,TURTLE,Ghvr1fjbz2AQr8GJEa4PiwZGKQd3dUuKrZJxTECppump,jup_trend,8.102,,18158,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,MUESLI,BqEaBBRVp3JUrJB4nnnSSdQx5fab3s83LNrdxyExpump,soltracker,9.204,70.64,9208,no,,,skip,bonding curve only 70.64%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,DNA,226aV8T6bDkySGdmx3sZp18f1K46PYXadkXuPKnkpump,soltracker,4.204,61.49,7633,no,,,skip,bonding curve only 61.49%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,LOVEYDOVEY,2VsiGUfuvp4xg3yoQfGUugDqErB9MJfN1Lef93xgpump,soltracker,13.81,57.4,4997,no,,,skip,bonding curve only 57.4%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,AYSOL,45odtz3HJyDoYGRt5fiMYBPaNZQkmab2F5o3ezQxpump,soltracker,24.69,55.23,4399,no,,,skip,bonding curve only 55.23%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,BABYSIR,6PgQTnhQUUfyMC5HKcu7uyobKDKyEZ2mFYJo7R4sQr4c,soltracker,1351,53.49,4528,no,,,skip,bonding curve only 53.49%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,Jeremy,Dq63jnwn48ugmEoQPVK3x7ugy44x4e3v5WjeZhDVpump,soltracker,16.57,52.12,8127,no,,,skip,bonding curve only 52.12%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,MALFOID,8fWEBTenzQaA9cWYAsGEeA5dg8Tm3zAhSYdmGJXzpump,soltracker,36.21,50.72,4351,no,,,skip,bonding curve only 50.72%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,GAMEBOY,6j2GRbhMnCdnRDtqfZ32mhyAqUyaHTABeQXAkUeJpump,soltracker,4.021,49.85,4034,no,,,skip,bonding curve only 49.85%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,BARRY,4KUkHNmRqaNPUnw9r74ciXcrR71Ks4CqbK9fuGfPpump,soltracker,23.96,45.81,3859,no,,,skip,bonding curve only 45.81%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,GG,C8Qs7LkPujJnwTePqJGh2jvB2bqQXhco6cXx4AsVC5xK,soltracker,5.288,45.28,3823,no,,,skip,bonding curve only 45.28%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,GG,Cm9rCsMWvA7bupLi7JXpA7eUmMJesvusunLGc4x4jaMd,soltracker,5.204,45.25,3822,no,,,skip,bonding curve only 45.25%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,GG,2uyK6T2cRi8SMTkYXVuM5d4TLDztBMTnA34b6vvfmGct,soltracker,5.371,45.2,3824,no,,,skip,bonding curve only 45.2%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,NPC,4DmZnfDc8tSSjyLv9Bmiamo1uuhQKhCSWpz93oFqRwFM,soltracker,22.16,43.77,3515,no,,,skip,bonding curve only 43.77%
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,MUESLI,CS4R7VAHsJFPepYEfsmS7ijhsKi3z24TjEgoJTG7pump,jup_trend,9.938,,65424,yes,,,skip,already graduated
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,DOGE2027,8DSdzRo5RBgzMxZJipwxvTpRVEw3BEhkSym1gmUPpump,soltracker,3.541,85.42,12473,no,1.247e-05,0,skip,"market cap $12,473 outside range"
+2027-01-01T15:25:27Z,2027-01-01T15:25:18Z,Mr Beast,3Fqd1navfCrvuedshjG2SjKXM5ZisnK2xQBBUXVWKNYb,soltracker,6.541,73.9,6393,no,6.393e-06,0,skip,"market cap $6,393 outside range"
