@@ -17880,3 +17880,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T03:55:28Z,2027-01-01T03:55:22Z,SANCTUARY,3SJd6f5hAHF1T4hVRER4PenX1BLahKNTh38bXmyqpump,jup_trend,6.611,,12435,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-01T04:10:33Z,2027-01-01T04:10:27Z,AGENT4,GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump,jup_trend,17.48,,33701,yes,,,skip,already graduated
 2027-01-01T04:10:33Z,2027-01-01T04:10:27Z,OWNER,3GAmijjvR5ALoGahLVwsG2K4iXJcKGUAArNe5uPkpump,jup_trend,25.43,,13276,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,WHOSRIGHT,6QNzNyPq7bXm8T3tz78Kz9u1A5ak6pk5SALMX3Nh4b5z,soltracker,163,96.73,20588,no,,,skip,coin is 163 min old
+2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,ODD$,9YTXSb7TGj3R7nWkeLZaNhvynPtkDxW1vSrJatmqpump,soltracker,75.91,64.71,13487,no,,,skip,bonding curve only 64.71%
+2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,KOMUGI,EPrgQ5Jep8E9ovRxgmGGBwQLfXDC9amsZS2brEY9pump,soltracker,35.49,48.72,3786,no,,,skip,bonding curve only 48.72%
+2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,DBCOOK,6Yhk6HDvvvUabP6w5dFNDn1DMsKq5QpvYvpc93tSpump,soltracker,31.42,47.24,4692,no,,,skip,bonding curve only 47.24%
+2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,DRUNK,8F6gGS9d1KVUL2A78ZBitbKwPoAQvKyGGxNoNCu2pump,soltracker,41.86,41.65,3317,no,,,skip,bonding curve only 41.65%
