@@ -17869,3 +17869,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T03:15:34Z,2027-01-01T03:15:25Z,GEEKED,6azXei81A7rxase9hv4LRnkCkMz4rn97GccAUNe5pump,soltracker,209.8,44.77,3727,no,,,skip,bonding curve only 44.77%
 2027-01-01T03:15:34Z,2027-01-01T03:15:25Z,Norimaki,7LeLYisCp4synag5f6sm1qKHnf5sMJVw1vF9WXT2pump,soltracker,24.36,42.71,3591,no,,,skip,bonding curve only 42.71%
 2027-01-01T03:25:27Z,2027-01-01T03:25:21Z,Primed,FLvjhR2FJvj76i1TPtFPHh6yr8zPiB3xUGLgKYDvpump,jup_trend,11.54,,37573,yes,,,skip,already graduated
+2027-01-01T03:45:35Z,2027-01-01T03:45:24Z,Mogwarts,8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump,jup_trend,19.83,,42323,yes,,,skip,already graduated
