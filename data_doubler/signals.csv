@@ -18233,3 +18233,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T19:45:35Z,2027-01-01T19:45:26Z,PIP,G48kWzgab1mqn4hidnCru2jiTmUccHFMg3ZP7nC3pump,soltracker,49.5,41.36,3531,no,,,skip,bonding curve only 41.36%
 2027-01-01T19:45:35Z,2027-01-01T19:45:26Z,XPAY,vQZUqL3369hLCgtMBnBhkqYR7ns9BvPjx6w51Zupump,soltracker,18.56,95,19216,no,1.921e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T19:45:35Z,2027-01-01T19:45:26Z,FlyColony,7FpeF9uF6H3aG2kQi4ZeZDnrrodCgdycysZU4HDepump,soltracker,5.414,81.13,14286,no,1.428e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-01T19:50:29Z,2027-01-01T19:50:23Z,GOD,89C238aQTvJs22v9yqUkKYQi9iPb2PwFBp282Z8gtFYd,jup_trend,14.18,,59645,yes,,,skip,already graduated
