@@ -17887,3 +17887,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T04:25:35Z,2027-01-01T04:25:26Z,DRUNK,8F6gGS9d1KVUL2A78ZBitbKwPoAQvKyGGxNoNCu2pump,soltracker,41.86,41.65,3317,no,,,skip,bonding curve only 41.65%
 2027-01-01T04:50:33Z,2027-01-01T04:50:22Z,GG,FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump,jup_trend,19.28,,60024,yes,,,skip,already graduated
 2027-01-01T04:50:33Z,2027-01-01T04:50:22Z,POUR,9UHaPbDqQaWQARsHpAPLDYT6NEhQjh5mfdonJaEppump,jup_trend,15.7,,15573,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T05:00:45Z,2027-01-01T05:00:31Z,Baby,BEamfAJycLnX3ij9mR22T71XWdruM1uQik8TyL3Mpump,jup_trend,5.95e+05,,11432,yes,,,skip,already graduated
+2027-01-01T05:00:45Z,2027-01-01T05:00:31Z,Otto,BEo2XdPpQCcjxofw5XK84e4PmAjenUo4Xbw8Qbd6pump,soltracker,13.26,81.61,7824,no,7.823e-06,0,skip,"market cap $7,824 outside range"
+2027-01-01T05:00:45Z,2027-01-01T05:00:31Z,HOLDERS2027,Aq1bPMdv1AT7nF4KAJ6MoozyUZVzKMcGrx41BWoHpump,soltracker,10.07,75.19,7848,no,7.848e-06,0,skip,"market cap $7,848 outside range"
