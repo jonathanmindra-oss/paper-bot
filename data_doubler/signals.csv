@@ -17903,3 +17903,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T05:31:00Z,2027-01-01T05:30:47Z,HOMELESS,HCxS2422T6hPNvvQMsAkP6LFPu5JfM1tj7EypGuKpump,soltracker,7.439,79.45,2584,no,2.584e-06,0,skip,"market cap $2,584 outside range"
 2027-01-01T05:35:33Z,2027-01-01T05:35:23Z,RIFT,jUpa2aDCzvdR9EF4fqDXmuyMUkonPTohphABLmRkRFj,jup_trend,1.01e+06,,36276,yes,,,skip,already graduated
 2027-01-01T05:55:45Z,2027-01-01T05:55:34Z,GOAT,CzSwvBJSu3CPZj76rBXgx7eUwcFu4BUe2eADuZhpump,jup_trend,5.788,,12835,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,FrontButt,8NSMSFgMhbCby3qeNwwRBn5UEZJ8ZUSchGRBgJHKpump,soltracker,39.87,75.34,2249,no,,,skip,coin is 40 min old
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,2027,5B9SiVm2s5qyMkbdirmwBfTXjPbC2H4tjZEqbjpWpump,soltracker,7.352,68.24,3912,no,,,skip,bonding curve only 68.24%
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,SIP,J4xJFwttqUPnJvsYTVkhiUKsueL1rNbNVxa3objApump,soltracker,3.785,67.92,9464,no,,,skip,bonding curve only 67.92%
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,UBI,3WmpU5zjxR498KgKkkNbbm2pA721Mu7DyhwZUgmqcT1x,soltracker,6.352,52.32,4601,no,,,skip,bonding curve only 52.32%
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,WIRE,2rSSs4n3xdd8kcL7tprmubxsCmkzC5mFJc3TQ3LUpump,soltracker,3.569,43.23,3627,no,,,skip,bonding curve only 43.23%
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,ORDI,Fdx1ASwrRuJyFNTsHnNA68kMT8RvNDyHFHvuzAr4iaUp,soltracker,1281,40.33,6128,no,,,skip,bonding curve only 40.33%
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,AFK,EVKWrSB2YN3ZQCHv7JdCsd2bqPsgeLhHoR8BMTyGpump,soltracker,2.839,84.69,9958,no,9.957e-06,0,skip,"market cap $9,958 outside range"
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,HORSMEN,932iT1az6S6sKDd9dxNFF4XUrqaD5Hr4FuSHtgGipump,soltracker,4.606,84.2,2867,no,2.866e-06,0,skip,"market cap $2,867 outside range"
+2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,NYNM,7Mu5CMEnTSqezhUuYqJzyfXxiLvrVjsZLMoaTR1VdhbS,soltracker,11.22,79.37,16314,no,1.631e-05,0,skip,bet $0.08 is under the $2 minimum buy
