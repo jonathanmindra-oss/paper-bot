@@ -17921,3 +17921,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,CHUNGUS,BaYV3wWRgwKkhGsVT4XLpeT5hQWHB3x2EewehuuApump,soltracker,23.45,40.3,3392,no,,,skip,bonding curve only 40.3%
 2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,KEITH,HVpADas4YcsZ4YhSQTsK9ZiTYSzCxYPp8J1uftJspump,soltracker,4.354,84.84,13008,no,1.3e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,faucat,8T91zSzzmxayDEng56bCtRvuiQDgXoQK9KJY5Gm9pump,soltracker,6.354,76.23,8668,no,8.667e-06,0,skip,"market cap $8,668 outside range"
+2027-01-01T06:50:26Z,2027-01-01T06:50:20Z,Dex,7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump,jup_trend,10.34,,49763,yes,,,skip,already graduated
