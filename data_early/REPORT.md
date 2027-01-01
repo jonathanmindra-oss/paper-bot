@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2027-01-01 12:40 UTC. Fake money only.
+Updated 2027-01-01 12:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2027-01-01 12:40 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (24892 FOMO alerts logged, 337 bought; 9992 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (24897 FOMO alerts logged, 337 bought; 9992 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -66,10 +66,10 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
 | skip: under … FOMO traders | 9992 | -18% | -28% | +147% | -59% | -36% | -77% |
-| skip: only … top traders still holding | 7880 | -38% | -58% | -50% | -77% | -52% | -84% |
-| skip: top traders already selling | 6989 | -20% | -43% | -42% | -71% | +445% | -83% |
+| skip: only … top traders still holding | 7881 | -38% | -58% | -50% | -77% | -52% | -84% |
+| skip: top traders already selling | 6992 | -20% | -43% | -42% | -71% | +445% | -83% |
 | skip: coin is … min old | 4217 | -4% | -9% | -14% | -24% | -22% | -48% |
-| skip: market cap $… outside range | 1911 | -7% | -3% | +242% | -10% | +246% | -25% |
+| skip: market cap $… outside range | 1912 | -7% | -3% | +242% | -10% | +246% | -25% |
 | skip: liquidity only $… | 1449 | -54% | -100% | -60% | -100% | +11% | -100% |
 | skip: top traders only bought $… | 836 | -24% | -9% | -25% | -20% | -31% | -45% |
 | skip: no DEX Screener price yet | 798 | - | - | - | - | - | - |
