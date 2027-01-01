@@ -18010,3 +18010,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T11:35:33Z,2027-01-01T11:35:20Z,huhcat,CcGbZtwXsyiM8fZBUsXvCPgx4RKdDSkpR19H2vuwpump,soltracker,5.884,41.27,3473,no,,,skip,bonding curve only 41.27%
 2027-01-01T11:35:33Z,2027-01-01T11:35:20Z,Opium,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,jup_trend,3.817,,79047,yes,,,skip,already graduated
 2027-01-01T11:45:34Z,2027-01-01T11:45:23Z,BELIEF,EShzg9pKJERN3dNfxtCxV9RyYXGaMUeyni7SzL8U2wri,jup_trend,10.56,,14816,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,OMEGA,2TbqcFyzvFPAhvGt8Nw9kC5vUABtEcG6WRGMjjVspump,soltracker,7.627,71.68,3812,no,,,skip,bonding curve only 71.68%
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,TREXMEMO,BtXrzRQ3wjtNPkivQA99jq9gFgrz6MwFjMrF8C1ipump,soltracker,15.19,52.22,3390,no,,,skip,bonding curve only 52.22%
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,meshcat,7NgdKANt4HV5TKFfmyx3d2aZ45MjsWAB4xwBmmFnpump,soltracker,73.43,51.43,4861,no,,,skip,bonding curve only 51.43%
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,KILL,9TR7Kt1g5tqRE7WzfEXQdGNYWrRtxkaTaLKmCT4Fpump,soltracker,13.48,88.47,14289,no,,,skip,no DEX Screener price yet
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,EWE,EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump,soltracker,15.27,79,9816,no,9.816e-06,0,skip,"market cap $9,816 outside range"
+2027-01-01T12:05:28Z,2027-01-01T12:05:20Z,xQc,57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,soltracker,9.19,73.83,8215,no,8.215e-06,0,skip,"market cap $8,215 outside range"
