@@ -17952,3 +17952,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T08:15:28Z,2027-01-01T08:15:20Z,scat,F76XWFL6yANQSfaue1CXjCWC88uj8uUyLrWapgQUUe2j,soltracker,98.85,40.71,3451,no,,,skip,bonding curve only 40.71%
 2027-01-01T08:30:26Z,2027-01-01T08:30:22Z,Ekko,BDNTHystfZsb28irpUcwmyumcqgmsaLZYYUWFBZhpump,jup_trend,17.74,,41137,yes,,,skip,already graduated
 2027-01-01T08:35:23Z,2027-01-01T08:35:18Z,Flywheel,7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump,jup_trend,20.74,,15757,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,Poppy,HuEwXqbv2hA1wFmV8mRj9RsyCzp897fJ5sdoXvWkpump,soltracker,1268,65.18,6218,no,,,skip,bonding curve only 65.18%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,FART,EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe,soltracker,7.516,64.95,6123,no,,,skip,bonding curve only 64.95%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,POP2027,4dpg5RGkuYwxXVnwZFFvqrXcN7NuUYTspbbCNemkpump,soltracker,2.916,58.82,4970,no,,,skip,bonding curve only 58.82%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,R.I.S,4rNiUJHN6xNRSVpb5yvyxykCkEkJmUULf5cEha4qpump,soltracker,136.9,51.98,5957,no,,,skip,bonding curve only 51.98%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,Day1,9VZ38LZjNdUHtMsKdr12VvkYLw6YRFttJhW3YLbgpump,soltracker,89.74,50.18,3677,no,,,skip,bonding curve only 50.18%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,LAYERAGENT,zk6u1c1cSEKYTUK91F4UE7bYwvqLtsYrNzBUuMMpump,soltracker,10.6,45.78,5141,no,,,skip,bonding curve only 45.78%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,UBI,DWSknAxUCU2xSbzqE9EoC2eFLk1zrji5y8LZLAxAyx4f,soltracker,173.3,45.11,3654,no,,,skip,bonding curve only 45.11%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,Sidelined,EJXm4uVF9dQX7Y5kxb6EctArppD9gosrwgixGJDyKVTz,soltracker,6.799,41.13,2162,no,,,skip,bonding curve only 41.13%
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,RNA,CSrWBDConf2Kzg4oXuFTBH6GPcy8aDvpdc2n5psepump,soltracker,8.447,92.13,17769,no,1.776e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,GINGER,6GTc1vi67YZWUMQZ2vDzg5k5S7RKFg4NDCtbpJaAGzyS,soltracker,2.763,87.52,5854,no,5.854e-06,0,skip,"market cap $5,854 outside range"
+2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,ginger,8dwQYGt8wErWkgPyHxpEZFj7Rb2RUW56vw25tT8dpump,soltracker,3.68,74.91,8452,no,8.452e-06,0,skip,"market cap $8,452 outside range"
