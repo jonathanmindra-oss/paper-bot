@@ -17963,3 +17963,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,RNA,CSrWBDConf2Kzg4oXuFTBH6GPcy8aDvpdc2n5psepump,soltracker,8.447,92.13,17769,no,1.776e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,GINGER,6GTc1vi67YZWUMQZ2vDzg5k5S7RKFg4NDCtbpJaAGzyS,soltracker,2.763,87.52,5854,no,5.854e-06,0,skip,"market cap $5,854 outside range"
 2027-01-01T08:45:29Z,2027-01-01T08:45:21Z,ginger,8dwQYGt8wErWkgPyHxpEZFj7Rb2RUW56vw25tT8dpump,soltracker,3.68,74.91,8452,no,8.452e-06,0,skip,"market cap $8,452 outside range"
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,NFT,CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT,soltracker,24.5,96.99,15674,yes,,,skip,already graduated
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,SCAB,GmsPWETgCxPhpuBLYCfR1WdhPvkZDqHwV8CZDCmWpump,soltracker,25.13,90.37,16939,no,,,skip,coin is 25 min old
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,Ouroboros,9eANQftsckkswzpPu27cLcUoSetGGwvCEvHc2pVXpump,soltracker,6.151,65.99,8183,no,,,skip,bonding curve only 65.99%
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,ANTIBODY,1cjYomxTYkd2eZ6pQbG3snyH66iKEnMgQiwvz7ipump,soltracker,22.68,51.16,5297,no,,,skip,bonding curve only 51.16%
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,HOMO,CGiBeFQihVt66m3heQ6wRaFdSktnaUcpoDoHEDDL5Nne,soltracker,90.88,40.04,3222,no,,,skip,bonding curve only 40.04%
+2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,齐夏,H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump,jup_trend,53.7,,33785,yes,,,skip,already graduated
