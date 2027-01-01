@@ -17913,3 +17913,11 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,HORSMEN,932iT1az6S6sKDd9dxNFF4XUrqaD5Hr4FuSHtgGipump,soltracker,4.606,84.2,2867,no,2.866e-06,0,skip,"market cap $2,867 outside range"
 2027-01-01T06:05:31Z,2027-01-01T06:05:22Z,NYNM,7Mu5CMEnTSqezhUuYqJzyfXxiLvrVjsZLMoaTR1VdhbS,soltracker,11.22,79.37,16314,no,1.631e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-01T06:15:29Z,2027-01-01T06:15:23Z,MARGARET,2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump,jup_trend,5.199,,27610,yes,,,skip,already graduated
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,Orsu,4CrXXoikBTsCu1kiXEcvvNjnNJ8MGtHJ2KTSSgA6pump,soltracker,25.35,76.75,8677,no,,,skip,coin is 25 min old
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,HERPES,9MMg3eBDTuuF5dhEMZqo8xkLsdFhQZAUM9RwdKbmKPVk,soltracker,1233,75.99,6127,no,,,skip,coin is 1233 min old
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,XQC,8dMsCj1PovVrEaAiCDcJhnoNbYnzZbF6tv79kyYQvSCA,soltracker,249.2,56.18,7247,no,,,skip,bonding curve only 56.18%
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,LeanWave,4NHeNWf17jdcZyGsDsKvWadqE79bbhJmipFThLN3pump,soltracker,18.38,55.84,4748,no,,,skip,bonding curve only 55.84%
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,KEITH,Fh6BeM7yzfLdLcauP5pzTLuRkjVV2VLwaSqrazJMLPFh,soltracker,4.62,41.78,5070,no,,,skip,bonding curve only 41.78%
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,CHUNGUS,BaYV3wWRgwKkhGsVT4XLpeT5hQWHB3x2EewehuuApump,soltracker,23.45,40.3,3392,no,,,skip,bonding curve only 40.3%
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,KEITH,HVpADas4YcsZ4YhSQTsK9ZiTYSzCxYPp8J1uftJspump,soltracker,4.354,84.84,13008,no,1.3e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-01T06:35:46Z,2027-01-01T06:35:37Z,faucat,8T91zSzzmxayDEng56bCtRvuiQDgXoQK9KJY5Gm9pump,soltracker,6.354,76.23,8668,no,8.667e-06,0,skip,"market cap $8,668 outside range"
