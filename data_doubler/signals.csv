@@ -17901,3 +17901,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T05:31:00Z,2027-01-01T05:30:47Z,SIRSNOOZE,6Wb5YasFaoaSSYLY7NjCAMWEjGNUWJbFJiYrJ4g3pump,soltracker,26.99,41.89,6405,no,,,skip,bonding curve only 41.89%
 2027-01-01T05:31:00Z,2027-01-01T05:30:47Z,G.O.A.T,25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump,soltracker,9.356,81.19,9028,no,9.027e-06,0,skip,"market cap $9,028 outside range"
 2027-01-01T05:31:00Z,2027-01-01T05:30:47Z,HOMELESS,HCxS2422T6hPNvvQMsAkP6LFPu5JfM1tj7EypGuKpump,soltracker,7.439,79.45,2584,no,2.584e-06,0,skip,"market cap $2,584 outside range"
+2027-01-01T05:35:33Z,2027-01-01T05:35:23Z,RIFT,jUpa2aDCzvdR9EF4fqDXmuyMUkonPTohphABLmRkRFj,jup_trend,1.01e+06,,36276,yes,,,skip,already graduated
