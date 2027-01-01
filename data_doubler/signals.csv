@@ -18169,3 +18169,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T17:45:34Z,2027-01-01T17:45:22Z,LM,CBtEHGEpXJWfYp1ZvGuoujXjVMFRDGxNdf2QXKuqpump,jup_trend,4.35,,17743,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-01T17:55:32Z,2027-01-01T17:55:21Z,LM,H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump,jup_trend,7.458,,42652,yes,,,skip,already graduated
 2027-01-01T18:00:54Z,2027-01-01T18:00:48Z,Tekius,9wJShPDB98zouHH1w4XbHTaeoXUupQeBrqD4ELKspump,jup_trend,12.04,,14109,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,Claude AI,CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG,soltracker,24.19,95.04,19236,no,,,skip,coin is 24 min old
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,GEEKED,DyPfFRtSqEVpw3DNzbRtWLxHNw8842bu4BHbfGBApump,soltracker,8.281,67.02,6281,no,,,skip,bonding curve only 67.02%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,LUCA,7KZCRUBm5t4f1d7AQUBmhv4SYqfvKA3siTZ2FV37LUCA,soltracker,9.165,66.53,8493,no,,,skip,bonding curve only 66.53%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,大钱,GKpSBHPCZGLdxzv3nJeNzqcYBtdrYX9yZNd21WkUpump,soltracker,12.1,65.83,5924,no,,,skip,bonding curve only 65.83%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,BABYTROLL,BpTiW5D4meC8JLMpUL31pBECAuc1juADDPSepfWxpump,soltracker,3.931,61.4,9723,no,,,skip,bonding curve only 61.4%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,Krypto,8hBin3puML1EVvvCHxniEQkNkr2PNFxrfuURgHbypump,soltracker,235.5,57.68,5238,no,,,skip,bonding curve only 57.68%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,CoinCat,4cD4EHfnGVBgC3vsG5h4reuA3R2q7yL1C5kKZhvFpump,soltracker,5.665,45.87,5964,no,,,skip,bonding curve only 45.87%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,YAPPIT,ES6rZjddPqadXUYgJpk5mviYE9cPMCcCv62hfcaypump,soltracker,25.89,45.78,3649,no,,,skip,bonding curve only 45.78%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,MARS,JBC42rfNUSdyq3efUAaZeXNVCcKjUqvBHaJSU4jHReUb,soltracker,813,45.08,3868,no,,,skip,bonding curve only 45.08%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,fomo,4X9axo5fTqQ5yEx3B1RCzRuKUuESsDZe6EUhm7rTuVMQ,soltracker,26.85,43.08,3665,no,,,skip,bonding curve only 43.08%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,moodboard,FYxJvsiSfRaLEfEkSciFDt3NkwCqSkWT5ZHopxNFpump,soltracker,6.981,42.68,2608,no,,,skip,bonding curve only 42.68%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,XPAY,1345id8wmtZ6Xkwrwe653Yx4G89eDsxg2tmMpqdkpump,soltracker,13.69,41.47,3539,no,,,skip,bonding curve only 41.47%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,GI,3MvZiBLBNpbswwYjTe8ZNDdx9mjf7gAgjVjHud9spump,soltracker,210.4,40.4,6374,no,,,skip,bonding curve only 40.4%
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,SX3,E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump,jup_trend,3.981,,143615,yes,,,skip,already graduated
+2027-01-01T18:05:52Z,2027-01-01T18:05:39Z,GROK5,8bJephN9u9mx3S1VRZrDQLxvKhWijAWzQxZYHNurpump,soltracker,6.959,93.76,18054,no,1.805e-05,0,skip,bet $0.08 is under the $2 minimum buy
