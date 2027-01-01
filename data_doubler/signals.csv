@@ -18037,3 +18037,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,SANCTUARY,ARUe8DEBV2YFsVJg74BoznXVWXo4p4aSywY29maWpump,soltracker,489.9,41.74,3780,no,,,skip,bonding curve only 41.74%
 2027-01-01T13:10:36Z,2027-01-01T13:10:22Z,Zero,FSFmMps51NDM4EK97aXg9JJ6TZw99xvcopitkynXpump,soltracker,3.206,82.9,10147,no,1.014e-05,0,skip,"market cap $10,147 outside range"
 2027-01-01T13:30:51Z,2027-01-01T13:30:40Z,Cosmo,9PxHHNVWsk3L6KWF6jV58trHrQ9GSvQk2vk6e5M8mv2F,jup_trend,5779,,35411,yes,,,skip,already graduated
+2027-01-01T13:40:40Z,2027-01-01T13:40:32Z,CINDERWAKE,4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump,jup_trend+soltracker,18.98,94.95,53918,yes,,,skip,already graduated
+2027-01-01T13:40:40Z,2027-01-01T13:40:32Z,ZYGOTE,AxxR73cC9uFxpFo8hB7YQYrTHGGb4UT61UnE3AmQpump,soltracker,2.628,62.18,5778,no,,,skip,bonding curve only 62.18%
+2027-01-01T13:40:40Z,2027-01-01T13:40:32Z,Sonny,H28WBMArxNAx4ZMKFagxh2n9H6JqTcTL4ELfyZW4pump,soltracker,6.844,57.61,5290,no,,,skip,bonding curve only 57.61%
+2027-01-01T13:40:40Z,2027-01-01T13:40:32Z,humanso,9YhQeaD4GdVXSzci75ASBwst2MikgnRqjrJT4KW3pump,soltracker,3.952,76.4,8009,no,8.009e-06,0,skip,"market cap $8,009 outside range"
