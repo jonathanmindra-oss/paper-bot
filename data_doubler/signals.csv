@@ -17990,3 +17990,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,2027,4ZHWRZ5WjoFC3fS9YsmUxcqWkrD8qd5hn5LyDMzwpump,soltracker,8.621,83.33,11588,no,1.158e-05,0,skip,"market cap $11,588 outside range"
 2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,Bunny,5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump,soltracker,5.571,76.22,8440,no,8.439e-06,0,skip,"market cap $8,440 outside range"
 2027-01-01T10:55:26Z,2027-01-01T10:55:20Z,Mei,4etoZaNKFjM8v2DrByfskDkcrd6NFu6xHSdRDNFJpump,jup_trend,4.697e+05,,39591,yes,,,skip,already graduated
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,SEEDTHREE,DftkQ59XKTVAfPfaKNnCzisWntq5wTpmyvyFDUy2Xypy,soltracker,56.17,97.58,21223,no,,,skip,coin is 56 min old
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,GVM,FLpZfQLfVtKTMKrfHzR6PsUuG4QEqSZZi4aWDjNTpump,soltracker,20.94,71.25,7787,no,,,skip,bonding curve only 71.25%
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,papam,BWxxdQpPnqQmgNmC5cP9eqVGgqMLmSD26wqtoJoApump,soltracker,48.27,68.57,2700,no,,,skip,bonding curve only 68.57%
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,LAYER,GjeZxGPSa53ReRkbQumToTcVJbWW51hWrgewrXWRpump,soltracker,29.02,62.49,9126,no,,,skip,bonding curve only 62.49%
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,USDC,BAecuAro3uLVjZ6s8CtS2KLD8fiiP1aL8NQVmS5mpump,soltracker,15.19,61.33,5745,no,,,skip,bonding curve only 61.33%
+2027-01-01T11:00:39Z,2027-01-01T11:00:30Z,RSA,EZmxHD3AR48HzHmSSszz3Z6pU4MLe6ke3PWz92Fopump,soltracker,70.64,41.76,3422,no,,,skip,bonding curve only 41.76%
