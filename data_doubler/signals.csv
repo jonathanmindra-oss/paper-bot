@@ -17983,3 +17983,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T09:50:49Z,2027-01-01T09:50:37Z,EtherFolld,FVo8ePXPcDxw9LG9QQrBcbVQqaGrGedEdJVq83VZpump,soltracker,5.616,84.53,12051,no,1.205e-05,0,skip,"market cap $12,051 outside range"
 2027-01-01T09:50:49Z,2027-01-01T09:50:37Z,Goober,9J5uzuAMawcBgeHqeSkkXFEBkY89FfuEv6TBGEwgpump,soltracker,12.28,73.4,8460,no,8.46e-06,0,skip,"market cap $8,460 outside range"
 2027-01-01T10:15:25Z,2027-01-01T10:15:19Z,Pawson,5n7k6K4jw5hwnyaHCWPNH6SM4aRxj62eAsGNRWgWpump,jup_trend,6.161,,14257,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,TA,Ch9uzfFzF9FH1Nv3yLXUKaU4Q7UxNMkSFA1kKNiepump,soltracker,3.417,63.45,2112,no,,,skip,bonding curve only 63.45%
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,BASILISK,b4spTynzdVQ5CexKx99RsGcM9jTMkperZz9cnfhgV4g,soltracker,20.47,48.8,3844,no,,,skip,bonding curve only 48.8%
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,LENNY,Cx9JjVBbCxrYLwJsBC7att8GQhwo67BXMWGjbqjwpump,soltracker,12.1,46.36,4760,no,,,skip,bonding curve only 46.36%
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,Brötchen,9ZtbETDNjnST9Y2zs82FZYy49xUMPgqXRh46YjjRpump,jup_trend,2.952e+05,,13984,yes,,,skip,already graduated
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,2027,4ZHWRZ5WjoFC3fS9YsmUxcqWkrD8qd5hn5LyDMzwpump,soltracker,8.621,83.33,11588,no,1.158e-05,0,skip,"market cap $11,588 outside range"
+2027-01-01T10:25:52Z,2027-01-01T10:25:39Z,Bunny,5r6EheS7XrpsTdpkwiSx7H6xv7sx4Aw6S79rjCBEpump,soltracker,5.571,76.22,8440,no,8.439e-06,0,skip,"market cap $8,440 outside range"
