@@ -17969,3 +17969,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,ANTIBODY,1cjYomxTYkd2eZ6pQbG3snyH66iKEnMgQiwvz7ipump,soltracker,22.68,51.16,5297,no,,,skip,bonding curve only 51.16%
 2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,HOMO,CGiBeFQihVt66m3heQ6wRaFdSktnaUcpoDoHEDDL5Nne,soltracker,90.88,40.04,3222,no,,,skip,bonding curve only 40.04%
 2027-01-01T09:15:49Z,2027-01-01T09:15:36Z,齐夏,H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump,jup_trend,53.7,,33785,yes,,,skip,already graduated
+2027-01-01T09:25:34Z,2027-01-01T09:25:22Z,P27,aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump,jup_trend,3006,,10148418,yes,,,skip,already graduated
