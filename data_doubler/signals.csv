@@ -17809,3 +17809,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T00:00:39Z,2027-01-01T00:00:30Z,GILLY,4equaBipYLze7tRyYvSQ1V7PcYg28WnjksKV1Dmcpump,soltracker,9.739,87.4,7960,no,7.959e-06,0,skip,"market cap $7,960 outside range"
 2027-01-01T00:00:39Z,2027-01-01T00:00:30Z,goat1101,Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump,soltracker,13.29,82.14,10816,no,1.081e-05,0,skip,"market cap $10,816 outside range"
 2027-01-01T00:05:27Z,2027-01-01T00:05:21Z,neko,8Wa5FLfybAhcQjvQkzxKEu9QQ62w2beANtDkR9Mxpump,jup_trend,17.27,,38841,yes,,,skip,already graduated
+2027-01-01T00:10:28Z,2027-01-01T00:10:22Z,2027,G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T,jup_trend,10.31,,40148,yes,,,skip,already graduated
+2027-01-01T00:10:28Z,2027-01-01T00:10:22Z,ARIA,GhBPHgnNF99EThYxt4bxUfPX1hCPyAS72RCBgLjLpump,jup_trend,1.036e+06,,53497,yes,,,skip,already graduated
