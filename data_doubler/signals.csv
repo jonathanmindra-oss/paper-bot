@@ -18404,3 +18404,18 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T00:55:29Z,2027-01-02T00:55:21Z,PEACE,FFrhQzoiZMajC6nkvC4dzD8qVAeKHGowHD3TGfxApump,jup_trend,9.064,,31640,yes,,,skip,already graduated
 2027-01-02T01:05:30Z,2027-01-02T01:05:22Z,TRENCH,2t5SVjMHj8B8FVqWeCem5czYRDRceXD4gi44zHDfmdw5,jup_trend,2.014,,45160,yes,,,skip,already graduated
 2027-01-02T01:15:35Z,2027-01-02T01:15:22Z,MOAB,hjr4CujHULckmqXWVmmZXDKyJtBS565Bz17N6K49FA6,jup_trend,22.97,,31715,yes,,,skip,already graduated
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,PLASTIC,3wSq2mBiynSsFDShxguSWbfEJK5vuwRkNEfuLR7ypump,soltracker,25.69,74.87,10467,no,,,skip,coin is 26 min old
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,Corp,5zeUe153uwXYqh6oDSGLcdcWzQjwLQEYeDbi3nXypump,soltracker,30.42,60.48,5734,no,,,skip,bonding curve only 60.48%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,MW,DB4VguMKDeTXWCTVhyLvohAMKaC8TZT7Q4gysAHxPJMW,soltracker,10.19,56.03,4378,no,,,skip,bonding curve only 56.03%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,MEDIC,F5cFH2JkuSvETWw9bv9CQ5cjGgxDqiJL56U4uQZwpump,soltracker,13.2,53.68,4376,no,,,skip,bonding curve only 53.68%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,TAR,spKkSboogiKfA9Ci82JGjpv37mZVEHxwnufWWQJpump,soltracker,30.92,50.56,4029,no,,,skip,bonding curve only 50.56%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,vInu,7531zxurhngssbQWA5FPoxiYZgKMjRP8xAiUaT2fQTDQ,soltracker,49.94,46.76,3814,no,,,skip,bonding curve only 46.76%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,FLIP,J895EXnUZM5YLoDd95MjWpELPa6u35stn7CVPu88pump,soltracker,5.875,45.99,1680,no,,,skip,bonding curve only 45.99%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,TRUMPDULLAH,8DsWB8Ws6zzgxaWeLbpvZk5Ab14MhbuoyFG9Wmf6pump,soltracker,21.74,42.24,2794,no,,,skip,bonding curve only 42.24%
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,WWIII,9k6RpUXt4PqJofzQjj8wc8q1PPTvw4udfAyxAA7dpump,jup_trend,8.891,,35043,yes,,,skip,already graduated
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,FLOYDAI,4a6KKQSxkpErq8QoL9ywfUpjxptxUXt3TdTy5m8juATr,jup_trend,1.655e+05,,24255,yes,,,skip,already graduated
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,SosIran,GEF4Eisom3UShhaxK31sSi5HuCSjf25hp8FNHXTdmTau,soltracker,6.819,96.1,19271,no,1.927e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,PEEL,67H9v7XCKZ8ddbpcSb3d9213WMfJF2SCURm6MLLMpump,soltracker,7.803,86.15,13306,no,1.33e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,WI,5uQPkRF5vqQyYRRoGR9C4bEAAXQUYtZNt84J4VCJpump,soltracker,11.85,78.43,9462,no,9.462e-06,0,skip,"market cap $9,462 outside range"
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,Plott,DCarmZHMNRHrYiKM6QhJg23W2bYNbHLWn43W6iJopump,soltracker,19.39,74.37,12457,no,1.245e-05,0,skip,"market cap $12,457 outside range"
+2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,WI,4iceTLSRnvd4ib4BAJPsW2RvE3dHBSVDSMS7u7J4pump,soltracker,14.9,73.68,7046,no,7.046e-06,0,skip,"market cap $7,046 outside range"
