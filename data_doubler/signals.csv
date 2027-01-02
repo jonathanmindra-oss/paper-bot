@@ -18618,3 +18618,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T10:55:31Z,2027-01-02T10:55:22Z,WRLDS,HRwtb3Sa3zoDeqZrECadRrEyuZBijtJnx7uVUCnGpump,soltracker,3.571,81.3,4813,no,4.812e-06,0,skip,"market cap $4,813 outside range"
 2027-01-02T10:55:31Z,2027-01-02T10:55:22Z,Bool,4hMVrK4Spy2DMSkmj4XrhGP3dZKSgwVmUGUMDpxFpump,soltracker,8.738,73.7,6948,no,6.948e-06,0,skip,"market cap $6,948 outside range"
 2027-01-02T11:20:34Z,2027-01-02T11:20:23Z,Geeked,785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump,jup_trend,12.29,,21738,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,AINN,HdVJUnFwxZJcisPvwdTySuU56Hoqs4FXboSbsmJrzCnc,soltracker,37.87,95.13,18289,no,,,skip,coin is 38 min old
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,Burpee,AYGPqngZusg5N6tc1ZjkqWG7BtkByddVzXWrBSC9pump,soltracker,30.6,80.13,9971,no,,,skip,coin is 31 min old
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,LWM,FmarUNYHtTBXoMLWLuxMm8AnWLDN2tTB6tJ4HS2Dpump,soltracker,15.1,68.71,9636,no,,,skip,bonding curve only 68.71%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,YOLD,anEhkAWcmvKxGHwQJMcCyhRhrr19Gu6rnJXWdAden3Q,soltracker,27.27,65.46,7206,no,,,skip,bonding curve only 65.46%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,Dove,B3wsixkp9fQ41szrGuKf9ZWiFiwQxzry9Z4LTXnADuiU,soltracker,5.537,62.96,4050,no,,,skip,bonding curve only 62.96%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,Missile,7xrTXSRcr1E7nto417Vr6r9advNC3hbKyjHUKgG5pump,soltracker,6.753,62.8,1818,no,,,skip,bonding curve only 62.8%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,HEY MILO,6oQJexcr1At2TkL7gmpr6PPwkoMKfCg35dAY2Pd5pump,soltracker,26.17,60.77,5251,no,,,skip,bonding curve only 60.77%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,VJTheory,5AXnaaJoJsfirAzvrB4GgkeGASTTWt5giLW8NL3Hpump,soltracker,9.57,48.65,3412,no,,,skip,bonding curve only 48.65%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,TOWER,B3GZobwz5aNGHE3ENij2is8mefZ39ZCgcpVHEcuVpump,soltracker,48.03,48.16,4973,no,,,skip,bonding curve only 48.16%
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,Appol,C52S9Pv5a4dnTWDRwJLHNrs6sg6L9Pj72q7BqFLCpump,soltracker,15.32,95.24,18418,no,1.841e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T11:30:38Z,2027-01-02T11:30:29Z,MOAB,HkMr6V9Y8EiAQGBdWpxb87nKDqv9rGPokXDL7DHapump,soltracker,10.9,86.34,9120,no,9.119e-06,0,skip,"market cap $9,120 outside range"
