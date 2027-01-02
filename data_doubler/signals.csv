@@ -18650,3 +18650,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T12:35:28Z,2027-01-02T12:35:20Z,GG,EL964gHwEghe8VWwH1AaWDvqouTowMrwUnWh83ytRsvc,soltracker,4.939,49.05,3636,no,,,skip,bonding curve only 49.05%
 2027-01-02T12:35:28Z,2027-01-02T12:35:20Z,CINDERWAKE,EG2sKFQYn8yuZ2Lx7F162c3fGfUAWUopmYCztPqQpump,soltracker,3.155,86.03,13108,no,1.31e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T12:35:28Z,2027-01-02T12:35:20Z,BASK,BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc,soltracker,17.49,78.34,9085,no,9.084e-06,0,skip,"market cap $9,085 outside range"
+2027-01-02T12:55:45Z,2027-01-02T12:55:35Z,xGames,8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK,jup_trend,10.75,,32877,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
