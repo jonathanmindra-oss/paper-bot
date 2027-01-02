@@ -18702,3 +18702,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,Dex,En4iTtufosSs1gMjQgp8v4AedgJSWqor7CZ6hHPopump,soltracker,7.311,43.48,1853,no,,,skip,bonding curve only 43.48%
 2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,GROK5FUN,R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump,jup_trend,29.23,,39926,yes,,,skip,already graduated
 2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,OSKEL,59GnEdeXz9UgEVH7XyCVqy7NVDPQLvLZvsVSBps1pump,soltracker,15.64,72.99,4801,no,4.8e-06,0,skip,"market cap $4,801 outside range"
+2027-01-02T14:50:28Z,2027-01-02T14:50:22Z,HOODUP,BHG2g4EeWhY3eEVFxCCrKavboWJBmjgdoj76Gh6mRUSH,jup_trend,11.12,,79213,yes,,,skip,already graduated
