@@ -18489,3 +18489,17 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T04:30:37Z,2027-01-02T04:30:28Z,SINGULARITY,3gcQjkRsbJAx7UsWVP1MZZXBbdHcJNZBh5LptNnMpump,soltracker,39.05,43.65,6970,no,,,skip,bonding curve only 43.65%
 2027-01-02T04:30:37Z,2027-01-02T04:30:28Z,UNDIL,3nKd6QtSzXEq1dvyCy95fLdfdCEbzDzy6cWmzpwrpump,soltracker,27.85,43.41,3875,no,,,skip,bonding curve only 43.41%
 2027-01-02T04:30:37Z,2027-01-02T04:30:28Z,YOUCHAN,BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump,jup_trend,3.855,,30476,yes,,,skip,already graduated
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,SKATEWICK,HtezJHTt7fothepPZt4wpjscA2bqvD97Y9T21aBxpump,soltracker,23.04,99.11,22552,no,,,skip,coin is 23 min old
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,fomo,37stknGVEN7UyVfTET5wBfWWZ6wmgzX6CQLHmDonSD9P,soltracker,44.86,95.84,18960,no,,,skip,coin is 45 min old
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,PUMPWAR,mmcznDNUqT3FKo53iX59Pw1EDbB2gHkj5aztdXNpump,soltracker,24.04,94.98,18207,no,,,skip,coin is 24 min old
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,Peace,5N2MgRwDbxFMgmZMS86g55pDjzR6U6414CSTgcVtpump,soltracker,28.04,83.56,9833,no,,,skip,coin is 28 min old
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,WAR,CZCD2Ukpk8qEEmvdhaEZksGvCxGn2jA5NsUMPS6Upump,soltracker,41.31,62.04,10117,no,,,skip,bonding curve only 62.04%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,Anton,2xGcW9ZdB8WyoL37R7oT9Edb8RYf714yt3wjz3Jppump,soltracker,33.36,59.49,4860,no,,,skip,bonding curve only 59.49%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,PoHat,7cf3cqTJDwpqsFJt9MTuk8S8QYJApua1K7bbKtXFpump,soltracker,423.4,59.18,4052,no,,,skip,bonding curve only 59.18%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,Ziggy,3Hu3JjARhhsARTGvEZvaUhKNCN9ViGrqkL83TLJnpump,soltracker,18.58,53.44,4088,no,,,skip,bonding curve only 53.44%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,fomo,4QR6a8RerT25FJ9iaasSLs7tySs4JnfqevEPmadrzuET,soltracker,21.54,47.07,3796,no,,,skip,bonding curve only 47.07%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,FINKLE,1P8XUxeeeZf41hC2cWrFMHaM67nLdnPGoCn73XoRQ4N,soltracker,1072,42.12,3372,no,,,skip,bonding curve only 42.12%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,LOVENOTWAR,A9d8zu9NXGt4wgYT6MMGpoa3RFULeQKPGcxhx6CApump,soltracker,70.86,41.38,3328,no,,,skip,bonding curve only 41.38%
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,Normie,9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump,jup_trend,11.64,,34447,yes,,,skip,already graduated
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,AEVO,Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump,jup_trend+soltracker,8.286,88.86,11503,no,1.15e-05,0,skip,"market cap $11,503 outside range"
+2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,BOOKIE,Cdhp1sSpGbEkniLL5NHteXPxppSMj6VK8MS8rKZMbook,soltracker,17.04,78.62,9063,no,9.063e-06,0,skip,"market cap $9,063 outside range"
