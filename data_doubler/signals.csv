@@ -18839,3 +18839,6 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T18:40:31Z,2027-01-02T18:40:22Z,Memus,xLMSXJbYes6jyLDMZX7q6WtAPfgsvEyydQGZP4gpump,soltracker,5.406,89.22,15774,no,1.577e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T18:40:31Z,2027-01-02T18:40:22Z,WORLD,29YwB8KtrA9dnQtaZ6hhjrsdRV5LR7S1uWPMKxB3pump,soltracker,11.81,74.72,3572,no,3.571e-06,0,skip,"market cap $3,572 outside range"
 2027-01-02T18:50:28Z,2027-01-02T18:50:22Z,C2E,HMCrjkBPLK1u3iJC9LAbXcum6HC6zEAQM3CodU8Hpump,jup_trend,27.09,,32327,yes,,,skip,already graduated
+2027-01-02T19:00:35Z,2027-01-02T19:00:29Z,OILCAT,6KzS7itzv2KUw7vQ9uSm85rx8JhMmyMazifwjYUApump,jup_trend,8.284,,30973,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T19:00:35Z,2027-01-02T19:00:29Z,PLAYABLES,GDj8cGqUs78ofxxyDENQMEav9RTGpa4M6XSq4dpqpump,jup_trend,5.017,,36154,yes,,,skip,already graduated
+2027-01-02T19:00:35Z,2027-01-02T19:00:29Z,USOR,USoRyaQjch6E18nCdDvWoRgTo6osQs9MUd8JXEsspWR,jup_trend,5.167e+05,,386325,yes,,,skip,already graduated
