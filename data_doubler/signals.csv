@@ -18838,3 +18838,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T18:40:31Z,2027-01-02T18:40:22Z,US VS IRAN,CMiNADrCmPFgdAmxMugZeG4zPCCAQXFQSHpTM2Fwh6kf,soltracker,6.723,97.04,20165,no,2.016e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T18:40:31Z,2027-01-02T18:40:22Z,Memus,xLMSXJbYes6jyLDMZX7q6WtAPfgsvEyydQGZP4gpump,soltracker,5.406,89.22,15774,no,1.577e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T18:40:31Z,2027-01-02T18:40:22Z,WORLD,29YwB8KtrA9dnQtaZ6hhjrsdRV5LR7S1uWPMKxB3pump,soltracker,11.81,74.72,3572,no,3.571e-06,0,skip,"market cap $3,572 outside range"
+2027-01-02T18:50:28Z,2027-01-02T18:50:22Z,C2E,HMCrjkBPLK1u3iJC9LAbXcum6HC6zEAQM3CodU8Hpump,jup_trend,27.09,,32327,yes,,,skip,already graduated
