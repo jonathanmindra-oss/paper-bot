@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2027-01-02 12:45 UTC. Fake money only.
+Updated 2027-01-02 12:50 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,9 +27,9 @@ Updated 2027-01-02 12:45 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 24044 | -23% | -31% | 25% | +2% | -23% |
-| 6 hours | 23842 | -16% | -57% | 18% | -18% | -16% |
-| 24 hours | 22701 | +205% | -74% | 15% | -20% | +208% |
+| 1 hour | 24047 | -23% | -31% | 25% | +2% | -23% |
+| 6 hours | 23847 | -16% | -57% | 18% | -18% | -16% |
+| 24 hours | 22710 | +204% | -74% | 15% | -20% | +208% |
 
 Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to beat that. If the average is up but the median is down, a few big winners are carrying it and most alerts lose.
 
@@ -37,29 +37,29 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Trending | 9264 | -12% | -19% | 29% |
-| 1 hour | Not trending | 14741 | -29% | -43% | 23% |
-| 1 hour | Graduated | 18737 | -11% | -18% | 30% |
+| 1 hour | Trending | 9265 | -12% | -19% | 29% |
+| 1 hour | Not trending | 14743 | -29% | -43% | 23% |
+| 1 hour | Graduated | 18740 | -11% | -18% | 30% |
 | 1 hour | Still bonding | 5303 | -63% | -100% | 9% |
 | 6 hours | Trending | 9207 | -28% | -44% | 21% |
-| 6 hours | Not trending | 14598 | -8% | -66% | 16% |
-| 6 hours | Graduated | 18585 | -1% | -42% | 21% |
-| 6 hours | Still bonding | 5253 | -70% | -100% | 7% |
-| 24 hours | Trending | 8829 | +183% | -66% | 17% |
-| 24 hours | Not trending | 13846 | +219% | -79% | 13% |
-| 24 hours | Graduated | 17626 | +107% | -63% | 17% |
-| 24 hours | Still bonding | 5071 | +543% | -100% | 6% |
+| 6 hours | Not trending | 14602 | -8% | -66% | 16% |
+| 6 hours | Graduated | 18587 | -1% | -42% | 21% |
+| 6 hours | Still bonding | 5256 | -70% | -100% | 7% |
+| 24 hours | Trending | 8832 | +183% | -66% | 17% |
+| 24 hours | Not trending | 13852 | +218% | -79% | 13% |
+| 24 hours | Graduated | 17631 | +107% | -63% | 17% |
+| 24 hours | Still bonding | 5075 | +542% | -100% | 6% |
 
 **Copycat tags** (same price-change math, also leaving out 'skip: under 1 FOMO traders'). Left out: 0 alerts with no copycat tag. A coin is a copycat if another alert in the 24 hours before it used the same ticker with a different mint; the earlier original stays no, because that later same-ticker alert had not happened yet.
 
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
-| 1 hour | Copycat | 7238 | -13% | -21% | 29% |
-| 1 hour | Not copycat | 16806 | -27% | -37% | 24% |
+| 1 hour | Copycat | 7239 | -13% | -21% | 29% |
+| 1 hour | Not copycat | 16808 | -27% | -37% | 24% |
 | 6 hours | Copycat | 7175 | -29% | -47% | 20% |
-| 6 hours | Not copycat | 16667 | -10% | -63% | 17% |
-| 24 hours | Copycat | 6874 | -36% | -71% | 12% |
-| 24 hours | Not copycat | 15827 | +309% | -76% | 16% |
+| 6 hours | Not copycat | 16672 | -10% | -63% | 17% |
+| 24 hours | Copycat | 6877 | -36% | -71% | 12% |
+| 24 hours | Not copycat | 15833 | +309% | -76% | 16% |
 
 **Skipped alerts by reason** (same price-change math; reasons with changing numbers are grouped).
 
@@ -69,7 +69,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | skip: only … top traders still holding | 8317 | -38% | -57% | -49% | -77% | -52% | -85% |
 | skip: top traders already selling | 7429 | -18% | -42% | -40% | -70% | +433% | -83% |
 | skip: coin is … min old | 4449 | -4% | -9% | -14% | -24% | +415% | -48% |
-| skip: market cap $… outside range | 2054 | -7% | -3% | +225% | -11% | +236% | -25% |
+| skip: market cap $… outside range | 2054 | -7% | -3% | +224% | -11% | +236% | -25% |
 | skip: liquidity only $… | 1518 | -53% | -100% | -60% | -100% | +9% | -100% |
 | skip: top traders only bought $… | 882 | -23% | -9% | -25% | -21% | -32% | -46% |
 | skip: no DEX Screener price yet | 811 | - | - | - | - | - | - |
