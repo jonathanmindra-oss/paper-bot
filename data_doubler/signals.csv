@@ -18503,3 +18503,8 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,Normie,9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump,jup_trend,11.64,,34447,yes,,,skip,already graduated
 2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,AEVO,Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump,jup_trend+soltracker,8.286,88.86,11503,no,1.15e-05,0,skip,"market cap $11,503 outside range"
 2027-01-02T05:00:39Z,2027-01-02T05:00:30Z,BOOKIE,Cdhp1sSpGbEkniLL5NHteXPxppSMj6VK8MS8rKZMbook,soltracker,17.04,78.62,9063,no,9.063e-06,0,skip,"market cap $9,063 outside range"
+2027-01-02T05:35:30Z,2027-01-02T05:35:22Z,胖虎,7S6DBGaG5tjRTehaPN4124BDQuaVDnqrko7WsJj1pump,jup_trend+soltracker,29.38,85.7,14564,no,,,skip,coin is 29 min old
+2027-01-02T05:35:30Z,2027-01-02T05:35:22Z,mom,GCdZQCpP8Nf77P9TYrSmTV6GpehUE6eXcqoYP3orpump,soltracker,34.56,80.64,9746,no,,,skip,coin is 35 min old
+2027-01-02T05:35:30Z,2027-01-02T05:35:22Z,Grok5,2tFvQKFZBPBnEetEocvKSYUf2pfwiPrnJybVYi2uR9h7,soltracker,2.935,69.25,11507,no,,,skip,bonding curve only 69.25%
+2027-01-02T05:35:30Z,2027-01-02T05:35:22Z,CREATE,GY5nY5ZUPQNWycW8V5EQ3hGVhYEemEpjeCoxugfrpump,soltracker,9.085,68.98,6508,no,,,skip,bonding curve only 68.98%
+2027-01-02T05:35:30Z,2027-01-02T05:35:22Z,WarRoom,3WB7xmAtg1gL3ji2NDRMmfP8ofjAvjejhajdpDbEpump,soltracker,6.318,65.93,7309,no,,,skip,bonding curve only 65.93%
