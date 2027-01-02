@@ -18434,3 +18434,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,CLUSTER,8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump,soltracker,8.01,73.36,4302,no,4.301e-06,0,skip,"market cap $4,302 outside range"
 2027-01-02T01:55:31Z,2027-01-02T01:55:20Z,LiveWar,4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump,jup_trend,6346,,35340,yes,,,skip,already graduated
 2027-01-02T02:15:30Z,2027-01-02T02:15:23Z,FENT,HjBnngtcQbuTGRqFr1Yeaqs3WvYNJppKxuiHowF8pump,jup_trend,9.385,,34040,yes,,,skip,already graduated
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,fomo,Axnfxee1XemChFZZJi7ptPePphFCfjTvPdEy2pTWDtRy,soltracker,172.8,96.28,19606,no,,,skip,coin is 173 min old
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,Night,69HJXrWTysA7YHWR8C4R4syuFpUBQK3R7Fn8nTSLpump,soltracker,21.65,88.49,16701,no,,,skip,coin is 22 min old
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,IRONFENT,7pYVKfALLuJhovM3HU9xhApy15FpfrWM1dVnL15epump,jup_trend+soltracker,25.05,86.43,17362,no,,,skip,coin is 25 min old
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,RAVE34,3Jk7E66zuohTNNnjY86gK9ujd5v9uQ6qVQyy5FMEpump,soltracker,19.71,68.25,3484,no,,,skip,bonding curve only 68.25%
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,WWIII,H3sTA7NMkbyxjfuxGzaC7m6ybNmLyB2aPJhLU3y9pump,soltracker,23.18,63.4,10482,no,,,skip,bonding curve only 63.4%
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,2027Inu,4cdVTzkjQBcbPkxzqEvAs77CQTDqb2wStY33DYFJpump,soltracker,29.38,59.06,4687,no,,,skip,bonding curve only 59.06%
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,$MOAB,B2ZxrspqjWhgj8GFciX5DdFkKu1TKJvfj6gQpJBypump,soltracker,12.6,45.75,3811,no,,,skip,bonding curve only 45.75%
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,羊羔,9qG3XHvJNGhJd82bxCVthagNo2QTb5wJevwEdaCtpump,soltracker,47.7,45.35,3413,no,,,skip,bonding curve only 45.35%
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,Bulwark,CY9Zmgj5YRDNL4HAswhQuGiz9ETXEizSLfqsaDqMpump,soltracker,9.261,89.19,2169,no,2.168e-06,0,skip,"market cap $2,169 outside range"
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,Peace,4f7QjXqgT8jpLAH4fR4VWSRAr7itdDoQGZyXqf3Fpump,soltracker,15.93,85.63,12126,no,1.212e-05,0,skip,"market cap $12,126 outside range"
+2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,gUrl,4w5LZHR6Ckxr5PgApiD4Z5aG5KZi5F1dni9FZZ4Hpump,soltracker,19.38,77.17,2898,no,,,skip,no DEX Screener price yet
