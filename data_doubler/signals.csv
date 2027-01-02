@@ -18811,3 +18811,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T18:05:30Z,2027-01-02T18:05:22Z,MYLOVE,7uGH758hUJswmoYHXVQzCihuFVK5xkcPdbLqXMYKpump,soltracker,11.93,46.27,3346,no,,,skip,bonding curve only 46.27%
 2027-01-02T18:05:30Z,2027-01-02T18:05:22Z,fentdrop,Gj74pwiVA5XRuh8CLG2jTrJjBGh5XS1pZht3gSJVpump,soltracker,11.8,40.18,4184,no,,,skip,bonding curve only 40.18%
 2027-01-02T18:05:30Z,2027-01-02T18:05:22Z,TWO,AZQHM66VuJzSjG8ChLkfDgSkB3ovC8PqLHhcNhLQpump,soltracker,4.412,87.21,15995,no,1.599e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T18:35:27Z,2027-01-02T18:35:21Z,GL,GQQ43epgp9fE8ef11yGFJaVX1k4ENN8z38dxp4HJBAGS,jup_trend,854.8,,42317,yes,,,skip,already graduated
