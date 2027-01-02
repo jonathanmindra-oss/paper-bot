@@ -18449,3 +18449,14 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T02:30:37Z,2027-01-02T02:30:26Z,AFK,D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump,jup_trend,8.976,,26879,yes,,,skip,already graduated
 2027-01-02T02:40:31Z,2027-01-02T02:40:23Z,blub,C5ymDNkVnAqc6MPqGyFPRWMEKmh3kenzAnaZTorgpump,jup_trend,19.77,,65879,yes,,,skip,already graduated
 2027-01-02T02:40:31Z,2027-01-02T02:40:23Z,SOLdiers,B4ptaVsUe6YbtBwAS38WFeweSrVNfQLCcj9JRrtjU8vn,jup_trend,2.456e+05,,16057,yes,,,skip,already graduated
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,SYMBIOSIS,4ja11CMUVKV6FmnXznZvfnjGe2N9yLsJbh4m3oqZpump,soltracker,26.91,83.1,18142,no,,,skip,coin is 27 min old
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,blub,GXGKMPVgs5atazeEKCKgyZkBxcAnVXDiZdocGEHHpump,soltracker,34.93,77.44,11636,no,,,skip,coin is 35 min old
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,FINE,HJ8dvHu95FX2wQhk7y7L4uVvV3LZKcLHzan6nvDPpump,soltracker,23.38,64.05,6928,no,,,skip,bonding curve only 64.05%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,FINE,7ZhrHYZekxv6jb5MgQfZUrHYnc6tEnZp6gTybY1pump,soltracker,28.36,61.65,5128,no,,,skip,bonding curve only 61.65%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,Vernam,F29e5Jevc7ijAxaJY2Yvufm5cVE6cro7Njs6uA6ipump,soltracker,21.98,60.65,1802,no,,,skip,bonding curve only 60.65%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,AGIN,7bAvAemU59GNteoHFwhF8iTzQazKLLrhzWLJFbt2AGiN,soltracker,18.23,58.94,3847,no,,,skip,bonding curve only 58.94%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,WarBros,6TqSWh4srtpSms8e2E1jWokxeBGnvA3NjTjX2RcFpump,soltracker,34.25,54.55,2127,no,,,skip,bonding curve only 54.55%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,ROY,SrTZbUiPbuTxSGDhUXpuLv3k8AsA5rivdyUpmwrpump,soltracker,175.5,47.15,3019,no,,,skip,bonding curve only 47.15%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,NYE27,GRzY76EarWcdpCzZbkCtf2CXZZbePxiMwXYnVP5jpump,soltracker,555.1,41.31,3367,no,,,skip,bonding curve only 41.31%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,PERPLE,APUyduqhtjRdNd2eGQfCdx6TGoRXKSWP9PKEEf8Dpump,soltracker,15.6,40.41,3123,no,,,skip,bonding curve only 40.41%
+2027-01-02T02:55:32Z,2027-01-02T02:55:18Z,niggly,9VmYdNJMa9grgPH2xUUdGXKpJt43CD8wWmYuY6Hapump,soltracker,15.2,77.05,8499,no,8.499e-06,0,skip,"market cap $8,499 outside range"
