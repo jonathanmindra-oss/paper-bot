@@ -18420,3 +18420,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,Plott,DCarmZHMNRHrYiKM6QhJg23W2bYNbHLWn43W6iJopump,soltracker,19.39,74.37,12457,no,1.245e-05,0,skip,"market cap $12,457 outside range"
 2027-01-02T01:20:30Z,2027-01-02T01:20:21Z,WI,4iceTLSRnvd4ib4BAJPsW2RvE3dHBSVDSMS7u7J4pump,soltracker,14.9,73.68,7046,no,7.046e-06,0,skip,"market cap $7,046 outside range"
 2027-01-02T01:40:31Z,2027-01-02T01:40:22Z,CLUSTER,EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump,jup_trend,17.23,,41472,yes,,,skip,already graduated
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,fomo,AgHXpkRQVYv4RzPWtNSjR5Jk3yKxtbpFAgsdsTstwA5R,soltracker,321.1,97.25,20496,no,,,skip,coin is 321 min old
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,COD,DgKft4MgmQg3x3m4YqFn1cPmhxcR5jb19U23cJPepump,soltracker,22.34,70.77,6072,no,,,skip,bonding curve only 70.77%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,AIDS,E9vmQecXYfwCXq2ckSEWNC9UFi43QTDwTeYMVzRFpump,soltracker,11.3,64.61,5569,no,,,skip,bonding curve only 64.61%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,IRAN,AZB2jsH3Vyb2kYZ41P6cpEZrqcBpLWdKqMLw1ih1pump,soltracker,22.89,58.84,183.552,no,,,skip,bonding curve only 58.84%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,alea,J2ZhhiP4vpduGd4vDVj8LaYVFkTKQMyakY9pxNYZoaea,soltracker,26.17,54.51,4579,no,,,skip,bonding curve only 54.51%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,Barrel,29UgLddoRrtSW12JxuCsF5afAXWmHDg9NbZjYD6Bpump,soltracker,11.7,48.04,3956,no,,,skip,bonding curve only 48.04%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,Samsung,13RmwijwHbjREk2HxEwJCXAfVN2yua9snFaTGPxVpump,soltracker,7.122,47.07,1652,no,,,skip,bonding curve only 47.07%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,BLASTAR,3McESYhL3ABfcbaEKUJAZXS1mFnqZpKmK7mJrmzHpump,soltracker,509.3,40.04,2654,no,,,skip,bonding curve only 40.04%
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,KSW,HSWFZAvhYETRJY1BaomMK3wAQb1bi8UovBsekdhvpump,soltracker,8.493,77.06,5854,no,5.853e-06,0,skip,"market cap $5,854 outside range"
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,ACE,3vikPwfyzH9D9X3ifwdt9Q8iArdJPPxSLbaFoUzbpump,soltracker,7.976,76.9,7684,no,7.684e-06,0,skip,"market cap $7,684 outside range"
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,RatNES,JyqZRjSCXe9ygoS4v57wiMcqHWFmEnoZ5XRnZTVpump,soltracker,7.043,74.3,8112,no,8.112e-06,0,skip,"market cap $8,112 outside range"
+2027-01-02T01:50:33Z,2027-01-02T01:50:22Z,CLUSTER,8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump,soltracker,8.01,73.36,4302,no,4.301e-06,0,skip,"market cap $4,302 outside range"
