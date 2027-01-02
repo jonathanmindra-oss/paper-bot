@@ -18375,3 +18375,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T00:00:40Z,2027-01-02T00:00:31Z,FFD,Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump,jup_trend,33.42,,34320,yes,,,skip,already graduated
 2027-01-02T00:00:40Z,2027-01-02T00:00:31Z,mes,3vFsu9K5CUFg3mkLj6ed4U73juoDospGca9aDm5CKmes,jup_trend,9.755,,20080,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-02T00:05:33Z,2027-01-02T00:05:20Z,ASS,6mFBTnr6GuzWpvwFNNLLfVtmnE62UNFbQUkWJfDYpump,jup_trend,12.11,,16552,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,TRUMPEDO,V5Bcfnn9o1hZkK4Kv8zyhSTqmPNmv8LTYFW2Bn4pump,soltracker,4.226,96.56,4694,yes,,,skip,already graduated
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,PEACEHOUSE,FNUFZ7V85UwK2RHjtk1eKeG49XwAQKXGDH8DhXT2pump,jup_trend+soltracker,21.12,89.81,14237,no,,,skip,coin is 21 min old
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,Plasma,zbbLDvGUADkEXfdVgfFaiYTRACof5Q4akJVWXEJpump,soltracker,5.742,67.8,1656,no,,,skip,bonding curve only 67.8%
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,WIF,6JbiY1y8KZYU5V6myYwroQ26rYEigTgt84kTefeD2xaD,soltracker,44.89,48.83,3770,no,,,skip,bonding curve only 48.83%
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,Eveholm,M6mSpudQnTxWbzwrjiQDKtSoTVMLrFD74AaSbegpump,soltracker,654.9,44.5,3633,no,,,skip,bonding curve only 44.5%
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,Olga,5T9xyR6KF22wZi4gAfXaYmdhxjhAtwQeo7oMCW1Xpump,soltracker,404.6,40.6,3392,no,,,skip,bonding curve only 40.6%
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,TRUMPEDO,DNbghx79BRP7poh5qY21Si1CT5cs2TTKtHQaX7b9pump,jup_trend+soltracker,6.37,86.43,18034,no,1.803e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,TRUMPIGGER,a4zs8JhiYDkTcc2RPoegUzE6brdG5BPCHRTeKeWpump,soltracker,5.053,82.62,10095,no,1.009e-05,0,skip,"market cap $10,095 outside range"
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,2027,2yxfHSgTVQQgEHG47ppNFMxWSKzktppzUqyDn7Brpump,soltracker,12.95,78.56,10629,no,1.062e-05,0,skip,"market cap $10,629 outside range"
+2027-01-02T00:15:35Z,2027-01-02T00:15:26Z,KILROY,4diuJyJEP5oat523pNLjrtyc5KGqw2YPuTp7foxkpump,soltracker,5.053,74.94,11052,no,1.105e-05,0,skip,"market cap $11,052 outside range"
