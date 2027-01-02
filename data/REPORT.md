@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2027-01-02 09:40 UTC. Fake money only.
+Updated 2027-01-02 09:45 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -27,7 +27,7 @@ Updated 2027-01-02 09:40 UTC. Fake money only.
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
-| 1 hour | 9413 | -16% | -16% | 30% | -30% | -16% |
+| 1 hour | 9415 | -16% | -16% | 30% | -30% | -16% |
 | 6 hours | 9315 | +23% | -38% | 22% | -56% | +23% |
 | 24 hours | 8901 | +27% | -60% | 19% | -70% | +28% |
 
@@ -38,9 +38,9 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Trending | 4112 | -10% | -13% | 31% |
-| 1 hour | Not trending | 5296 | -21% | -20% | 29% |
+| 1 hour | Not trending | 5298 | -21% | -20% | 29% |
 | 1 hour | Graduated | 8047 | -9% | -12% | 32% |
-| 1 hour | Still bonding | 1362 | -57% | -100% | 14% |
+| 1 hour | Still bonding | 1364 | -57% | -100% | 14% |
 | 6 hours | Trending | 4086 | -25% | -32% | 23% |
 | 6 hours | Not trending | 5224 | +60% | -43% | 21% |
 | 6 hours | Graduated | 7969 | +38% | -31% | 24% |
@@ -55,7 +55,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 | After | Group | Alerts | Average | Median | Went up |
 |---|---|---|---|---|---|
 | 1 hour | Copycat | 1744 | -3% | -10% | 34% |
-| 1 hour | Not copycat | 7669 | -20% | -18% | 29% |
+| 1 hour | Not copycat | 7671 | -20% | -18% | 29% |
 | 6 hours | Copycat | 1721 | -21% | -30% | 22% |
 | 6 hours | Not copycat | 7594 | +33% | -40% | 22% |
 | 24 hours | Copycat | 1675 | -37% | -60% | 12% |
@@ -83,7 +83,7 @@ Fees + slippage on a $10 paper trade cost about 3% round trip, so alerts need to
 
 - Started 2026-11-29 with $50.00
 - Trend rules: $50.00 (+0.0%)
-- Buy and hold: $41.87 (-16.3%)
+- Buy and hold: $41.88 (-16.2%)
 - Holding: cash only
 
 Last year's replay of the trend rules: see BACKTEST.md
