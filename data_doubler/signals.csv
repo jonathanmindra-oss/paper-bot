@@ -18883,3 +18883,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T19:40:34Z,2027-01-02T19:40:23Z,IRONFENT,3DCiMmj9qGqwiQhn3xu2reyuSD4KNU7expcTzRhGpump,soltracker,1064,42.38,4173,no,,,skip,bonding curve only 42.38%
 2027-01-02T19:50:32Z,2027-01-02T19:50:24Z,@BUILD,2PiUiKwe3VZJjwwyAkn9JEvDNqPq7LBzk6WUWnkopump,jup_trend,5.583,,64368,yes,,,skip,already graduated
 2027-01-02T19:55:34Z,2027-01-02T19:55:21Z,Neurok,ETa6EucWChJLbBDecjba9bwizXk4BzEPJ7ZYc3Tbpump,jup_trend,3.584,,14002,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,Playfold,3s47PQKCvRrYrEgz2aNVwgQR6t2xivYGfkDeGAtRSTAb,soltracker,442.4,67.37,6590,no,,,skip,bonding curve only 67.37%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,Gamely,HroSU3HujzLrQdUAzVFS1ajDQvYZqC7ToP5nfxGrpump,soltracker,21.72,67.19,6129,no,,,skip,bonding curve only 67.19%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,Versus,5BDXzBwbCf7vFwFXzJoRkGEgWta9KFN1EL8a1uozpump,soltracker,12.17,62.49,6591,no,,,skip,bonding curve only 62.49%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,CRFP,FtZc2CJ4XhyUvQaxfcYGvNGNZ1yHHZtYG69PuXyqaAg3,soltracker,19.5,58.98,6738,no,,,skip,bonding curve only 58.98%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,KITTLE,6T5iK63WKVAATm7HhaxAFmRRdY3eXvpJ3TPwtHXupump,soltracker,7.479,53.88,5962,no,,,skip,bonding curve only 53.88%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,ZLON,6Tdzmcs34qwXkmmBZHWaKvtoNwHtmHPCd4DyYhkApump,soltracker,18.93,48.22,3935,no,,,skip,bonding curve only 48.22%
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,Grokade,z2Lx7eBuhWqcCFzaSzk6U7yF8T4UgAeVMZA1cVtpump,jup_trend,6.812,,33539,yes,,,skip,already graduated
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,zerocoin,3Lysnvb3S3stiWvD3ZZkLDdQSdn8qVWK7LaJvJxqSTNK,jup_trend,178,,139198,yes,,,skip,already graduated
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,FACTORY,HrmemNujH7Kt1JWxZyje6dEDnZB4sj429Xw5Bk8Rpump,soltracker,8.986,82.61,10338,no,1.033e-05,0,skip,"market cap $10,338 outside range"
+2027-01-02T20:10:34Z,2027-01-02T20:10:23Z,KrakenTide,JAuMrkzqJV22Mg4HbYTGkqMxJUa95o4HT81B3pdZ93Z7,soltracker,14,76.37,8893,no,8.892e-06,0,skip,"market cap $8,893 outside range"
