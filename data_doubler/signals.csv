@@ -18374,3 +18374,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-01T23:50:54Z,2027-01-01T23:50:42Z,OILRIG,YteuJZz7Rk7yL8ZZ5ixvPihoipq36jiSJPUjdtemZuD,jup_trend,1.518e+05,,11668,yes,,,skip,already graduated
 2027-01-02T00:00:40Z,2027-01-02T00:00:31Z,FFD,Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump,jup_trend,33.42,,34320,yes,,,skip,already graduated
 2027-01-02T00:00:40Z,2027-01-02T00:00:31Z,mes,3vFsu9K5CUFg3mkLj6ed4U73juoDospGca9aDm5CKmes,jup_trend,9.755,,20080,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T00:05:33Z,2027-01-02T00:05:20Z,ASS,6mFBTnr6GuzWpvwFNNLLfVtmnE62UNFbQUkWJfDYpump,jup_trend,12.11,,16552,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
