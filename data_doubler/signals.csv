@@ -18663,3 +18663,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T13:20:29Z,2027-01-02T13:20:23Z,Grokime,CPgzZ479jJHmrmpxW1NxWmPE5iDRMa3SBhq85vN8pump,jup_trend,8.153,,21087,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-02T13:30:35Z,2027-01-02T13:30:29Z,XGames,2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump,jup_trend,8.789,,43357,yes,,,skip,already graduated
 2027-01-02T13:35:26Z,2027-01-02T13:35:20Z,Darwin,DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump,jup_trend,18.11,,29631,yes,,,skip,already graduated
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,Greg,H4FGXm5sC6Ug53oWW2AJosnLa996tfmpiHh7mdVXtUmr,soltracker,23.09,93.15,16561,no,,,skip,coin is 23 min old
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,BASK,BpeeqiMAUdmJ3r47dpsSeQMJ3BmYFEXwTYgRGDUwvK4Z,soltracker,7.933,58.22,1751,no,,,skip,bonding curve only 58.22%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,PELICAN,CShUB9rutvbtwZL1PiDa1xDzu1PWKM7MjJJJT88ipump,soltracker,35.16,55.8,5107,no,,,skip,bonding curve only 55.8%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,WW3,94BN9rwsCDEx3sQQvwnUeSk7yRN1dBquCdP79rgHPKoQ,soltracker,38.07,54.95,4547,no,,,skip,bonding curve only 54.95%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,GrokPlay,FfQUGDcKCoxuv1eX63wzQCFGBhMzgqQz1PH4JEuhpump,soltracker,49.57,51.45,4187,no,,,skip,bonding curve only 51.45%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,MCF,99LQZLf35tDqGsmtSWwrYTKx1d3cXxxL7vnav9HMpump,soltracker,25.32,48.29,6333,no,,,skip,bonding curve only 48.29%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,XARCADE,EeqKu9dnUL4Y9He3tcBxGR6Mb4VxhjBCeyeeKESzYgQQ,soltracker,52.77,42.64,6901,no,,,skip,bonding curve only 42.64%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,Ting,GYBqes2521eFKs3EctnfiuQEr75dyhTxLcKzpBMfpump,soltracker,896.2,42.5,4413,no,,,skip,bonding curve only 42.5%
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,LGTFLF,5TuwZ8DpA4HKHBMRPXs3JigRJNYevmF5SAGdrPnPURSK,soltracker,6.438,91.46,14368,no,1.436e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T13:40:32Z,2027-01-02T13:40:23Z,99%,DjFyrQobqqXs65ULNbQWLP5mZDFH8CfqVBL2CoxPpump,soltracker,16.54,84.55,11422,no,1.142e-05,0,skip,"market cap $11,422 outside range"
