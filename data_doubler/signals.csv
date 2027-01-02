@@ -18524,3 +18524,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T06:05:31Z,2027-01-02T06:05:22Z,fuggit,7mYSQkid3bWMYFrDwJXA3A4o9sQRq8zaBtVhdAwApump,soltracker,12.87,75.42,8018,no,8.018e-06,0,skip,"market cap $8,018 outside range"
 2027-01-02T06:10:32Z,2027-01-02T06:10:21Z,CHIKI,CPYrgdAYWFQD74ZtsR8mEBWW7qnrXnegcn7gDMobpump,jup_trend,2.886e+05,,11362,yes,,,skip,already graduated
 2027-01-02T06:15:32Z,2027-01-02T06:15:21Z,CAC,9DzEw1R8M7kBrjGBEUV5oyVdzXozRBa3VYHvv4Expump,jup_trend,8.644e+04,,275624,yes,,,skip,already graduated
+2027-01-02T06:30:31Z,2027-01-02T06:30:25Z,GAJAE,8i6MEfc8eFNcvns7WgW3JRxFWaXumzXFeDWff4ewVdY2,jup_trend,4.834e+05,,16274,yes,,,skip,already graduated
