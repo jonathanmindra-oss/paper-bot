@@ -18651,3 +18651,12 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T12:35:28Z,2027-01-02T12:35:20Z,CINDERWAKE,EG2sKFQYn8yuZ2Lx7F162c3fGfUAWUopmYCztPqQpump,soltracker,3.155,86.03,13108,no,1.31e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T12:35:28Z,2027-01-02T12:35:20Z,BASK,BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc,soltracker,17.49,78.34,9085,no,9.084e-06,0,skip,"market cap $9,085 outside range"
 2027-01-02T12:55:45Z,2027-01-02T12:55:35Z,xGames,8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK,jup_trend,10.75,,32877,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,MSEN,8aFu3w8WYSH2kyUXv7spJzmwE2Q1Te8vgYW6Sjq4pump,soltracker,209.3,91.76,15574,no,,,skip,coin is 209 min old
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,AGENTEXE,8aVqsvd5aV7WAtpZLZ5mcLJpa97PfvWFHmA1JWSpEXMZ,soltracker,23.7,89.8,13266,no,,,skip,coin is 24 min old
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,HOLYCAT,GYNwqoZ2R6RM35pnqmyRFrEbZgPmfcrfWPBUXoKfpump,soltracker,9.81,62.04,5797,no,,,skip,bonding curve only 62.04%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,Developoor,HBiT6BBP1Ew63jiezXe2R24vZgSef2kq2aeASTJApump,soltracker,7.244,61.21,11112,no,,,skip,bonding curve only 61.21%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,HASH,Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump,soltracker,8.36,60.45,2524,no,,,skip,bonding curve only 60.45%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,PEACEPAD,9R6cFQeWeuW5TGMgwosXE1hgfXgUsCRGDdVp8gwSpump,soltracker,15.61,54.04,4551,no,,,skip,bonding curve only 54.04%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,ZOD,713xsYSNeJMfZKrntE2WHEkD5ZJqyWvQy4M6uEPwG6Mg,soltracker,375.9,46.12,3566,no,,,skip,bonding curve only 46.12%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,rageprompt,29XrM7BBk53UbHSxceMDs4GZHjja56RWp2t1UKkfpump,soltracker,23.16,42.59,16.9324,no,,,skip,bonding curve only 42.59%
+2027-01-02T13:05:31Z,2027-01-02T13:05:22Z,GROKME,DZPQXuxBDDcVUsNbtKaEZ7T5HZY2LS4wVEf13hr1pump,soltracker,3.473,74.4,13361,no,1.336e-05,0,skip,bet $0.08 is under the $2 minimum buy
