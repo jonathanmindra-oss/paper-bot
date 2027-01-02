@@ -18603,3 +18603,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,LAUNCH,2egnHmjaXJjqLUPuk9DDMuL3KZEVG2amQ5v5Ze946H1m,soltracker,7.774,52.54,4170,no,,,skip,bonding curve only 52.54%
 2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,matrix,DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump,soltracker,4.404,90.83,13207,no,1.32e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,IPO,13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump,soltracker,10.79,87.63,13210,no,1.321e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T10:45:29Z,2027-01-02T10:45:23Z,XPD,26HijyQRPisA96er6xWLh32TSMAHLvivTnmcmu7bpump,jup_trend,4.326e+05,,13967,yes,,,skip,already graduated

@@ -21993,3 +21993,4 @@ Club",7TM7VvzH3k4FkpjPbCVvXGViap6AftSKyiy9gtFipump,18.31,14829,5341,160,25.19,0,
 2027-01-02T10:25:21Z,soltracker,IPO,IPO Pad,13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump,10.64,10482,4923,127,22.3,0,4.17,0.3863,6,off,off,0,188,103,8743,399,276,23966,yes,no,yes,no,no,87.63,,,,1.0482094e-05,pass,ok
 2027-01-02T10:25:21Z,soltracker,cigcat,cigcat,GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk,22.65,7725,3899,162,22,0,0,1.937,8,off,off,0,249,174,9228,1357,1106,57534,yes,no,yes,no,no,76.31,,,,7.7245494e-06,pass,ok
 2027-01-02T10:25:21Z,soltracker,LAUNCH,Launch,2egnHmjaXJjqLUPuk9DDMuL3KZEVG2amQ5v5Ze946H1m,7.62,4170,2803,65,19.5,0,0,0,6,off,off,0,161,95,7973,167,100,9076,yes,no,yes,no,no,52.54,,,,4.170248e-06,pass,ok
+2027-01-02T10:45:23Z,jup_trend,XPD,PetroDollar,26HijyQRPisA96er6xWLh32TSMAHLvivTnmcmu7bpump,432638,13967,5229,2830,30.31,,,,,off,off,0,14,3,423.02,46,17,1931,yes,no,yes,yes,yes,,,,,1.4023508e-05,fail,"top10 30% (unknown: dev, snipers, bundlers, risk)"
