@@ -18690,3 +18690,15 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T14:10:35Z,2027-01-02T14:10:26Z,Lumencraft,HHaMjpEvjVuoEk685CzBu9QAKL1gDtn9VaBv3jJ89DGu,soltracker,6.58,75.22,7063,no,7.062e-06,0,skip,"market cap $7,063 outside range"
 2027-01-02T14:15:29Z,2027-01-02T14:15:23Z,BI,6AJASJJi16YncPgRofq5Evixk7Ws2ardShBnPArtpump,jup_trend,6.59e+04,,3006,yes,,,skip,already graduated
 2027-01-02T14:40:28Z,2027-01-02T14:40:22Z,CLANKR,49GySFEHuS5UhmDnffpt2jjwsQdZs8DHAfosC3r8pump,jup_trend,28.75,,19650,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,RYKER,9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump,soltracker,31.18,89.72,14343,no,,,skip,coin is 31 min old
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,League,4hwyuSKowbswJTtkmHfrYke52DCAz1juuPrbKaWMpump,soltracker,19.18,70.24,6811,no,,,skip,bonding curve only 70.24%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,BOB2.0,ALH787y12bV7p72QTnPEaoLa4XsJQ1mm8Y84uDXCpump,soltracker,7.328,66.72,6234,no,,,skip,bonding curve only 66.72%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,LOG,DxrMCuExxtTKqyipjfyF7J3Exc6oYTRRjdTECkrSpump,soltracker,15.76,66.4,6129,no,,,skip,bonding curve only 66.4%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,GrokPad,GfK8A8Rs8DKvKShdtvNKRfP2DZmr3cgTtSPX9NDBtrys,soltracker,18.34,58.33,6319,no,,,skip,bonding curve only 58.33%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,Kuromi,8cXH1Gfgtj62CmAj3ubYV2TQeuXgnyDfGzBrbtQWpump,soltracker,33.29,56.07,8275,no,,,skip,bonding curve only 56.07%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,DP,Ew5ucdhob3rsSced9enZiy6nphCXBEJ2cTRohvk2pump,soltracker,72.31,55.08,4428,no,,,skip,bonding curve only 55.08%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,GROKMAXXING,3KxARckVn85afRQiwPMKxY7rHj1U2zSEJnCmJzuhcYNd,soltracker,31.26,54.92,7392,no,,,skip,bonding curve only 54.92%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,Afterlight,3ymciNHuM6wJL3FTJWZ4zsfipEWkj84h23deeDFApump,soltracker,31.53,43.95,2361,no,,,skip,bonding curve only 43.95%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,Dex,En4iTtufosSs1gMjQgp8v4AedgJSWqor7CZ6hHPopump,soltracker,7.311,43.48,1853,no,,,skip,bonding curve only 43.48%
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,GROK5FUN,R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump,jup_trend,29.23,,39926,yes,,,skip,already graduated
+2027-01-02T14:45:44Z,2027-01-02T14:45:36Z,OSKEL,59GnEdeXz9UgEVH7XyCVqy7NVDPQLvLZvsVSBps1pump,soltracker,15.64,72.99,4801,no,4.8e-06,0,skip,"market cap $4,801 outside range"
