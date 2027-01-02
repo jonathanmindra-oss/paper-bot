@@ -18447,3 +18447,5 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T02:20:36Z,2027-01-02T02:20:23Z,gUrl,4w5LZHR6Ckxr5PgApiD4Z5aG5KZi5F1dni9FZZ4Hpump,soltracker,19.38,77.17,2898,no,,,skip,no DEX Screener price yet
 2027-01-02T02:25:49Z,2027-01-02T02:25:37Z,blub,ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump,jup_trend,5.832,,49865,yes,,,skip,already graduated
 2027-01-02T02:30:37Z,2027-01-02T02:30:26Z,AFK,D5eCdtxHPhWhK8vEt9zCNRneknMY2bFuc11DwFXpump,jup_trend,8.976,,26879,yes,,,skip,already graduated
+2027-01-02T02:40:31Z,2027-01-02T02:40:23Z,blub,C5ymDNkVnAqc6MPqGyFPRWMEKmh3kenzAnaZTorgpump,jup_trend,19.77,,65879,yes,,,skip,already graduated
+2027-01-02T02:40:31Z,2027-01-02T02:40:23Z,SOLdiers,B4ptaVsUe6YbtBwAS38WFeweSrVNfQLCcj9JRrtjU8vn,jup_trend,2.456e+05,,16057,yes,,,skip,already graduated
