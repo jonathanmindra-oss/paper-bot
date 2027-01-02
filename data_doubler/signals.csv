@@ -18591,3 +18591,9 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T09:20:33Z,2027-01-02T09:20:24Z,DTB,ATUWLGmdAJpmqpzbGCyJpkYmCnfUhVcYE1s2FK3Jpump,soltracker,32.64,44.57,3800,no,,,skip,bonding curve only 44.57%
 2027-01-02T09:35:26Z,2027-01-02T09:35:20Z,AMERICA,F9zdMfzzwakryVRCH1ypTmfK29N4wz55XrnYR96Fpump,jup_trend,12.92,,16651,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-02T09:35:26Z,2027-01-02T09:35:20Z,SliTaz,2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump,jup_trend,13.57,,14889,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,QUEEF,DtsNBahct6FuDdGSsUFMSnDAeDynYPCFe9FX5tnEpump,soltracker,8.269,63.52,6608,no,,,skip,bonding curve only 63.52%
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,QDAY,A31RQ6yykPVmQAfcwB3pjXF2KuZapvfMNMHD19k4pump,soltracker,14.85,61.21,6095,no,,,skip,bonding curve only 61.21%
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,FRONTLINE,7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump,soltracker,48.34,61.15,5344,no,,,skip,bonding curve only 61.15%
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,demonlegs,GGAFfebb1WXb1dV7xVPvtFB8euC27Nr86ncUGDHBpump,soltracker,57.37,50.15,4060,no,,,skip,bonding curve only 50.15%
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,$Pope,3cSBG2qRKJo5Lqb3Kea2gsjeqWEkMuYAhg5tTtWmpump,soltracker,383.4,48.8,3915,no,,,skip,bonding curve only 48.8%
+2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,OBLIT,4aT5q576QUDDpuXcCC7FHysDfAXusu3mCnVCr9ejkNPH,soltracker,12.97,45.18,3623,no,,,skip,bonding curve only 45.18%
