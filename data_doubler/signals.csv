@@ -18548,3 +18548,13 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T07:10:32Z,2027-01-02T07:10:24Z,BEETC,EF9Fyu3da9YzG1J1F3Fv4ukkJ89ofyzEB9ietXsNpump,soltracker,5.23,81.99,5853,no,5.853e-06,0,skip,"market cap $5,853 outside range"
 2027-01-02T07:10:32Z,2027-01-02T07:10:24Z,MyLovee2027,tLqQ8GstJtgQSaMCw8PwTsmvmTxviNTvGAhax8Jpump,soltracker,2.697,80.81,8069,no,8.068e-06,0,skip,"market cap $8,069 outside range"
 2027-01-02T07:10:32Z,2027-01-02T07:10:24Z,HYDRA,9DyXQfkVBTb3eM6P9d5PkZdWwXNruZKqaXqbVUChpump,soltracker,5.963,74.38,6301,no,6.301e-06,0,skip,"market cap $6,301 outside range"
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,RIS,4gorDhQCfwmgTA5mRQJSQxyjbfkhimHKZ37AAaKJpump,soltracker,20.51,87.47,11851,no,,,skip,coin is 21 min old
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,Rabbit,CDivDmbjepPHBGEYqicrVRwszjPt7mKcHQoXyxnHpump,soltracker,22.38,73.79,4946,no,,,skip,coin is 22 min old
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,DNA,BBUtGAHkxxVndAocxywuCabxkLrnQkuf6RK9SSQNpump,soltracker,5.546,69.85,1788,no,,,skip,bonding curve only 69.85%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,INUCRYPTED,sirFuf5ei7Pw5yNhwiZaKQpMRyBje9fF3VEXxqcL5Jr,soltracker,3.796,67.48,6766,no,,,skip,bonding curve only 67.48%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,Xiaogui,4gpxiZxG9ycK5F6Cf4LJN4UD78o1PRHA1JtbHPrhpump,soltracker,15.34,65.21,10085,no,,,skip,bonding curve only 65.21%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,Family,CoCzEGvjN4Qp8j7bT9evpm7ApHJnAQKURdnDzLCapump,soltracker,136.6,63.75,6759,no,,,skip,bonding curve only 63.75%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,GRIFFITH,2gB11L6NXfVWB5Aqnz912QSrwtk6fPF4TP9ZAVbhpump,soltracker,1391,50.41,5964,no,,,skip,bonding curve only 50.41%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,MAAM,Ggxwr7UM4sqG8FWxbyFvnEnRQk4hKtYJ4apkZmApump,soltracker,18.16,49.52,3983,no,,,skip,bonding curve only 49.52%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,ME,7ZQbfyMb7ZNvdrBu6Q6n7XMKDDH7EgUw2vo6qpsCpump,soltracker,3.313,46.67,3755,no,,,skip,bonding curve only 46.67%
+2027-01-02T07:40:35Z,2027-01-02T07:40:24Z,NannoTane,8rJoznxruTrom1pTkNKbGkfUZoVvFvV3ckFTuYutpump,soltracker,14.88,82.7,16284,no,1.628e-05,0,skip,bet $0.08 is under the $2 minimum buy
