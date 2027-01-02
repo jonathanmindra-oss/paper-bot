@@ -18599,3 +18599,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T09:55:33Z,2027-01-02T09:55:20Z,OBLIT,4aT5q576QUDDpuXcCC7FHysDfAXusu3mCnVCr9ejkNPH,soltracker,12.97,45.18,3623,no,,,skip,bonding curve only 45.18%
 2027-01-02T10:10:27Z,2027-01-02T10:10:21Z,MONSTEAD,4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump,jup_trend,11.49,,32726,yes,,,skip,already graduated
 2027-01-02T10:20:34Z,2027-01-02T10:20:23Z,WANTED,7nLc71XkgNFH9EzwVjK2q8ukgNXD4iuWJfWVEGTfgKfB,jup_trend,907.2,,27521,yes,,,skip,already graduated
+2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,cigcat,GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk,soltracker,22.8,76.31,7725,no,,,skip,coin is 23 min old
+2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,LAUNCH,2egnHmjaXJjqLUPuk9DDMuL3KZEVG2amQ5v5Ze946H1m,soltracker,7.774,52.54,4170,no,,,skip,bonding curve only 52.54%
+2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,matrix,DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump,soltracker,4.404,90.83,13207,no,1.32e-05,0,skip,bet $0.08 is under the $2 minimum buy
+2027-01-02T10:25:30Z,2027-01-02T10:25:21Z,IPO,13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump,soltracker,10.79,87.63,13210,no,1.321e-05,0,skip,bet $0.08 is under the $2 minimum buy
