@@ -1,6 +1,6 @@
 # Paper-trading scoreboard
 
-Updated 2027-01-02 14:20 UTC. Fake money only.
+Updated 2027-01-02 14:25 UTC. Fake money only.
 
 ## Meme coins (copying FOMO top traders)
 
@@ -23,7 +23,7 @@ Updated 2027-01-02 14:20 UTC. Fake money only.
 | 12-24 01:15 | ELLIGATOR | -$1.47 | stop loss (-73%) |
 | 12-24 02:25 | PELICAN | -$1.35 | stop loss (-67%) |
 
-**Alert scorecard** (26383 FOMO alerts logged, 337 bought; 10399 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
+**Alert scorecard** (26385 FOMO alerts logged, 337 bought; 10400 'skip: under 1 FOMO traders' left out of this table and the Jupiter tags so earlier numbers stay comparable). Price change after the bot saw each alert, before fees:
 
 | After | Alerts | Average | Median | Went up | Bought ones avg | Skipped ones avg |
 |---|---|---|---|---|---|---|
@@ -65,8 +65,8 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 
 | Reason | Count | 1h avg | 1h med | 6h avg | 6h med | 24h avg | 24h med |
 |---|---|---|---|---|---|---|---|
-| skip: under … FOMO traders | 10399 | -17% | -28% | +138% | -59% | -37% | -78% |
-| skip: only … top traders still holding | 8337 | -38% | -57% | -50% | -77% | -52% | -85% |
+| skip: under … FOMO traders | 10400 | -17% | -28% | +138% | -59% | -37% | -78% |
+| skip: only … top traders still holding | 8338 | -38% | -57% | -50% | -77% | -52% | -85% |
 | skip: top traders already selling | 7448 | -18% | -42% | -40% | -70% | +432% | -83% |
 | skip: coin is … min old | 4471 | -4% | -9% | -14% | -25% | +414% | -48% |
 | skip: market cap $… outside range | 2056 | -7% | -3% | +224% | -11% | +234% | -25% |
@@ -78,7 +78,7 @@ Fees + slippage on a $6 paper trade cost about 3% round trip, so alerts need to 
 | skip: already up …% since the alert | 52 | -15% | -46% | -43% | -75% | -75% | -91% |
 | skip: bought it recently | 33 | -3% | -27% | -39% | -49% | -46% | -74% |
 | skip: coin launch time unknown | 29 | +1% | -4% | +23% | +27% | +127% | +21% |
-| skip: big-name copycat (…) | 21 | -2% | -17% | -30% | -90% | -35% | -94% |
+| skip: big-name copycat (…) | 22 | -2% | -17% | -30% | -90% | -35% | -94% |
 
 ## Coinbase trend rules
 
