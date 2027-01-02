@@ -18805,3 +18805,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T17:45:32Z,2027-01-02T17:45:26Z,ROGUE,3kBrg4yEHcyq82Y3EAZUM4KUJ5KP2E2SGfUYNbWJv9dM,jup_trend,92.33,,45730,yes,,,skip,already graduated
 2027-01-02T17:55:30Z,2027-01-02T17:55:19Z,GROKDECK,grokE7k7DRTCjJUtHqNujtwZNHfaD8XMH6KB6UkZBGQ,jup_trend,6.586,,16251,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
 2027-01-02T17:55:30Z,2027-01-02T17:55:19Z,Labs,4hfjZZLtjEA1GTqdjwed3f81qzBNAHTuc5VL3ws2pump,jup_trend,318.3,,16656,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T18:01:00Z,2027-01-02T18:00:50Z,GROKSLOP,Hm6eNHiHTmMzCxgqQBF61v8ai72pSxLfbxMbMgY7pump,jup_trend,5.645,,20630,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
