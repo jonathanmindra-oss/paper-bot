@@ -18536,3 +18536,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T06:35:50Z,2027-01-02T06:35:37Z,BTC,4gg3aFoCCnnWUaMUVaH1ZdXSffz4EP5s2rLC3RtTpump,soltracker,11.52,93.8,7618,no,7.617e-06,0,skip,"market cap $7,618 outside range"
 2027-01-02T06:40:24Z,2027-01-02T06:40:18Z,IPG,5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump,jup_trend,20.66,,59313,yes,,,skip,already graduated
 2027-01-02T06:50:34Z,2027-01-02T06:50:22Z,OIL,2s93qBeapcPN26buMxdsSZejmNQAmfnZiNDm7UH8Fa6t,jup_trend,4.428e+05,,13368,yes,,,skip,already graduated
+2027-01-02T07:00:38Z,2027-01-02T07:00:27Z,KUROMI,4HHeecDRA8rDkxjzyRn3QQwPEkxotZKKENJUFCsspump,jup_trend,1.181e+06,,9740,yes,,,skip,already graduated
