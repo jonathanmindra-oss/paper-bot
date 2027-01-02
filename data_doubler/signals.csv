@@ -18802,3 +18802,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T17:35:30Z,2027-01-02T17:35:21Z,OBEY,5a8NKsNK18rKDopkJbWk2xxjJ3Di7LeLS7BQ3Jk5pump,soltracker,12.12,89.04,14977,no,1.497e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T17:35:30Z,2027-01-02T17:35:21Z,ROYALE,C3J5A9B3WsJGcaXb24MniCgAU2YhWmS6RE3Vs6iWpump,soltracker,4.417,86.85,13866,no,1.386e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T17:35:30Z,2027-01-02T17:35:21Z,GSL,2Gvgz8V9gQoUtPwWomnJTt9aM7Wp5VkcVEmKShUepump,soltracker,16.45,76.95,9983,no,9.983e-06,0,skip,"market cap $9,983 outside range"
+2027-01-02T17:45:32Z,2027-01-02T17:45:26Z,ROGUE,3kBrg4yEHcyq82Y3EAZUM4KUJ5KP2E2SGfUYNbWJv9dM,jup_trend,92.33,,45730,yes,,,skip,already graduated
