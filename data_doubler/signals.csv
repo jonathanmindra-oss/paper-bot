@@ -18401,3 +18401,4 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T00:50:34Z,2027-01-02T00:50:21Z,TRENCHBLOX,Dfboek7w6V3wkiZhwgMEPyjzizdZPFDDj3pg6E6rpump,soltracker,6.915,80.47,5560,no,5.559e-06,0,skip,"market cap $5,560 outside range"
 2027-01-02T00:50:34Z,2027-01-02T00:50:21Z,MEMES,H8MycpRwJtMCu6GkNZ3wy7RvHWcfD5nGg5MV9sL6pump,soltracker,4.498,76.91,7769,no,7.768e-06,0,skip,"market cap $7,769 outside range"
 2027-01-02T00:50:34Z,2027-01-02T00:50:21Z,Basket,7KTQpVyFKPg5AFc2wF1gFX3WsS9kB7FgBQRvwCZGpump,soltracker,5.048,76.47,5818,no,5.818e-06,0,skip,"market cap $5,818 outside range"
+2027-01-02T00:55:29Z,2027-01-02T00:55:21Z,PEACE,FFrhQzoiZMajC6nkvC4dzD8qVAeKHGowHD3TGfxApump,jup_trend,9.064,,31640,yes,,,skip,already graduated
