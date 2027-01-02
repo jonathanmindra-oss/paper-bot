@@ -18585,3 +18585,7 @@ time_utc,first_seen_utc,symbol,mint,sources,age_min,curve_pct,mcap_usd,graduated
 2027-01-02T08:45:32Z,2027-01-02T08:45:23Z,Queef,3qkdZHQipTxsq36it9qDo9xv2w6dhebv9WQmTHyGpump,soltracker,7.834,86.11,14232,no,1.423e-05,0,skip,bet $0.08 is under the $2 minimum buy
 2027-01-02T09:00:36Z,2027-01-02T09:00:30Z,Greg,H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump,jup_trend,36.67,,32980,yes,,,skip,already graduated
 2027-01-02T09:10:32Z,2027-01-02T09:10:22Z,DTB,8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump,jup_trend,28.35,,17167,no,,,skip,no bonding-curve % (tracker only logs this from Solana Tracker)
+2027-01-02T09:20:33Z,2027-01-02T09:20:24Z,FEFE,9zmbRiTLDixoAwTdGbRe6KYgypBoJBM1oX666PkGpump,soltracker,15.94,63.28,5685,no,,,skip,bonding curve only 63.28%
+2027-01-02T09:20:33Z,2027-01-02T09:20:24Z,Waggle,EbrppRGUmZ3v5jidrpUM6ZYadZ4XMUq8pXC7v9Uspump,soltracker,11.9,51.1,3191,no,,,skip,bonding curve only 51.1%
+2027-01-02T09:20:33Z,2027-01-02T09:20:24Z,CELL,8VzL2rXjELhjujtETARwtamQg88FdPAqtHB4F1sXBZWc,soltracker,30.05,45.27,3637,no,,,skip,bonding curve only 45.27%
+2027-01-02T09:20:33Z,2027-01-02T09:20:24Z,DTB,ATUWLGmdAJpmqpzbGCyJpkYmCnfUhVcYE1s2FK3Jpump,soltracker,32.64,44.57,3800,no,,,skip,bonding curve only 44.57%
